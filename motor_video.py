@@ -208,6 +208,25 @@ def validar_clip_checkpoint(clip, duracion, formato):
         return False
 
 
+def narrar_cierre_short(narrador, texto, audio, fps=20):
+    """PF-106: reintentar únicamente el cierre TTS que excede ocho segundos.
+
+    No recortar palabras, acelerar de forma extrema ni relajar PF-42.
+    El WAV final conserva el texto exacto y los fotogramas se calculan
+    a partir de su duración real, incluido el margen de 0,22 s.
+    """
+    for intento in range(1, 4):
+        narrador.narrar(texto, audio)
+        duracion = compactar_pausas_wav(audio)
+        frames = max(1, int(math.ceil((duracion + 0.22) * fps)))
+        if 0 < duracion and frames <= 8 * fps:
+            return duracion
+        print(f"PF-106: cierre TTS de {duracion:.2f} s fuera de límite "
+              f"(intento {intento}/3); regenerar solo cierre.", flush=True)
+        Path(audio).unlink(missing_ok=True)
+    raise RuntimeError("PF-106: cierre TTS inválido tras tres intentos; no subir")
+
+
 def montar(plan, guion):
     """Crea escenas MP4 sincronizadas individualmente y las concatena.
 
@@ -307,11 +326,13 @@ def montar(plan, guion):
         visuales_usados = {"clip": 0, "foto": 0, "tarjeta": 0}
         for indice, escena in enumerate(escenas):
             audio = directorio / f"audio_{indice:03}.wav"
-            duracion_audio = narrador.narrar(escena["texto"], audio)
-            if formato == "short":
-                # Quita solo silencios TTS claramente largos; conserva las
-                # palabras y sincroniza después los planos con el WAV real.
-                duracion_audio = compactar_pausas_wav(audio)
+            if formato == "short" and usa_rockstar and escena["tipo"] == "cierre":
+                duracion_audio = narrar_cierre_short(narrador, escena["texto"], audio, fps)
+            else:
+                duracion_audio = narrador.narrar(escena["texto"], audio)
+                if formato == "short":
+                    # Quita solo silencios largos conservando las palabras.
+                    duracion_audio = compactar_pausas_wav(audio)
             # Exactamente un número entero de fotogramas por escena.
             fotogramas = max(1, int(math.ceil((duracion_audio + 0.22) * fps)))
             duracion_escena = fotogramas / fps
