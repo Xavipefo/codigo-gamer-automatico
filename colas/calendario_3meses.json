@@ -308,10 +308,11 @@
       "linea_editorial": "general",
       "tema_id": "pf92-radio-back-country",
       "titulo_editorial": "Back Country: el country rebelde de las radios de Leonida",
-      "estado": "tema_confirmado_preparado_privado",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false,
       "video_privado": "https://www.youtube.com/watch?v=cclSwU3Qsz8",
-      "revision_manual_requerida": true
+      "revision_manual_requerida": true,
+      "preparado_en_privado": true
     },
     {
       "fecha": "2026-11-30",
