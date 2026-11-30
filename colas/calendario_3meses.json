@@ -4,16 +4,16 @@
   "inicio": "2026-11-24",
   "fin": "2027-02-23",
   "zona_horaria": "Europe/Madrid",
-  "descripcion": "Plan 92 días con un Short diario de historia (14:30), dos Shorts generales diarios y cuarto Short viernes/sábado. Primer documental GTA VI vs GTA V. Las ideas de misiones requieren gameplay con derechos y comprobación antes de producción; solo los marcados como confirmados entran en las colas operativas. En la cola general se han añadido dieciocho Shorts verificados adicionales; el calendario sigue el orden real del generador.",
+  "descripcion": "Plan 92 días de Píxel Feroz; las fechas de publicación son objetivos editoriales. El material se genera y se sube solo en privado, para revisión humana. Los episodios sin hechos verificados siguen bloqueados.",
   "politica": "Subidas exclusivamente privadas; publicación manual después de revisión",
   "cuota": {
     "shorts": 302,
     "largos": 52,
     "shortsHistoria": 92,
     "shortsGenerales": 210,
-    "confirmadosShort": 32,
-    "confirmadosLargos": 3,
-    "pendientesVerificacion": 319
+    "confirmadosShort": 33,
+    "confirmadosLargos": 4,
+    "pendientesVerificacion": 317
   },
   "slots": [
     {
@@ -291,12 +291,15 @@
       "formato": "short",
       "linea_editorial": "historia",
       "tema_id": "historia-gtavi-007",
-      "titulo_editorial": "GTA VI Historia #007: Unwanted Attention",
-      "estado": "idea_pendiente_verificacion",
+      "titulo_editorial": "GTA VI HISTORIA #007 — Unwanted Attention: el depósito policial de Hamlet",
+      "estado": "tema_confirmado",
       "serie": "historia_gtavi",
       "episodio": 7,
       "spoilers": true,
-      "publicacion_automatica": false
+      "publicacion_automatica": false,
+      "visuales": "Material promocional ilustrativo, no gameplay de Unwanted Attention",
+      "revision_manual_requerida": true,
+      "fecha_verificacion": "2026-11-30"
     },
     {
       "fecha": "2026-11-30",
@@ -305,19 +308,23 @@
       "linea_editorial": "general",
       "tema_id": "pf92-radio-back-country",
       "titulo_editorial": "Back Country: el country rebelde de las radios de Leonida",
-      "estado": "tema_confirmado",
-      "publicacion_automatica": false
+      "estado": "tema_confirmado_preparado_privado",
+      "publicacion_automatica": false,
+      "video_privado": "https://www.youtube.com/watch?v=cclSwU3Qsz8",
+      "revision_manual_requerida": true
     },
     {
       "fecha": "2026-11-30",
       "hora": "21:00",
       "formato": "largo",
       "linea_editorial": "documental",
-      "tema_id": "pf-idea-l-013-1",
-      "titulo_editorial": "GTA VI a fondo: Vice City — mundo abierto y geografía jugable",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf92-vice-city-geografia-20261130",
+      "titulo_editorial": "GTA VI a fondo: Vice City y el mapa de Leonida que sí muestra Rockstar",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false,
-      "documental_profundo": false
+      "documental_profundo": false,
+      "revision_manual_requerida": true,
+      "visuales": "Capturas oficiales ilustrativas; contrastar mapa y regiones, no inventar características jugables"
     },
     {
       "fecha": "2026-11-30",
