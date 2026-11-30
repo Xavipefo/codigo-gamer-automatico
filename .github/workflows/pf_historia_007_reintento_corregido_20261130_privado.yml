@@ -1,0 +1,30 @@
+name: "PF 30-11 - Recuperar Historia 007 con fuentes verificadas (privado)"
+# El primer intento del 30-11 falló en validación por un SHA anterior.
+# Esta ejecución nace DESPUÉS de corregir las pruebas y usa main actualizado.
+# SOLO episodio 007; nunca publicar públicamente.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_historia_007_reintento_corregido_20261130_privado.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pf-historia-007-fuentes-corregidas-20261130
+  cancel-in-progress: false
+
+jobs:
+  episodio-007:
+    name: "Historia GTA VI #007: Unwanted Attention"
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      linea_editorial: historia
+      tema: historia-gtavi-007
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
