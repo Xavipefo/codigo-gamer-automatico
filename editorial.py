@@ -64,8 +64,17 @@ def _cobertura_visual_exclusiva(tema, formato, banco):
     fotos=[x for x in banco.get("imagenes",[])
            if x.get("categoria") in exclusivas]
     if formato=="short":
+        # El motor fragmenta la narración en bloques de hasta 18 palabras
+        # y pide FOTOS_POR_BLOQUE imágenes por bloque. El filtro editorial
+        # debe comprobar la MISMA cobertura que rockstar_media.elegir_imagenes,
+        # no solo el número de escenas del guion previo a la fragmentación.
+        from ritmo_shorts_rockstar import FOTOS_POR_BLOQUE
         _, _, plan=preparar(tema)
-        escenas=len(plan.get("escenas",[]))
+        bloques=sum(
+            (len(escena["texto"].split()) + 17) // 18
+            for escena in plan.get("escenas", [])
+        )
+        escenas=bloques * FOTOS_POR_BLOQUE
     else:
         # El número final de escenas largas se define más tarde.
         escenas=5
