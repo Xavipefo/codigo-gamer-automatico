@@ -57,7 +57,8 @@ class TestEditorial(unittest.TestCase):
         primero_short, segundo_short = cola_shorts[:2]
         with tempfile.TemporaryDirectory() as tmp:
             hist = Path(tmp) / "hist.json"
-            with patch.object(editorial, "HISTORIAL", hist):
+            with patch.object(editorial, "HISTORIAL", hist), \
+                 patch.object(editorial, "_banco_para_preflight", return_value=None):
                 hist.write_text("[]", encoding="utf-8")
                 self.assertEqual(editorial.seleccionado("", "short")["id"], primero_short)
                 if cola_largos:
