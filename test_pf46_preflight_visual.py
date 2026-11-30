@@ -26,7 +26,9 @@ class PreflightVisualPF46(unittest.TestCase):
 
     def test_no_descarta_imagenes_suficientes_del_tema(self):
         _,_,plan=editorial.preparar(self.vice)
-        n=max(5,len(plan["escenas"]))
+        from ritmo_shorts_rockstar import FOTOS_POR_BLOQUE
+        bloques=sum((len(escena["texto"].split())+17)//18 for escena in plan["escenas"])
+        n=max(5,(bloques*FOTOS_POR_BLOQUE+1)//2)
         banco={"imagenes":[
             {"archivo":f"vice_{i}.jpg","categoria":"vice"} for i in range(n)
         ]}
@@ -35,7 +37,10 @@ class PreflightVisualPF46(unittest.TestCase):
 
     def test_automatico_salta_tema_insuficiente_no_lo_repite(self):
         banco={"imagenes":[{"archivo":"uno.jpg","categoria":"vice"}]+[
-            {"archivo":f"keys_{i}.jpg","categoria":"leonida"} for i in range(7)
+            {"archivo":f"keys_{i}.jpg","categoria":"leonida"} for i in range(
+            max(5,(sum((len(escena["texto"].split())+17)//18
+                       for escena in editorial.preparar(self.leonida)[2]["escenas"])
+                   * 6+1)//2))
         ]}
         with patch.object(editorial,"cargar_elegibles",return_value=[
                 self.vice,self.leonida]),patch.object(
