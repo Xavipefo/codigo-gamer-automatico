@@ -1,0 +1,80 @@
+name: "PF 30-11 - Historia GTA VI 008 y 009 (privados, secuenciales)"
+# Solicitud puntual; disparo único al crear este archivo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_historia_008_009_20261130_privados.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  comprobar:
+    name: "Comprobar catálogo, cola e historial de los episodios 008 y 009"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta008: ${{ steps.historial.outputs.falta008 }}
+      falta009: ${{ steps.historial.outputs.falta009 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar guiones y comprobar que no haya episodios duplicados
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas=json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))
+          por_id={t["id"]: t for t in temas}
+          cola=json.loads(Path("colas/historia_shorts.json").read_text(encoding="utf-8"))
+          historial=json.loads(Path("historial_publicados.json").read_text(encoding="utf-8"))
+          ids=["historia-gtavi-008","historia-gtavi-009"]
+          assert len(cola)>=2 and cola[:2]==ids, f"Cola inesperada: {cola}"
+          resultados={}
+          for id in ids:
+            assert id in por_id
+            validar_tema(por_id[id])
+            num=int(id[-3:])
+            assert por_id[id]["episodio_serie"]==num
+            existe=any(x.get("tema_id")==id and x.get("estado")=="subido"
+                and x.get("privacidad_verificada")=="private" for x in historial)
+            resultados[id]=not existe
+            print(id, "pendiente" if not existe else "ya subido, omitir")
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+            for id, necesita in resultados.items():
+              salida.write(f"falta{id[-3:]}={'true' if necesita else 'false'}\n")
+          PY
+  historia008:
+    name: "Historia 008 - Pipework (privado)"
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta008 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-008
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+
+  historia009:
+    name: "Historia 009 - Hey Arnold! (privado)"
+    needs: [comprobar, historia008]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.historia008.result == 'success' || needs.historia008.result == 'skipped') && needs.comprobar.outputs.falta009 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-009
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
