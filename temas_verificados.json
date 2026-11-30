@@ -3482,5 +3482,157 @@
         ]
       }
     ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-010",
+    "titulo": "GTA VI HISTORIA #010 — Island Dreams: el tesoro bajo el mar",
+    "prioridad": 990,
+    "episodio_serie": 10,
+    "gancho": "Jason acepta un trabajo de Kenton y una excursión de buceo acaba convirtiéndose en una búsqueda de tesoros.",
+    "contexto": "En Island Dreams, Jason guía a varios clientes hasta un naufragio. Mientras busca objetos hundidos, uno de los buceadores queda atrapado y Jason tiene que liberarlo.",
+    "hechos": [
+      {
+        "texto": "Rockstar sitúa a Jason en los Leonida Keys, donde intenta salir adelante.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Leonida es el escenario de la historia de Jason y Lucia en GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "TESORO BAJO EL MAR",
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "jason",
+      "leonida",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 10 de nuestra serie. En Island Dreams, Jason guía a varios clientes hasta un naufragio. Mientras busca objetos hundidos, uno de los buceadores queda atrapado y Jason tiene que liberarlo. Guías: https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/ y https://www.gtabase.com/es/gta-6/misiones/suenos-de-la-isla. Fotos oficiales ilustrativas; no son metraje de la misión. Numeración editorial, no número oficial.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+      "https://www.gtabase.com/es/gta-6/misiones/suenos-de-la-isla"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "En Island Dreams, Jason guía a varios clientes hasta un naufragio. Mientras busca objetos hundidos, uno de los buceadores queda atrapado y Jason tiene que liberarlo.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+          "https://www.gtabase.com/es/gta-6/misiones/suenos-de-la-isla"
+        ]
+      }
+    ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-011",
+    "titulo": "GTA VI HISTORIA #011 — Feng Shui: preparando la llegada de Lucia",
+    "prioridad": 989,
+    "episodio_serie": 11,
+    "gancho": "Después del trabajo con Kenton, Jason tiene una misión diferente: preparar su casa para la llegada de Lucia.",
+    "contexto": "En Feng Shui, Cal ayuda a Jason a reorganizar los muebles. Ambos pasan tiempo juntos y prueban dos videojuegos, mientras se acerca el regreso de Lucia.",
+    "hechos": [
+      {
+        "texto": "Cal Hampton es amigo de Jason, según la presentación oficial de Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Jason y Lucia son los protagonistas de la historia de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "LUCIA ESTÁ A PUNTO DE VOLVER",
+    "portada_categoria": "jason",
+    "portada_paleta": "violeta",
+    "visuales_preferidos": [
+      "jason",
+      "cal",
+      "leonida",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 11 de nuestra serie. En Feng Shui, Cal ayuda a Jason a reorganizar los muebles. Ambos pasan tiempo juntos y prueban dos videojuegos, mientras se acerca el regreso de Lucia. Guías: https://www.gtabase.com/gta-6/missions/feng-shui y https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/. Fotos oficiales ilustrativas; no son metraje de la misión. Numeración editorial, no número oficial.",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/feng-shui",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "En Feng Shui, Cal ayuda a Jason a reorganizar los muebles. Ambos pasan tiempo juntos y prueban dos videojuegos, mientras se acerca el regreso de Lucia.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/feng-shui",
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        ]
+      }
+    ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-012",
+    "titulo": "GTA VI HISTORIA #012 — Coming Home: Lucia vuelve con Jason",
+    "prioridad": 988,
+    "episodio_serie": 12,
+    "gancho": "Por fin llega la llamada que Jason esperaba: Lucia va a salir de prisión.",
+    "contexto": "En Coming Home, Jason recoge a Lucia en Hamlet Correctional. Celebran el reencuentro en el Rusty Anchor, pero una pelea interrumpe la noche y ambos se marchan juntos.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia Caminos como una mujer que busca una vida mejor tras su salida de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia tendrán que confiar el uno en el otro en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "LUCIA SALE DE PRISIÓN",
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "duo",
+      "lucia",
+      "jason",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 12 de nuestra serie. En Coming Home, Jason recoge a Lucia en Hamlet Correctional. Celebran el reencuentro en el Rusty Anchor, pero una pelea interrumpe la noche y ambos se marchan juntos. Guías: https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/ y https://www.gtabase.com/gta-6/missions/coming-home. Fotos oficiales ilustrativas; no son metraje de la misión. Numeración editorial, no número oficial.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/coming-home"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "En Coming Home, Jason recoge a Lucia en Hamlet Correctional. Celebran el reencuentro en el Rusty Anchor, pero una pelea interrumpe la noche y ambos se marchan juntos.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/coming-home"
+        ]
+      }
+    ]
   }
 ]
