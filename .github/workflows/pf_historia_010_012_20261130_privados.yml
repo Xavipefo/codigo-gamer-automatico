@@ -1,0 +1,89 @@
+name: "PF 30-11 - Historia GTA VI 010, 011 y 012 privados"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_historia_010_012_20261130_privados.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: Comprobar continuidad y evitar duplicados
+    runs-on: ubuntu-24.04
+    outputs:
+      falta10: ${{ steps.historial.outputs.falta10 }}
+      falta11: ${{ steps.historial.outputs.falta11 }}
+      falta12: ${{ steps.historial.outputs.falta12 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar catálogo, cola e historial
+        id: historial
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf_historial_010_012.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          cola=json.loads(Path("colas/historia_shorts.json").read_text(encoding="utf-8"))
+          hist=json.loads(Path("/tmp/pf_historial_010_012.json").read_text(encoding="utf-8"))
+          def subido(id):
+              return any(x.get("tema_id")==id and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in hist)
+          assert subido("historia-gtavi-009"), "Falta episodio 009"
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as o:
+              for n in (10,11,12):
+                  id=f"historia-gtavi-{n:03}"
+                  t=validar_tema(temas[id])
+                  assert t.get("episodio_serie")==n and t.get("serie")=="historia_gtavi"
+                  assert t.get("publicacion_automatica") is False
+                  ya=subido(id)
+                  assert ya or id in cola, "Falta episodio en cola"
+                  o.write(f"falta{n}={'false' if ya else 'true'}\n")
+                  print(id,"ya subido" if ya else "pendiente")
+          PY
+  historia10:
+    name: "Historia 010 - Island Dreams (privado)"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-010
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  historia11:
+    name: "Historia 011 - Feng Shui (privado)"
+    needs: [comprobar, historia10]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.historia10.result == 'success' || (needs.historia10.result == 'skipped' && needs.comprobar.outputs.falta10 == 'false')) && needs.comprobar.outputs.falta11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-011
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  historia12:
+    name: "Historia 012 - Coming Home (privado)"
+    needs: [comprobar, historia10, historia11]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.historia10.result == 'success' || (needs.historia10.result == 'skipped' && needs.comprobar.outputs.falta10 == 'false')) && (needs.historia11.result == 'success' || (needs.historia11.result == 'skipped' && needs.comprobar.outputs.falta11 == 'false')) && needs.comprobar.outputs.falta12 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-012
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
