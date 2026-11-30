@@ -3765,5 +3765,187 @@
     "portada_categoria": "artwork",
     "portada_paleta": "cian",
     "descripcion_personalizada": "Descubre las seis postales regionales disponibles en el catálogo oficial de arte de GTA VI. Son ilustraciones promocionales; no representan una demostración de jugabilidad. Consulta la galería oficial de Rockstar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf108-gta6-podcasts",
+    "titulo": "GTA VI: escucha pódcasts incluso fuera del coche",
+    "gancho": "Ya no necesitas estar dentro de un coche para escuchar la radio de Leonida: GTA VI cambia esa costumbre de la saga.",
+    "contexto": "La novedad permite acompañar los desplazamientos a pie con contenido sonoro sin limitar la experiencia a la radio de los vehículos.",
+    "hechos": [
+      {
+        "texto": "Rockstar anuncia pódcasts a la carta por primera vez en Grand Theft Auto.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      },
+      {
+        "texto": "Jason y Lucia pueden escuchar radio y pódcasts tanto en vehículos como a pie mediante auriculares conectados al teléfono.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      }
+    ],
+    "texto_miniatura": "RADIO FUERA DEL COCHE",
+    "visuales_preferidos": [
+      "jason",
+      "lucia",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "cian",
+    "prioridad": 533,
+    "descripcion_personalizada": "La novedad permite acompañar los desplazamientos a pie con contenido sonoro sin limitar la experiencia a la radio de los vehículos. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf108-gta6-radio-la-ola",
+    "titulo": "Radio La Ola: la música latina clásica de GTA VI",
+    "gancho": "Si buscas clásicos de la música latina mientras recorres Vice City, hay una emisora que merece especial atención.",
+    "contexto": "Los créditos oficiales de Rockstar permiten descubrir esta selección musical y quién pone voz a la radio; este vídeo comenta los datos sin reproducir las canciones.",
+    "hechos": [
+      {
+        "texto": "Los créditos de Radio La Ola identifican a Emilio Estefan y Gloria Estefan como presentadores.",
+        "fuente": "https://www.rockstargames.com/VI/credits"
+      },
+      {
+        "texto": "La selección incluye música de Banda Blanca, Cachao, Benny Moré y Celia Cruz, entre otros artistas.",
+        "fuente": "https://www.rockstargames.com/VI/credits"
+      }
+    ],
+    "texto_miniatura": "RADIO LA OLA",
+    "visuales_preferidos": [
+      "vice",
+      "artwork",
+      "leonida"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 532,
+    "descripcion_personalizada": "Los créditos oficiales de Rockstar permiten descubrir esta selección musical y quién pone voz a la radio; este vídeo comenta los datos sin reproducir las canciones. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf108-gta6-subtitulos-hud",
+    "titulo": "GTA VI: cómo personalizar subtítulos y mapa",
+    "gancho": "Si los subtítulos de GTA VI te resultan pequeños, puedes cambiar mucho más que el tamaño de las letras.",
+    "contexto": "Rockstar documenta opciones de accesibilidad configurables desde el menú de pausa. No necesitas modificar el juego ni instalar programas externos.",
+    "hechos": [
+      {
+        "texto": "Puedes ajustar tamaño del texto, fondo de los subtítulos y mostrar el nombre del personaje que habla.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      }
+    ],
+    "texto_miniatura": "AJUSTA TU INTERFAZ",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "violeta",
+    "prioridad": 531,
+    "descripcion_personalizada": "Rockstar documenta opciones de accesibilidad configurables desde el menú de pausa. No necesitas modificar el juego ni instalar programas externos. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf108-gta6-camaras-controles",
+    "titulo": "GTA VI: los ajustes de cámara que puedes personalizar",
+    "gancho": "GTA VI no obliga a usar la misma configuración de cámara para todos los medios de transporte.",
+    "contexto": "Entra en ajustes desde el menú de pausa para explorar las diferentes categorías de cámara y controles según tu manera de jugar.",
+    "hechos": [
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      }
+    ],
+    "texto_miniatura": "PERSONALIZA TU CÁMARA",
+    "visuales_preferidos": [
+      "jason",
+      "vice",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "prioridad": 530,
+    "descripcion_personalizada": "Entra en ajustes desde el menú de pausa para explorar las diferentes categorías de cámara y controles según tu manera de jugar. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf108-gta6-remote-play",
+    "titulo": "GTA VI: jugar a distancia con Remote Play",
+    "gancho": "¿Sabías que no siempre tienes que estar delante de tu consola para continuar jugando a GTA VI?",
+    "contexto": "El juego remoto transmite la sesión de una consola compatible a otro dispositivo. No equivale a una versión nativa del juego para móvil u ordenador; requiere configurar la función correspondiente.",
+    "hechos": [
+      {
+        "texto": "Rockstar confirma que Grand Theft Auto VI es compatible con Remote Play en consolas PlayStation y Xbox.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "La función de juego remoto es distinta de Xbox Cloud Gaming, que Rockstar también menciona en su documentación de plataformas.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      }
+    ],
+    "texto_miniatura": "GTA VI A DISTANCIA",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 529,
+    "descripcion_personalizada": "El juego remoto transmite la sesión de una consola compatible a otro dispositivo. No equivale a una versión nativa del juego para móvil u ordenador; requiere configurar la función correspondiente. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
   }
 ]
