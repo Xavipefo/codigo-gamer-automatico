@@ -2482,7 +2482,7 @@
         "fuente": "https://www.rockstargames.com/VI/music"
       }
     ],
-    "texto_miniatura": "Afro Bank FM: la emisora de amapiano de GTA V",
+    "texto_miniatura": "AFRO BANK FM — GTA VI",
     "visuales_preferidos": [
       "artwork",
       "artwork"
@@ -3205,5 +3205,161 @@
     "documental_profundo": false,
     "revision_gameplay_requerida": false,
     "nota_derechos": "Sin gameplay de terceros. Fotos promocionales solo ilustrativas con revisión de licencias pendiente antes de publicación abierta."
+  },
+  {
+    "id": "historia-gtavi-007",
+    "titulo": "GTA VI HISTORIA #007 — Unwanted Attention: el depósito policial de Hamlet",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 993,
+    "gancho": "Jason y Cal deben recuperar dinero para Brian de un Phoenix atrapado en un depósito policial: entrar es más fácil que salir sin que te reconozcan.",
+    "contexto": "En la misión Unwanted Attention (Go See Cal), Jason habla con Cal en Key Lento y ambos van a Hamlet. El pago que debe recoger Brian está en el maletero de un Imponte Phoenix, situado en un depósito policial. Cal instala una aplicación de escáner de radio policial y Jason debe localizar el vehículo, recuperar el dinero y evitar ser identificado. PowerPyx y VGC corroboran los objetivos. El capítulo #007 es una entrega editorial de la serie, NO una afirmación del número oficial de misión, que varía en las guías.",
+    "hechos": [
+      {
+        "texto": "Rockstar describe a Jason como vinculado a trabajos de delincuencia local en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar presenta a Cal Hampton como amigo de Jason asociado al entorno de Brian.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Cal y Jason viajan a Hamlet para recuperar un pago para Brian de un vehículo en un depósito policial.",
+        "fuente": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+      },
+      {
+        "texto": "La misión incluye la localización de un Phoenix en una grúa del depósito policial.",
+        "fuente": "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
+      },
+      {
+        "texto": "Cal facilita una aplicación de escáner policial y el jugador debe evitar la identificación tras recuperar el vehículo y el dinero.",
+        "fuente": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+      }
+    ],
+    "texto_miniatura": "EL COCHE DEL DEPÓSITO",
+    "visuales_preferidos": [
+      "jason",
+      "cal",
+      "keys",
+      "artwork"
+    ],
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "descripcion_personalizada": "SPOILERS: GTA VI Historia #007, Unwanted Attention (Go See Cal). Jason y Cal recuperan un pago para Brian en el depósito policial de Hamlet. Fuentes: https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/ y https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/ . FOTOS OFICIALES ILUSTRATIVAS: no se incluyen ni se simulan escenas reales de esta misión; la secuencia de misiones puede variar. Revisar hechos, visuales, spoilers y derechos antes de hacer público.",
+    "serie": "historia_gtavi",
+    "episodio_serie": 7,
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
+    ],
+    "nota_derechos": "Solo material promocional oficial como ilustración, no gameplay ajeno. La revisión de uso, atribución y derechos debe realizarse antes de publicar."
+  },
+  {
+    "id": "pf92-vice-city-geografia-20261130",
+    "titulo": "GTA VI a fondo: Vice City y el mapa de Leonida que sí muestra Rockstar",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 949,
+    "gancho": "¿Qué sabemos realmente de Vice City y del resto de Leonida después del lanzamiento de GTA VI? Un viaje visual para separar hechos de promesas imaginadas.",
+    "contexto": "Documental original de análisis visual sobre la relación entre Vice City y el estado de Leonida a partir de las páginas y capturas oficiales de Rockstar, incluido su mapa promocional del lanzamiento. Se describen solo zonas nombradas oficialmente, distinción entre estética urbana y regiones exteriores, información de la galería y preguntas que una imagen no responde (áreas transitables, número de interiores, escala y tiempos de desplazamiento). No se afirma haber medido el mapa ni recorrido una partida con material propio.",
+    "hechos": [
+      {
+        "texto": "Rockstar sitúa Vice City dentro del estado de Leonida y la presenta como una ciudad luminosa y de intensa vida urbana.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/vice-city"
+      },
+      {
+        "texto": "Las fichas oficiales de lugares presentan además los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/leonida-keys"
+      },
+      {
+        "texto": "Grassrivers aparece como región diferenciada en la presentación oficial.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Port Gellhorn está documentado oficialmente como destino de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/port-gellhorn"
+      },
+      {
+        "texto": "Ambrosia figura en el catálogo oficial de zonas del estado.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/ambrosia"
+      },
+      {
+        "texto": "Mount Kalaga se presenta como región natural en el sitio oficial.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar publicó una galería de capturas del lanzamiento que muestra escenarios de Vice City y alrededores.",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+      },
+      {
+        "texto": "La página del juego ofrece una galería oficial de imágenes del lanzamiento.",
+        "fuente": "https://www.rockstargames.com/VI/launch-gallery"
+      },
+      {
+        "texto": "Rockstar comunicó que lanzó GTA VI y ofreció un mapa oficial de Leonida para descargar.",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
+      {
+        "texto": "La historia del juego se desarrolla alrededor de Jason y Lucia en ese estado ficticio.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "VICE CITY: MAPA REAL",
+    "miniatura_opciones": [
+      "EL MAPA DE VICE CITY",
+      "6 ZONAS DE LEONIDA",
+      "¿QUÉ MUESTRA ROCKSTAR?"
+    ],
+    "titulos_experimento": [
+      "GTA VI: Vice City y Leonida explicadas con el mapa oficial",
+      "GTA VI a fondo: qué muestra de verdad la nueva Vice City",
+      "Del centro de Vice City a los Keys: lo confirmado de Leonida"
+    ],
+    "esquema_largo": [
+      "Inicio: separar mapa oficial, imágenes promocionales y exploración real en el juego, sin dar spoilers de trama",
+      "El papel de Vice City dentro del estado ficticio de Leonida y por qué importa distinguir ciudad de región",
+      "Qué significa la descripción de ciudad luminosa y neón en las fichas oficiales, sin deducir mecánicas jugables",
+      "Material de lanzamiento: cómo leer una galería promocional sin confundir fotografía, vídeo e interacción",
+      "La estética de Vice City: comparar tonos, escenarios y actividad urbana visibles sin inventar barrios",
+      "Mapas oficiales de Rockstar: qué confirma el documento sobre las localizaciones y qué no explica",
+      "Leonida Keys: una zona diferenciada que ayuda a comprender la diversidad de Leonida",
+      "La relación de Jason con los Keys como contexto narrativo confirmado en su ficha biográfica",
+      "Grassrivers: cómo cambia el paisaje de Leonida según la presentación oficial",
+      "Port Gellhorn: datos oficiales que permiten identificar otra región distinta a Vice City",
+      "Ambrosia: qué se reconoce en los materiales oficiales y por qué no conviene exagerar los detalles",
+      "Mount Kalaga: geografía natural y paisajes exteriores en la documentación promocional",
+      "Cómo contrastar una afirmación sobre el tamaño del mapa sin hacer mediciones imaginarias",
+      "Las preguntas abiertas sobre interiores, movilidad, distancias y actividad: diferenciarlas explícitamente de datos",
+      "La relación entre personajes, escenarios y materiales Rockstar sin relatar misiones no documentadas",
+      "Resumen visual de las regiones; dejar claro cuáles elementos son hechos documentados y cuáles son análisis editorial",
+      "Tres preguntas para la audiencia sobre sus regiones favoritas sin reclamar evidencia de mecánicas no confirmadas",
+      "Cierre: invitar a contrastar imágenes y vídeos propios autorizados antes de nuevas afirmaciones jugables"
+    ],
+    "visuales_preferidos": [
+      "vice",
+      "port",
+      "keys",
+      "grassrivers",
+      "ambrosia",
+      "kalaga",
+      "artwork",
+      "duo"
+    ],
+    "portada_categoria": "vice",
+    "portada_paleta": "cian",
+    "descripcion_personalizada": "Documental editorial sobre el mapa oficial, Vice City y las regiones de Leonida según materiales de Rockstar: https://www.rockstargames.com/VI/only-in-leonida y https://www.rockstargames.com/VI/launch-gallery . Fotografías oficiales ILUSTRATIVAS, no gameplay propio. Sin especulación sobre tamaño de mapa, detalles de interiores ni escenas de misiones. Publicación solo privada hasta revisión humana de datos, imágenes y derechos.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No descargar ni usar clips de creadores externos sin permiso; fotos promocionales solo ilustrativas. Revisar condiciones de uso y derechos antes de la publicación pública."
   }
 ]
