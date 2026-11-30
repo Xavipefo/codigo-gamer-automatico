@@ -1,0 +1,93 @@
+name: "PF-109 - Tres documentales privados, Historia 001-013 en tercero"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf109_tres_documentales_20261130_privados.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: "Validar los tres documentales y los 13 episodios existentes"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.historial.outputs.falta1 }}
+      falta2: ${{ steps.historial.outputs.falta2 }}
+      falta3: ${{ steps.historial.outputs.falta3 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Comprobar catálogo, cola e historial
+        id: historial
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf109_historial.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          cola=json.loads(Path("colas/documentales.json").read_text(encoding="utf-8"))
+          hist=json.loads(Path("/tmp/pf109_historial.json").read_text(encoding="utf-8"))
+          ids=["pf109-documental-personalizacion-gtavi","pf109-documental-negocios-vice-city","pf109-documental-historia-001-013"]
+          recap=temas[ids[2]]
+          episodios=[f"historia-gtavi-{n:03}" for n in range(1,14)]
+          assert recap["capitulos_recopilados"]==episodios
+          assert len(recap["escenas_largas"])==15
+          assert all(s.startswith(f"Capítulo {nombre}.") for s,nombre in zip(recap["escenas_largas"][1:14],["uno","dos","tres","cuatro","cinco","seis","siete","ocho","nueve","diez","once","doce","trece"]))
+          assert sum(len(s.split()) for s in recap["escenas_largas"])>=1100
+          for ep in episodios:
+              assert any(x.get("tema_id")==ep and x.get("formato")=="short" and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in hist), f"Falta {ep}"
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for n,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  assert "largo" in t["formatos"] and t.get("publicacion_automatica") is False
+                  ya=any(x.get("tema_id")==ident and x.get("formato")=="largo" and x.get("estado") in ("subido","publicado") for x in hist)
+                  assert ya or ident in cola
+                  salida.write(f"falta{n}={'false' if ya else 'true'}\n")
+                  print(ident,"ya subido" if ya else "pendiente")
+          PY
+  documental1:
+    name: "Documental 1 - Personalización y ajustes"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf109-documental-personalizacion-gtavi
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental2:
+    name: "Documental 2 - Negocios, fama y poder"
+    needs: [comprobar,documental1]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf109-documental-negocios-vice-city
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental3:
+    name: "Documental 3 - Historia 001-013"
+    needs: [comprobar,documental2]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf109-documental-historia-001-013
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
