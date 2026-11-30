@@ -3219,24 +3219,20 @@
     "contexto": "En la misión Unwanted Attention (Go See Cal), Jason habla con Cal en Key Lento y ambos van a Hamlet. El pago que debe recoger Brian está en el maletero de un Imponte Phoenix, situado en un depósito policial. Cal instala una aplicación de escáner de radio policial y Jason debe localizar el vehículo, recuperar el dinero y evitar ser identificado. PowerPyx y VGC corroboran los objetivos. El capítulo #007 es una entrega editorial de la serie, NO una afirmación del número oficial de misión, que varía en las guías.",
     "hechos": [
       {
-        "texto": "Rockstar describe a Jason como vinculado a trabajos de delincuencia local en los Leonida Keys.",
+        "texto": "Rockstar confirma que Jason se gana la vida en los Leonida Keys trabajando para traficantes locales.",
         "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
       },
       {
-        "texto": "Rockstar presenta a Cal Hampton como amigo de Jason asociado al entorno de Brian.",
+        "texto": "Rockstar identifica a Cal Hampton como amigo de Jason relacionado con las actividades de Brian.",
         "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
       },
       {
-        "texto": "Cal y Jason viajan a Hamlet para recuperar un pago para Brian de un vehículo en un depósito policial.",
-        "fuente": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+        "texto": "Brian Heder permite a Jason vivir en una propiedad sin pagar alquiler si realiza trabajos y cobros locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
       },
       {
-        "texto": "La misión incluye la localización de un Phoenix en una grúa del depósito policial.",
-        "fuente": "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
-      },
-      {
-        "texto": "Cal facilita una aplicación de escáner policial y el jugador debe evitar la identificación tras recuperar el vehículo y el dinero.",
-        "fuente": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+        "texto": "La historia oficial de GTA VI presenta las actividades de Jason y Lucia en el estado de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
       }
     ],
     "texto_miniatura": "EL COCHE DEL DEPÓSITO",
@@ -3258,7 +3254,23 @@
       "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
       "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
     ],
-    "nota_derechos": "Solo material promocional oficial como ilustración, no gameplay ajeno. La revisión de uso, atribución y derechos debe realizarse antes de publicar."
+    "nota_derechos": "Solo material promocional oficial como ilustración, no gameplay ajeno. La revisión de uso, atribución y derechos debe realizarse antes de publicar.",
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Jason y Cal van a Hamlet para recuperar dinero que debe entregarse a Brian desde un Phoenix en el depósito policial.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+          "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
+        ]
+      },
+      {
+        "texto": "Jason debe localizar el vehículo remolcado y evitar que la policía lo identifique; Cal facilita un escáner de radio.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+          "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/"
+        ]
+      }
+    ]
   },
   {
     "id": "pf92-vice-city-geografia-20261130",
