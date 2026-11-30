@@ -1,0 +1,29 @@
+name: "PF 30-11 - Tres Shorts generales privados adicionales"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_tres_generales_privados_20261130_tarde.yml"
+permissions:
+  actions: write
+  contents: read
+jobs:
+  solicitar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar la producción anterior para no cancelar ni duplicar
+        shell: bash
+        run: |
+          set -euo pipefail
+          for n in $(seq 1 420); do
+            activos=$(gh api "repos/$GH_REPO/actions/runs?per_page=50" --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }} and .status != "completed" and (.name | test("Crear Short privado|Producir lote de Shorts|Historia|Shorts generales|Producir lote de largos";"i")))] | length')
+            [ "$activos" -eq 0 ] && break
+            sleep 15
+          done
+          [ "$activos" -eq 0 ] || { echo "::error::Producción anterior aún activa"; exit 1; }
+          gh workflow run lote_shorts_privados.yml --repo "$GH_REPO" --ref main -f cantidad=3
+          echo "Solicitados tres Shorts generales NUEVOS, además del lote de prueba anterior; exclusivamente privados." >> "$GITHUB_STEP_SUMMARY"
