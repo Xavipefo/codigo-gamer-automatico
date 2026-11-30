@@ -3634,5 +3634,56 @@
         ]
       }
     ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-013",
+    "titulo": "GTA VI HISTORIA #013 — Clean Up After Donnie: el paquete perdido",
+    "prioridad": 987,
+    "episodio_serie": 13,
+    "gancho": "Lucia acaba de volver a casa, pero una llamada de Donnie arrastra a Jason de nuevo a los problemas.",
+    "contexto": "La mañana posterior al regreso de Lucia, Donnie llama a Jason por un paquete extraviado. Un pescador le revela que otros hombres se han llevado su contenido. Jason lo recupera y termina el encargo de Donnie.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Jason como alguien que realiza trabajos para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Brian Heder mantiene una operación de contrabando en los Cayos de Leonida, según Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      }
+    ],
+    "texto_miniatura": "EL PAQUETE PERDIDO",
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "jason",
+      "leonida",
+      "brian",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 013 de nuestra serie. La mañana posterior al regreso de Lucia, Donnie llama a Jason por un paquete extraviado. Un pescador le revela que otros hombres se han llevado su contenido. Jason lo recupera y termina el encargo de Donnie. Guías: https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/ y https://www.gtabase.com/gta-6/missions/clean-up-after-donnie. Fotografías oficiales ilustrativas, no metraje de la misión. Numeración editorial, no número oficial.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "La mañana posterior al regreso de Lucia, Donnie llama a Jason por un paquete extraviado. Un pescador le revela que otros hombres se han llevado su contenido. Jason lo recupera y termina el encargo de Donnie.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie"
+        ]
+      }
+    ]
   }
 ]
