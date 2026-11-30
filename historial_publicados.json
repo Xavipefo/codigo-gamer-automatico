@@ -720,5 +720,15 @@
     "formato": "short",
     "fecha": "2026-11-30T16:52:16.841559+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "GUOfbAvPFn4",
+    "url": "https://www.youtube.com/watch?v=GUOfbAvPFn4",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf92-score-pusher",
+    "formato": "short",
+    "fecha": "2026-11-30T17:06:23.772102+00:00",
+    "miniatura_confirmada": true
   }
 ]
