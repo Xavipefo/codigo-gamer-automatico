@@ -1,0 +1,99 @@
+name: "PF 30-11 - Recuperar Afro Bank y Vice City solo si faltan (privados)"
+# Espera a que termine el primer lote, comprueba el historial de YouTube
+# y relanza SOLO los temas no registrados como subidos en privado.
+# Historia 007 tiene su recuperación propia: no producirla aquí.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_30nov_recuperar_afro_vice_si_fallan_privados.yml"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: pf-rescate-selectivo-30nov2026
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    name: "Esperar lote original y comprobar qué quedó subido"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 130
+    outputs:
+      afro: ${{ steps.estado.outputs.afro }}
+      largo: ${{ steps.estado.outputs.largo }}
+    steps:
+      - name: Descargar código y catálogo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Esperar ejecución anterior y consultar historial real
+        id: estado
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          original=46409009196
+          resultado=""
+          for intento in $(seq 1 420); do
+            estado=$(gh api "/repos/${GH_REPO}/actions/runs/${original}" --jq '.status')
+            if [ "$estado" = "completed" ]; then
+              resultado=$(gh api "/repos/${GH_REPO}/actions/runs/${original}" --jq '.conclusion')
+              break
+            fi
+            sleep 15
+          done
+          if [ -z "$resultado" ]; then
+            echo "::error::Lote original no ha terminado: no arriesgar resubidas."
+            exit 1
+          fi
+          echo "Lote original: ${resultado}"
+          git fetch -q origin main
+          git show origin/main:historial_publicados.json > /tmp/pf-historial-30nov.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          historial=json.loads(Path("/tmp/pf-historial-30nov.json").read_text(encoding="utf-8"))
+          hechos={x.get("tema_id") for x in historial if x.get("estado")=="subido" and x.get("privacidad_verificada")=="private"}
+          candidatos={"afro":"pf92-radio-afro-bank","largo":"pf92-vice-city-geografia-20261130"}
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for nombre,tema in candidatos.items():
+                  faltante=tema not in hechos
+                  salida.write(f"{nombre}={'true' if faltante else 'false'}\n")
+                  print(f"{tema}: {'GENERAR FALTANTE' if faltante else 'YA PRIVADO NO REPETIR'}")
+          PY
+
+  afro-bank:
+    name: "Short Afro Bank FM si no se subió en el primer intento"
+    needs: [comprobar]
+    if: ${{ needs.comprobar.outputs.afro == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      linea_editorial: general
+      tema: pf92-radio-afro-bank
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+
+  documental-vice-city:
+    name: "Documental Vice City si no se subió en el primer intento"
+    needs: [comprobar, afro-bank]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.largo == 'true' && needs.afro-bank.result != 'cancelled' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      linea_editorial: general
+      tema: pf92-vice-city-geografia-20261130
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
