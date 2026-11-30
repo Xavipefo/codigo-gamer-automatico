@@ -730,5 +730,15 @@
     "formato": "short",
     "fecha": "2026-11-30T17:06:23.772102+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "6Vcihjj2Joc",
+    "url": "https://www.youtube.com/watch?v=6Vcihjj2Joc",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf92-album-rhyno",
+    "formato": "short",
+    "fecha": "2026-11-30T17:16:09.000631+00:00",
+    "miniatura_confirmada": true
   }
 ]
