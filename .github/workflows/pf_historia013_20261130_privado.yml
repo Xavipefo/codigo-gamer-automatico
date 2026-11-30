@@ -1,0 +1,54 @@
+name: "PF 30-11 - Historia GTA VI 013 Clean Up After Donnie privado"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_historia013_20261130_privado.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: "Comprobar que Historia 013 está pendiente"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta: ${{ steps.historial.outputs.falta }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Evitar duplicados y validar tema
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf_historial_013.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas=json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))
+          t=next(t for t in temas if t.get("id")=="historia-gtavi-013")
+          validar_tema(t)
+          h=json.loads(Path("/tmp/pf_historial_013.json").read_text(encoding="utf-8"))
+          if not any(x.get("tema_id")=="historia-gtavi-012" and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in h):
+              raise SystemExit("Falta el episodio 012; mantener orden narrativo")
+          ya=any(x.get("tema_id")=="historia-gtavi-013" and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f:
+              f.write("falta="+("false" if ya else "true")+"\n")
+          print("Historia 013:", "ya subida, omitir" if ya else "pendiente")
+          PY
+  historia013:
+    name: "Historia 013 - Clean Up After Donnie (privado)"
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-013
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
