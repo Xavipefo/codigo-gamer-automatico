@@ -1,0 +1,20 @@
+name: "PF 30-11 - Reintentar Short adicional con preflight y tests corregidos"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_short_extra_reintento_final_20261130.yml"
+permissions:
+  contents: write
+jobs:
+  generar:
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ""
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
