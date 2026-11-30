@@ -188,7 +188,23 @@ jobs:
       - name: Instalar narrador local Qwen3-TTS (CPU, sin API)
         if: ${{ inputs.motor_tts == 'qwen' }}
         run: |
-          sudo apt-get install -y sox libsox-fmt-all libsndfile1
+          # Los mirrors de Ubuntu pueden devolver 503 transitorios.
+          # Reintentar solo la instalación del sistema, no la subida a YouTube.
+          for intento in 1 2 3 4; do
+            if sudo apt-get install -y --fix-missing \
+                -o Acquire::Retries=3 \
+                sox libsox-fmt-all libsndfile1; then
+              break
+            fi
+            if [ "$intento" -eq 4 ]; then
+              echo "::error::Los repositorios de Ubuntu siguen sin responder después de cuatro intentos."
+              exit 1
+            fi
+            echo "::warning::Fallo temporal de apt; reintentando instalación ($intento/4)."
+            sudo apt-get update -qq || true
+            sleep $((15 * intento))
+          done
+          command -v sox >/dev/null
           python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch torchaudio
           python -m pip install --no-cache-dir "qwen-tts==0.1.1" --no-deps
           python -m pip install --no-cache-dir \
