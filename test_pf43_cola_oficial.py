@@ -57,7 +57,8 @@ class ColaPF43(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             hist=Path(tmp)/"historial.json"
             hist.write_text("[]", encoding="utf-8")
-            with patch.object(editorial,"HISTORIAL",hist):
+            with patch.object(editorial,"HISTORIAL",hist), \
+                 patch.object(editorial, "_banco_para_preflight", return_value=None):
                 next_short=editorial.seleccionado("","short")
                 from cola_editorial_pf import cargar
                 cola_short = cargar("short")
