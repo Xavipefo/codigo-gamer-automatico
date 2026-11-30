@@ -650,5 +650,15 @@
     "formato": "largo",
     "fecha": "2026-11-30T12:20:37.350450+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "wXY4lYRO_fE",
+    "url": "https://www.youtube.com/watch?v=wXY4lYRO_fE",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-007",
+    "formato": "short",
+    "fecha": "2026-11-30T12:28:09.435662+00:00",
+    "miniatura_confirmada": true
   }
 ]
