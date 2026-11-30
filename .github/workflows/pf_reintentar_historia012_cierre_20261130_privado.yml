@@ -1,0 +1,58 @@
+name: "PF 30-11 - Recuperar Historia 012 Coming Home con cierre corregido"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_reintentar_historia012_cierre_20261130_privado.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: Comprobar continuidad, pruebas PF-106 y duplicados
+    runs-on: ubuntu-24.04
+    outputs:
+      falta: ${{ steps.historial.outputs.falta }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validar el cierre antes de iniciar la producción
+        run: |
+          python -m pip install --disable-pip-version-check pillow numpy requests
+          python -m py_compile motor_video.py test_pf106_cierre_short.py
+          python -m unittest -v test_pf106_cierre_short test_control_ritmo_pf42
+      - name: Confirmar que no se ha subido y que el episodio 011 existe
+        id: historial
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf_historial_012.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas=json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))
+          validar_tema(next(t for t in temas if t.get("id")=="historia-gtavi-012"))
+          h=json.loads(Path("/tmp/pf_historial_012.json").read_text(encoding="utf-8"))
+          assert any(x.get("tema_id")=="historia-gtavi-011" and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in h)
+          ya=any(x.get("tema_id")=="historia-gtavi-012" and x.get("estado") in ("subido","publicado") for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as o:
+              o.write("falta="+("false" if ya else "true")+"\n")
+          PY
+  historia012:
+    name: "Historia 012 - Coming Home (privado, PF-106)"
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-012
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
