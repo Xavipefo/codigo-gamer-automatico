@@ -3947,5 +3947,470 @@
     "portada_paleta": "fucsia",
     "prioridad": 529,
     "descripcion_personalizada": "El juego remoto transmite la sesión de una consola compatible a otro dispositivo. No equivale a una versión nativa del juego para móvil u ordenador; requiere configurar la función correspondiente. Fuentes oficiales de Rockstar en la descripción. Imágenes promocionales ilustrativas, no demostración del ajuste ni captura específica de la función."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "documental_profundo": false,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
+    "id": "pf109-documental-personalizacion-gtavi",
+    "titulo": "GTA VI a fondo: configura el juego a tu manera",
+    "prioridad": 948,
+    "gancho": "Antes de volver a recorrer Leonida, hay una parte de GTA VI que merece atención: los ajustes que cambian cómo ves, escuchas y controlas el juego.",
+    "contexto": "Documental práctico sin spoilers, basado en las opciones documentadas en las fuentes que ya usa el catálogo de Shorts. Distinguir ajustes confirmados, recomendaciones subjetivas y funciones dependientes de consola. No fingir capturas de menús ni pruebas de rendimiento.",
+    "hechos": [
+      {
+        "texto": "Puedes ajustar tamaño del texto, fondo de los subtítulos y mostrar el nombre del personaje que habla.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "Rockstar confirma que Grand Theft Auto VI es compatible con Remote Play en consolas PlayStation y Xbox.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "La función de juego remoto es distinta de Xbox Cloud Gaming, que Rockstar también menciona en su documentación de plataformas.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Rockstar indica que GTA VI en PS5 integra respuesta háptica en el mando DualSense",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La compañía señala que el audio espacial aprovecha Tempest 3D Audio",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha anunciado mejoras en los tiempos de carga en su descripción de la experiencia para PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar anuncia soporte de audio espacial Tempest 3D Audio para GTA VI en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha anunciado que la versión de PlayStation 5 aprovecha la respuesta háptica del DualSense",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La presentación de Rockstar identifica PlayStation 5 y Xbox Series X y S entre las plataformas del lanzamiento",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar no ha publicado en esa comunicación una medición independiente de latencia sonora o comparaciones auditivas objetivas entre consolas",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "esquema_largo": [
+      "Gancho: adaptar la experiencia a cada jugador",
+      "Cómo acceder a los ajustes según la documentación del juego",
+      "Legibilidad de subtítulos: tamaño, fondo y nombres",
+      "Minimapa e iconos: elegir tamaño según preferencias",
+      "Cámara a pie y navegación urbana",
+      "Cámaras de vehículos terrestres y acuáticos",
+      "Aeronaves y cámara bajo el agua",
+      "Cámara cinematográfica frente a control manual",
+      "Sensibilidad de mirada y apuntado",
+      "Controles invertidos y esquemas de movimiento",
+      "Accesibilidad y comodidad: recomendaciones sin pruebas de rendimiento inventadas",
+      "Respuesta háptica y audio espacial en PS5 según Rockstar",
+      "Juego remoto frente a juego nativo y transmisión en nube",
+      "Resumen de opciones y comprobación en la propia consola"
+    ],
+    "texto_miniatura": "CONFIGURA GTA VI",
+    "miniatura_opciones": [
+      "CONFIGURA GTA VI",
+      "AJUSTES QUE DEBES CONOCER",
+      "JUEGA A TU MANERA"
+    ],
+    "titulos_experimento": [
+      "GTA VI a fondo: guía de ajustes y personalización",
+      "GTA VI: cámara, controles y accesibilidad explicados",
+      "Personaliza tu experiencia en GTA VI: guía sin spoilers"
+    ],
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "vice",
+      "keys",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "cian",
+    "descripcion_personalizada": "Guía documental sobre ajustes de cámara, controles, accesibilidad, sonido y juego remoto a partir de las fuentes del catálogo. Imágenes promocionales ilustrativas, no grabaciones de los menús. Revisión privada antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "documental_profundo": false,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
+    "id": "pf109-documental-negocios-vice-city",
+    "titulo": "GTA VI: negocios, fama y poder en Vice City",
+    "prioridad": 947,
+    "gancho": "En Vice City no todo gira en torno a Jason y Lucia: un empresario, un sello musical y dos artistas muestran otra cara de la ciudad.",
+    "contexto": "Documental de análisis narrativo sin spoilers centrado en Boobie Ike, Dre'Quan Priest, Real Dimez y el contraste con Raul Bautista. Distinguir biografías oficiales de interpretaciones editoriales. No inventar misiones, alianzas adicionales, propiedades jugables ni desenlaces.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Boobie Ike como un personaje conocido en Vice City",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Su biografía menciona inversiones y negocios en inmuebles, un club y un estudio de grabación",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La web oficial vincula su proyecto discográfico Only Raw Records con Dre'Quan",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Dre'Quan Priest es presentado como una persona que intenta abrirse camino en la música",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar explica que Dre'Quan ha firmado al dúo Real Dimez para su sello",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Bae-Luxe y Roxy forman Real Dimez y, según la biografía oficial, son amigas desde el instituto",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar identifica a Real Dimez como el dúo integrado por Bae-Luxe y Roxy.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Su biografía oficial explica que se conocen desde el instituto y publican música rap.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar las presenta como artistas firmadas por Only Raw Records, con relación al personaje Dre'Quan.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar describe a Dre'Quan Priest como un aspirante a empresario musical.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Su página oficial menciona Only Raw Records y la firma de Real Dimez.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Boobie Ike mantiene una asociación empresarial con Dre'Quan relacionada con la discográfica.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar define a Raul Bautista como un ladrón de bancos experimentado",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Su biografía oficial destaca su confianza y su tendencia a asumir grandes riesgos",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La web señala que su manera de actuar aumenta las apuestas para su equipo en cada golpe",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción: diferentes formas de buscar éxito en la ciudad",
+      "Boobie Ike y su reputación en Vice City",
+      "Inversiones e inmuebles descritos en su biografía",
+      "Club y estudio: el entorno empresarial confirmado",
+      "Dre'Quan y su aspiración de construir una carrera musical",
+      "Only Raw Records y la asociación documentada",
+      "Bae-Luxe y Roxy: su amistad y recorrido musical",
+      "El papel de Real Dimez en el sello",
+      "Cómo se cruzan fama, negocios y ambición como análisis editorial",
+      "Raul Bautista como contraste: riesgo y experiencia según su ficha",
+      "Comparar objetivos sin afirmar encuentros ni misiones no documentadas",
+      "Vice City como escenario visual de estas biografías",
+      "Qué sabemos y qué no sabemos sobre sus futuros destinos",
+      "Cierre: por qué estos personajes enriquecen el relato sin revelar el desenlace"
+    ],
+    "texto_miniatura": "PODER EN VICE CITY",
+    "miniatura_opciones": [
+      "PODER EN VICE CITY",
+      "EL IMPERIO DE BOOBIE",
+      "FAMA, DINERO Y RIESGO"
+    ],
+    "titulos_experimento": [
+      "GTA VI: negocios, fama y poder en Vice City",
+      "Boobie Ike, Dre'Quan y Real Dimez: el otro lado de GTA VI",
+      "GTA VI a fondo: quién mueve los negocios de Vice City"
+    ],
+    "visuales_preferidos": [
+      "boobie",
+      "drequan",
+      "real_dimez",
+      "raul",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "vice",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "Análisis original de las biografías de Boobie Ike, Dre'Quan, Real Dimez y Raul Bautista en el catálogo oficial. Sin spoilers de misiones nuevas. Material promocional ilustrativo; revisión previa a la publicación."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "documental_profundo": false,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
+    "id": "pf109-documental-historia-001-013",
+    "titulo": "GTA VI HISTORIA: capítulos 001–013 | Del prólogo al regreso de Lucia",
+    "prioridad": 946,
+    "gancho": "Trece episodios, una misma historia: de los orígenes de Jason y Lucia al regreso de Lucia y el último encargo de Donnie.",
+    "contexto": "Recapitulación narrada original de los trece Shorts ya producidos por el canal. Guion manual cerrado de 15 bloques, con capítulos 001 a 013 en su orden editorial y sin contenido posterior. Se basa en el catálogo previo del canal, no en una revisión nueva de gameplay ni en el orden oficial de misiones.",
+    "hechos": [
+      {
+        "texto": "Según Rockstar, Jason creció entre estafadores y delincuentes, estuvo en el ejército y terminó trabajando para traficantes locales en los Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Lucia aprendió a defenderse desde niña; terminó en la prisión de Leonida tras luchar por su familia y aspira a una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La premisa oficial de GTA VI une a Jason y Lucia cuando un golpe fallido los arrastra a una conspiración por Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar confirma que Lucia estuvo encarcelada en Leonida tras luchar por su familia.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Rockstar relata que Lucia sale de prisión decidida a cambiar su vida, y que Jason podría ayudarla.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La presentación oficial de GTA VI sitúa a Jason y Lucia en el centro de la historia.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como un antiguo militar que acabó trabajando para traficantes de los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La ficha oficial identifica a Cal Hampton como amigo de Jason y asociado de Brian.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como un antiguo militar que terminó trabajando para traficantes locales en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La biografía oficial describe a Jason como alguien que busca una vida mejor aunque su entorno criminal se lo complica.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason y Lucia en el centro de una historia criminal ambientada en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar describe a Brian Heder como la persona para la que Jason trabaja, dueño de un negocio relacionado con el tráfico.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "La premisa oficial de GTA VI sitúa a Jason y Lucia en una historia de crimen y supervivencia en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar confirma que Jason vive en una propiedad de Brian a cambio de ayudarle con trabajos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "La presentación oficial de GTA VI sitúa a Jason y Lucia en el centro de una historia criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar confirma que Jason se gana la vida en los Leonida Keys trabajando para traficantes locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar identifica a Cal Hampton como amigo de Jason relacionado con las actividades de Brian.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Brian Heder permite a Jason vivir en una propiedad sin pagar alquiler si realiza trabajos y cobros locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "La historia oficial de GTA VI presenta las actividades de Jason y Lucia en el estado de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como alguien que realiza trabajos para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La historia oficial de GTA VI sitúa a Jason y Lucia en una trama criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason en los Leonida Keys, donde intenta salir adelante.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Leonida es el escenario de la historia de Jason y Lucia en GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Cal Hampton es amigo de Jason, según la presentación oficial de Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Jason y Lucia son los protagonistas de la historia de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia Caminos como una mujer que busca una vida mejor tras su salida de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia tendrán que confiar el uno en el otro en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Brian Heder mantiene una operación de contrabando en los Cayos de Leonida, según Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción y aviso de spoilers",
+      "GTA VI Historia 001: el pasado de Jason y Lucia",
+      "GTA VI HISTORIA #002 — El prólogo de Lucia",
+      "GTA VI HISTORIA #003 — Gone Fishing: el rescate de Donnie",
+      "GTA VI HISTORIA #004 — Gear Up: la emboscada a Jason",
+      "GTA VI HISTORIA #005 — Lab Fees: el secreto del alquiler de Brian",
+      "GTA VI HISTORIA #006 — Just a Scratch: el coche de Jason",
+      "GTA VI HISTORIA #007 — Unwanted Attention: el depósito policial de Hamlet",
+      "GTA VI HISTORIA #008 — Pipework: la sorpresa en casa de Mandy",
+      "GTA VI HISTORIA #009 — Hey Arnold!: Brian busca a su socio",
+      "GTA VI HISTORIA #010 — Island Dreams: el tesoro bajo el mar",
+      "GTA VI HISTORIA #011 — Feng Shui: preparando la llegada de Lucia",
+      "GTA VI HISTORIA #012 — Coming Home: Lucia vuelve con Jason",
+      "GTA VI HISTORIA #013 — Clean Up After Donnie: el paquete perdido",
+      "Recapitulación y cierre sin anticipar el capítulo 014"
+    ],
+    "escenas_largas": [
+      "Desde los antecedentes de Jason y Lucia hasta el paquete perdido de Donnie, la historia que hemos seguido en Píxel Feroz empieza mucho antes de que los dos protagonistas puedan intentar construir una vida juntos. Este documental reúne las trece primeras entregas de nuestra serie, en su orden editorial. Contiene spoilers de esas entregas, pero no adelanta el capítulo catorce. Las imágenes oficiales que acompañan la narración son ilustrativas y el relato se basa en los resúmenes de nuestra serie. No confundas su numeración con el orden obligatorio de las misiones del juego.",
+      "Capítulo uno. El pasado de Jason y Lucia. Antes de hablar de misiones, conocemos a dos personas marcadas por su entorno. La presentación de Rockstar describe a Jason como alguien que creció rodeado de delincuentes, pasó por el ejército y acabó haciendo trabajos para traficantes locales en los Cayos de Leonida. Lucia, por su parte, aprendió a defenderse y terminó en prisión tras luchar por su familia. La voluntad de cambiar de vida es la clave que une estos antecedentes. No conocemos todavía todos los desenlaces: lo importante aquí es comprender desde dónde parte cada protagonista.",
+      "Capítulo dos. El prólogo de Lucia. En nuestra segunda entrega repasamos la entrevista y el recuerdo del robo asociado a su detención, según las guías que figuraban en el episodio. El prólogo permite mirar su situación desde otro ángulo: su pasado tiene consecuencias y no se resume únicamente en estar entre rejas. Su objetivo de construir una vida diferente adquiere sentido cuando conocemos ese contexto. Mientras tanto, Jason sigue teniendo sus propios compromisos. La serie separa así los antecedentes de Lucia de los primeros encargos de Jason antes de unir de nuevo las dos líneas.",
+      "Capítulo tres. Gone Fishing, el rescate de Donnie. Jason y Cal participan en un encargo relacionado con paquetes que llegan desde una avioneta. La situación cambia cuando los Kingfishers capturan a Donnie y Jason tiene que intervenir para liberarlo. El rescate es el centro de este episodio, que muestra cómo un trabajo aparentemente rutinario puede convertirse en un problema mayor. También permite entender que los nombres de Cal, Donnie y Brian no son elementos aislados. Forman parte del entorno en el que Jason se mueve y del que quiere salir adelante.",
+      "Capítulo cuatro. Gear Up, la emboscada a Jason. Después del incidente anterior, las tareas de Jason vuelven a poner de manifiesto la tensión con los Kingfishers. El resumen de nuestra serie describe una visita a una armería y una emboscada. No se trata de explicar tácticas ni de convertir la escena en una guía de combate, sino de entender su papel en el relato. Jason intenta continuar con su rutina y el conflicto interrumpe esa normalidad. Las consecuencias de vivir rodeado de problemas dejan de ser una simple descripción biográfica.",
+      "Capítulo cinco. Lab Fees, el secreto del alquiler de Brian. La relación entre Jason y Brian pasa de ser un antecedente a una obligación concreta. En esta entrega, Jason visita un negocio que funciona como tapadera de una actividad ilegal. El encargado no puede pagar y el trabajo termina con mercancía en lugar del cobro esperado. El contraste entre la fachada del establecimiento y su función real ayuda a entender el tipo de encargos que recibe Jason. La biografía oficial de Brian aporta el contexto del vínculo económico que ambos mantienen en los Cayos.",
+      "Capítulo seis. Just a Scratch, el coche de Jason. La serie se detiene ahora en un encargo mucho más cotidiano. Jason pasa por el taller de Joey, Coastal Auto Care, en Key Lento. El resumen del episodio describe una reparación del motor y un repintado sin coste. Es un cambio de ritmo respecto a los conflictos anteriores y permite mostrar otra faceta de la vida diaria de Jason. El vehículo y el taller forman parte del recorrido, pero no necesitamos inventar mejoras, piezas adicionales ni consecuencias que nuestra entrega no recogía.",
+      "Capítulo siete. Unwanted Attention, el depósito policial de Hamlet. Jason vuelve a encontrarse con Cal y el encargo de Brian lo lleva hacia Hamlet. Según el resumen utilizado en nuestra serie, un pago se encuentra en un vehículo situado en un depósito policial. El episodio presenta la dificultad de recuperar ese dinero sin convertir el encuentro en un problema mayor. La importancia narrativa reside en la presión que ejerce el trabajo para Brian, incluso cuando Jason intenta mantener un perfil discreto. Es otra obligación que condiciona sus planes personales.",
+      "Capítulo ocho. Pipework, la sorpresa en casa de Mandy. Brian encarga a Jason cobrar el alquiler de su inquilina Mandy, pero la visita no sigue exactamente el camino previsto. Una avería en el fregadero obliga a Jason a ayudar con la fontanería. Esta entrega destaca por su contraste con las situaciones anteriores. El protagonista no está permanentemente en una persecución: también responde a problemas domésticos derivados de las obligaciones que tiene con Brian. Es un detalle que permite comprender mejor el tipo de dependencia que describen las fichas oficiales de ambos.",
+      "Capítulo nueve. Hey Arnold, Brian busca a su socio. El siguiente encargo nace de la desaparición de Arnold, un socio con el que Brian ha perdido contacto. Jason participa en la búsqueda y el episodio desemboca en una decisión frente a Arnold. Las guías recogidas en nuestro catálogo contemplan distintos desenlaces, por eso no damos por hecho cuál elige cada jugador. Más allá de la decisión, el capítulo muestra que las relaciones de Brian pueden implicar nuevas complicaciones para Jason. Su trabajo le exige afrontar situaciones cuya resolución no depende exclusivamente de él.",
+      "Capítulo diez. Island Dreams, el tesoro bajo el mar. Jason acepta el trabajo de Kenton y guía a unos clientes hasta un naufragio. La búsqueda de objetos hundidos se complica cuando uno de los buceadores queda atrapado y Jason lo ayuda a liberarse. Es una entrega distinta, vinculada al entorno marítimo de los Cayos y a una actividad que cambia el escenario de los encargos anteriores. El rescate vuelve a ocupar un lugar importante en el relato, aunque ahora el problema no surge del mismo tipo de rivalidad que habíamos visto antes.",
+      "Capítulo once. Feng Shui, preparando la llegada de Lucia. La narración se acerca por fin al reencuentro de los protagonistas. Cal ayuda a Jason a reorganizar los muebles de su casa. Los dos amigos pasan un rato juntos y prueban videojuegos, según el resumen de esta entrega. El episodio reduce el ritmo para centrarse en la preparación del hogar y en el regreso que Jason espera. Después de tantos encargos para otras personas, la perspectiva cambia hacia un objetivo personal: disponer de un espacio para iniciar una etapa distinta con Lucia.",
+      "Capítulo doce. Coming Home, Lucia vuelve con Jason. Llega el momento de recogerla en Hamlet Correctional. Los protagonistas celebran el reencuentro en el Rusty Anchor y una pelea interrumpe la noche. Finalmente ambos se marchan juntos. En nuestra serie, esta entrega conecta los antecedentes de Lucia con los encargos que Jason ha realizado durante los capítulos anteriores. Su salida de prisión no significa que desaparezcan todos sus problemas. El contraste entre el deseo de empezar de nuevo y las dificultades del entorno sigue siendo uno de los ejes del relato.",
+      "Capítulo trece. Clean Up After Donnie, el paquete perdido. La mañana posterior al regreso de Lucia, Jason recibe otra llamada de Donnie. El resumen de nuestra entrega explica que hay un paquete extraviado, que un pescador ofrece información sobre lo sucedido y que Jason termina recuperando el contenido para completar el encargo. La rutina vuelve a imponerse justo cuando parecía posible comenzar una etapa tranquila. Así cerramos el recorrido de los trece episodios: no anticipamos nuevos acontecimientos ni damos por hecho cómo evolucionará la relación entre los protagonistas.",
+      "Al mirar las trece entregas juntas, se distinguen tres etapas. Primero conocemos los antecedentes de los protagonistas. Después seguimos los trabajos y problemas de Jason en los Cayos, desde Donnie y Cal hasta los encargos de Brian. Finalmente, el relato vuelve a Lucia y a la dificultad de separar el reencuentro de las obligaciones pendientes. Esta es la lectura editorial de nuestra serie, no una afirmación de que todas las misiones deban jugarse en ese orden. Si quieres continuar desde este punto, la lista de historia de Píxel Feroz reúne los episodios individuales. Suscríbete a Píxel Feroz."
+    ],
+    "capitulos_recopilados": [
+      "historia-gtavi-001",
+      "historia-gtavi-002",
+      "historia-gtavi-003",
+      "historia-gtavi-004",
+      "historia-gtavi-005",
+      "historia-gtavi-006",
+      "historia-gtavi-007",
+      "historia-gtavi-008",
+      "historia-gtavi-009",
+      "historia-gtavi-010",
+      "historia-gtavi-011",
+      "historia-gtavi-012",
+      "historia-gtavi-013"
+    ],
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+      "https://www.gtabase.com/missions/gta-6/prologue",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/2/",
+      "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/gone-fishing",
+      "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-gear-up-mission-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/gear-up",
+      "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-lab-fees-mission-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/lab-fees",
+      "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-just-a-scratch-mission-walkthrough/",
+      "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-unwanted-attention-mission-walkthrough/0/",
+      "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/pipework",
+      "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/hey-arnold",
+      "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+      "https://www.gtabase.com/es/gta-6/misiones/suenos-de-la-isla",
+      "https://www.gtabase.com/gta-6/missions/feng-shui",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/coming-home",
+      "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/clean-up-after-donnie"
+    ],
+    "spoilers": true,
+    "texto_miniatura": "HISTORIA 1–13",
+    "miniatura_opciones": [
+      "HISTORIA 1–13",
+      "DEL PRÓLOGO A LUCIA",
+      "13 CAPÍTULOS EN UN VÍDEO"
+    ],
+    "titulos_experimento": [
+      "GTA VI HISTORIA: capítulos 001–013 en un solo documental",
+      "GTA VI: del prólogo al regreso de Lucia | Historia 1–13",
+      "La historia de GTA VI hasta el episodio 13 | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "brian",
+      "cal",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "SPOILERS: recopilación narrada de los capítulos 001–013 de Píxel Feroz, basada en los resúmenes del catálogo de la serie. Numeración editorial, no orden oficial de misiones. Material promocional ilustrativo, no metraje de esas misiones. No contiene el episodio 014. Revisión humana antes de publicar."
   }
 ]
