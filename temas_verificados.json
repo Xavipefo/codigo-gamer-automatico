@@ -3685,5 +3685,85 @@
         ]
       }
     ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Utilizar únicamente material visual promocional oficial como ilustración; no reproducir canciones ni metraje ajeno. Revisar derechos antes de publicar.",
+    "id": "pf107-gta6-album-deluxe-20261130",
+    "titulo": "GTA VI: la edición Deluxe añade 23 canciones",
+    "prioridad": 535,
+    "gancho": "Si creías que ya conocías toda la música del álbum de GTA VI, Rockstar acaba de ampliar su selección.",
+    "contexto": "La edición Deluxe está disponible en plataformas de música. No es una expansión del juego ni debe confundirse con el álbum instrumental compuesto por Justice.",
+    "hechos": [
+      {
+        "texto": "Rockstar anunció la edición Deluxe el 23 de noviembre de 2026 con 23 canciones adicionales.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      },
+      {
+        "texto": "El álbum original reúne 34 canciones, por lo que la edición Deluxe estándar suma 57.",
+        "fuente": "https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19"
+      },
+      {
+        "texto": "Entre los nuevos artistas anunciados figuran Denzel Curry, HEALTH y The Dare.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      }
+    ],
+    "texto_miniatura": "23 CANCIONES MÁS",
+    "visuales_preferidos": [
+      "artwork",
+      "vice",
+      "duo"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "descripcion_personalizada": "La edición Deluxe de Grand Theft Auto VI: The Album añade 23 temas a los 34 originales. Repasamos la novedad confirmada por Rockstar, sin reproducir música protegida. Visuales promocionales oficiales ilustrativos."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Utilizar únicamente material visual promocional oficial como ilustración; no reproducir canciones ni metraje ajeno. Revisar derechos antes de publicar.",
+    "id": "pf107-gta6-postales-oficiales-20261130",
+    "titulo": "GTA VI: las seis postales oficiales de Leonida",
+    "prioridad": 534,
+    "gancho": "Rockstar no solo ha publicado capturas: también puedes descubrir Leonida a través de sus postales ilustradas oficiales.",
+    "contexto": "La colección de arte promocional incluye postales regionales, imágenes de personajes y diseños para fondos de pantalla. No son capturas de gameplay ni pruebas de nuevas mecánicas.",
+    "hechos": [
+      {
+        "texto": "La galería oficial incluye postales de Vice City y Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "También aparecen Port Gellhorn, Ambrosia, Grassrivers y Mount Kalaga National Park.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "Rockstar ofrece estas ilustraciones en diferentes tamaños y permite descargar la colección.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      }
+    ],
+    "texto_miniatura": "LAS 6 POSTALES DE GTA VI",
+    "visuales_preferidos": [
+      "artwork",
+      "vice",
+      "leonida"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "descripcion_personalizada": "Descubre las seis postales regionales disponibles en el catálogo oficial de arte de GTA VI. Son ilustraciones promocionales; no representan una demostración de jugabilidad. Consulta la galería oficial de Rockstar."
   }
 ]
