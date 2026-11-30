@@ -1,0 +1,61 @@
+name: "PF 30-11 - Historia 007, Afro Bank y documental Vice City (privados)"
+# Preparación editorial del lunes 30 de noviembre: solo contenido NO subido.
+# Back Country FM de las 19:00 YA está privado: no se regenera.
+# Subida solo PRIVATE, nunca se publica ni se programa en público.
+# Las imágenes oficiales son ilustrativas y requieren revisión humana.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_contenido_hoy_20261130_privados.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pf-produccion-editorial-20261130
+  cancel-in-progress: false
+
+jobs:
+  historia-007:
+    name: "1/3 - GTA VI Historia 007: Unwanted Attention"
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      linea_editorial: historia
+      tema: historia-gtavi-007
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+
+  afro-bank:
+    name: "2/3 - Afro Bank FM: emisora de GTA VI"
+    needs: [historia-007]
+    if: ${{ always() && needs.historia-007.result != 'cancelled' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      linea_editorial: general
+      tema: pf92-radio-afro-bank
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+
+  documental-vice-city:
+    name: "3/3 - Documental: Vice City y regiones de Leonida"
+    needs: [afro-bank]
+    if: ${{ always() && needs.afro-bank.result != 'cancelled' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      linea_editorial: general
+      tema: pf92-vice-city-geografia-20261130
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
