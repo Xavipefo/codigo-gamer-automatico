@@ -1,0 +1,73 @@
+name: "PF 30-11 - Dos Shorts generales privados sin duplicados"
+# Los temas están confirmados y no requieren exclusividad de imágenes regionales.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_dos_shorts_generales_20261130_privados.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: "Comprobar temas generales y evitar duplicados"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.historial.outputs.falta1 }}
+      falta2: ${{ steps.historial.outputs.falta2 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar catálogo e historial
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf_historial_general_2.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          historial=json.loads(Path("/tmp/pf_historial_general_2.json").read_text(encoding="utf-8"))
+          ids=["pf92-radio-the-chamber","pf92-radio-dirty-south"]
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+            for n,ident in enumerate(ids,1):
+              t=validar_tema(temas[ident])
+              assert "short" in t["formatos"] and t.get("serie")!="historia_gtavi"
+              assert not t.get("categorias_visuales_exclusivas")
+              ya=any(x.get("tema_id")==ident and x.get("formato","short")=="short"
+                  and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private"
+                  for x in historial)
+              salida.write(f"falta{n}={'false' if ya else 'true'}\n")
+              print(ident, "ya subido, omitir" if ya else "pendiente")
+          PY
+  short1:
+    name: "Short general 1 - The Chamber"
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf92-radio-the-chamber
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - Dirty South Classics"
+    needs: [comprobar,short1]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.short1.result == 'success' || needs.short1.result == 'skipped') && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf92-radio-dirty-south
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
