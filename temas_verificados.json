@@ -3373,5 +3373,114 @@
     "documental_profundo": false,
     "revision_gameplay_requerida": false,
     "nota_derechos": "No descargar ni usar clips de creadores externos sin permiso; fotos promocionales solo ilustrativas. Revisar condiciones de uso y derechos antes de la publicación pública."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "visuales_preferidos": [
+      "jason",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-008",
+    "titulo": "GTA VI HISTORIA #008 — Pipework: la sorpresa en casa de Mandy",
+    "prioridad": 992,
+    "episodio_serie": 8,
+    "gancho": "Jason va a cobrar el alquiler de Mandy para Brian, pero acaba reparando un fregadero atascado.",
+    "contexto": "En Pipework, misión de los Leonida Keys, Brian encarga a Jason cobrar el alquiler de su inquilina Mandy. El encargo se complica por una avería en el fregadero de la cocina: Jason debe ayudar con la fontanería antes de zanjar la visita. La numeración ocho corresponde a esta serie editorial, no al número oficial de misión.",
+    "hechos": [
+      {
+        "texto": "Rockstar confirma que Jason vive en una propiedad de Brian a cambio de ayudarle con trabajos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como alguien que realiza trabajos para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La historia oficial de GTA VI sitúa a Jason y Lucia en una trama criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL FREGADERO DE MANDY",
+    "descripcion_personalizada": "SPOILERS: GTA VI Historia #008, Pipework (Collect Mandy’s Rent). Brian manda a Jason a cobrar el alquiler de Mandy y la visita se convierte en una reparación doméstica. Guías contrastadas: https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/ y https://www.gtabase.com/gta-6/missions/pipework . Fotos Rockstar ilustrativas, no metraje real de esta misión; la secuencia puede variar.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/pipework"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Jason visita a Mandy para cobrar el alquiler de Brian y acaba ayudando con un fregadero atascado.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/pipework"
+        ]
+      }
+    ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "visuales_preferidos": [
+      "jason",
+      "brian",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "jason",
+    "portada_paleta": "fucsia",
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial como ilustración. No afirmar que las fotos muestran la misión; revisión humana de derechos antes de hacer público.",
+    "id": "historia-gtavi-009",
+    "titulo": "GTA VI HISTORIA #009 — Hey Arnold!: Brian busca a su socio",
+    "prioridad": 991,
+    "episodio_serie": 9,
+    "gancho": "Brian necesita encontrar a Arnold, su socio desaparecido, y Jason termina involucrado en una persecución.",
+    "contexto": "En Hey Arnold! (Meet Brian), Brian recurre a Jason para buscar a Arnold, un socio con quien ha perdido contacto. Jason participa en la búsqueda y la historia culmina en una decisión frente a Arnold. Las guías coinciden en que ambos desenlaces permiten cerrar la misión. El nueve es el número editorial del Short, no la numeración oficial del juego.",
+    "hechos": [
+      {
+        "texto": "Rockstar confirma que Jason vive en una propiedad de Brian a cambio de ayudarle con trabajos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como alguien que realiza trabajos para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La historia oficial de GTA VI sitúa a Jason y Lucia en una trama criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "¿DÓNDE ESTÁ ARNOLD?",
+    "descripcion_personalizada": "SPOILERS: GTA VI Historia #009, Hey Arnold! (Meet Brian). Brian busca a su socio Arnold y Jason acaba en una persecución y una decisión final. Fuentes: https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/ y https://www.gtabase.com/gta-6/missions/hey-arnold . Fotografías oficiales ilustrativas, no imágenes de esta misión. Revisar antes de publicar.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/hey-arnold"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Brian solicita encontrar a Arnold y hay una decisión final durante el encuentro.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/hey-arnold"
+        ]
+      }
+    ]
   }
 ]
