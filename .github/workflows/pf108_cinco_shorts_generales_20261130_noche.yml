@@ -1,0 +1,133 @@
+name: "PF-108 - Cinco Shorts generales adicionales privados"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf108_cinco_shorts_generales_20261130_noche.yml"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  comprobar:
+    name: "Esperar lote PF-107 y comprobar cinco temas nuevos"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    outputs:
+      falta1: ${{ steps.historial.outputs.falta1 }}
+      falta2: ${{ steps.historial.outputs.falta2 }}
+      falta3: ${{ steps.historial.outputs.falta3 }}
+      falta4: ${{ steps.historial.outputs.falta4 }}
+      falta5: ${{ steps.historial.outputs.falta5 }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar a que termine el lote anterior
+        shell: bash
+        run: |
+          set -euo pipefail
+          for n in $(seq 1 420); do
+            estado=$(gh api "repos/$GH_REPO/actions/runs/46484196778" --jq .status)
+            [ "$estado" = completed ] && break
+            sleep 15
+          done
+          [ "$estado" = completed ] || { echo "::error::Lote PF-107 sigue activo"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar catálogo, cola e historial actualizado
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf108_historial.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          cola=json.loads(Path("colas/shorts.json").read_text(encoding="utf-8"))
+          hist=json.loads(Path("/tmp/pf108_historial.json").read_text(encoding="utf-8"))
+          ids=["pf108-gta6-podcasts","pf108-gta6-radio-la-ola","pf108-gta6-subtitulos-hud","pf108-gta6-camaras-controles","pf108-gta6-remote-play"]
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for n,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  assert "short" in t["formatos"] and t.get("serie")!="historia_gtavi"
+                  assert t.get("publicacion_automatica") is False
+                  assert not t.get("categorias_visuales_exclusivas")
+                  ya=any(x.get("tema_id")==ident and x.get("formato","short")=="short" and x.get("estado") in ("subido","publicado") for x in hist)
+                  assert ya or ident in cola, "Falta tema en cola"
+                  salida.write(f"falta{n}={'false' if ya else 'true'}\n")
+                  print(ident,"ya subido" if ya else "pendiente")
+          PY
+  short1:
+    name: "Short general 1 - Podcasts fuera del coche"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf108-gta6-podcasts
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - Radio La Ola"
+    needs: [comprobar,short1]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf108-gta6-radio-la-ola
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short3:
+    name: "Short general 3 - Subtitulos y mapa"
+    needs: [comprobar,short2]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf108-gta6-subtitulos-hud
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short4:
+    name: "Short general 4 - Ajustes de camara"
+    needs: [comprobar,short3]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf108-gta6-camaras-controles
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short5:
+    name: "Short general 5 - Remote Play"
+    needs: [comprobar,short4]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf108-gta6-remote-play
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
