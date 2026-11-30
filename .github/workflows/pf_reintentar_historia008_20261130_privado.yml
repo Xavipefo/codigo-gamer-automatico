@@ -1,0 +1,48 @@
+name: "PF 30-11 - Reintentar Historia 008 Pipework (privado)"
+# Un solo reintento de la misión 008, con instalador Ubuntu recuperable.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_reintentar_historia008_20261130_privado.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta: ${{ steps.historial.outputs.falta }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Evitar duplicar Historia 008 ya subida
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/historial_008.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          historial=json.loads(Path("/tmp/historial_008.json").read_text(encoding="utf-8"))
+          temas=json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))
+          assert any(x.get("id")=="historia-gtavi-008" and x.get("estado")=="confirmado" for x in temas)
+          ya=any(x.get("tema_id")=="historia-gtavi-008" and x.get("estado")=="subido" and x.get("privacidad_verificada")=="private" for x in historial)
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as f: f.write("falta="+("false" if ya else "true")+"\n")
+          print("Historia 008:", "ya subida, omitir" if ya else "pendiente, generar")
+          PY
+  historia008:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-008
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
