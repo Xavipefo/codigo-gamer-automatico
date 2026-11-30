@@ -630,5 +630,15 @@
     "formato": "largo",
     "fecha": "2026-11-27T16:39:06.303927+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "rfXOTedoNSI",
+    "url": "https://www.youtube.com/watch?v=rfXOTedoNSI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf92-radio-afro-bank",
+    "formato": "short",
+    "fecha": "2026-11-30T11:35:06.229375+00:00",
+    "miniatura_confirmada": true
   }
 ]
