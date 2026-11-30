@@ -1,0 +1,90 @@
+name: "PF 30-11 - Historia 007 tras los lotes anteriores (privado)"
+# Corrección definitiva de concurrencia GitHub: solo llamar a producción
+# después de que terminen el lote inicial y la recuperación selectiva.
+# Comprueba el historial de YouTube antes de generar, nunca publica.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_30nov_historia007_tras_rescates_privado.yml"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: pf-historia-007-final-espera-20261130
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    name: "Esperar los otros lotes, comprobar historial y evitar duplicar"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 220
+    outputs:
+      falta: ${{ steps.historial.outputs.falta }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Esperar lotes sin competir por la cola de producción
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for original in 46409009196 46409412253; do
+            resultado=""
+            for intento in $(seq 1 800); do
+              estado=$(gh api "/repos/${GH_REPO}/actions/runs/${original}" --jq '.status')
+              if [ "$estado" = "completed" ]; then
+                resultado=$(gh api "/repos/${GH_REPO}/actions/runs/${original}" --jq '.conclusion')
+                break
+              fi
+              sleep 15
+            done
+            if [ -z "$resultado" ]; then
+              echo "::error::Ejecución ${original} sigue sin completar: no arriesgar duplicados."
+              exit 1
+            fi
+            echo "Lote ${original}: ${resultado}"
+          done
+
+      - name: Comprobar si Historia 007 ya fue subida en privado
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch -q origin main
+          git show origin/main:historial_publicados.json > /tmp/pf-historial-historia007.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          historial=json.loads(Path("/tmp/pf-historial-historia007.json").read_text(encoding="utf-8"))
+          listo=any(
+              x.get("tema_id")=="historia-gtavi-007"
+              and x.get("estado")=="subido"
+              and x.get("privacidad_verificada")=="private"
+              for x in historial
+          )
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              salida.write(f"falta={'false' if listo else 'true'}\n")
+          print("Historia #007:", "ya subida, omitir" if listo else "pendiente, generar")
+          PY
+
+  historia-007:
+    name: "GTA VI Historia 007: Unwanted Attention, SOLO PRIVADO"
+    needs: [comprobar]
+    if: ${{ needs.comprobar.outputs.falta == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      linea_editorial: historia
+      tema: historia-gtavi-007
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
