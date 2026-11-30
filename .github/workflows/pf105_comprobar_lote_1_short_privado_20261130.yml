@@ -1,0 +1,29 @@
+name: "PF-105 - Comprobar lote con un Short privado real"
+# Validación real de producción por lotes tras corregir tests obsoletos.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf105_comprobar_lote_1_short_privado_20261130.yml"
+permissions:
+  actions: write
+  contents: read
+jobs:
+  solicitar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Evitar cancelar o duplicar otro lote activo
+        run: |
+          set -euo pipefail
+          activos=$(gh api "repos/$GH_REPO/actions/workflows/lote_shorts_privados.yml/runs?per_page=25" \
+            --jq '[.workflow_runs[] | select(.status=="queued" or .status=="in_progress" or .status=="pending")] | length')
+          if [ "$activos" -ne 0 ]; then
+            echo "::warning::Ya hay otro lote activo; no iniciar producción duplicada."
+            exit 0
+          fi
+          gh workflow run lote_shorts_privados.yml --repo "$GH_REPO" --ref main -f cantidad=1
+          echo "Prueba de un Short por lote solicitada; subida exclusivamente PRIVADA." >> "$GITHUB_STEP_SUMMARY"
