@@ -1,0 +1,117 @@
+name: "PF-110 - Cinco documentales adicionales privados"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf110_cinco_documentales_20261201_privados.yml"
+permissions:
+  contents: write
+jobs:
+  comprobar:
+    name: "Validar cinco documentales nuevos y evitar duplicados"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.historial.outputs.falta1 }}
+      falta2: ${{ steps.historial.outputs.falta2 }}
+      falta3: ${{ steps.historial.outputs.falta3 }}
+      falta4: ${{ steps.historial.outputs.falta4 }}
+      falta5: ${{ steps.historial.outputs.falta5 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar catálogo, cola e historial
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf110_historial.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          cola=json.loads(Path("colas/documentales.json").read_text(encoding="utf-8"))
+          hist=json.loads(Path("/tmp/pf110_historial.json").read_text(encoding="utf-8"))
+          ids=["pf110-documental-lucia-caminos","pf110-documental-score-vs-deluxe","pf110-documental-ediciones-extras","pf110-documental-trailers-arte-visual","pf110-documental-cal-brian-vida-cotidiana"]
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for n,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  assert "largo" in t["formatos"] and t.get("publicacion_automatica") is False
+                  assert len(t["esquema_largo"])>=6
+                  ya=any(x.get("tema_id")==ident and x.get("formato")=="largo" and x.get("estado") in ("subido","publicado") for x in hist)
+                  assert ya or ident in cola
+                  salida.write(f"falta{n}={'false' if ya else 'true'}\n")
+                  print(ident,"ya subido" if ya else "pendiente")
+          PY
+  documental1:
+    name: "Documental 1 - Lucia Caminos"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf110-documental-lucia-caminos
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental2:
+    name: "Documental 2 - Justice y Deluxe"
+    needs: [comprobar,documental1]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf110-documental-score-vs-deluxe
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental3:
+    name: "Documental 3 - Standard y Ultimate"
+    needs: [comprobar,documental2]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf110-documental-ediciones-extras
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental4:
+    name: "Documental 4 - Arte visual y trailers"
+    needs: [comprobar,documental3]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf110-documental-trailers-arte-visual
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental5:
+    name: "Documental 5 - Los pequenos encargos"
+    needs: [comprobar,documental4]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf110-documental-cal-brian-vida-cotidiana
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
