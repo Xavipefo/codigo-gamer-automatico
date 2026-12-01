@@ -1050,5 +1050,15 @@
     "formato": "short",
     "fecha": "2026-12-01T11:28:43.116946+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "xK4GrOWnQhY",
+    "url": "https://www.youtube.com/watch?v=xK4GrOWnQhY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf112-flower-colaboracion",
+    "formato": "short",
+    "fecha": "2026-12-01T11:34:49.937629+00:00",
+    "miniatura_confirmada": true
   }
 ]
