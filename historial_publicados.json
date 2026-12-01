@@ -910,5 +910,15 @@
     "formato": "largo",
     "fecha": "2026-12-01T01:36:28.706647+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "rPzgE3m-eyg",
+    "url": "https://www.youtube.com/watch?v=rPzgE3m-eyg",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf110-documental-score-vs-deluxe",
+    "formato": "largo",
+    "fecha": "2026-12-01T05:29:25.747919+00:00",
+    "miniatura_confirmada": true
   }
 ]
