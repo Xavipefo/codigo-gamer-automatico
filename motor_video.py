@@ -227,6 +227,28 @@ def narrar_cierre_short(narrador, texto, audio, fps=20):
     raise RuntimeError("PF-106: cierre TTS inválido tras tres intentos; no subir")
 
 
+def narrar_bloque_short(narrador, texto, audio, fotos, fps=20):
+    """Recupera TTS anómalo sin truncar voz ni relajar el ritmo visual."""
+    from ritmo_shorts_rockstar import MAX_PLANO_FRAMES
+    if fotos < 1:
+        raise ValueError("Bloque sin imágenes reservadas")
+    # Una locución de pocas palabras no debe durar decenas de segundos.
+    # El límite visual sigue siendo absoluto y cuenta el margen final.
+    limite = min(fotos * MAX_PLANO_FRAMES / fps,
+                 max(8.0, len(texto.split()) / 1.2 + 2.0))
+    for intento in range(1, 4):
+        narrador.narrar(texto, audio)
+        duracion = compactar_pausas_wav(audio)
+        frames = max(1, math.ceil((duracion + 0.22) * fps))
+        if 0 < duracion and frames <= math.floor(limite * fps):
+            return duracion
+        print(f"PF-113: bloque TTS anómalo de {duracion:.2f} s "
+              f"(límite {limite:.2f}, intento {intento}/3); regenerar solo bloque.",
+              flush=True)
+        Path(audio).unlink(missing_ok=True)
+    raise RuntimeError("PF-113: bloque TTS inválido tras tres intentos; no subir")
+
+
 def montar(plan, guion):
     """Crea escenas MP4 sincronizadas individualmente y las concatena.
 
@@ -328,6 +350,11 @@ def montar(plan, guion):
             audio = directorio / f"audio_{indice:03}.wav"
             if formato == "short" and usa_rockstar and escena["tipo"] == "cierre":
                 duracion_audio = narrar_cierre_short(narrador, escena["texto"], audio, fps)
+            elif formato == "short" and usa_rockstar:
+                fotos_reservadas = fotos_rockstar[
+                    indice * FOTOS_POR_BLOQUE:(indice + 1) * FOTOS_POR_BLOQUE]
+                duracion_audio = narrar_bloque_short(
+                    narrador, escena["texto"], audio, len(fotos_reservadas), fps)
             else:
                 duracion_audio = narrador.narrar(escena["texto"], audio)
                 if formato == "short":
