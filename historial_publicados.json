@@ -1130,5 +1130,15 @@
     "formato": "short",
     "fecha": "2026-12-01T12:41:32.972178+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "R-xZAFNMtWA",
+    "url": "https://www.youtube.com/watch?v=R-xZAFNMtWA",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf116-score-vs-radio",
+    "formato": "short",
+    "fecha": "2026-12-01T12:47:52.851222+00:00",
+    "miniatura_confirmada": true
   }
 ]
