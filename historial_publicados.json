@@ -1010,5 +1010,15 @@
     "formato": "short",
     "fecha": "2026-12-01T11:02:22.559877+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "bLsTbhAOl2g",
+    "url": "https://www.youtube.com/watch?v=bLsTbhAOl2g",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf112-capturas-evidencia",
+    "formato": "short",
+    "fecha": "2026-12-01T11:11:04.092447+00:00",
+    "miniatura_confirmada": true
   }
 ]
