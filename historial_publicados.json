@@ -970,5 +970,15 @@
     "formato": "short",
     "fecha": "2026-12-01T09:12:25.666381+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "7huB1e1ynuU",
+    "url": "https://www.youtube.com/watch?v=7huB1e1ynuU",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-016",
+    "formato": "short",
+    "fecha": "2026-12-01T09:22:21.527921+00:00",
+    "miniatura_confirmada": true
   }
 ]
