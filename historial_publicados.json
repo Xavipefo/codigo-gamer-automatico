@@ -920,5 +920,15 @@
     "formato": "largo",
     "fecha": "2026-12-01T05:29:25.747919+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "cIKcKg-EVhc",
+    "url": "https://www.youtube.com/watch?v=cIKcKg-EVhc",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf110-documental-ediciones-extras",
+    "formato": "largo",
+    "fecha": "2026-12-01T07:02:55.151447+00:00",
+    "miniatura_confirmada": true
   }
 ]
