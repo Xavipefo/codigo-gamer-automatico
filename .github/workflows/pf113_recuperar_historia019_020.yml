@@ -1,0 +1,74 @@
+name: "PF-113 - Recuperar historia 019 y 020"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf113_recuperar_historia019_020.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    outputs:
+      falta19: ${{ steps.hist.outputs.falta19 }}
+      falta20: ${{ steps.hist.outputs.falta20 }}
+    steps:
+      - name: Esperar fin de PF112
+        run: |
+          set -euo pipefail
+          for n in $(seq 1 300); do
+            estado=$(gh api "repos/$GH_REPO/actions/runs/46630203957" --jq .status)
+            [ "$estado" = completed ] && break
+            sleep 15
+          done
+          [ "$estado" = completed ]
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest test_pf113_bloque_short test_pf106_cierre_short test_control_ritmo_pf42
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json, os
+          h=json.load(open("historial_publicados.json"))
+          usados={x.get("tema_id") for x in h if x.get("formato")=="short" and x.get("estado") in ("subido","publicado")}
+          assert all(f"historia-gtavi-{n:03}" in usados for n in range(1,19))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for n in (19,20):
+                  f.write(f"falta{n}={'true' if f'historia-gtavi-{n:03}' not in usados else 'false'}\n")
+          PY
+  episodio19:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.falta19 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-019
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio20:
+    needs: [comprobar, episodio19]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta20 == 'true' && (needs.episodio19.result == 'success' || (needs.episodio19.result == 'skipped' && needs.comprobar.outputs.falta19 == 'false')) }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-020
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
