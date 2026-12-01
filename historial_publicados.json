@@ -900,5 +900,15 @@
     "formato": "largo",
     "fecha": "2026-12-01T00:30:40.926057+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "RLBhOvSz1yQ",
+    "url": "https://www.youtube.com/watch?v=RLBhOvSz1yQ",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf110-documental-lucia-caminos",
+    "formato": "largo",
+    "fecha": "2026-12-01T01:36:28.706647+00:00",
+    "miniatura_confirmada": true
   }
 ]
