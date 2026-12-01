@@ -1150,5 +1150,15 @@
     "formato": "short",
     "fecha": "2026-12-01T12:55:42.261012+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "kpTzw0KitY8",
+    "url": "https://www.youtube.com/watch?v=kpTzw0KitY8",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf116-camara-cinematografica",
+    "formato": "short",
+    "fecha": "2026-12-01T13:03:43.888901+00:00",
+    "miniatura_confirmada": true
   }
 ]
