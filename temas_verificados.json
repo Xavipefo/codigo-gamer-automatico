@@ -4412,5 +4412,689 @@
     "portada_categoria": "duo",
     "portada_paleta": "fucsia",
     "descripcion_personalizada": "SPOILERS: recopilación narrada de los capítulos 001–013 de Píxel Feroz, basada en los resúmenes del catálogo de la serie. Numeración editorial, no orden oficial de misiones. Material promocional ilustrativo, no metraje de esas misiones. No contiene el episodio 014. Revisión humana antes de publicar."
+  },
+  {
+    "id": "pf110-documental-lucia-caminos",
+    "titulo": "GTA VI a fondo: Lucia Caminos, su pasado y su futuro",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 945,
+    "gancho": "Antes de conocer a la pareja como equipo, hay que entender quién es Lucia y por qué quiere cambiar su vida.",
+    "contexto": "Análisis de personaje centrado en Lucia, no nueva recapitulación de misiones. Diferenciar su biografía oficial de interpretaciones sobre autonomía, familia, confianza y futuro. No inventar detalles de su infancia, decisiones ni desenlaces.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia Caminos como una mujer que aprendió a luchar de su padre desde pequeña",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La biografía oficial explica que acabó en la prisión de Leonida tras luchar por su familia",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Lucia quiere alcanzar una vida mejor para ella y los suyos y trata de tomar sus propias decisiones",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar explica que Jason y Lucia protagonizan la historia de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La sinopsis oficial señala que un golpe que parecía sencillo termina saliendo mal",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Los protagonistas se ven envueltos en una conspiración criminal que se extiende por Leonida y necesitan apoyarse mutuamente",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar confirma que Lucia estuvo encarcelada en Leonida tras luchar por su familia.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Rockstar relata que Lucia sale de prisión decidida a cambiar su vida, y que Jason podría ayudarla.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La presentación oficial de GTA VI sitúa a Jason y Lucia en el centro de la historia.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia Caminos como una mujer que busca una vida mejor tras su salida de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia tendrán que confiar el uno en el otro en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La sinopsis de Rockstar presenta a Jason y Lucia como protagonistas de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar explica que un golpe que parecía sencillo termina saliendo mal",
+        "fuente": "https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer"
+      },
+      {
+        "texto": "Según la historia presentada oficialmente, la pareja se ve envuelta en una conspiración criminal que atraviesa Leonida",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La premisa hace que ambos personajes tengan que apoyarse mutuamente para salir adelante",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "esquema_largo": [
+      "La pregunta central: quién es Lucia fuera de su relación con Jason",
+      "Aprender a defenderse según la biografía oficial",
+      "Familia, consecuencias y paso por prisión",
+      "La búsqueda de una vida mejor como motivación",
+      "Autonomía y decisiones personales: lectura editorial",
+      "El contraste entre su pasado y sus aspiraciones",
+      "Jason como posible compañero, no como explicación de toda su identidad",
+      "La confianza y el apoyo mutuo en la premisa",
+      "El golpe fallido como punto de partida anunciado, sin anticipar su desenlace",
+      "Leonida como contexto del personaje",
+      "Separar los datos biográficos de las interpretaciones",
+      "Cierre: qué hace interesante a Lucia como protagonista"
+    ],
+    "texto_miniatura": "¿QUIÉN ES LUCIA?",
+    "miniatura_opciones": [
+      "¿QUIÉN ES LUCIA?",
+      "EL PASADO DE LUCIA",
+      "SU SEGUNDA OPORTUNIDAD"
+    ],
+    "titulos_experimento": [
+      "GTA VI a fondo: Lucia Caminos, su pasado y su futuro",
+      "GTA VI a fondo: ¿quién es lucia? a fondo",
+      "Lucia Caminos, su pasado y su futuro | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "lucia",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "Análisis de personaje centrado en Lucia, no nueva recapitulación de misiones. Diferenciar su biografía oficial de interpretaciones sobre autonomía, familia, confianza y futuro. No inventar detalles de su infancia, decisiones ni desenlaces. Material promocional ilustrativo; revisar datos e imágenes antes de publicar.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No usar gameplay ajeno ni canciones protegidas. Material promocional ilustrativo con revisión de derechos previa a publicación pública.",
+    "fuentes_catalogo_reutilizadas": [
+      "gta6-lucia-origen",
+      "gta6-historia-duo",
+      "historia-gtavi-002",
+      "historia-gtavi-012",
+      "gta6-golpe-sin-spoilers-20261121"
+    ],
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+      "https://www.gtabase.com/missions/gta-6/prologue",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/2/",
+      "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/coming-home"
+    ]
+  },
+  {
+    "id": "pf110-documental-score-vs-deluxe",
+    "titulo": "GTA VI: la música de Justice y el álbum Deluxe, explicados",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 944,
+    "gancho": "El álbum de canciones de GTA VI y la música adaptativa de Justice no son el mismo proyecto. Entender la diferencia cambia cómo escuchas Leonida.",
+    "contexto": "Documental centrado en distinguir composición adaptativa, disco de canciones y ampliación Deluxe, no otro listado general de radios. Usar únicamente datos del catálogo, tratar fechas futuras como anuncios y no reproducir música protegida ni simular escucharla.",
+    "hechos": [
+      {
+        "texto": "La música original está compuesta por el dúo francés Justice, formado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar describe esa banda sonora como adaptativa: acompaña de maneras distintas la actividad de Jason y Lucia.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar anunció para el 11 de diciembre de 2026 el álbum Grand Theft Auto VI: Original Score.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La publicación reúne 30 temas principales, además de pistas digitales extra según la edición.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Grand Theft Auto VI: The Album contiene 34 temas originales anunciados por Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "El disco agrupa artistas de estilos distintos, vinculados a la identidad cultural de Vice City y Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar anunció la edición Deluxe el 23 de noviembre de 2026 con 23 canciones adicionales.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      },
+      {
+        "texto": "El álbum original reúne 34 canciones, por lo que la edición Deluxe estándar suma 57.",
+        "fuente": "https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19"
+      },
+      {
+        "texto": "Entre los nuevos artistas anunciados figuran Denzel Curry, HEALTH y The Dare.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      },
+      {
+        "texto": "La sección musical oficial presenta Pusher como un sencillo de Justice asociado a GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar también acredita en ese tema una colaboración con Gesaffelstein.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar identifica Flower in a Hurricane como uno de los sencillos de la banda sonora de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "En su ficha aparecen colaboraciones de Tame Impala, SZA y King Gizzard & The Lizard Wizard.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar incluye RHYNO entre los sencillos destacados de Grand Theft Auto VI: The Album.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La página musical oficial identifica a Travis Scott como artista de esa canción.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La lista oficial de canciones del álbum de GTA VI incluye Suzuki.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar atribuye ese tema al grupo Fuerza Regida.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar incluye Last Thing You Need como sencillo asociado al álbum de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La página musical atribuye este tema a Morgan Wallen.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "esquema_largo": [
+      "El problema de llamar banda sonora a proyectos diferentes",
+      "Qué es la música original adaptativa y cómo la describe Rockstar",
+      "Justice como autores del score",
+      "La función narrativa del score frente a una selección de canciones",
+      "El anuncio del álbum instrumental y sus treinta temas principales",
+      "Fecha anunciada de publicación: no confundir anuncio con disponibilidad",
+      "The Album como colección de canciones originales",
+      "Qué amplía la edición Deluxe según el catálogo",
+      "La variedad de artistas y estilos documentados",
+      "Ejemplos de canciones anunciadas sin reproducir audio protegido",
+      "Cómo distinguir ediciones, pistas adicionales y formatos",
+      "Cierre: escuchar y contrastar los créditos oficiales"
+    ],
+    "texto_miniatura": "JUSTICE VS DELUXE",
+    "miniatura_opciones": [
+      "JUSTICE VS DELUXE",
+      "DOS ÁLBUMES DISTINTOS",
+      "LA MÚSICA DE GTA VI"
+    ],
+    "titulos_experimento": [
+      "GTA VI: la música de Justice y el álbum Deluxe, explicados",
+      "GTA VI: justice vs deluxe a fondo",
+      "la música de Justice y el álbum Deluxe, explicados | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "artwork",
+      "vice",
+      "duo",
+      "jason",
+      "lucia"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "descripcion_personalizada": "Documental centrado en distinguir composición adaptativa, disco de canciones y ampliación Deluxe, no otro listado general de radios. Usar únicamente datos del catálogo, tratar fechas futuras como anuncios y no reproducir música protegida ni simular escucharla. Material promocional ilustrativo; revisar datos e imágenes antes de publicar.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No usar gameplay ajeno ni canciones protegidas. Material promocional ilustrativo con revisión de derechos previa a publicación pública.",
+    "fuentes_catalogo_reutilizadas": [
+      "pf92-justice-compositor",
+      "pf92-score-album-30",
+      "pf92-gta6-album-34",
+      "pf107-gta6-album-deluxe-20261130",
+      "pf92-score-pusher",
+      "pf92-score-flower",
+      "pf92-album-rhyno",
+      "pf92-album-suzuki",
+      "pf92-album-last-thing"
+    ]
+  },
+  {
+    "id": "pf110-documental-ediciones-extras",
+    "titulo": "GTA VI: Standard, Ultimate y los extras explicados",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 943,
+    "gancho": "Comprar una edición de GTA VI no es lo mismo que elegir una consola o una modalidad de acceso. Vamos a separar el contenido anunciado de las funciones de plataforma.",
+    "contexto": "Guía editorial de las diferencias entre ediciones y extras que recoge el soporte del catálogo, sin precios actuales, afirmaciones sobre disponibilidad comercial o recomendaciones de compra absolutas. No atribuir extras a compradores que no cumplan las condiciones oficiales.",
+    "hechos": [
+      {
+        "texto": "Rockstar ofrece Grand Theft Auto VI en Standard Edition y Ultimate Edition",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Ultimate Edition añade contenido como el vehículo noventa y cinco Grotti Cheetah y los revólveres Hawk y Little Morgan",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "El soporte oficial también describe el Vintage Vice City Pack con vehículo, peinados, ropa y un diseño de arma para determinados compradores",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Rockstar apunta a 30 fotogramas por segundo para GTA VI en PS5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha comunicado mejoras de claridad de imagen con PSSR para PlayStation 5 Pro",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "En PlayStation 5 Pro también se anuncian sombras con trazado de rayos",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La versión de PS5 incluye respuesta háptica aprovechando DualSense",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar menciona audio espacial con Tempest 3D Audio en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La compañía ha informado de mejoras de tiempos de carga en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "El vídeo de mirada extendida fue capturado íntegramente en PS5",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing"
+      },
+      {
+        "texto": "Las dos familias de consolas anunciadas para el estreno son PlayStation 5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar confirma que Grand Theft Auto VI es compatible con Remote Play en consolas PlayStation y Xbox.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "La función de juego remoto es distinta de Xbox Cloud Gaming, que Rockstar también menciona en su documentación de plataformas.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Rockstar indica que GTA VI en PS5 integra respuesta háptica en el mando DualSense",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La compañía señala que el audio espacial aprovecha Tempest 3D Audio",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha anunciado mejoras en los tiempos de carga en su descripción de la experiencia para PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción: distinguir edición, plataforma y modalidad de acceso",
+      "Standard como referencia de comparación",
+      "Ultimate y los extras documentados",
+      "Los elementos adicionales de vehículo y personalización",
+      "El Vintage Vice City Pack y la importancia de comprobar elegibilidad",
+      "No confundir incentivos de compra con contenido básico",
+      "Qué cambia según la plataforma y no según la edición",
+      "PlayStation 5, Xbox Series X y S como familias de consolas",
+      "Funciones anunciadas de PS5 sin prometer ventajas medidas",
+      "Remote Play frente a ejecución nativa y juego en nube",
+      "Lista de comprobaciones antes de comprar o canjear extras",
+      "Conclusión: consultar condiciones y precio vigente en la tienda"
+    ],
+    "texto_miniatura": "STANDARD VS ULTIMATE",
+    "miniatura_opciones": [
+      "STANDARD VS ULTIMATE",
+      "¿QUÉ EDICIÓN ELEGIR?",
+      "LOS EXTRAS EXPLICADOS"
+    ],
+    "titulos_experimento": [
+      "GTA VI: Standard, Ultimate y los extras explicados",
+      "GTA VI: standard vs ultimate a fondo",
+      "Standard, Ultimate y los extras explicados | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "ultimate",
+      "vintage",
+      "artwork",
+      "jason",
+      "lucia",
+      "duo"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "descripcion_personalizada": "Guía editorial de las diferencias entre ediciones y extras que recoge el soporte del catálogo, sin precios actuales, afirmaciones sobre disponibilidad comercial o recomendaciones de compra absolutas. No atribuir extras a compradores que no cumplan las condiciones oficiales. Material promocional ilustrativo; revisar datos e imágenes antes de publicar.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No usar gameplay ajeno ni canciones protegidas. Material promocional ilustrativo con revisión de derechos previa a publicación pública.",
+    "fuentes_catalogo_reutilizadas": [
+      "gta6-estreno-ediciones",
+      "gta6-tecnologia-plataformas",
+      "pf108-gta6-remote-play",
+      "gta6-mando-dualsense"
+    ]
+  },
+  {
+    "id": "pf110-documental-trailers-arte-visual",
+    "titulo": "GTA VI: cómo Rockstar construye Leonida con imágenes",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 942,
+    "gancho": "Una postal, una captura y un tráiler pueden mostrar el mismo mundo, pero no aportan el mismo tipo de evidencia sobre cómo se juega.",
+    "contexto": "Ensayo audiovisual sobre lenguaje visual y promoción, distinto de un recorrido geográfico. Analizar diferencias entre arte promocional, capturas, tráilers y material dentro del juego según las referencias existentes. No describir planos concretos que no se hayan revisado ni afirmar gameplay propio.",
+    "hechos": [
+      {
+        "texto": "Rockstar publicó su mirada extendida a GTA VI el 27 de agosto de 2026",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing"
+      },
+      {
+        "texto": "La compañía afirma que el material mostrado fue capturado íntegramente dentro del juego en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing"
+      },
+      {
+        "texto": "La web de GTA VI incluye el vídeo extendido junto con sus tráilers oficiales",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar publicó un anuncio de su galería de lanzamiento el 5 de noviembre de 2026",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+      },
+      {
+        "texto": "El anuncio invita a explorar nuevas capturas de Vice City y de otras zonas de Leonida",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/39ak81277255o9/explore-the-grand-theft-auto-vi-launch-gallery"
+      },
+      {
+        "texto": "La galería completa está enlazada desde la web oficial de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La galería oficial incluye postales de Vice City y Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "También aparecen Port Gellhorn, Ambrosia, Grassrivers y Mount Kalaga National Park.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "Rockstar ofrece estas ilustraciones en diferentes tamaños y permite descargar la colección.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "Rockstar incluye a Vice City entre los lugares de Leonida en la web oficial.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La galería de capturas oficial clasifica varias fotografías con el nombre Vice City.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "Estas capturas documentan los escenarios mostrados, pero no certifican mecánicas o misiones concretas.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "Rockstar destaca Leonida Keys como una zona diferenciada en su página de lugares.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La galería oficial contiene una colección de fotografías etiquetadas Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "Los materiales promocionales permiten comentar paisajes sin deducir funciones jugables no confirmadas.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "La sinopsis de Rockstar presenta a Jason y Lucia como protagonistas de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar explica que un golpe que parecía sencillo termina saliendo mal",
+        "fuente": "https://www.rockstargames.com/newswire/article/517572321a549a/watch-the-grand-theft-auto-vi-launch-trailer"
+      },
+      {
+        "texto": "Según la historia presentada oficialmente, la pareja se ve envuelta en una conspiración criminal que atraviesa Leonida",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La premisa hace que ambos personajes tengan que apoyarse mutuamente para salir adelante",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "esquema_largo": [
+      "Qué comunica una imagen antes de que el jugador interactúe",
+      "Diferencia entre arte ilustrado y captura",
+      "Las postales como identidad gráfica, no mapa de actividades",
+      "Cómo las etiquetas de la galería vinculan imágenes con lugares",
+      "La función del encuadre y del color: análisis editorial",
+      "Capturas de personajes frente a retratos promocionales",
+      "Qué confirma la descripción oficial de la mirada extendida",
+      "Qué no demuestra un tráiler sobre acciones disponibles",
+      "Montaje, selección de planos y expectativas narrativas",
+      "Cómo distinguir un material oficial de una grabación propia",
+      "Por qué una captura aislada no demuestra rendimiento ni interiores",
+      "Cierre: interpretar promoción sin convertirla en promesas"
+    ],
+    "texto_miniatura": "TRÁILER VS REALIDAD",
+    "miniatura_opciones": [
+      "TRÁILER VS REALIDAD",
+      "EL ARTE DE LEONIDA",
+      "CÓMO ROCKSTAR MUESTRA GTA VI"
+    ],
+    "titulos_experimento": [
+      "GTA VI: cómo Rockstar construye Leonida con imágenes",
+      "GTA VI: tráiler vs realidad a fondo",
+      "cómo Rockstar construye Leonida con imágenes | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "artwork",
+      "vice",
+      "keys",
+      "duo",
+      "jason",
+      "lucia",
+      "leonida"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "descripcion_personalizada": "Ensayo audiovisual sobre lenguaje visual y promoción, distinto de un recorrido geográfico. Analizar diferencias entre arte promocional, capturas, tráilers y material dentro del juego según las referencias existentes. No describir planos concretos que no se hayan revisado ni afirmar gameplay propio. Material promocional ilustrativo; revisar datos e imágenes antes de publicar.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No usar gameplay ajeno ni canciones protegidas. Material promocional ilustrativo con revisión de derechos previa a publicación pública.",
+    "fuentes_catalogo_reutilizadas": [
+      "gta6-mirada-extendida",
+      "gta6-galeria-oficial",
+      "pf107-gta6-postales-oficiales-20261130",
+      "gta6-vice-city-fotos-oficiales",
+      "gta6-leonida-keys-fotos",
+      "gta6-golpe-sin-spoilers-20261121"
+    ]
+  },
+  {
+    "id": "pf110-documental-cal-brian-vida-cotidiana",
+    "titulo": "GTA VI: por qué los pequeños encargos importan en la historia",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 941,
+    "gancho": "Una historia criminal no se construye solo con grandes golpes. Los pequeños trabajos, las amistades y las obligaciones permiten entender por qué Jason sigue atrapado en su entorno.",
+    "contexto": "Ensayo narrativo temático, no resumen cronológico ni continuación de la historia. Usar como ejemplos los episodios 006, 008 y 011 del catálogo anterior, señalados como resúmenes de la serie, y las biografías oficiales de Brian y Cal. No inventar escenas ni avanzar al episodio 014.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Brian Heder como un veterano del contrabando en los Cayos",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La historia de Brian menciona un astillero, a Lori y actividades relacionadas con el tráfico de drogas",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Brian deja vivir a Jason sin pagar alquiler en una propiedad a cambio de que ayude con ciertos trabajos locales",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Cal Hampton aparece identificado oficialmente como amigo de Jason",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar describe a Cal como otro asociado de Brian",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La web oficial cuenta que Cal escucha comunicaciones de la Guardia Costera desde casa y muestra una personalidad desconfiada",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La biografía oficial de Jason cuenta que creció rodeado de estafadores y delincuentes",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Jason pasó una temporada en el Ejército intentando dejar atrás una adolescencia complicada",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar sitúa su trabajo posterior con distribuidores locales de drogas en los Cayos de Leonida",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Rockstar confirma que Jason vive en una propiedad de Brian a cambio de ayudarle con trabajos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "La presentación oficial de GTA VI sitúa a Jason y Lucia en el centro de una historia criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Jason como alguien que realiza trabajos para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "La historia oficial de GTA VI sitúa a Jason y Lucia en una trama criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Cal Hampton es amigo de Jason, según la presentación oficial de Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Jason y Lucia son los protagonistas de la historia de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar explica que Jason y Lucia protagonizan la historia de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La sinopsis oficial señala que un golpe que parecía sencillo termina saliendo mal",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Los protagonistas se ven envueltos en una conspiración criminal que se extiende por Leonida y necesitan apoyarse mutuamente",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción: las tareas corrientes frente al gran conflicto criminal",
+      "El pasado de Jason como marco de interpretación",
+      "El vínculo económico con Brian y el acuerdo de vivienda",
+      "Los cobros locales como obligaciones narrativas",
+      "Cal y la amistad en un entorno de presión",
+      "Just a Scratch: el taller como ejemplo del catálogo, no tutorial",
+      "Pipework: el encargo doméstico como contraste narrativo",
+      "Feng Shui: preparar el hogar antes del regreso de Lucia según la serie",
+      "Cómo cambia el ritmo cuando el relato se detiene en tareas cotidianas",
+      "Diferencia entre dependencia económica y amistad",
+      "La búsqueda de una vida diferente como tema recurrente",
+      "Cierre: qué aportan estos pequeños momentos sin anticipar episodios nuevos"
+    ],
+    "texto_miniatura": "LOS PEQUEÑOS ENCARGOS",
+    "miniatura_opciones": [
+      "LOS PEQUEÑOS ENCARGOS",
+      "LA OTRA CARA DE JASON",
+      "¿POR QUÉ IMPORTAN?"
+    ],
+    "titulos_experimento": [
+      "GTA VI: por qué los pequeños encargos importan en la historia",
+      "GTA VI: los pequeños encargos a fondo",
+      "por qué los pequeños encargos importan en la historia | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "jason",
+      "cal",
+      "brian",
+      "keys",
+      "leonida",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "jason",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "Ensayo narrativo temático, no resumen cronológico ni continuación de la historia. Usar como ejemplos los episodios 006, 008 y 011 del catálogo anterior, señalados como resúmenes de la serie, y las biografías oficiales de Brian y Cal. No inventar escenas ni avanzar al episodio 014. Material promocional ilustrativo; revisar datos e imágenes antes de publicar.",
+    "publicacion_automatica": false,
+    "documental_profundo": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "No usar gameplay ajeno ni canciones protegidas. Material promocional ilustrativo con revisión de derechos previa a publicación pública.",
+    "fuentes_catalogo_reutilizadas": [
+      "gta6-brian-heder",
+      "gta6-cal-hampton",
+      "gta6-jason-pasado",
+      "historia-gtavi-006",
+      "historia-gtavi-008",
+      "historia-gtavi-011",
+      "gta6-historia-duo"
+    ],
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-just-a-scratch-mission-walkthrough/",
+      "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/pipework",
+      "https://www.gtabase.com/gta-6/missions/feng-shui",
+      "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    ],
+    "spoilers": true
   }
 ]
