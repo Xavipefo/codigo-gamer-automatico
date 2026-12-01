@@ -5468,5 +5468,245 @@
         ]
       }
     ]
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-postales-descarga",
+    "titulo": "Las postales descargables de Leonida",
+    "gancho": "¿Sabías que Rockstar ofrece postales de Leonida en distintos tamaños?",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "La galería oficial incluye postales de Vice City y Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "También aparecen Port Gellhorn, Ambrosia, Grassrivers y Mount Kalaga National Park.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      },
+      {
+        "texto": "Rockstar ofrece estas ilustraciones en diferentes tamaños y permite descargar la colección.",
+        "fuente": "https://www.rockstargames.com/VI/media/artwork-wallpapers"
+      }
+    ],
+    "texto_miniatura": "POSTALES DE LEONIDA",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 540,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-capturas-evidencia",
+    "titulo": "GTA VI: qué demuestra una captura oficial",
+    "gancho": "Una captura oficial no demuestra por sí sola cómo funciona una misión.",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "Rockstar incluye a Vice City entre los lugares de Leonida en la web oficial.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La galería de capturas oficial clasifica varias fotografías con el nombre Vice City.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "Estas capturas documentan los escenarios mostrados, pero no certifican mecánicas o misiones concretas.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      }
+    ],
+    "texto_miniatura": "¿QUÉ DEMUESTRA?",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 541,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-score-fecha",
+    "titulo": "GTA VI: cuándo llega el álbum instrumental",
+    "gancho": "El álbum instrumental tiene su propia fecha anunciada y no es el disco de canciones.",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "La música original está compuesta por el dúo francés Justice, formado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar anunció para el 11 de diciembre de 2026 el álbum Grand Theft Auto VI: Original Score.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La publicación reúne 30 temas principales, además de pistas digitales extra según la edición.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "EL SCORE DE GTA VI",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 542,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-suzuki-rhyno",
+    "titulo": "GTA VI: dos canciones y dos estilos",
+    "gancho": "Dos nombres del catálogo musical muestran la variedad de artistas de Leonida.",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "Rockstar incluye RHYNO entre los sencillos destacados de Grand Theft Auto VI: The Album.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La página musical oficial identifica a Travis Scott como artista de esa canción.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La lista oficial de canciones del álbum de GTA VI incluye Suzuki.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar atribuye ese tema al grupo Fuerza Regida.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "DOS ESTILOS",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 543,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-pusher-colaboracion",
+    "titulo": "GTA VI: la colaboración detrás de Pusher",
+    "gancho": "Pusher reúne a Justice con otro artista acreditado por Rockstar.",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "La música original está compuesta por el dúo francés Justice, formado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La sección musical oficial presenta Pusher como un sencillo de Justice asociado a GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar también acredita en ese tema una colaboración con Gesaffelstein.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "¿QUIÉN HIZO PUSHER?",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 544,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf112-flower-colaboracion",
+    "titulo": "GTA VI: quién participa en Flower in a Hurricane",
+    "gancho": "Los créditos de este sencillo reúnen varios nombres de la música.",
+    "contexto": "Explicar los datos del catálogo oficial sin inferir mecánicas ni reproducir música protegida. Material promocional ilustrativo.",
+    "hechos": [
+      {
+        "texto": "Rockstar identifica Flower in a Hurricane como uno de los sencillos de la banda sonora de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "En su ficha aparecen colaboraciones de Tame Impala, SZA y King Gizzard & The Lizard Wizard.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "TRES COLABORACIONES",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 545,
+    "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
   }
 ]
