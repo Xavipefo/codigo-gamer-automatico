@@ -1,0 +1,63 @@
+name: "PF-114 - Dos Shorts generales privados"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf114_dos_shorts_generales_20261201.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json, os
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          cola=json.load(open("colas/shorts.json"))
+          hist=json.load(open("historial_publicados.json"))
+          usados={x.get("tema_id") for x in hist if x.get("formato")=="short" and x.get("estado") in ("subido","publicado")}
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for i,ident in enumerate(["pf114-ps5-pro","pf114-vintage-pack"],1):
+                  validar_tema(temas[ident])
+                  assert temas[ident]["publicacion_automatica"] is False
+                  assert ident in usados or ident in cola
+                  f.write(f"falta{i}={'false' if ident in usados else 'true'}\n")
+          PY
+  short1:
+    name: "Short general 1 - pf114-ps5-pro"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf114-ps5-pro
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - pf114-vintage-pack"
+    needs: [comprobar,short1]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf114-vintage-pack
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
