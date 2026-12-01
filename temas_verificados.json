@@ -5908,5 +5908,372 @@
     "portada_paleta": "fucsia",
     "prioridad": 562,
     "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf116-score-vs-radio",
+    "titulo": "GTA VI: la diferencia entre banda sonora y canciones de la radio",
+    "gancho": "No toda la música que escuchas en GTA VI cumple la misma función.",
+    "contexto": "Análisis editorial de la documentación oficial ya registrada en el catálogo, con imágenes promocionales ilustrativas y sin atribuirles pruebas de mecánicas específicas.",
+    "hechos": [
+      {
+        "texto": "La música original está compuesta por el dúo francés Justice, formado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar describe esa banda sonora como adaptativa: acompaña de maneras distintas la actividad de Jason y Lucia.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Grand Theft Auto VI: The Album contiene 34 temas originales anunciados por Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "El disco agrupa artistas de estilos distintos, vinculados a la identidad cultural de Vice City y Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "MÚSICA Y RADIO",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 570,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf116-edicion-deluxe-artistas",
+    "titulo": "GTA VI: tres artistas de la ampliación Deluxe del álbum",
+    "gancho": "La edición ampliada del álbum incorpora nombres de estilos muy distintos.",
+    "contexto": "Análisis editorial de la documentación oficial ya registrada en el catálogo, con imágenes promocionales ilustrativas y sin atribuirles pruebas de mecánicas específicas.",
+    "hechos": [
+      {
+        "texto": "Rockstar anunció la edición Deluxe el 23 de noviembre de 2026 con 23 canciones adicionales.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      },
+      {
+        "texto": "El álbum original reúne 34 canciones, por lo que la edición Deluxe estándar suma 57.",
+        "fuente": "https://www.rockstargames.com/newswire/article/7599a881942544/announcing-grand-theft-auto-vi-the-album-coming-november-19"
+      },
+      {
+        "texto": "Entre los nuevos artistas anunciados figuran Denzel Curry, HEALTH y The Dare.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178ok8411a55o5/grand-theft-auto-vi-the-album-deluxe-edition"
+      }
+    ],
+    "texto_miniatura": "3 ARTISTAS NUEVOS",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 571,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf116-camara-cinematografica",
+    "titulo": "GTA VI: cámaras para tierra, mar y aire",
+    "gancho": "No es lo mismo configurar la cámara a pie que en una embarcación.",
+    "contexto": "Análisis editorial de la documentación oficial ya registrada en el catálogo, con imágenes promocionales ilustrativas y sin atribuirles pruebas de mecánicas específicas.",
+    "hechos": [
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      }
+    ],
+    "texto_miniatura": "CÁMARAS DE GTA VI",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 572,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf116-remote-vs-cloud",
+    "titulo": "GTA VI: diferencia entre juego remoto y juego en la nube",
+    "gancho": "Jugar a distancia desde tu consola no equivale a usar la nube.",
+    "contexto": "Análisis editorial de la documentación oficial ya registrada en el catálogo, con imágenes promocionales ilustrativas y sin atribuirles pruebas de mecánicas específicas.",
+    "hechos": [
+      {
+        "texto": "Rockstar confirma que Grand Theft Auto VI es compatible con Remote Play en consolas PlayStation y Xbox.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "La función de juego remoto es distinta de Xbox Cloud Gaming, que Rockstar también menciona en su documentación de plataformas.",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Las dos familias de consolas anunciadas para el estreno son PlayStation 5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "REMOTO VS NUBE",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 573,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf116-keys-vida-marina",
+    "titulo": "GTA VI: por qué los Cayos importan para Jason",
+    "gancho": "Los Cayos de Leonida son mucho más que un fondo para la historia de Jason.",
+    "contexto": "Análisis editorial de la documentación oficial ya registrada en el catálogo, con imágenes promocionales ilustrativas y sin atribuirles pruebas de mecánicas específicas.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Brian Heder como un veterano del contrabando en los Cayos",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La historia de Brian menciona un astillero, a Lori y actividades relacionadas con el tráfico de drogas",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Brian deja vivir a Jason sin pagar alquiler en una propiedad a cambio de que ayude con ciertos trabajos locales",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar sitúa su trabajo posterior con distribuidores locales de drogas en los Cayos de Leonida",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      }
+    ],
+    "texto_miniatura": "LOS CAYOS DE JASON",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 574,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "largo"
+    ],
+    "documental_profundo": false,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
+    "id": "pf116-documental-historia-014-020",
+    "titulo": "GTA VI HISTORIA: capítulos 014–020 | Construir una vida juntos",
+    "prioridad": 960,
+    "gancho": "Jason y Lucia intentan construir una vida juntos mientras los encargos de Brian amenazan sus planes.",
+    "contexto": "Recapitulación narrada original de los siete Shorts de la serie editorial 014–020. Guion manual de 16 bloques con los acontecimientos del catálogo previo y análisis narrativo, sin anticipar el episodio 021 ni atribuir las imágenes promocionales a misiones concretas.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción y aviso de spoilers",
+      "GTA VI HISTORIA #014 — Buck Me: una cuenta para empezar de nuevo",
+      "GTA VI HISTORIA #015 — Down to Earth: el primer encargo juntos",
+      "GTA VI HISTORIA #016 — BuckMe y Save for the Future: ahorrar juntos",
+      "GTA VI HISTORIA #017 — Day Release: una noche fuera de control",
+      "GTA VI HISTORIA #018 — Clear Skies: Donnie vuelve a estar en peligro",
+      "GTA VI HISTORIA #019 — Building a Life: construir una vida juntos",
+      "GTA VI HISTORIA #020 — Swamped: el final de una etapa para Brian",
+      "Recapitulación sin anticipar el episodio 021"
+    ],
+    "escenas_largas": [
+      "Después del regreso de Lucia y los encargos de Jason, los dos protagonistas intentan construir una vida que les permita mirar más allá del siguiente problema. En este documental seguimos los capítulos catorce a veinte de nuestra serie de Píxel Feroz. El recorrido empieza con una cuenta bancaria y termina con un cambio importante en la relación de Jason con Brian. Hay spoilers de las siete entregas, pero no de los capítulos posteriores. Las imágenes son material oficial ilustrativo, no grabaciones de esas misiones. El orden corresponde a nuestra serie editorial, y los acontecimientos se recogen de las guías archivadas en nuestro catálogo.",
+      "Capítulo catorce. Buck Me. Lucia necesita organizar los ingresos de sus trabajos comunitarios y cita a Jason en Fleeca para abrir una cuenta. El plan parece sencillo hasta que aparece el problema de su historial crediticio. La pareja no consigue acceder a una cuenta convencional y el banco plantea una alternativa: BuckMe. El episodio introduce un objetivo diferente al de los trabajos de Jason. Ya no se trata solamente de conseguir dinero para resolver una urgencia, sino de encontrar una forma de conservarlo y darle un propósito compartido. El obstáculo bancario también muestra que salir de prisión no elimina de golpe las dificultades de Lucia.",
+      "El interés de Buck Me está precisamente en que convierte un trámite cotidiano en parte de la historia. Jason y Lucia no necesitan enfrentarse a un rival en cada momento para que entendamos la presión que viven. La dificultad de abrir una cuenta explica por qué la estabilidad económica es importante para ambos. La ficha oficial de Lucia señala su deseo de conseguir una vida mejor. Esta escena permite relacionar ese deseo con una situación concreta recogida por las guías. El banco les ofrece una vía alternativa, pero eso no significa que sus problemas se hayan resuelto. El siguiente encargo vuelve a recordarles que todavía dependen de otras personas.",
+      "Capítulo quince. Down to Earth. Brian llama a Jason a la marina y Lucia decide acompañarlo. La salida en hidroavión les lleva a un encargo que se complica por un conflicto con contrabandistas. La misión coloca a los dos protagonistas en el mismo problema, en lugar de separar las obligaciones de Jason de las aspiraciones de Lucia. En el regreso aparece otra preocupación: una visita inesperada de la agente de libertad condicional. El episodio combina el trabajo para Brian con las condiciones que afectan a Lucia después de salir de prisión. El deseo de empezar de nuevo y el entorno de Jason entran así en una tensión difícil de ignorar.",
+      "El hidroavión y la marina aportan un escenario distinto al de la cuenta bancaria. Sin embargo, la importancia del capítulo no está solo en el cambio de paisaje. Lucia conoce de manera más directa el trabajo de Jason y ambos deben afrontar las consecuencias del encargo. El regreso a casa no funciona como una separación automática entre la actividad criminal y la vida personal. La llegada de la agente de libertad condicional recuerda que existen obligaciones fuera de los trabajos de Brian. Nuestra lectura es que esta entrega conecta los dos lados de su relación: el deseo de compartir una vida y la dificultad de dejar atrás las circunstancias que la complican.",
+      "Capítulo dieciséis. BuckMe y Save for the Future. Después de abrir la cuenta, los depósitos y las metas familiares introducen una forma de ahorro compartido. Las guías de nuestra serie describen una condición relevante: lo que entra en ese fondo queda protegido, pero no puede retirarse. Las metas permiten ampliar los límites de la cuenta y algunas conceden descuentos. Es una tarea recurrente y no una única escena que agote el funcionamiento del sistema. Narrativamente, esta actividad vuelve a poner en primer plano el futuro de la pareja. El dinero que Jason y Lucia consiguen no solo sirve para resolver un problema inmediato.",
+      "El ahorro compartido contrasta con los encargos que hemos visto hasta este momento. Mientras el trabajo para Brian exige responder a problemas cambiantes, el fondo familiar propone una meta que se construye con el tiempo. Esa diferencia explica por qué hemos dedicado un capítulo propio a la actividad, aunque no tenga la estructura de una gran misión de acción. La historia de nuestra serie alterna tareas recurrentes y episodios con acontecimientos concretos. No todas las entregas equivalen a una misión obligatoria. En este caso, el interés está en comprender el vínculo entre la economía de los protagonistas y sus planes de convivencia.",
+      "Capítulo diecisiete. Day Release. Mattia y Kat invitan a Jason y Lucia a salir juntos. La jornada incluye un paseo en yate, actividades acuáticas y una fiesta en Vice City. El encuentro ofrece una pausa aparente respecto a las obligaciones anteriores. Sin embargo, el ruido termina provocando la intervención de la seguridad del hotel y el grupo se marcha. Jason y Lucia regresan después a Key Lento. El contraste entre la celebración y el final de la noche es la clave del episodio. La pareja encuentra momentos de ocio, pero incluso una salida con amigos puede acabar convirtiéndose en una situación que interrumpe sus planes.",
+      "Esta entrega muestra a los protagonistas en compañía de otras personas, fuera de sus compromisos económicos más inmediatos. Mattia y Kat introducen un contexto social diferente al de Brian y los encargos de Jason. El desplazamiento hasta Vice City también permite que la narración cambie de ambiente sin abandonar la perspectiva de la pareja. No necesitamos inventar conversaciones ni motivos que las guías no describen. Basta con observar que el intento de desconectar acaba con una salida apresurada del hotel. La vuelta a Key Lento devuelve la atención a su hogar, un lugar que irá adquiriendo importancia en los siguientes capítulos de nuestra recopilación.",
+      "Capítulo dieciocho. Clear Skies. Jason acompaña a Donnie en otro encargo aéreo y ayuda a escoltar a Pilot Pete. Lo que empieza como un trabajo termina complicándose cuando una negociación se rompe. Los moteros de Final Chapter se llevan a Donnie y Jason debe intervenir para rescatarlo. Ambos consiguen escapar. El episodio recupera la dinámica de los trabajos que cambian de rumbo cuando aparecen conflictos entre los grupos del entorno de Jason. Donnie vuelve a ocupar un lugar central, ahora como la persona cuya seguridad está en juego. La misión importa por esa relación y por las consecuencias que tendrá para el siguiente tramo de la historia.",
+      "Clear Skies también permite apreciar la diferencia entre los objetivos de Jason y las exigencias de su trabajo. La biografía oficial lo sitúa en los Cayos, realizando encargos para traficantes locales. La situación de Donnie ilustra el tipo de complicación que esa dependencia puede traer. El rescate cierra el incidente inmediato, pero no demuestra que los conflictos entre los grupos hayan terminado. Desde la perspectiva de nuestra serie, este episodio sirve de contraste con la calma del siguiente. La narración pasa de una situación en la que Jason tiene que responder al peligro de otra persona a un momento mucho más sencillo en su propia casa.",
+      "Capítulo diecinueve. Building a Life. Al volver del encargo anterior, Jason encuentra a Lucia intentando montar una mesa de centro. Los dos completan el montaje y una secuencia muestra su convivencia. Es una de esas escenas cuyo significado no depende de la espectacularidad de una persecución o un enfrentamiento. El mueble representa una tarea compartida, una manera de dedicar tiempo al espacio donde viven. Tras los problemas del banco, los encargos y las salidas que se complican, el episodio recupera una dimensión doméstica. La pareja intenta hacer algo que no consiste en responder a una emergencia, sino en construir su propia rutina.",
+      "En Building a Life podemos reconocer el hilo que une las entregas de la cuenta y el ahorro con la vida cotidiana. Los protagonistas han intentado organizar sus recursos y compartir actividades, y ahora trabajan juntos en un objeto concreto del hogar. No afirmamos que el montaje de la mesa resuelva sus dificultades ni anticipamos el destino de la relación. La escena funciona como una pausa dentro de un relato donde las obligaciones externas ocupan mucho espacio. Su sencillez es importante: permite recordar qué buscan Jason y Lucia cuando hablan de empezar otra etapa. Ese contraste adquiere todavía más fuerza al llegar al capítulo veinte.",
+      "Capítulo veinte. Swamped. Brian lleva a Jason a una reunión con los Kingfishers que resulta ser una trampa. Allí descubren que Donnie ha muerto. Después de escapar y rescatar a Lori, Brian anuncia su retirada. La noticia cambia el marco de las obligaciones que Jason ha mantenido durante los capítulos anteriores. Brian ya no aparece simplemente como la persona que le permite vivir en una propiedad a cambio de encargos. Su decisión marca el final de una etapa de esa relación laboral. Jason puede comunicarle la noticia a Lucia. La misión cierra nuestro recorrido con un cambio significativo, sin que haga falta anticipar las misiones posteriores.",
+      "El destino de Donnie une Swamped con Clear Skies de una forma especialmente importante. En el capítulo dieciocho, Jason había logrado rescatarlo. Ahora la historia presenta una consecuencia que no puede resolverse repitiendo ese rescate. Brian también debe afrontar la situación y decide retirarse. La relación entre los trabajos criminales y la vida que Jason quiere construir con Lucia queda de nuevo en el centro del relato. No sabemos por este solo episodio cómo se resolverá todo lo que venga después, y no adelantaremos ese contenido. Lo que sí podemos señalar es el cambio entre el inicio de nuestra recopilación y este último acontecimiento.",
+      "Si reunimos las siete entregas, podemos ver cómo se alternan los intentos de estabilidad y los problemas que surgen del entorno de Jason. Buck Me y Save for the Future presentan una meta económica compartida. Down to Earth, Clear Skies y Swamped muestran cómo los encargos introducen nuevas dificultades. Day Release y Building a Life permiten observar la convivencia desde un punto de vista más cotidiano. La retirada de Brian cierra este tramo, sin adelantarnos al capítulo veintiuno. Esta ha sido la recopilación de los capítulos catorce al veinte de nuestra serie. Puedes encontrar cada entrega individual en la lista de historia del canal. Suscríbete a Píxel Feroz."
+    ],
+    "capitulos_recopilados": [
+      "historia-gtavi-014",
+      "historia-gtavi-015",
+      "historia-gtavi-016",
+      "historia-gtavi-017",
+      "historia-gtavi-018",
+      "historia-gtavi-019",
+      "historia-gtavi-020"
+    ],
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+      "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+      "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/down-to-earth",
+      "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/",
+      "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+      "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/day-release",
+      "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/clear-skies",
+      "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/building-a-life",
+      "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/swamped",
+      "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/"
+    ],
+    "spoilers": true,
+    "texto_miniatura": "HISTORIA 14–20",
+    "miniatura_opciones": [
+      "HISTORIA 14–20",
+      "SU VIDA JUNTOS",
+      "7 CAPÍTULOS EN UN VÍDEO"
+    ],
+    "titulos_experimento": [
+      "GTA VI HISTORIA: capítulos 014–020 en un documental",
+      "GTA VI: Jason y Lucia construyen su vida | Historia 14–20",
+      "La historia de GTA VI del episodio 14 al 20 | Píxel Feroz"
+    ],
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "brian",
+      "cal",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "SPOILERS: recopilación narrada de los capítulos 014–020 de Píxel Feroz, basada en los resúmenes y guías archivados en el catálogo de la serie. Numeración editorial, no orden oficial de misiones. Material promocional ilustrativo, no metraje de esas misiones. No contiene el episodio 021. Revisión humana antes de publicar."
   }
 ]
