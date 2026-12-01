@@ -1,0 +1,163 @@
+name: "PF-111 - Historia GTA VI 014-020 privados tras documentales"
+on:
+  workflow_run:
+    workflows: ["PF-110 - Cinco documentales adicionales privados"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf111-historia-014-020
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.id == 46547321925 }}
+    name: "Validar continuidad 013-020 sin duplicados"
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.historial.outputs.falta1 }}
+      falta2: ${{ steps.historial.outputs.falta2 }}
+      falta3: ${{ steps.historial.outputs.falta3 }}
+      falta4: ${{ steps.historial.outputs.falta4 }}
+      falta5: ${{ steps.historial.outputs.falta5 }}
+      falta6: ${{ steps.historial.outputs.falta6 }}
+      falta7: ${{ steps.historial.outputs.falta7 }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Confirmar fin de los documentales
+        run: |
+          set -euo pipefail
+          estado=$(gh api "repos/$GH_REPO/actions/runs/46547321925" --jq .status)
+          [ "$estado" = completed ] || { echo "::error::Los documentales siguen activos"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validar catálogo, cola e historial
+        id: historial
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin main -q
+          git show origin/main:historial_publicados.json >/tmp/pf111_historial.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.loads(Path("temas_verificados.json").read_text(encoding="utf-8"))}
+          cola=json.loads(Path("colas/historia_shorts.json").read_text(encoding="utf-8"))
+          hist=json.loads(Path("/tmp/pf111_historial.json").read_text(encoding="utf-8"))
+          ids=["historia-gtavi-014","historia-gtavi-015","historia-gtavi-016","historia-gtavi-017","historia-gtavi-018","historia-gtavi-019","historia-gtavi-020"]
+          usados={x.get("tema_id") for x in hist if x.get("formato")=="short" and x.get("estado") in ("subido","publicado")}
+          assert all(f"historia-gtavi-{n:03}" in usados for n in range(1,14)), "Falta un episodio anterior"
+          assert [x for x in cola if x in ids] == [x for x in ids if x not in usados], "Cola de historia desordenada"
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for n,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  assert t.get("episodio_serie")==n+13 and t.get("serie")=="historia_gtavi"
+                  assert t.get("publicacion_automatica") is False and "short" in t["formatos"]
+                  assert len(t.get("investigacion_secundaria",[]))>=2
+                  salida.write(f"falta{n}={'false' if ident in usados else 'true'}\n")
+                  print(ident,"ya subido" if ident in usados else "pendiente")
+          PY
+  episodio1:
+    name: "Historia 014 - Buck Me"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-014
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio2:
+    name: "Historia 015 - Down to Earth"
+    needs: [comprobar,episodio1]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-015
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio3:
+    name: "Historia 016 - BuckMe y ahorro familiar"
+    needs: [comprobar,episodio1,episodio2]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && (needs.episodio2.result == 'success' || (needs.episodio2.result == 'skipped' && needs.comprobar.outputs.falta2 == 'false')) && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-016
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio4:
+    name: "Historia 017 - Day Release"
+    needs: [comprobar,episodio1,episodio2,episodio3]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && (needs.episodio2.result == 'success' || (needs.episodio2.result == 'skipped' && needs.comprobar.outputs.falta2 == 'false')) && (needs.episodio3.result == 'success' || (needs.episodio3.result == 'skipped' && needs.comprobar.outputs.falta3 == 'false')) && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-017
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio5:
+    name: "Historia 018 - Clear Skies"
+    needs: [comprobar,episodio1,episodio2,episodio3,episodio4]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && (needs.episodio2.result == 'success' || (needs.episodio2.result == 'skipped' && needs.comprobar.outputs.falta2 == 'false')) && (needs.episodio3.result == 'success' || (needs.episodio3.result == 'skipped' && needs.comprobar.outputs.falta3 == 'false')) && (needs.episodio4.result == 'success' || (needs.episodio4.result == 'skipped' && needs.comprobar.outputs.falta4 == 'false')) && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-018
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio6:
+    name: "Historia 019 - Building a Life"
+    needs: [comprobar,episodio1,episodio2,episodio3,episodio4,episodio5]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && (needs.episodio2.result == 'success' || (needs.episodio2.result == 'skipped' && needs.comprobar.outputs.falta2 == 'false')) && (needs.episodio3.result == 'success' || (needs.episodio3.result == 'skipped' && needs.comprobar.outputs.falta3 == 'false')) && (needs.episodio4.result == 'success' || (needs.episodio4.result == 'skipped' && needs.comprobar.outputs.falta4 == 'false')) && (needs.episodio5.result == 'success' || (needs.episodio5.result == 'skipped' && needs.comprobar.outputs.falta5 == 'false')) && needs.comprobar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-019
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  episodio7:
+    name: "Historia 020 - Swamped"
+    needs: [comprobar,episodio1,episodio2,episodio3,episodio4,episodio5,episodio6]
+    if: ${{ always() && needs.comprobar.result == 'success' && (needs.episodio1.result == 'success' || (needs.episodio1.result == 'skipped' && needs.comprobar.outputs.falta1 == 'false')) && (needs.episodio2.result == 'success' || (needs.episodio2.result == 'skipped' && needs.comprobar.outputs.falta2 == 'false')) && (needs.episodio3.result == 'success' || (needs.episodio3.result == 'skipped' && needs.comprobar.outputs.falta3 == 'false')) && (needs.episodio4.result == 'success' || (needs.episodio4.result == 'skipped' && needs.comprobar.outputs.falta4 == 'false')) && (needs.episodio5.result == 'success' || (needs.episodio5.result == 'skipped' && needs.comprobar.outputs.falta5 == 'false')) && (needs.episodio6.result == 'success' || (needs.episodio6.result == 'skipped' && needs.comprobar.outputs.falta6 == 'false')) && needs.comprobar.outputs.falta7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-020
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
