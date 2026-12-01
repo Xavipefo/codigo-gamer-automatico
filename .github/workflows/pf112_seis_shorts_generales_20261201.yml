@@ -1,0 +1,120 @@
+name: "PF-112 - Seis Shorts generales privados"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf112_seis_shorts_generales_20261201.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar fin de la recuperación de historia
+        run: |
+          set -euo pipefail
+          for n in $(seq 1 420); do
+            estado=$(gh api "repos/$GH_REPO/actions/runs/46611937574" --jq .status)
+            [ "$estado" = completed ] && break
+            sleep 15
+          done
+          [ "$estado" = completed ]
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import json
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          for ident in ["pf112-postales-descarga","pf112-capturas-evidencia","pf112-score-fecha","pf112-suzuki-rhyno","pf112-pusher-colaboracion","pf112-flower-colaboracion"]:
+              validar_tema(temas[ident])
+              assert temas[ident]["publicacion_automatica"] is False
+          PY
+  short1:
+    name: "Short general 1 - pf112-postales-descarga"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-postales-descarga
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - pf112-capturas-evidencia"
+    needs: [comprobar,short1]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-capturas-evidencia
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short3:
+    name: "Short general 3 - pf112-score-fecha"
+    needs: [comprobar,short2]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-score-fecha
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short4:
+    name: "Short general 4 - pf112-suzuki-rhyno"
+    needs: [comprobar,short3]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-suzuki-rhyno
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short5:
+    name: "Short general 5 - pf112-pusher-colaboracion"
+    needs: [comprobar,short4]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-pusher-colaboracion
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short6:
+    name: "Short general 6 - pf112-flower-colaboracion"
+    needs: [comprobar,short5]
+    if: ${{ always() && needs.comprobar.result == 'success' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf112-flower-colaboracion
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
