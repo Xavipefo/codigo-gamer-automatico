@@ -5096,5 +5096,377 @@
       "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
     ],
     "spoilers": true
+  },
+  {
+    "id": "historia-gtavi-014",
+    "titulo": "GTA VI HISTORIA #014 — Buck Me: una cuenta para empezar de nuevo",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 986,
+    "episodio_serie": 14,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Lucia necesita cobrar sus trabajos comunitarios, pero el banco no les pone las cosas fáciles.",
+    "contexto": "Lucia cita a Jason en Fleeca para abrir una cuenta. Su historial crediticio impide conseguir una cuenta convencional; el banco les propone BuckMe y comienza su ahorro conjunto.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL BANCO LES RECHAZA",
+    "portada_categoria": "duo",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 14 de Píxel Feroz. Lucia cita a Jason en Fleeca para abrir una cuenta. Su historial crediticio impide conseguir una cuenta convencional; el banco les propone BuckMe y comienza su ahorro conjunto. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+      "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia cita a Jason en Fleeca para abrir una cuenta. Su historial crediticio impide conseguir una cuenta convencional; el banco les propone BuckMe y comienza su ahorro conjunto.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-015",
+    "titulo": "GTA VI HISTORIA #015 — Down to Earth: el primer encargo juntos",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 985,
+    "episodio_serie": 15,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Lucia quiere saber a qué se dedica Jason, pero el trabajo de Brian acaba complicando su libertad.",
+    "contexto": "Brian llama a Jason a la marina. Lucia se une a él en una misión en hidroavión que se complica por un conflicto con contrabandistas. Al volver afrontan la visita inesperada de la agente de libertad condicional.",
+    "hechos": [
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      }
+    ],
+    "texto_miniatura": "UN TRABAJO PELIGROSO",
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 15 de Píxel Feroz. Brian llama a Jason a la marina. Lucia se une a él en una misión en hidroavión que se complica por un conflicto con contrabandistas. Al volver afrontan la visita inesperada de la agente de libertad condicional. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/down-to-earth"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Brian llama a Jason a la marina. Lucia se une a él en una misión en hidroavión que se complica por un conflicto con contrabandistas. Al volver afrontan la visita inesperada de la agente de libertad condicional.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/down-to-earth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-016",
+    "titulo": "GTA VI HISTORIA #016 — BuckMe y Save for the Future: ahorrar juntos",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 984,
+    "episodio_serie": 16,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Jason y Lucia ya tienen una cuenta, pero su nuevo sistema de ahorro tiene una condición sorprendente.",
+    "contexto": "Deposit Cash Into BuckMe y Save for the Future introducen los depósitos y metas de ahorro familiar. Lo aportado al fondo compartido queda protegido, pero no se puede retirar. Las metas aumentan los límites de la cuenta y algunas conceden descuentos. Es una tarea recurrente.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL AHORRO DE LA PAREJA",
+    "portada_categoria": "duo",
+    "portada_paleta": "violeta",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 16 de Píxel Feroz. Deposit Cash Into BuckMe y Save for the Future introducen los depósitos y metas de ahorro familiar. Lo aportado al fondo compartido queda protegido, pero no se puede retirar. Las metas aumentan los límites de la cuenta y algunas conceden descuentos. Es una tarea recurrente. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/",
+      "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+      "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Deposit Cash Into BuckMe y Save for the Future introducen los depósitos y metas de ahorro familiar. Lo aportado al fondo compartido queda protegido, pero no se puede retirar. Las metas aumentan los límites de la cuenta y algunas conceden descuentos. Es una tarea recurrente.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/",
+          "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+          "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-017",
+    "titulo": "GTA VI HISTORIA #017 — Day Release: una noche fuera de control",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 983,
+    "episodio_serie": 17,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Jason y Lucia salen con Mattia y Kat, y la celebración termina con una huida del hotel.",
+    "contexto": "Mattia y Kat invitan a la pareja a una salida en yate, con actividades acuáticas y una fiesta en Vice City. La seguridad del hotel interviene por el ruido y el grupo escapa antes de que Jason y Lucia regresen a Key Lento.",
+    "hechos": [
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      }
+    ],
+    "texto_miniatura": "UNA NOCHE EN VICE CITY",
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 17 de Píxel Feroz. Mattia y Kat invitan a la pareja a una salida en yate, con actividades acuáticas y una fiesta en Vice City. La seguridad del hotel interviene por el ruido y el grupo escapa antes de que Jason y Lucia regresen a Key Lento. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/day-release"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Mattia y Kat invitan a la pareja a una salida en yate, con actividades acuáticas y una fiesta en Vice City. La seguridad del hotel interviene por el ruido y el grupo escapa antes de que Jason y Lucia regresen a Key Lento.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/day-release"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-018",
+    "titulo": "GTA VI HISTORIA #018 — Clear Skies: Donnie vuelve a estar en peligro",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 982,
+    "episodio_serie": 18,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Un trabajo en avión termina con Donnie capturado y Jason obligado a rescatarlo.",
+    "contexto": "Jason acompaña a Donnie en un encargo aéreo y ayuda a escoltar a Pilot Pete. Una negociación se rompe cuando los moteros de Final Chapter se llevan a Donnie. Jason lo rescata y ambos escapan.",
+    "hechos": [
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      }
+    ],
+    "texto_miniatura": "RESCATAR A DONNIE",
+    "portada_categoria": "jason",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "jason",
+      "duo",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 18 de Píxel Feroz. Jason acompaña a Donnie en un encargo aéreo y ayuda a escoltar a Pilot Pete. Una negociación se rompe cuando los moteros de Final Chapter se llevan a Donnie. Jason lo rescata y ambos escapan. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/clear-skies"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Jason acompaña a Donnie en un encargo aéreo y ayuda a escoltar a Pilot Pete. Una negociación se rompe cuando los moteros de Final Chapter se llevan a Donnie. Jason lo rescata y ambos escapan.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/clear-skies"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-019",
+    "titulo": "GTA VI HISTORIA #019 — Building a Life: construir una vida juntos",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 981,
+    "episodio_serie": 19,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Después del peligro del último encargo, Jason y Lucia tienen un reto completamente distinto en casa.",
+    "contexto": "Al volver de Clear Skies, Jason encuentra a Lucia intentando montar una mesa de centro. Los dos completan el montaje y una secuencia muestra su convivencia. Es un interludio doméstico que contrasta con los encargos anteriores.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "SU VIDA JUNTOS",
+    "portada_categoria": "duo",
+    "portada_paleta": "violeta",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 19 de Píxel Feroz. Al volver de Clear Skies, Jason encuentra a Lucia intentando montar una mesa de centro. Los dos completan el montaje y una secuencia muestra su convivencia. Es un interludio doméstico que contrasta con los encargos anteriores. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-building-a-life-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/building-a-life"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Al volver de Clear Skies, Jason encuentra a Lucia intentando montar una mesa de centro. Los dos completan el montaje y una secuencia muestra su convivencia. Es un interludio doméstico que contrasta con los encargos anteriores.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/building-a-life"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-020",
+    "titulo": "GTA VI HISTORIA #020 — Swamped: el final de una etapa para Brian",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-01",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 980,
+    "episodio_serie": 20,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Una reunión con los Kingfishers termina en una emboscada y cambia el futuro de Brian y Jason.",
+    "contexto": "Brian lleva a Jason a una reunión con los Kingfishers que resulta ser una trampa. Descubren que Donnie ha muerto. Tras escapar y rescatar a Lori, Brian anuncia su retirada. Jason puede compartir la noticia con Lucia.",
+    "hechos": [
+      {
+        "texto": "Brian permite a Jason vivir en una propiedad a cambio de encargos locales.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      },
+      {
+        "texto": "Rockstar sitúa a Jason trabajando para traficantes locales en los Leonida Keys.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      }
+    ],
+    "texto_miniatura": "BRIAN SE RETIRA",
+    "portada_categoria": "jason",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "jason",
+      "duo",
+      "lucia",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 20 de Píxel Feroz. Brian lleva a Jason a una reunión con los Kingfishers que resulta ser una trampa. Descubren que Donnie ha muerto. Tras escapar y rescatar a Lori, Brian anuncia su retirada. Jason puede compartir la noticia con Lucia. Numeración editorial, no número oficial. Guía: https://www.powerpyx.com/gta-6-swamped-walkthrough/. Imágenes oficiales ilustrativas.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/swamped",
+      "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Brian lleva a Jason a una reunión con los Kingfishers que resulta ser una trampa. Descubren que Donnie ha muerto. Tras escapar y rescatar a Lori, Brian anuncia su retirada. Jason puede compartir la noticia con Lucia.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/swamped",
+          "https://www.videogameschronicle.com/guide/gta-6-swamped-mission-walkthrough/"
+        ]
+      }
+    ]
   }
 ]
