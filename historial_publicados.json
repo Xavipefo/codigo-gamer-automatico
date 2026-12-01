@@ -1140,5 +1140,15 @@
     "formato": "short",
     "fecha": "2026-12-01T12:47:52.851222+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "SqamB_Dss2g",
+    "url": "https://www.youtube.com/watch?v=SqamB_Dss2g",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf116-edicion-deluxe-artistas",
+    "formato": "short",
+    "fecha": "2026-12-01T12:55:42.261012+00:00",
+    "miniatura_confirmada": true
   }
 ]
