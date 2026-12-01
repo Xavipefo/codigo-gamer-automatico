@@ -1,0 +1,150 @@
+name: "PF-116 - Cinco Shorts y documental Historia 014-020"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf116_cinco_shorts_historia_014_020_20261201.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf116-lote-privado
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+      falta5: ${{ steps.hist.outputs.falta5 }}
+      falta6: ${{ steps.hist.outputs.falta6 }}
+    steps:
+      - name: Esperar finalización de PF115
+        run: |
+          set -euo pipefail
+          for n in $(seq 1 300); do
+            estado=$(gh api "repos/$GH_REPO/actions/runs/46645411218" --jq .status)
+            [ "$estado" = completed ] && break
+            sleep 15
+          done
+          [ "$estado" = completed ]
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json, os
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          cola_short=json.load(open("colas/shorts.json"))
+          cola_largo=json.load(open("colas/documentales.json"))
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x.get("tema_id"),x.get("formato")) for x in hist if x.get("estado") in ("subido","publicado")}
+          ids=["pf116-score-vs-radio","pf116-edicion-deluxe-artistas","pf116-camara-cinematografica","pf116-remote-vs-cloud","pf116-keys-vida-marina","pf116-documental-historia-014-020"]
+          recap=temas[ids[-1]]
+          episodios=[f"historia-gtavi-{n:03}" for n in range(14,21)]
+          assert recap["capitulos_recopilados"]==episodios
+          assert len(recap["escenas_largas"])==16
+          assert all(any(s.startswith(f"Capítulo {nombre}.") for s in recap["escenas_largas"]) for nombre in ["catorce","quince","dieciséis","diecisiete","dieciocho","diecinueve","veinte"])
+          assert sum(len(s.split()) for s in recap["escenas_largas"])>=1200
+          assert all((ep,"short") in usados for ep in episodios)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for i,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  formato="largo" if i==6 else "short"
+                  assert formato in t["formatos"] and t["publicacion_automatica"] is False
+                  ya=(ident,formato) in usados
+                  assert ya or ident in (cola_largo if i==6 else cola_short)
+                  f.write(f"falta{i}={'false' if ya else 'true'}\n")
+          PY
+  short1:
+    name: "Short general 1 - pf116-score-vs-radio"
+    needs: [comprobar]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf116-score-vs-radio
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - pf116-edicion-deluxe-artistas"
+    needs: [comprobar,short1]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf116-edicion-deluxe-artistas
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short3:
+    name: "Short general 3 - pf116-camara-cinematografica"
+    needs: [comprobar,short2]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf116-camara-cinematografica
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short4:
+    name: "Short general 4 - pf116-remote-vs-cloud"
+    needs: [comprobar,short3]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf116-remote-vs-cloud
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short5:
+    name: "Short general 5 - pf116-keys-vida-marina"
+    needs: [comprobar,short4]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf116-keys-vida-marina
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  documental:
+    name: "Documental Historia 014-020"
+    needs: [comprobar,short5]
+    if: ${{ always() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf116-documental-historia-014-020
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
