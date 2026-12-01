@@ -5708,5 +5708,85 @@
     "portada_paleta": "fucsia",
     "prioridad": 545,
     "descripcion_personalizada": "Datos del catálogo oficial de Rockstar. Material promocional ilustrativo; no reproducir música protegida."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf114-ps5-pro",
+    "titulo": "GTA VI: qué aporta PlayStation 5 Pro",
+    "gancho": "¿Qué mejoras visuales ha comunicado Rockstar para PS5 Pro?",
+    "contexto": "Explicar las características documentadas por Rockstar, sin presentar material promocional como prueba directa de las mejoras o extras.",
+    "hechos": [
+      {
+        "texto": "Rockstar apunta a 30 fotogramas por segundo para GTA VI en PS5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha comunicado mejoras de claridad de imagen con PSSR para PlayStation 5 Pro",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "En PlayStation 5 Pro también se anuncian sombras con trazado de rayos",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "texto_miniatura": "GTA VI EN PS5 PRO",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 550,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf114-vintage-pack",
+    "titulo": "GTA VI: qué incluye el Vintage Vice City Pack",
+    "gancho": "El paquete Vintage Vice City incluye varios extras que conviene distinguir de la edición Ultimate.",
+    "contexto": "Explicar las características documentadas por Rockstar, sin presentar material promocional como prueba directa de las mejoras o extras.",
+    "hechos": [
+      {
+        "texto": "Rockstar ofrece Grand Theft Auto VI en Standard Edition y Ultimate Edition",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Ultimate Edition añade contenido como el vehículo noventa y cinco Grotti Cheetah y los revólveres Hawk y Little Morgan",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "El soporte oficial también describe el Vintage Vice City Pack con vehículo, peinados, ropa y un diseño de arma para determinados compradores",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      }
+    ],
+    "texto_miniatura": "VINTAGE VICE CITY",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 551,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
   }
 ]
