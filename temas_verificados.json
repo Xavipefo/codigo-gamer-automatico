@@ -5788,5 +5788,125 @@
     "portada_paleta": "fucsia",
     "prioridad": 551,
     "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf115-musica-adaptativa",
+    "titulo": "GTA VI: por qué la música cambia con la acción",
+    "gancho": "La música de GTA VI no se limita a las emisoras del coche.",
+    "contexto": "Explicar las funciones documentadas por Rockstar sin atribuir pruebas propias ni mediciones independientes a material promocional.",
+    "hechos": [
+      {
+        "texto": "La música original está compuesta por el dúo francés Justice, formado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar describe esa banda sonora como adaptativa: acompaña de maneras distintas la actividad de Jason y Lucia.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La publicación reúne 30 temas principales, además de pistas digitales extra según la edición.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "MÚSICA ADAPTATIVA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 560,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf115-controles-apuntado",
+    "titulo": "GTA VI: ajusta la sensibilidad y el apuntado",
+    "gancho": "Los ajustes de control permiten adaptar la respuesta del juego a tu manera de jugar.",
+    "contexto": "Explicar las funciones documentadas por Rockstar sin atribuir pruebas propias ni mediciones independientes a material promocional.",
+    "hechos": [
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      }
+    ],
+    "texto_miniatura": "AJUSTA TU CONTROL",
+    "visuales_preferidos": [
+      "duo",
+      "vice",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 561,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf115-cargas-ps5",
+    "titulo": "GTA VI: qué mejoras de experiencia anuncia Rockstar en PS5",
+    "gancho": "La experiencia de GTA VI en PlayStation 5 va más allá de la imagen.",
+    "contexto": "Explicar las funciones documentadas por Rockstar sin atribuir pruebas propias ni mediciones independientes a material promocional.",
+    "hechos": [
+      {
+        "texto": "La compañía ha informado de mejoras de tiempos de carga en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La versión de PS5 incluye respuesta háptica aprovechando DualSense",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar menciona audio espacial con Tempest 3D Audio en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "texto_miniatura": "CARGAS Y DUALSENSE",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 562,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
   }
 ]
