@@ -1020,5 +1020,15 @@
     "formato": "short",
     "fecha": "2026-12-01T11:11:04.092447+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "sWcGt0SEwBY",
+    "url": "https://www.youtube.com/watch?v=sWcGt0SEwBY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf112-score-fecha",
+    "formato": "short",
+    "fecha": "2026-12-01T11:16:41.951536+00:00",
+    "miniatura_confirmada": true
   }
 ]
