@@ -1240,5 +1240,15 @@
     "formato": "short",
     "fecha": "2026-12-02T01:03:01.688503+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "rDTHvKC_XHM",
+    "url": "https://www.youtube.com/watch?v=rDTHvKC_XHM",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-album-country-rap",
+    "formato": "short",
+    "fecha": "2026-12-02T01:10:49.889187+00:00",
+    "miniatura_confirmada": true
   }
 ]
