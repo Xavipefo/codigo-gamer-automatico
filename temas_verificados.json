@@ -6275,5 +6275,800 @@
     "portada_categoria": "duo",
     "portada_paleta": "fucsia",
     "descripcion_personalizada": "SPOILERS: recopilación narrada de los capítulos 014–020 de Píxel Feroz, basada en los resúmenes y guías archivados en el catálogo de la serie. Numeración editorial, no orden oficial de misiones. Material promocional ilustrativo, no metraje de esas misiones. No contiene el episodio 021. Revisión humana antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-circoloco",
+    "titulo": "Circoloco Records: la música electrónica en GTA VI",
+    "gancho": "Una de las propuestas musicales de Leonida está dedicada al sonido de club.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Circoloco Records destaca por la música house y techno de club",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La selección oficial de radios de GTA VI incluye géneros desde rock clásico y pop hasta espacios de entrevistas y actualidad",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      },
+      {
+        "texto": "Rockstar ha presentado adelantos de distintas emisoras dentro del apartado oficial Music de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "HOUSE Y TECHNO",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 600,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-radio-entrevistas",
+    "titulo": "GTA VI: las radios que no solo ponen canciones",
+    "gancho": "La radio de Leonida también incluye espacios hablados.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "La selección oficial de radios de GTA VI incluye géneros desde rock clásico y pop hasta espacios de entrevistas y actualidad",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      },
+      {
+        "texto": "Rockstar anuncia pódcasts a la carta por primera vez en Grand Theft Auto.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      },
+      {
+        "texto": "Jason y Lucia pueden escuchar radio y pódcasts tanto en vehículos como a pie mediante auriculares conectados al teléfono.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      }
+    ],
+    "texto_miniatura": "MÁS QUE MÚSICA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 601,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-radio-contrastes",
+    "titulo": "GTA VI: del metal al country en el dial",
+    "gancho": "Dos estilos musicales opuestos comparten el universo sonoro de Leonida.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Back Country se presenta como una emisora de country",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "The Chamber se dedica a la música metal",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La selección oficial de radios de GTA VI incluye géneros desde rock clásico y pop hasta espacios de entrevistas y actualidad",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      }
+    ],
+    "texto_miniatura": "METAL VS COUNTRY",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 602,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-radio-pop-rap",
+    "titulo": "GTA VI: del pop al rap sureño",
+    "gancho": "La selección de emisoras refleja contrastes musicales muy marcados.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Flash FM figura en la web oficial como una emisora de pop vinculada a Vice City",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Dirty South Classics centra su propuesta en clásicos de rap y hip hop sureños",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La selección oficial de radios de GTA VI incluye géneros desde rock clásico y pop hasta espacios de entrevistas y actualidad",
+        "fuente": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations"
+      }
+    ],
+    "texto_miniatura": "POP VS RAP",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 603,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-estefan-presentadores",
+    "titulo": "GTA VI: quién presenta Radio La Ola",
+    "gancho": "Los créditos de una emisora latina tienen dos nombres muy conocidos.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Los créditos de Radio La Ola identifican a Emilio Estefan y Gloria Estefan como presentadores.",
+        "fuente": "https://www.rockstargames.com/VI/credits"
+      },
+      {
+        "texto": "La selección incluye música de Banda Blanca, Cachao, Benny Moré y Celia Cruz, entre otros artistas.",
+        "fuente": "https://www.rockstargames.com/VI/credits"
+      },
+      {
+        "texto": "Cocoteo aparece como emisora de música latina contemporánea",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "VOCES DE LA OLA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 604,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-album-country-rap",
+    "titulo": "GTA VI: Morgan Wallen y Travis Scott en el mismo álbum",
+    "gancho": "El disco oficial reúne propuestas muy diferentes entre sí.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar incluye RHYNO entre los sencillos destacados de Grand Theft Auto VI: The Album.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La página musical oficial identifica a Travis Scott como artista de esa canción.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar incluye Last Thing You Need como sencillo asociado al álbum de GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La página musical atribuye este tema a Morgan Wallen.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "DOS ESTILOS",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 605,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-album-ediciones",
+    "titulo": "GTA VI: pistas principales y extras digitales del score",
+    "gancho": "El número de temas depende de qué publicación musical estés consultando.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar anunció para el 11 de diciembre de 2026 el álbum Grand Theft Auto VI: Original Score.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "La publicación reúne 30 temas principales, además de pistas digitales extra según la edición.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Grand Theft Auto VI: The Album contiene 34 temas originales anunciados por Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      }
+    ],
+    "texto_miniatura": "PISTAS EXTRA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 606,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-subtitulos-interlocutor",
+    "titulo": "GTA VI: identifica quién habla en una conversación",
+    "gancho": "Los ajustes de subtítulos no se limitan al tamaño de la letra.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Puedes ajustar tamaño del texto, fondo de los subtítulos y mostrar el nombre del personaje que habla.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      }
+    ],
+    "texto_miniatura": "QUIÉN ESTÁ HABLANDO",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 607,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-iconos-mapa",
+    "titulo": "GTA VI: ajusta los iconos para orientarte mejor",
+    "gancho": "El tamaño de los elementos del mapa también se puede personalizar.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "También puedes cambiar el tamaño del minimapa y de los iconos que aparecen en el mapa y el mundo.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "Puedes ajustar tamaño del texto, fondo de los subtítulos y mostrar el nombre del personaje que habla.",
+        "fuente": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features"
+      },
+      {
+        "texto": "El mapa oficial y las capturas de Rockstar no equivalen a una confirmación de rutas, secretos o ubicaciones de coleccionables",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      }
+    ],
+    "texto_miniatura": "ICONOS DEL MAPA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 608,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-controles-invertidos",
+    "titulo": "GTA VI: controles invertidos y esquemas de movimiento",
+    "gancho": "No todo el mundo necesita el mismo esquema de control.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      }
+    ],
+    "texto_miniatura": "CONTROLES A MEDIDA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 609,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-camara-submarina",
+    "titulo": "GTA VI: los ajustes de cámara bajo el agua",
+    "gancho": "Los ajustes oficiales incluyen un contexto que puede pasar desapercibido.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar documenta ajustes de cámara a pie, en vehículos terrestres y acuáticos, aeronaves, bajo el agua y cámara cinematográfica.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      },
+      {
+        "texto": "También permite personalizar sensibilidad de mirada y apuntado, controles invertidos y esquemas específicos de movimiento.",
+        "fuente": "https://support.rockstargames.com/articles/4jUHNdP22SmaKSF8DWqhXC/how-to-change-grand-theft-auto-vi-settings"
+      }
+    ],
+    "texto_miniatura": "CÁMARA BAJO EL AGUA",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 610,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-fps-vs-cargas",
+    "titulo": "GTA VI: los FPS y los tiempos de carga no son lo mismo",
+    "gancho": "La velocidad al cargar una escena no equivale a su fluidez.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar apunta a 30 fotogramas por segundo para GTA VI en PS5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La compañía ha informado de mejoras de tiempos de carga en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha comunicado mejoras de claridad de imagen con PSSR para PlayStation 5 Pro",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "texto_miniatura": "CARGA NO ES FPS",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 611,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-ps5-trailer",
+    "titulo": "GTA VI: qué consola utilizó Rockstar para la mirada extendida",
+    "gancho": "La plataforma usada para grabar el vídeo oficial está documentada.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar publicó su mirada extendida a GTA VI el 27 de agosto de 2026",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing"
+      },
+      {
+        "texto": "La compañía afirma que el material mostrado fue capturado íntegramente dentro del juego en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/es/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing"
+      },
+      {
+        "texto": "Las dos familias de consolas anunciadas para el estreno son PlayStation 5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "GRABADO EN PS5",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 612,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-ultimate-vehiculo",
+    "titulo": "GTA VI: el Grotti Cheetah de la edición Ultimate",
+    "gancho": "El catálogo de extras identifica un vehículo concreto de esta edición.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar ofrece Grand Theft Auto VI en Standard Edition y Ultimate Edition",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "Ultimate Edition añade contenido como el vehículo noventa y cinco Grotti Cheetah y los revólveres Hawk y Little Morgan",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      },
+      {
+        "texto": "El soporte oficial también describe el Vintage Vice City Pack con vehículo, peinados, ropa y un diseño de arma para determinados compradores",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      }
+    ],
+    "texto_miniatura": "GROTTI CHEETAH",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 613,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-promocion-temporal",
+    "titulo": "GTA VI: por qué debes distinguir extras temporales y ediciones",
+    "gancho": "No todas las ventajas anunciadas en el estreno tenían la misma duración.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar detalló las condiciones de los extras temporales de estreno, cuyo último día fue el 19 de noviembre.",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
+      {
+        "texto": "Rockstar comunicó que GTA+ incorporaba ventajas relacionadas con GTA VI.",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
+      {
+        "texto": "Rockstar ofrece Grand Theft Auto VI en Standard Edition y Ultimate Edition",
+        "fuente": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/grand-theft-auto-vi-platform-editions-and-versions"
+      }
+    ],
+    "texto_miniatura": "EXTRAS TEMPORALES",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 614,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-mapa-fisico-digital",
+    "titulo": "GTA VI: el mapa descargable y el mapa físico anunciado",
+    "gancho": "Rockstar anunció materiales cartográficos en más de un formato.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar presentó un mapa de Leonida y el póster oficial descargables, y anunció una futura versión física de doble cara.",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
+      {
+        "texto": "La web oficial de GTA VI permite acceder a contenido y materiales descargables publicados por Rockstar",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "El mapa oficial y las capturas de Rockstar no equivalen a una confirmación de rutas, secretos o ubicaciones de coleccionables",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      }
+    ],
+    "texto_miniatura": "DOS FORMATOS",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 615,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-ciudad-vs-naturaleza",
+    "titulo": "GTA VI: del entorno urbano al parque de Mount Kalaga",
+    "gancho": "Leonida contrasta espacios urbanos con regiones naturales.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Vice City es una de las principales localizaciones anunciadas del estado ficticio de Leonida",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Mount Kalaga también figura en la presentación oficial de lugares de GTA VI",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Las imágenes oficiales muestran escenarios diferentes, pero no permiten cuantificar por sí solas el tamaño total del mapa",
+        "fuente": "https://www.rockstargames.com/VI/media"
+      }
+    ],
+    "texto_miniatura": "CIUDAD Y NATURALEZA",
+    "visuales_preferidos": [
+      "kalaga",
+      "vice",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "verde",
+    "prioridad": 616,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-ambrosia-port",
+    "titulo": "GTA VI: Ambrosia y Port Gellhorn, dos regiones de Leonida",
+    "gancho": "La presentación oficial distingue estos dos lugares.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Port Gellhorn es otra de las localizaciones oficiales identificadas en la guía de Rockstar",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Ambrosia aparece dentro de las regiones de Leonida presentadas por Rockstar",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La página oficial de GTA VI incluye imágenes de sus ciudades, paisajes y personajes",
+        "fuente": "https://www.rockstargames.com/VI/media"
+      }
+    ],
+    "texto_miniatura": "DOS REGIONES",
+    "visuales_preferidos": [
+      "ambrosia",
+      "port",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "violeta",
+    "prioridad": 617,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-negocios-discografica",
+    "titulo": "GTA VI: cómo se conectan un club y un sello musical",
+    "gancho": "La escena musical de Vice City también forma parte de sus personajes.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Su biografía menciona inversiones y negocios en inmuebles, un club y un estudio de grabación",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "La web oficial vincula su proyecto discográfico Only Raw Records con Dre'Quan",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      },
+      {
+        "texto": "Rockstar explica que Dre'Quan ha firmado al dúo Real Dimez para su sello",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida"
+      }
+    ],
+    "texto_miniatura": "NEGOCIOS MUSICALES",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 618,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "pf117-cal-personalidad",
+    "titulo": "GTA VI: la afición de Cal Hampton a las comunicaciones",
+    "gancho": "La biografía de Cal revela una afición que ayuda a entender al personaje.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Cal Hampton es amigo de Jason y también está asociado con Brian, según Rockstar.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Cal prefiere investigar comunicaciones de la Guardia Costera y pasar tiempo en casa.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/cal"
+      },
+      {
+        "texto": "Brian Heder es un veterano del contrabando que sigue operando desde su negocio en los Cayos.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/brian"
+      }
+    ],
+    "texto_miniatura": "EL LADO DE CAL",
+    "visuales_preferidos": [
+      "cal",
+      "duo",
+      "keys",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 619,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
   }
 ]
