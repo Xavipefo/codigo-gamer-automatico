@@ -1330,5 +1330,15 @@
     "formato": "short",
     "fecha": "2026-12-02T02:36:51.647695+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "WhHE2o1VA20",
+    "url": "https://www.youtube.com/watch?v=WhHE2o1VA20",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-promocion-temporal",
+    "formato": "short",
+    "fecha": "2026-12-02T02:44:51.682783+00:00",
+    "miniatura_confirmada": true
   }
 ]
