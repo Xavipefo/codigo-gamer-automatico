@@ -1190,5 +1190,15 @@
     "formato": "largo",
     "fecha": "2026-12-01T14:23:23.657545+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "zTa_LqLt-es",
+    "url": "https://www.youtube.com/watch?v=zTa_LqLt-es",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-circoloco",
+    "formato": "short",
+    "fecha": "2026-12-02T00:34:11.063446+00:00",
+    "miniatura_confirmada": true
   }
 ]
