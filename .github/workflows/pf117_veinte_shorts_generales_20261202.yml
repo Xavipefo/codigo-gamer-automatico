@@ -1,0 +1,338 @@
+name: "PF-117 - Veinte Shorts generales privados"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf117_veinte_shorts_generales_20261202.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf117-lote-privado
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+      falta5: ${{ steps.hist.outputs.falta5 }}
+      falta6: ${{ steps.hist.outputs.falta6 }}
+      falta7: ${{ steps.hist.outputs.falta7 }}
+      falta8: ${{ steps.hist.outputs.falta8 }}
+      falta9: ${{ steps.hist.outputs.falta9 }}
+      falta10: ${{ steps.hist.outputs.falta10 }}
+      falta11: ${{ steps.hist.outputs.falta11 }}
+      falta12: ${{ steps.hist.outputs.falta12 }}
+      falta13: ${{ steps.hist.outputs.falta13 }}
+      falta14: ${{ steps.hist.outputs.falta14 }}
+      falta15: ${{ steps.hist.outputs.falta15 }}
+      falta16: ${{ steps.hist.outputs.falta16 }}
+      falta17: ${{ steps.hist.outputs.falta17 }}
+      falta18: ${{ steps.hist.outputs.falta18 }}
+      falta19: ${{ steps.hist.outputs.falta19 }}
+      falta20: ${{ steps.hist.outputs.falta20 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json, os
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          cola=json.load(open("colas/shorts.json"))
+          hist=json.load(open("historial_publicados.json"))
+          usados={x.get("tema_id") for x in hist if x.get("formato")=="short" and x.get("estado") in ("subido","publicado")}
+          ids=["pf117-circoloco","pf117-radio-entrevistas","pf117-radio-contrastes","pf117-radio-pop-rap","pf117-estefan-presentadores","pf117-album-country-rap","pf117-album-ediciones","pf117-subtitulos-interlocutor","pf117-iconos-mapa","pf117-controles-invertidos","pf117-camara-submarina","pf117-fps-vs-cargas","pf117-ps5-trailer","pf117-ultimate-vehiculo","pf117-promocion-temporal","pf117-mapa-fisico-digital","pf117-ciudad-vs-naturaleza","pf117-ambrosia-port","pf117-negocios-discografica","pf117-cal-personalidad"]
+          assert len(ids)==len(set(ids))==20
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for i,ident in enumerate(ids,1):
+                  t=validar_tema(temas[ident])
+                  assert "short" in t["formatos"] and t["publicacion_automatica"] is False
+                  assert ident in usados or ident in cola
+                  f.write(f"falta{i}={'false' if ident in usados else 'true'}\n")
+          PY
+  short1:
+    name: "Short general 1 - pf117-circoloco"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-circoloco
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short2:
+    name: "Short general 2 - pf117-radio-entrevistas"
+    needs: [comprobar,short1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-radio-entrevistas
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short3:
+    name: "Short general 3 - pf117-radio-contrastes"
+    needs: [comprobar,short2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-radio-contrastes
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short4:
+    name: "Short general 4 - pf117-radio-pop-rap"
+    needs: [comprobar,short3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-radio-pop-rap
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short5:
+    name: "Short general 5 - pf117-estefan-presentadores"
+    needs: [comprobar,short4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-estefan-presentadores
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short6:
+    name: "Short general 6 - pf117-album-country-rap"
+    needs: [comprobar,short5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-album-country-rap
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short7:
+    name: "Short general 7 - pf117-album-ediciones"
+    needs: [comprobar,short6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-album-ediciones
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short8:
+    name: "Short general 8 - pf117-subtitulos-interlocutor"
+    needs: [comprobar,short7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-subtitulos-interlocutor
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short9:
+    name: "Short general 9 - pf117-iconos-mapa"
+    needs: [comprobar,short8]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-iconos-mapa
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short10:
+    name: "Short general 10 - pf117-controles-invertidos"
+    needs: [comprobar,short9]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-controles-invertidos
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short11:
+    name: "Short general 11 - pf117-camara-submarina"
+    needs: [comprobar,short10]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-camara-submarina
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short12:
+    name: "Short general 12 - pf117-fps-vs-cargas"
+    needs: [comprobar,short11]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta12 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-fps-vs-cargas
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short13:
+    name: "Short general 13 - pf117-ps5-trailer"
+    needs: [comprobar,short12]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta13 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-ps5-trailer
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short14:
+    name: "Short general 14 - pf117-ultimate-vehiculo"
+    needs: [comprobar,short13]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta14 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-ultimate-vehiculo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short15:
+    name: "Short general 15 - pf117-promocion-temporal"
+    needs: [comprobar,short14]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta15 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-promocion-temporal
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short16:
+    name: "Short general 16 - pf117-mapa-fisico-digital"
+    needs: [comprobar,short15]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta16 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-mapa-fisico-digital
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short17:
+    name: "Short general 17 - pf117-ciudad-vs-naturaleza"
+    needs: [comprobar,short16]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta17 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-ciudad-vs-naturaleza
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short18:
+    name: "Short general 18 - pf117-ambrosia-port"
+    needs: [comprobar,short17]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta18 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-ambrosia-port
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short19:
+    name: "Short general 19 - pf117-negocios-discografica"
+    needs: [comprobar,short18]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta19 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-negocios-discografica
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  short20:
+    name: "Short general 20 - pf117-cal-personalidad"
+    needs: [comprobar,short19]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta20 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf117-cal-personalidad
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
