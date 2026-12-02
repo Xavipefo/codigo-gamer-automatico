@@ -1380,5 +1380,15 @@
     "formato": "short",
     "fecha": "2026-12-02T03:30:28.990547+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "_K2vT_BU7A0",
+    "url": "https://www.youtube.com/watch?v=_K2vT_BU7A0",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-cal-personalidad",
+    "formato": "short",
+    "fecha": "2026-12-02T03:39:12.118238+00:00",
+    "miniatura_confirmada": true
   }
 ]
