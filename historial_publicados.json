@@ -1230,5 +1230,15 @@
     "formato": "short",
     "fecha": "2026-12-02T00:53:14.573341+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "P-tgraF4dYQ",
+    "url": "https://www.youtube.com/watch?v=P-tgraF4dYQ",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-estefan-presentadores",
+    "formato": "short",
+    "fecha": "2026-12-02T01:03:01.688503+00:00",
+    "miniatura_confirmada": true
   }
 ]
