@@ -1310,5 +1310,15 @@
     "formato": "short",
     "fecha": "2026-12-02T02:07:01.552938+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "I2EoDT1EzmY",
+    "url": "https://www.youtube.com/watch?v=I2EoDT1EzmY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf117-ps5-trailer",
+    "formato": "short",
+    "fecha": "2026-12-02T02:15:54.716299+00:00",
+    "miniatura_confirmada": true
   }
 ]
