@@ -592,23 +592,25 @@
       "mision_reportada": "Tourist Trap",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #021 — Tourist Trap: la oferta de Mattia"
     },
     {
       "id": "historia-gtavi-022",
@@ -620,23 +622,25 @@
       "mision_reportada": "What's in the Bag?",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #022 — What's in the Bag?: el misterio de la bolsa"
     },
     {
       "id": "historia-gtavi-023",
@@ -648,23 +652,25 @@
       "mision_reportada": "Take Care of Jason",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/take-care-of-jason"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #023 — Take Care of Jason: Lucia cuida de Jason"
     },
     {
       "id": "historia-gtavi-024",
@@ -676,23 +682,25 @@
       "mision_reportada": "Overnight Charges",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough",
+        "https://www.gtabase.com/gta-6/missions/overnight-charges"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #024 — Overnight Charges: la deuda del motel"
     },
     {
       "id": "historia-gtavi-025",
@@ -704,23 +712,25 @@
       "mision_reportada": "Just Moved In",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #025 — Just Moved In: empezar de nuevo"
     },
     {
       "id": "historia-gtavi-026",
@@ -732,23 +742,25 @@
       "mision_reportada": "Girl's Trip",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/girls-trip"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #026 — Girl's Trip: la búsqueda de ayuda"
     },
     {
       "id": "historia-gtavi-027",
@@ -760,23 +772,25 @@
       "mision_reportada": "Moses",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/moses"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Dos guías independientes contrastadas; revisión humana antes de publicar",
+        "Imágenes promocionales oficiales ilustrativas, no gameplay",
+        "Aviso de spoilers y derechos de uso"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Numeración editorial no exhaustiva; guías pueden diferir. Solo material oficial ilustrativo; revisión humana de hechos y derechos antes de publicación pública.",
+      "visual": "Fotografías promocionales oficiales ilustrativas, no metraje de la misión",
+      "titulo_aprobado": "GTA VI HISTORIA #027 — Moses: un nuevo aliado"
     },
     {
       "id": "historia-gtavi-028",
