@@ -7070,5 +7070,369 @@
     "portada_paleta": "cian",
     "prioridad": 619,
     "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar."
+  },
+  {
+    "id": "historia-gtavi-021",
+    "titulo": "GTA VI HISTORIA #021 — Tourist Trap: la oferta de Mattia",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 979,
+    "episodio_serie": 21,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Un encargo de Mattia precipita el final de la primera etapa de Jason y Lucia.",
+    "contexto": "Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "UNA OFERTA TRAMPA",
+    "portada_categoria": "duo",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "lucia",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 21 de Píxel Feroz. Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/ y https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+          "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-022",
+    "titulo": "GTA VI HISTORIA #022 — What's in the Bag?: el misterio de la bolsa",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 978,
+    "episodio_serie": 22,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "La bolsa que arruinó los planes de la pareja guarda dos pistas inesperadas.",
+    "contexto": "Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL MISTERIO DE LA BOLSA",
+    "portada_categoria": "duo",
+    "portada_paleta": "violeta",
+    "visuales_preferidos": [
+      "duo",
+      "lucia",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 22 de Píxel Feroz. Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/ y https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+          "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-023",
+    "titulo": "GTA VI HISTORIA #023 — Take Care of Jason: Lucia cuida de Jason",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 977,
+    "episodio_serie": 23,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "La recuperación de Jason cambia quién lleva el peso de la historia.",
+    "contexto": "Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "JASON NECESITA A LUCIA",
+    "portada_categoria": "lucia",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 23 de Píxel Feroz. Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/ y https://www.gtabase.com/gta-6/missions/take-care-of-jason. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/take-care-of-jason"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/take-care-of-jason"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-024",
+    "titulo": "GTA VI HISTORIA #024 — Overnight Charges: la deuda del motel",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 976,
+    "episodio_serie": 24,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "La pareja tiene un problema inmediato: pagar el alojamiento.",
+    "contexto": "Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "HAY QUE PAGAR EL MOTEL",
+    "portada_categoria": "lucia",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 24 de Píxel Feroz. Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough y https://www.gtabase.com/gta-6/missions/overnight-charges. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough",
+      "https://www.gtabase.com/gta-6/missions/overnight-charges"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough",
+          "https://www.gtabase.com/gta-6/missions/overnight-charges"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-025",
+    "titulo": "GTA VI HISTORIA #025 — Just Moved In: empezar de nuevo",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 975,
+    "episodio_serie": 25,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "La nueva vida de Lucia empieza con una tarea aparentemente sencilla.",
+    "contexto": "Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EMPEZAR DE NUEVO",
+    "portada_categoria": "lucia",
+    "portada_paleta": "violeta",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 25 de Píxel Feroz. Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/ y https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+          "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-026",
+    "titulo": "GTA VI HISTORIA #026 — Girl's Trip: la búsqueda de ayuda",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 974,
+    "episodio_serie": 26,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Lucia necesita aliviar el dolor de Jason y encuentra una nueva aliada.",
+    "contexto": "Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "LUCIA BUSCA AYUDA",
+    "portada_categoria": "lucia",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 26 de Píxel Feroz. Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/ y https://www.gtabase.com/gta-6/missions/girls-trip. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/girls-trip"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/girls-trip"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-027",
+    "titulo": "GTA VI HISTORIA #027 — Moses: un nuevo aliado",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-07",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 973,
+    "episodio_serie": 27,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "nota_derechos": "Solo material promocional oficial ilustrativo; no presentar como metraje de la misión. Revisión humana de fuentes y derechos antes de publicar.",
+    "gancho": "Un contacto de Vicki ofrece a Lucia una forma de moverse por Port Gellhorn.",
+    "contexto": "Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "UN NUEVO ALIADO",
+    "portada_categoria": "lucia",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "keys",
+      "artwork"
+    ],
+    "descripcion_personalizada": "SPOILERS: episodio 27 de Píxel Feroz. Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos. Numeración editorial; no es una lista exhaustiva de todas las misiones. Guías: https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/ y https://www.gtabase.com/gta-6/missions/moses. Imágenes oficiales ilustrativas; no gameplay de la misión.",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/moses"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+          "https://www.gtabase.com/gta-6/missions/moses"
+        ]
+      }
+    ]
   }
 ]
