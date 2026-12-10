@@ -1,4 +1,5 @@
 name: "PF-118 - Historia GTA VI 021-027 privados"
+# Relanzamiento solicitado 10-12-2026 tras corregir la prueba PF-92.
 on:
   push:
     branches: [main]
