@@ -334,6 +334,13 @@ def montar(plan, guion):
                     usa_clips_rockstar = True
             print("Capturas oficiales disponibles:",len(imagenes_autorizadas),
                   "| clips oficiales:",len(clips_autorizados),flush=True)
+        # PF-119: ilustraciones específicas para noticias sin imágenes autorizadas.
+        # No afectan a GTA ni a la historia, ni simulan capturas del juego.
+        visual_nav26 = False
+        if not usa_rockstar and not imagenes_autorizadas and plan["tema_id"].startswith("pf-nav26-"):
+            from visuales_navidad_pf119 import crear
+            imagenes_autorizadas = crear(plan["tema_id"], directorio / "ilustraciones_nav26", formato, len(escenas))
+            visual_nav26 = bool(imagenes_autorizadas)
         # Si el modo oficial está apagado, conservar el motor anterior.
         if not imagenes_autorizadas and formato == "largo":
             imagenes_autorizadas = crear_banco_original(
@@ -429,6 +436,8 @@ def montar(plan, guion):
                 indice, escena["tipo"],
                 len(clips_autorizados), len(imagenes_autorizadas)
             )
+            if visual_nav26 and medio == "tarjeta" and escena["tipo"] != "cierre":
+                medio = "foto"
             if usa_rockstar:
                 # El cierre puede dividirse en varias frases por el TTS:
                 # reservar UNA ÚNICA tarjeta para la última escena del Short.
@@ -459,7 +468,7 @@ def montar(plan, guion):
                     foto, credito, titulo_foto = fotos_rockstar[indice]
                 else:
                     foto, credito = imagenes_autorizadas[
-                        (indice // 2) % len(imagenes_autorizadas)
+                        (indice if visual_nav26 else indice // 2) % len(imagenes_autorizadas)
                     ]
                     titulo_foto = foto.stem
                 escena_con_foto(escena_visible, formato, foto, credito, imagen)

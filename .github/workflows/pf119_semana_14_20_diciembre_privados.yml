@@ -1,0 +1,219 @@
+name: "PF-119 - Semana 14-20 diciembre: 10 Shorts y 2 largos privados"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf119_semana_14_20_diciembre_privados.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+      falta5: ${{ steps.hist.outputs.falta5 }}
+      falta6: ${{ steps.hist.outputs.falta6 }}
+      falta7: ${{ steps.hist.outputs.falta7 }}
+      falta8: ${{ steps.hist.outputs.falta8 }}
+      falta9: ${{ steps.hist.outputs.falta9 }}
+      falta10: ${{ steps.hist.outputs.falta10 }}
+      falta11: ${{ steps.hist.outputs.falta11 }}
+      falta12: ${{ steps.hist.outputs.falta12 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json, os
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x.get("tema_id"),x.get("formato")) for x in hist if x.get("estado") in ("subido","publicado")}
+          colas={"short":json.load(open("colas/shorts.json")),"largo":json.load(open("colas/documentales.json"))}
+          items=[["pf-nav26-fortnite-infinite","short"],["gta6-port-gellhorn-galeria","short"],["pf-nav26-minecraft-hielo","short"],["gta6-grassrivers-oficial","short"],["pf-nav26-psplus-mensuales","short"],["pf-nav26-psplus-catalogo","short"],["pf-nav26-fortnite-crew","short"],["gta6-ambrosia-imagenes","short"],["pf-nav26-psportal","short"],["gta6-mount-kalaga-parque","short"],["pf-nav26-fortnite-guia","largo"],["pf-nav26-suscripciones-guia","largo"]]
+          assert len(items)==12 and len({tuple(x) for x in items})==12
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for i,(ident,formato) in enumerate(items,1):
+                  t=validar_tema(temas[ident])
+                  assert formato in t["formatos"] and not t.get("publicacion_automatica",False)
+                  assert not t.get("serie") and not ident.startswith("historia-gtavi-")
+                  assert (ident,formato) in usados or ident in colas[formato]
+                  f.write(f"falta{i}={'false' if (ident,formato) in usados else 'true'}\n")
+          PY
+  video1:
+    name: "Short - pf-nav26-fortnite-infinite"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-infinite
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video2:
+    name: "Short - gta6-port-gellhorn-galeria"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-port-gellhorn-galeria
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video3:
+    name: "Short - pf-nav26-minecraft-hielo"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-hielo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video4:
+    name: "Short - gta6-grassrivers-oficial"
+    needs: [comprobar,video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-grassrivers-oficial
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video5:
+    name: "Short - pf-nav26-psplus-mensuales"
+    needs: [comprobar,video4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psplus-mensuales
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video6:
+    name: "Short - pf-nav26-psplus-catalogo"
+    needs: [comprobar,video5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psplus-catalogo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video7:
+    name: "Short - pf-nav26-fortnite-crew"
+    needs: [comprobar,video6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-crew
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video8:
+    name: "Short - gta6-ambrosia-imagenes"
+    needs: [comprobar,video7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-ambrosia-imagenes
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video9:
+    name: "Short - pf-nav26-psportal"
+    needs: [comprobar,video8]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psportal
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video10:
+    name: "Short - gta6-mount-kalaga-parque"
+    needs: [comprobar,video9]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-mount-kalaga-parque
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video11:
+    name: "Largo - pf-nav26-fortnite-guia"
+    needs: [comprobar,video10]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-fortnite-guia
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video12:
+    name: "Largo - pf-nav26-suscripciones-guia"
+    needs: [comprobar,video11]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta12 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-suscripciones-guia
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
