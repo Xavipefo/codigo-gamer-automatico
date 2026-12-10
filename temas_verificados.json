@@ -7434,5 +7434,327 @@
         ]
       }
     ]
+  },
+  {
+    "id": "pf-nav26-fortnite-infinite",
+    "titulo": "Fortnite cambia las victorias: así funciona Infinite",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Ganar una partida de Fortnite ya puede ser el comienzo de otra.",
+    "contexto": "La nueva etapa presenta Barrier Bay.",
+    "hechos": [
+      {
+        "texto": "Al ganar, puedes entrar en otra partida en curso con tu equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada activa una onda que desbloquea armas de rareza Infinite para los jugadores.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Puedes interrumpir la racha desde el vestíbulo y retomarla más tarde.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "GANA Y SIGUE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "racha"
+  },
+  {
+    "id": "pf-nav26-minecraft-hielo",
+    "titulo": "Minecraft Deep Freeze: las novedades de la actualización",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Minecraft estrena una actualización con nuevos bloques para construir en el hielo.",
+    "contexto": "Deep Freeze llegó el ocho de diciembre.",
+    "hechos": [
+      {
+        "texto": "La actualización está disponible sin coste adicional para Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/article/play-deep-freeze"
+      },
+      {
+        "texto": "Incluye nuevas familias de ladrillos de hielo compacto y nieve.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      },
+      {
+        "texto": "También incorpora un conjunto de bloques de calcita, incluidos pilares.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      }
+    ],
+    "texto_miniatura": "NUEVO HIELO",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "hielo"
+  },
+  {
+    "id": "pf-nav26-psplus-mensuales",
+    "titulo": "Los tres juegos de PlayStation Plus que puedes reclamar en diciembre",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Si tienes PlayStation Plus, revisa estos tres juegos antes de enero.",
+    "contexto": "Sony anunció las incorporaciones mensuales para todos los niveles.",
+    "hechos": [
+      {
+        "texto": "Tony Hawk’s Pro Skater 3+4 y Dragon Ball Xenoverse 2 forman parte de la selección.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "Amnesia: The Bunker completa el trío de juegos mensuales.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "El plazo anunciado va del primero de diciembre al cuatro de enero.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      }
+    ],
+    "texto_miniatura": "3 JUEGOS PS PLUS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca"
+  },
+  {
+    "id": "pf-nav26-psplus-catalogo",
+    "titulo": "Astro Bot llega al catálogo de PlayStation Plus",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Astro Bot encabeza una nueva selección del catálogo de PlayStation Plus.",
+    "contexto": "Sony anunció las incorporaciones el nueve de diciembre.",
+    "hechos": [
+      {
+        "texto": "La lista anunciada incluye Astro Bot y Mass Effect Legendary Edition.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "Dynasty Warriors: Origins también figura entre las incorporaciones anunciadas.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "Comprueba qué juegos corresponden a tu modalidad de suscripción antes de descargarlos.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      }
+    ],
+    "texto_miniatura": "ASTRO BOT Y MÁS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca"
+  },
+  {
+    "id": "pf-nav26-fortnite-crew",
+    "titulo": "Fortnite Crew cambia los paVos y las recompensas",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Crew ha cambiado sus recompensas según el tiempo que lleves suscrito.",
+    "contexto": "Los cambios comenzaron el cinco de diciembre.",
+    "hechos": [
+      {
+        "texto": "La cantidad mensual empieza en mil paVos y puede llegar a mil seiscientos tras doce meses.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      },
+      {
+        "texto": "La membresía concede veinte por ciento adicional de experiencia y un diez por ciento a compañeros sin Crew que jueguen contigo.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      },
+      {
+        "texto": "Los atuendos mensuales de Crew terminan con el paquete de diciembre.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "CREW CAMBIA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "recompensas"
+  },
+  {
+    "id": "pf-nav26-psportal",
+    "titulo": "PlayStation Portal amplía el juego en la nube",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "PlayStation Portal incorpora una novedad importante para las cuentas infantiles.",
+    "contexto": "Sony anunció una actualización del sistema el siete de diciembre.",
+    "hechos": [
+      {
+        "texto": "Las cuentas infantiles con PlayStation Plus Premium pueden usar streaming de juegos compatibles de PS5.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "Los controles parentales siguen gestionándose con PlayStation Family.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "La actualización también incluye un menú rápido rediseñado.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      }
+    ],
+    "texto_miniatura": "PORTAL SE ACTUALIZA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "nube"
+  },
+  {
+    "id": "pf-nav26-fortnite-guia",
+    "titulo": "Fortnite Infinite: guía de la nueva etapa y sus cambios",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Infinite cambia la forma de encadenar partidas y de explorar el mapa.",
+    "contexto": "Esta guía explica las reglas anunciadas y qué conviene comprobar en cada partida, sin inventar resultados de pruebas.",
+    "hechos": [
+      {
+        "texto": "Una victoria en Battle Royale permite entrar en una partida activa con el equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada desbloquea armas Infinite para otros jugadores mediante una onda.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Barrier Bay combina campos, pueblos costeros, un lago y montañas.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La tormenta puede dividir el mapa en varias zonas seguras, cada una con su ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Existe un modo temporal de Battle Royale sin construcción en primera persona.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "SpriteDeck permite seguir los sprites y consultar novedades del calendario.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Eliminar Infinites permite avanzar en una serie de recompensas; cada diez eliminaciones hay una nueva recompensa.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La racha se puede pausar desde el vestíbulo y continuar después.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "FORTNITE: NUEVA ERA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "racha",
+    "esquema_largo": [
+      "Qué es Infinite y diferencia frente a una partida normal",
+      "Qué ocurre al ganar y al entrar en otra partida",
+      "Barrier Bay y zonas seguras: cómo interpretar el anuncio",
+      "Primera persona sin construcción y límites del modo temporal",
+      "SpriteDeck y novedades del mapa",
+      "Recompensas por eliminar Infinites y gestión de la racha",
+      "Consejos de preparación sin prometer ventajas no comprobadas",
+      "Resumen de cambios y qué verificar dentro del juego"
+    ],
+    "documental_profundo": false
+  },
+  {
+    "id": "pf-nav26-suscripciones-guia",
+    "titulo": "Qué jugar estas navidades: guía de PlayStation Plus y Xbox",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Antes de comprar más juegos, comprueba qué opciones tienes ya en tu biblioteca o suscripción.",
+    "contexto": "Una guía práctica para distinguir catálogo, juegos mensuales y licencias compatibles.",
+    "hechos": [
+      {
+        "texto": "Sony anunció tres juegos mensuales de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "El plazo de los juegos mensuales anunciado por Sony termina el cuatro de enero.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins aparecen en el anuncio del catálogo de diciembre.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "PlayStation Portal admite streaming de juegos compatibles para cuentas infantiles con Premium, sujeto a controles parentales.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "Xbox anunció en abril más de mil quinientos títulos compatibles con Xbox Play Anywhere.",
+        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+      },
+      {
+        "texto": "Los juegos Xbox Play Anywhere adquiridos permiten alternar entre consola, PC y dispositivos compatibles sin otro coste por la copia.",
+        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+      },
+      {
+        "texto": "Xbox anunció en julio la extensión de compatibilidad hacia PC y dispositivos portátiles para determinados juegos clásicos.",
+        "fuente": "https://news.xbox.com/en-us/2026/07/22/xbox-backward-compatibility-on-pc/"
+      }
+    ],
+    "texto_miniatura": "QUÉ JUGAR EN NAVIDAD",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca",
+    "esquema_largo": [
+      "Diferencias entre reclamar, comprar y acceder por suscripción",
+      "Tres juegos mensuales de PlayStation Plus",
+      "Cómo distinguir catálogo de juegos mensuales",
+      "Qué comprobar antes de descargar un juego de catálogo",
+      "PlayStation Portal: qué significa juego en la nube",
+      "Xbox Play Anywhere y dispositivos compatibles",
+      "Retrocompatibilidad: comprobar cada título",
+      "Cómo elegir según biblioteca, gustos y tiempo disponible"
+    ],
+    "documental_profundo": false
   }
 ]
