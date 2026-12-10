@@ -1520,5 +1520,15 @@
     "formato": "short",
     "fecha": "2026-12-10T18:40:37.237913+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "2ZvqY-wobYE",
+    "url": "https://www.youtube.com/watch?v=2ZvqY-wobYE",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-guia",
+    "formato": "largo",
+    "fecha": "2026-12-10T19:29:55.584971+00:00",
+    "miniatura_confirmada": true
   }
 ]
