@@ -1460,5 +1460,15 @@
     "formato": "short",
     "fecha": "2026-12-10T17:38:12.230645+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "3TRaDSJDxjE",
+    "url": "https://www.youtube.com/watch?v=3TRaDSJDxjE",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-infinite",
+    "formato": "short",
+    "fecha": "2026-12-10T17:56:08.579939+00:00",
+    "miniatura_confirmada": true
   }
 ]
