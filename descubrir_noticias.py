@@ -51,6 +51,23 @@ def dominio_valido(url):
 
 def noticias():
     resultados=[]
+    try:
+        url="https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=es-ES&country=ES&allowCountries=ES"
+        with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=20) as res:
+            data=json.loads(res.read(4_000_000))
+        ahora=datetime.now(timezone.utc)
+        for item in data["data"]["Catalog"]["searchStore"]["elements"]:
+            precio=item.get("price",{}).get("totalPrice",{})
+            if precio.get("discountPrice") != 0 or not precio.get("originalPrice",0)>0:
+                continue
+            for grupo in (item.get("promotions") or {}).get("promotionalOffers",[]):
+                for oferta in grupo.get("promotionalOffers",[]):
+                    inicio=datetime.fromisoformat(oferta["startDate"].replace("Z","+00:00"))
+                    fin=datetime.fromisoformat(oferta["endDate"].replace("Z","+00:00"))
+                    if inicio<=ahora<fin and oferta.get("discountSetting",{}).get("discountPercentage")==0:
+                        resultados.append({"titulo":item["title"],"url":"https://store.epicgames.com/es-ES/free-games","origen":"Epic Games Store","tipo":"juego_gratuito","oferta_id":str(item["id"])+":"+inicio.isoformat(),"inicio_utc":inicio.isoformat(),"fin_utc":fin.isoformat(),"precio_original":precio.get("fmtPrice",{}).get("originalPrice"),"estado":"pendiente_verificacion_humana","detectado_utc":ahora.isoformat()})
+    except (OSError,ValueError,KeyError,TypeError) as exc:
+        print("Aviso: Epic no disponible:",type(exc).__name__)
     for origen,url in FUENTES.items():
         try:
             raiz=extraer_xml(url)
@@ -66,7 +83,7 @@ def noticias():
                 titulo=unescape(re.sub(r"\s+"," ",titulo)).strip()
                 if not titulo or not dominio_valido(enlace):
                     continue
-                if not any(x in titulo.lower() for x in TAGS):
+                if not titulo.strip():
                     continue
                 resultados.append({
                     "titulo":titulo[:180],"url":enlace,"origen":origen,
@@ -75,7 +92,7 @@ def noticias():
                 })
         except (OSError,ET.ParseError,ValueError,RuntimeError) as exc:
             print("Aviso: fuente no disponible:",origen,type(exc).__name__)
-    unicos={x["url"]:x for x in resultados}
+    unicos={x.get("oferta_id",x["url"]):x for x in resultados}
     return list(unicos.values())
 
 
