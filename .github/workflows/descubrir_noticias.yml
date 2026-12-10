@@ -3,8 +3,8 @@ name: Píxel Feroz - Descubrir noticias (sin publicar)
 on:
   workflow_dispatch:
   schedule:
-    # Propuestas sin publicar, en días 1, 4, 7, 10... de cada mes (UTC).
-    - cron: '17 7 */3 * *'
+    # Propuestas privadas de actualidad; comprobación frecuente de promociones (UTC).
+    - cron: '10 9,15,17,21 * * *'
 
 permissions:
   contents: read
@@ -12,7 +12,7 @@ permissions:
 jobs:
   propuestas:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
