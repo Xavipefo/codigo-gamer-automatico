@@ -2,9 +2,6 @@ name: Píxel Feroz - Descubrir noticias (sin publicar)
 
 on:
   workflow_dispatch:
-  schedule:
-    # Propuestas privadas de actualidad; comprobación frecuente de promociones (UTC).
-    - cron: '10 9,15,17,21 * * *'
 
 permissions:
   contents: read
