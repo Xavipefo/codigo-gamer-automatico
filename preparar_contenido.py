@@ -16,7 +16,8 @@ DESTINO = BASE / "salida"
 DOMINIOS = (
     "rockstargames.com", "take2games.com", "blog.playstation.com",
     "news.xbox.com", "nintendo.com", "ea.com", "ubisoft.com",
-    "store.steampowered.com", "bethesda.net",
+    "store.steampowered.com", "bethesda.net", "store.epicgames.com",
+    "epicgames.com", "fortnite.com", "minecraft.net", "news.ubisoft.com",
 )
 
 
