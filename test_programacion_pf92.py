@@ -57,10 +57,14 @@ class ProgramaPF92(unittest.TestCase):
             self.assertFalse(ep["publicacion_automatica"])
             if i:
                 self.assertTrue(ep["spoilers"])
-                if ep["id"] in ("historia-gtavi-002", "historia-gtavi-003", "historia-gtavi-004", "historia-gtavi-005", "historia-gtavi-006", "historia-gtavi-007"):
+                if 2 <= ep["episodio"] <= 7 or 21 <= ep["episodio"] <= 27:
                     self.assertEqual(ep["estado"],"confirmado_fuentes_oficiales_y_guias")
                     self.assertFalse(ep["licencia_video_requerida"])
                     self.assertIn("ilustrativas",ep["visual"])
+                    if 21 <= ep["episodio"] <= 27:
+                        tema = next(t for t in leer("temas_verificados.json") if t["id"] == ep["id"])
+                        self.assertEqual(tema["estado"], "confirmado")
+                        self.assertEqual(tema["serie"], "historia_gtavi")
                 else:
                     self.assertEqual(ep["estado"],"pendiente_verificacion_gameplay")
         # La cola se consume realmente después de subir cada episodio.
