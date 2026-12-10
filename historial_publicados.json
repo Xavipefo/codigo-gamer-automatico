@@ -1530,5 +1530,15 @@
     "formato": "largo",
     "fecha": "2026-12-10T19:29:55.584971+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "oBGAzrMrhAY",
+    "url": "https://www.youtube.com/watch?v=oBGAzrMrhAY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-suscripciones-guia",
+    "formato": "largo",
+    "fecha": "2026-12-10T20:20:22.671976+00:00",
+    "miniatura_confirmada": true
   }
 ]
