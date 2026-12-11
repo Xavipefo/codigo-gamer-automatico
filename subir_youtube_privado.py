@@ -281,6 +281,12 @@ def main():
     # Un fallo posterior a la subida no debe provocar reintentos automáticos.
     if (OUT/"youtube_resultado.json").exists():
         raise RuntimeError("Ya hay resultado anterior; impide subida duplicada")
+    from revision_privada_pf147 import es_piloto, activo
+    if es_piloto(plan["tema_id"]):
+        if not activo(plan["tema_id"]) or args.formato!="short":
+            raise RuntimeError("PF-147: subida de revisión no habilitada")
+        titulo=("[REVISIÓN - NO PUBLICAR] "+titulo)[:100]
+        descripcion=("BORRADOR PRIVADO. Material oficial de referencia de Mojang Studios; revisión de permisos y de imágenes pendiente. NO PROGRAMAR NI PUBLICAR. Contenido independiente, no aprobado ni asociado con Mojang o Microsoft.\n\n"+descripcion)
     yt=cliente()
     verificar_identidad(yt)
     rechazar_subida_duplicada(yt,plan["tema_id"],plan["formato"])
