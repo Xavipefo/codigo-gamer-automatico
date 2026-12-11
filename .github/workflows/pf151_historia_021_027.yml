@@ -1,0 +1,49 @@
+name: PF-151 - Documental GTA VI historia 021-027 privado
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf151_historia_021_027.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf151-historia-021-027
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      pendiente: ${{ steps.hist.outputs.pendiente }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          from preparar_contenido import validar_tema
+          ident="pf151-documental-historia-021-027"
+          temas={x["id"]:x for x in json.load(open("temas_verificados.json"))}
+          t=validar_tema(temas[ident])
+          hist=json.load(open("historial_publicados.json"))
+          registrados={(x["tema_id"],x["formato"]) for x in hist if x.get("estado") in ("subido","publicado")}
+          assert t["capitulos_recopilados"]==[f"historia-gtavi-{i:03d}" for i in range(21,28)]
+          assert all((x,"short") in registrados for x in t["capitulos_recopilados"])
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("pendiente="+("false" if (ident,"largo") in registrados else "true")+"\n")
+          PY
+  documental:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.pendiente == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf151-documental-historia-021-027
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
