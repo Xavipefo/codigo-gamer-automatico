@@ -23,6 +23,9 @@ LIMITE_IMAGEN = 8 * 1024 * 1024
 
 
 def catalogo(tema_id):
+    from revision_privada_pf147 import es_piloto, referencias
+    if es_piloto(tema_id):
+        return referencias(tema_id)
     raw = os.environ.get("PF_IMAGENES_JSON", "").strip()
     try:
         datos = json.loads(raw) if raw else {}
