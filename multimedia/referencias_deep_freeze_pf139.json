@@ -1,0 +1,246 @@
+{
+  "fecha": "2026-12-11",
+  "run_id": 48829454415,
+  "nota": "Archivos descargados temporalmente y comprobados mediante Pillow. Solo metadatos: no se almacenan binarios ni se activa el uso en producción. El texto y el nombre del archivo no certifican que sea captura real, ni su permiso de reutilización.",
+  "politica": "https://www.minecraft.net/en-us/usage-guidelines",
+  "recursos": [
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.png?v=1796214655343",
+      "fuente": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
+      "descripcion": "Minecraft Deep Freeze artwork showing two characters in an airborne wooden boat above an icy ravine, with frostbites and snow golems on surrounding ledges.  ",
+      "sujetos_candidatos": [
+        "frostbite"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1170,
+      "alto": 500,
+      "sha256": "3f9dd4467d41a0a84f1282eeca28cf28b88622933cfe83b32a25ad97ca06e006",
+      "bytes": 68693
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_DeepFreeze_NetBlog_1170x500.jpg?v=1796635633249",
+      "fuente": "https://www.minecraft.net/en-us/article/play-deep-freeze",
+      "descripcion": "Minecraft Deep Freeze artwork showing players and frostbite mobs throwing ice balls in an ice cave with glowing crystals, hanging icicles, and lava.  ",
+      "sujetos_candidatos": [
+        "frostbite",
+        "bolas_de_hielo",
+        "cuevas",
+        "carambanos"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1170,
+      "alto": 500,
+      "sha256": "1ae268f8947a235314c02f06b36a38783d802ff46d65778b43e59e4b74379147",
+      "bytes": 129870
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Tiled-Hero_Ice-Caves_02_1280x720.jpg?v=1795630693579",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "Players cross stone bridges inside an ice cave where lava flows down the walls and icicles hang from the ceiling.  ",
+      "sujetos_candidatos": [
+        "cuevas",
+        "carambanos"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1280,
+      "alto": 720,
+      "sha256": "83ae845718b7bfbcbce5b835e65a1fb8af9d9c3986ebb6c08200c72b5555563a",
+      "bytes": 211157
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Tiled-Hero_Frostbite_03_1280x720.jpg?v=1795630693456",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "Close-up of a frostbite zombie reaching toward the viewer with icy blue arms.  ",
+      "sujetos_candidatos": [
+        "frostbite"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1280,
+      "alto": 720,
+      "sha256": "1ca14aca2edef0cb06896e1d159b47724f5803374da88b0540cd139613318da6",
+      "bytes": 53115
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Calcite-Blockset_1-1_960x960.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "calcita"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 960,
+      "alto": 960,
+      "sha256": "bd436196fd2692f8e9afe0750133126fb4295ef9043058d77f84df65cfde66e4",
+      "bytes": 95740
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Packed-Ice-Blockset_1-1_960x960.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "hielo_compacto"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 960,
+      "alto": 960,
+      "sha256": "28a87e41bfec4e5feaa75896d1910c837be6e1685e134e643891e61830f35492",
+      "bytes": 109519
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Carousel-F_Ice-Caves_16-9_1920x1080.jpg?imwidth=1800);",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "cuevas"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "5a95d22cee492c9dc38f070327b3878cb813bdddefd4bbe677eb035fff780da8",
+      "bytes": 343522
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Carousel-F_Ice-Crystals_16-9_1920x1080.jpg?imwidth=1800);",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "cristales"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "b2b2e477ab9365ac130bd10a2f1fa6680bf267ea0ace3c1097d9e0b8a3e27b94",
+      "bytes": 61742
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Carousel-F_Falling-Icicles_16-9_1920x1080.jpg?imwidth=1800);",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "carambanos"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "983ce0df386e4291b218b7d32c84b9208d744611d9ccabfab1938c6676fde51a",
+      "bytes": 167111
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Frostbite_5-2_1920x768.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "frostbite"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 768,
+      "sha256": "a83b5c44cdda3369bc5c8ae4c86bdf0137e8c635fa82acd2b5514d5d11c0f0c1",
+      "bytes": 158534
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Frostbite_3-2_1920x1280.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "frostbite"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1280,
+      "sha256": "eeccbaf84fbe63bac3407b1222181d38772ebcf2b698c840c236da310deb1620",
+      "bytes": 221930
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Ice-Balls_5-2_1920x768.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "bolas_de_hielo"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 768,
+      "sha256": "f72cc4b47060320d4f64549ad0fff40b095d4879bb9cb48d69fb73c5da1a1fdf",
+      "bytes": 32194
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Ice-Balls_3-2_1920x1280.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "bolas_de_hielo"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1280,
+      "sha256": "6c553a264129401a3be3f36dd66ec1e914e4d7a93f53ff77dc77bce680c0d25c",
+      "bytes": 42116
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Freezing-Effect_5-2_1920x768.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "congelacion"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 768,
+      "sha256": "22d6d7dd8e2707579f71ba539d2f058fbbae7297b6e40587c08d8316214fec61",
+      "bytes": 64890
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Freezing-Effect_3-2_1920x1280.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "congelacion"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1280,
+      "sha256": "4655d6619ef24ce7628b3993ae77d889bae5de2afd717e9ec01dccf6a1712fb3",
+      "bytes": 94797
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Freezing-Potion_5-2_1920x768.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "congelacion"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 768,
+      "sha256": "a1e16fa2c4f9bac04a7243f7736fb205d145da00c9f2d8475fdd35ba61aab413",
+      "bytes": 98957
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Freezing-Potion_3-2_1920x1280.png",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "congelacion"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1280,
+      "sha256": "3519dfad858d5309be636ab3c455c812c8e11f64825cc3007e30bd8ba18279c5",
+      "bytes": 127963
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-D_Jukebox-Playlist_1080x720.jpg",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "",
+      "sujetos_candidatos": [
+        "tocadiscos"
+      ],
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1080,
+      "alto": 720,
+      "sha256": "246f74051810c9336f15752163b492029b5cc75bb91fb45e1955155f5da84281",
+      "bytes": 87755
+    }
+  ]
+}
