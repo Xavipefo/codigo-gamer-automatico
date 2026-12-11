@@ -17,7 +17,7 @@ def leer(p):
     return json.loads(p.read_text(encoding="utf-8"))
 
 def normalizar_id(ident):
-    return ident.removesuffix("-pf126-corregido").removesuffix("-pf127-corregido").removesuffix("-pf147-piloto")
+    return ident.removesuffix("-pf154-revision").removesuffix("-pf126-corregido").removesuffix("-pf127-corregido").removesuffix("-pf147-piloto")
 
 def recursos(ident):
     """Solo fichas aprobadas, del tema exacto. No promover candidatos."""
@@ -74,6 +74,7 @@ REQUISITOS={
     "ps-wrapup":[["wrap-up","wrap up"],["trofeos"],["horas de juego","estadisticas"]],
     "psportal":[["portal"],["streaming","juego en la nube"],["menu rapido","controles parentales"]],
     "xbox-gamepass-dic":[["there are no ghosts at the grand"],["schedule i"],["doki doki literature club"],["world of tanks heat"]],
+    "xbox-gamepass-dic-sin-ddlc":[["there are no ghosts at the grand"],["schedule i"],["world of tanks heat"]],
     "xbox-devkit":[["consola","hardware"],["modo de desarrollo","dev mode"],["sombreadores","shaders"]],
     "suscripciones-guia":[["ps plus","playstation plus"],["game pass","xbox"],["portal"],["play anywhere"]],
 }
