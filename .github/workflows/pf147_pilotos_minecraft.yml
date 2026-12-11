@@ -1,4 +1,4 @@
-name: PF-147.1 - Generar dos Shorts Minecraft en revisión privada
+name: PF-147.2 - Generar dos Shorts Minecraft en revisión privada
 on:
   push:
     branches: [main]
