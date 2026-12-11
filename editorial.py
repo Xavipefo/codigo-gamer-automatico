@@ -208,6 +208,8 @@ def main():
     ap.add_argument("--formato", choices=("short", "largo"), default="short")
     args = ap.parse_args()
     t = seleccionado(args.tema.strip(), args.formato)
+    from politica_titulares_pf138 import comprobar_produccion_ia
+    comprobar_produccion_ia(t["id"])
     texto, descripcion, plan = preparar_plan(t, args.formato)
     SALIDA.mkdir(exist_ok=True)
     (SALIDA / "guion.txt").write_text(texto + "\n", encoding="utf-8")
