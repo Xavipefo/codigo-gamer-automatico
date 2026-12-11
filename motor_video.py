@@ -454,6 +454,17 @@ def montar(plan, guion):
                 clips.append(clip_escena)
                 duracion_total += duracion_escena
                 continue
+            if banco_real_pf127:
+                from montaje_multijuego_pf130 import preparar as preparar_pf130, renderizar as renderizar_pf130
+                tomas=preparar_pf130(plan["tema_id"],escena,formato,fotogramas,fps,imagenes_autorizadas,fichas_pf127,usadas_pf127,directorio,indice,duracion_total)
+                revision_escenas.extend(tomas)
+                clip_escena=directorio / f"clip_{indice:03}.mp4"
+                # Reconstruir planos si cambian imágenes o etiquetas: nunca reutilizar un MP4 antiguo por duración.
+                renderizar_pf130(tomas,audio,clip_escena,formato,fps,comando)
+                visuales_usados["foto"]+=len(tomas)
+                clips.append(clip_escena)
+                duracion_total+=duracion_escena
+                continue
             medio = seleccionar_medio(
                 indice, escena["tipo"],
                 len(clips_autorizados), len(imagenes_autorizadas)
@@ -630,7 +641,11 @@ def montar(plan, guion):
 
         argumentos_portada = {"plan": plan}
         if not usa_rockstar and imagenes_autorizadas:
-            argumentos_portada["foto_validada"] = imagenes_autorizadas[0][0]
+            if banco_real_pf127:
+                portada_indice=elegir_indice(fichas_pf127,plan["titulo_propuesto"],[],plan["tema_id"])
+                argumentos_portada["foto_validada"] = imagenes_autorizadas[portada_indice][0]
+            else:
+                argumentos_portada["foto_validada"] = imagenes_autorizadas[0][0]
         crear_miniatura(plan.get("texto_miniatura", plan["titulo_propuesto"]),
                         formato, SALIDA / "miniatura.jpg", **argumentos_portada)
         if plan["tema_id"].startswith("pf-nav26-") and not usa_rockstar:
@@ -644,6 +659,10 @@ def montar(plan, guion):
             if capturas_obligatorias:
                 from auditoria_pf126 import comprobar_mp4
                 informe["fotogramas_mp4"]=comprobar_mp4(salida, revision_escenas)
+            if banco_real_pf127 and os.getenv("PF131_AUDITORIA")=="1":
+                from auditoria_semantica_pf131 import final
+                final(plan,salida,revision_escenas,[SALIDA/"miniatura.jpg"],SALIDA/"informe_pf131.json")
+                informe["revision_semantica_pendiente"]=False
             (SALIDA/"informe_pf126.json").write_text(json.dumps(informe,ensure_ascii=False),encoding="utf-8")
             if capturas_obligatorias and (not informe["miniatura_mismo_banco"] or informe["tarjetas"] or not informe["fotos"]):
                 raise RuntimeError("PF-126: montaje sin cobertura real suficiente")
