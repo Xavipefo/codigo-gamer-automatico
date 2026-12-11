@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "nota": "Fotos reales de hardware con licencia CC BY comprobada en su ficha; son contexto, no capturas de la interfaz ni pruebas de funcionalidades. Los recursos de juegos requieren autorización individual. No publicar los archivos binarios en Git.",
+  "recursos": [
+    {
+      "id": "xbox-series-x-foto",
+      "archivo": "Xbox_series_X_(50648118708).jpg",
+      "autor": "epredator",
+      "licencia": "CC BY 2.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/2.0/",
+      "fuente_publica": "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg",
+      "juego": "xbox",
+      "tipo_material": "foto_real",
+      "etiquetas": [
+        "consola",
+        "xbox",
+        "series x",
+        "equipo",
+        "hardware"
+      ],
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado"
+    },
+    {
+      "id": "xbox-series-s-foto",
+      "archivo": "Xbox_Series_S_with_controller_(transparent_background).png",
+      "autor": "AsmodeanUnderscore",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente_publica": "https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller_(transparent_background).png",
+      "juego": "xbox",
+      "tipo_material": "foto_real",
+      "etiquetas": [
+        "consola",
+        "xbox",
+        "series s",
+        "mando",
+        "equipo"
+      ],
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado"
+    },
+    {
+      "id": "xbox-series-x-mando",
+      "archivo": "Xbox_Series_X_mit_Controller_(transparent_background).png",
+      "autor": "Der. Bellemer",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente_publica": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X_mit_Controller_(transparent_background).png",
+      "juego": "xbox",
+      "tipo_material": "foto_real",
+      "etiquetas": [
+        "consola",
+        "xbox",
+        "series x",
+        "mando",
+        "hardware"
+      ],
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado"
+    },
+    {
+      "id": "ps-portal-pantalla",
+      "archivo": "PlayStation_Portal.jpg",
+      "autor": "ArlindoPereira",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente_publica": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal.jpg",
+      "juego": "playstation",
+      "tipo_material": "foto_real",
+      "etiquetas": [
+        "portal",
+        "pantalla",
+        "dispositivo",
+        "portatil"
+      ],
+      "temas": [
+        "pf-nav26-psportal"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado"
+    },
+    {
+      "id": "ps-portal-estuche",
+      "archivo": "PlayStation_Portal_-_Case_open.jpg",
+      "autor": "ArlindoPereira",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "fuente_publica": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal_-_Case_open.jpg",
+      "juego": "playstation",
+      "tipo_material": "foto_real",
+      "etiquetas": [
+        "portal",
+        "dispositivo",
+        "portatil",
+        "estuche"
+      ],
+      "temas": [
+        "pf-nav26-psportal"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado"
+    }
+  ]
+}
