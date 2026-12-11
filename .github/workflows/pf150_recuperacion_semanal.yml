@@ -1,0 +1,342 @@
+name: PF-150 - Completar inventario y producir correcciones privadas 14-20 diciembre
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf150_recuperacion_semanal.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      total_aptos: ${{ steps.inventario.outputs.total_aptos }}
+      apto1: ${{ steps.inventario.outputs.apto1 }}
+      tema1: ${{ steps.inventario.outputs.tema1 }}
+      apto2: ${{ steps.inventario.outputs.apto2 }}
+      tema2: ${{ steps.inventario.outputs.tema2 }}
+      apto3: ${{ steps.inventario.outputs.apto3 }}
+      tema3: ${{ steps.inventario.outputs.tema3 }}
+      apto4: ${{ steps.inventario.outputs.apto4 }}
+      tema4: ${{ steps.inventario.outputs.tema4 }}
+      apto5: ${{ steps.inventario.outputs.apto5 }}
+      tema5: ${{ steps.inventario.outputs.tema5 }}
+      apto6: ${{ steps.inventario.outputs.apto6 }}
+      tema6: ${{ steps.inventario.outputs.tema6 }}
+      apto7: ${{ steps.inventario.outputs.apto7 }}
+      tema7: ${{ steps.inventario.outputs.tema7 }}
+      apto8: ${{ steps.inventario.outputs.apto8 }}
+      tema8: ${{ steps.inventario.outputs.tema8 }}
+      apto9: ${{ steps.inventario.outputs.apto9 }}
+      tema9: ${{ steps.inventario.outputs.tema9 }}
+      apto10: ${{ steps.inventario.outputs.apto10 }}
+      tema10: ${{ steps.inventario.outputs.tema10 }}
+      apto11: ${{ steps.inventario.outputs.apto11 }}
+      tema11: ${{ steps.inventario.outputs.tema11 }}
+      apto12: ${{ steps.inventario.outputs.apto12 }}
+      tema12: ${{ steps.inventario.outputs.tema12 }}
+      apto13: ${{ steps.inventario.outputs.apto13 }}
+      tema13: ${{ steps.inventario.outputs.tema13 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
+      - name: Validar suite completa
+        run: |
+          python -m py_compile *.py
+          python -m unittest discover -s . -p 'test_*.py' -v
+      - name: Completar inventario de referencias y conservar evidencias
+        run: python adquirir_bancos_pf148.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pf150-inventario-referencias
+          path: salida/banco_referencias_pf148.json
+          retention-days: 7
+      - name: Comprobar banco y versiones correctivas en YouTube
+        id: inventario
+        env:
+          PF127_BANCO_REAL: "1"
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from recuperacion_visual_pf137 import PLAN,validar_banco
+          from editorial import cargar_elegibles
+          from subir_youtube_privado import cliente,verificar_identidad,rechazar_subida_duplicada
+          hist=json.loads(Path("historial_publicados.json").read_text())
+          usados={(x["tema_id"],x["formato"]):x for x in hist if x.get("estado") in ("subido","publicado")}
+          elegibles={t["id"]:t for t in cargar_elegibles()}
+          api=cliente()
+          verificar_identidad(api)
+          n=0
+          filas=[]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,(tema,formato) in enumerate(PLAN,1):
+                  candidato=None
+                  try:
+                      if tema in ("pf-nav26-minecraft-hielo","pf-nav26-minecraft-frostbite") and (tema+"-pf147-piloto",formato) in usados:
+                          raise RuntimeError("piloto ya registrado; no duplicar")
+                      revision=tema+"-pf126-corregido"
+                      if (revision,formato) in usados:
+                          raise RuntimeError("corrección ya registrada; no duplicar")
+                      if usados.get((tema,formato),{}).get("auditoria_visual")=="pf131_aprobada":
+                          raise RuntimeError("original ya auditado")
+                      t=revision if (tema,formato) in usados else tema
+                      if t not in elegibles or formato not in elegibles[t]["formatos"]:
+                          raise RuntimeError("tema no elegible")
+                      # Se crea un borrador correctivo independiente, sin alterar,
+                      # borrar ni reprogramar el original.
+                      rechazar_subida_duplicada(api,t,formato)
+                      validar_banco(t,formato)
+                      candidato=t
+                      motivo="apto"
+                      n+=1
+                  except Exception as e:
+                      motivo=str(e) if isinstance(e,RuntimeError) else type(e).__name__
+                  out.write(f"apto{i}={'true' if candidato else 'false'}\n")
+                  out.write(f"tema{i}={candidato or ''}\n")
+                  filas.append({"tema":tema,"candidato":candidato,"resultado":motivo})
+              out.write(f"total_aptos={n}\n")
+          for fila in filas:
+              print(json.dumps(fila,ensure_ascii=False),flush=True)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+              f.write(f"## PF-150: {n} temas aptos\n")
+              for fila in filas:
+                  f.write(f"- {fila['tema']}: {fila['resultado']}\n")
+          PY
+      - name: Comprobar autorización de listas sin escribir
+        env:
+          YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
+        run: |
+          python - <<'PY'
+          import os
+          if not os.getenv("YOUTUBE_PLAYLIST_OAUTH_JSON","").strip():
+              print("::warning::Falta autorización independiente de listas; las subidas se registrarán con listas pendientes.")
+          else:
+              from playlists_pf126 import cliente_listas,resolver
+              from subir_youtube_privado import verificar_identidad
+              try:
+                  api=cliente_listas()
+                  verificar_identidad(api)
+                  resolver(api,["minecraft","fortnite","gta_vi","historia","epic","gaming","playstation","xbox","largos"])
+                  print("Credencial de listas y nombres comprobados (sin insertar).")
+              except Exception:
+                  print("::warning::No se ha podido comprobar la credencial de listas.")
+          PY
+  video1:
+    name: "Recuperación 1 - short"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema1 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video2:
+    name: "Recuperación 2 - short"
+    needs: [comprobar, video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema2 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video3:
+    name: "Recuperación 3 - short"
+    needs: [comprobar, video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema3 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video4:
+    name: "Recuperación 4 - short"
+    needs: [comprobar, video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema4 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video5:
+    name: "Recuperación 5 - short"
+    needs: [comprobar, video4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema5 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video6:
+    name: "Recuperación 6 - short"
+    needs: [comprobar, video5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema6 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video7:
+    name: "Recuperación 7 - short"
+    needs: [comprobar, video6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema7 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video8:
+    name: "Recuperación 8 - short"
+    needs: [comprobar, video7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema8 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video9:
+    name: "Recuperación 9 - short"
+    needs: [comprobar, video8]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema9 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video10:
+    name: "Recuperación 10 - short"
+    needs: [comprobar, video9]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema10 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video11:
+    name: "Recuperación 11 - largo"
+    needs: [comprobar, video10]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema11 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video12:
+    name: "Recuperación 12 - largo"
+    needs: [comprobar, video11]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto12 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema12 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video13:
+    name: "Recuperación 13 - largo"
+    needs: [comprobar, video12]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto13 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema13 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  resumen:
+    needs: [comprobar, video1, video2, video3, video4, video5, video6, video7, video8, video9, video10, video11, video12, video13]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-24.04
+    permissions: {}
+    steps:
+      - name: Resumen de ejecución
+        env:
+          RESULTADOS: ${{ toJSON(needs) }}
+        run: |
+          python - <<'PY'
+          import os,json
+          d=json.loads(os.environ["RESULTADOS"])
+          r=[x["result"] for k,x in d.items() if k.startswith("video")]
+          n=d["comprobar"]["outputs"].get("total_aptos","no disponible")
+          s=f"Aptos para iniciar: {n}/13. Producciones correctas: {r.count('success')}; fallidas: {r.count('failure')}; omitidas: {r.count('skipped')}."
+          print(s)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f: f.write(s+"\n")
+          PY
