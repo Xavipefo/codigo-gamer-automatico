@@ -4,12 +4,21 @@ from pathlib import Path
 IDS=frozenset(("pf-nav26-minecraft-hielo-pf147-piloto","pf-nav26-minecraft-frostbite-pf147-piloto"))
 POLITICA="https://www.minecraft.net/en-us/usage-guidelines"
 def es_piloto(tema):
-    return tema in IDS
+    from revision_multimedia_pf154 import TEMAS
+    return tema in IDS or tema in TEMAS
 def activo(tema):
     return es_piloto(tema) and os.getenv("PF147_REVISION_PRIVADA")=="1"
 def referencias(tema):
     if not activo(tema):
         raise RuntimeError("PF-147: borrador no habilitado para revisión privada")
+    from revision_multimedia_pf154 import TEMAS, ruta
+    if tema in TEMAS:
+        fichas=json.loads(ruta(tema).read_text(encoding="utf-8"))
+        from banco_multimedia_pf127 import exigir_cobertura
+        if not all(f.get("temas")==[tema] and f.get("derechos_confirmados") is False and f.get("origen")=="referencia_editorial" for f in fichas):
+            raise ValueError("PF-154: ficha fuera de revisión")
+        exigir_cobertura(tema,fichas)
+        return fichas
     from visuales_autorizados import _validar_url_descarga
     cfg=json.loads((Path(__file__).resolve().parent/"multimedia/piloto_editorial_pf147.json").read_text())
     salida=[]
