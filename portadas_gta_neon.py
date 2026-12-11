@@ -127,6 +127,9 @@ def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROC
         except (OSError, ValueError):
             foto = None
     if foto is None:
+        from franquicias_pf126 import exige_capturas
+        if exige_capturas(plan.get("tema_id")) and foto_validada is not None:
+            raise RuntimeError("PF-126: no se pudo abrir la captura validada para la portada")
         d = ImageDraw.Draw(img)
         for n in range(10):
             x = int(n*w/9)
