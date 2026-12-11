@@ -10,7 +10,7 @@ from subir_youtube_privado import verificar_identidad
 
 def elegibles(historial):
     return [x for x in historial if x.get("estado") in ("subido","publicado")
-            and x.get("listas_estado")=="pendientes"
+            and x.get("listas_estado")=="pendientes" and not x.get("no_programar")
             and (franquicia(x["tema_id"])=="gta_vi" or x.get("auditoria_visual")=="pf131_aprobada")]
 
 def main():
