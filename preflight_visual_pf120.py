@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 from politica_visual_pf import modo_rockstar
 
-def comprobar(plan, selector=None, adaptar=None):
+def comprobar(plan, selector=None, adaptar=None, persistir=False):
     formato=plan["formato"]
     tema=plan["tema_id"]
     # No cambiar la serie histórica: conserva las comprobaciones del render.
@@ -15,20 +15,17 @@ def comprobar(plan, selector=None, adaptar=None):
         from visuales_autorizados import catalogo, descargar_imagenes
         from visuales_navidad_pf119 import crear
         from tempfile import TemporaryDirectory
-        from PIL import Image
-        import hashlib
+        from banco_preflight_pf124 import preparar, raiz
+        from motor_video import adaptar_escenas
         declaradas=catalogo(tema)
-        with TemporaryDirectory() as d:
-            recursos=descargar_imagenes(tema,d) if declaradas else crear(tema,d,formato,max(4,len(plan.get("escenas",[]))))
-            hashes=set()
-            for ruta,_ in recursos:
-                with Image.open(ruta) as im:
-                    if min(im.size)<400:raise ValueError("PF-122: recurso pequeño")
-                    hashes.add(hashlib.sha256(im.convert("RGB").tobytes()).hexdigest())
-            if len(hashes)<3:
-                raise RuntimeError("PF-122: menos de tres imágenes o ilustraciones específicas distintas")
-        return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(declaradas),"ilustraciones_especificas":not bool(declaradas),
-                "imagenes_validadas":len(hashes),"nota":"Gráficos originales no son gameplay; material externo exige derechos confirmados y revisión."}
+        escenas=adaptar_escenas(plan) if plan.get("escenas") else []
+        if persistir:
+            r=preparar(plan,escenas,raiz(),descargar_imagenes,crear,declaradas)
+        else:
+            with TemporaryDirectory() as d:
+                r=preparar(plan,escenas,d,descargar_imagenes,crear,declaradas)
+        return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(declaradas),"ilustraciones_especificas":r["originales"],
+                "imagenes_validadas":r["distintas"],"recursos_preservados":persistir,"nota":"Gráficos originales no son gameplay; revisión humana pendiente."}
     if adaptar is None:
         from motor_video import adaptar_escenas as adaptar
     if selector is None:
@@ -46,8 +43,9 @@ def comprobar(plan, selector=None, adaptar=None):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--plan",required=True,type=Path)
+    p.add_argument("--persistir",action="store_true")
     a=p.parse_args()
-    informe=comprobar(json.loads(a.plan.read_text(encoding="utf-8")))
+    informe=comprobar(json.loads(a.plan.read_text(encoding="utf-8")),persistir=a.persistir)
     print(json.dumps(informe,ensure_ascii=False),flush=True)
 
 if __name__=="__main__":

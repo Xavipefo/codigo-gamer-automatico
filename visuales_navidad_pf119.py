@@ -21,7 +21,18 @@ TEMAS = {
     "suscripciones-guia": ("JUEGOS EN NAVIDAD", ("Juegos mensuales", "Catálogo", "Biblioteca", "Juego en la nube", "Xbox Play Anywhere", "Retrocompatibilidad", "Comprueba condiciones"), "biblioteca"),
 }
 
-def crear(tema_id, directorio, formato, cantidad):
+def etiqueta_escena(escena,etiquetas,titulo):
+    import re,unicodedata
+    def tokens(t):
+        t="".join(c for c in unicodedata.normalize("NFKD",str(t).casefold()) if not unicodedata.combining(c))
+        return {p for p in re.findall(r"[a-z0-9]+",t) if len(p)>=4}
+    palabras=tokens(escena.get("texto",""))
+    opciones=[(len(palabras&tokens(e)),i,e) for i,e in enumerate(etiquetas)]
+    n,_,e=max(opciones,default=(0,0,titulo))
+    # Si no coincide ninguna etiqueta, no inventar una relación con otra escena.
+    return e if n else titulo
+
+def crear(tema_id, directorio, formato, cantidad, escenas=None):
     clave = tema_id.removeprefix("pf-nav26-")
     if clave not in TEMAS:
         return []
@@ -75,7 +86,7 @@ def crear(tema_id, directorio, formato, cantidad):
                 x=int(w*(.13+.25*k))
                 d.rounded_rectangle((x,cy-r,x+int(w*.21),cy+r),radius=17,outline=acento if k==i%3 else (85,111,145),width=5,fill=(28,49,76))
                 d.ellipse((x+int(w*.065),cy-r//3,x+int(w*.145),cy+r//3),outline=(180,215,235),width=4)
-        etiqueta=etiquetas[i%len(etiquetas)]
+        etiqueta=etiqueta_escena(escenas[i],etiquetas,titulo) if escenas and i<len(escenas) else etiquetas[i%len(etiquetas)]
         f=font(34 if w==720 else 40)
         while d.textlength(etiqueta,font=f)>w*.86 and f.size>18:
             f=font(f.size-2)

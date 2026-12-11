@@ -302,9 +302,14 @@ def montar(plan, guion):
         clips_autorizados = descargar_clips(
             plan["tema_id"], directorio / "clips_autorizados"
         )
-        imagenes_autorizadas = descargar_imagenes(
-            plan["tema_id"], directorio / "imagenes_autorizadas"
-        )
+        imagenes_autorizadas = []
+        originales_preflight = False
+        from politica_visual_pf import modo_rockstar as modo_preflight
+        if os.getenv("PF124_BANCO_VALIDADO")=="1" and not modo_preflight(plan["tema_id"],os.environ.get("PF_ROCKSTAR_MEDIA")) and not plan["tema_id"].startswith("historia-gtavi-"):
+            from banco_preflight_pf124 import cargar,raiz
+            imagenes_autorizadas,originales_preflight=cargar(plan,raiz())
+        else:
+            imagenes_autorizadas = descargar_imagenes(plan["tema_id"],directorio / "imagenes_autorizadas")
         # Capturas oficiales, por escena, solo cuando se solicita este modo.
         # Descargar/verificar el banco ANTES de comenzar la voz para evitar
         # consumir minutos y producir únicamente tarjetas.
@@ -336,10 +341,10 @@ def montar(plan, guion):
                   "| clips oficiales:",len(clips_autorizados),flush=True)
         # PF-119: ilustraciones específicas para noticias sin imágenes autorizadas.
         # No afectan a GTA ni a la historia, ni simulan capturas del juego.
-        visual_nav26 = False
+        visual_nav26 = originales_preflight
         if not usa_rockstar and not imagenes_autorizadas and plan["tema_id"].startswith("pf-nav26-"):
             from visuales_navidad_pf119 import crear
-            imagenes_autorizadas = crear(plan["tema_id"], directorio / "ilustraciones_nav26", formato, len(escenas))
+            imagenes_autorizadas = crear(plan["tema_id"], directorio / "ilustraciones_nav26", formato, len(escenas), escenas=escenas)
             visual_nav26 = bool(imagenes_autorizadas)
         # Si el modo oficial está apagado, conservar el motor anterior.
         if not imagenes_autorizadas and formato == "largo":

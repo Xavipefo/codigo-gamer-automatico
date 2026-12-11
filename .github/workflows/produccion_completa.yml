@@ -48,6 +48,7 @@ jobs:
     env:
       HF_HOME: ${{ github.workspace }}/.hf-qwen
       HF_HUB_DISABLE_TELEMETRY: "1"
+      PF124_BANCO_VALIDADO: "1"
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
     steps:
@@ -185,7 +186,7 @@ jobs:
           PF_ROCKSTAR_MEDIA: "1"
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
-        run: python preflight_visual_pf120.py --plan salida/plan.json
+        run: python preflight_visual_pf120.py --plan salida/plan.json --persistir
      
       - name: Restaurar pesos públicos de Qwen3-TTS Ryan
         if: ${{ inputs.motor_tts == 'qwen' }}
