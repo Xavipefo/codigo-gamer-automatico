@@ -10,7 +10,7 @@ TEMAS = {
     "nintendo-prestamo": ("TARJETAS VIRTUALES", ("Grupo familiar", "Préstamo de 14 días", "Tarjeta digital", "Devolver juego"), "biblioteca"),
     "ps-remote-pc": ("PS REMOTE PLAY", ("Activar uso a distancia", "Misma cuenta", "PC o Mac", "Conexión de red"), "nube"),
     "xbox-play-anywhere": ("XBOX PLAY ANYWHERE", ("Juego digital compatible", "Consola Xbox", "PC Windows", "Contenido descargable"), "racha"),
-    "minecraft-modos": ("MODOS DE MINECRAFT", ("Construcción creativa", "Recursos", "Supervivencia", "Exploración"), "hielo"),
+    "minecraft-modos": ("MODOS DE MINECRAFT", ("Construcción creativa", "Recursos", "Supervivencia", "Exploración"), "bloques"),
 
     "minecraft-guia-deep-freeze": ("GUÍA DEEP FREEZE", ("Cuevas de hielo", "Cristales luminosos", "Carámbanos", "Bolas de hielo", "Congelación", "Armadura de cuero", "Construcción", "Lista musical"), "hielo"),
     "ps-wrapup": ("TU AÑO EN PLAYSTATION", ("Juegos favoritos", "Horas de juego", "Trofeos", "Hasta el 8 de enero"), "estadisticas"),
@@ -21,7 +21,7 @@ TEMAS = {
     "minecraft-hielo": ("DEEP FREEZE", ("Hielo compacto", "Nieve", "Calcita", "Pilares"), "hielo"),
     "psplus-mensuales": ("JUEGOS MENSUALES", ("Tony Hawk 3+4", "Dragon Ball Xenoverse 2", "Amnesia: The Bunker", "Hasta el 4 de enero"), "biblioteca"),
     "psplus-catalogo": ("CATÁLOGO DE DICIEMBRE", ("Astro Bot", "Mass Effect Legendary Edition", "Dynasty Warriors: Origins", "Consulta tu suscripción"), "biblioteca"),
-    "fortnite-crew": ("FORTNITE CREW", ("1.000 paVos", "1.200 paVos", "1.400 paVos", "1.600 paVos"), "recompensas"),
+    "fortnite-crew": ("FORTNITE CREW", ("1.000 paVos iniciales", "Hasta 1.600 tras doce meses", "Experiencia adicional", "Cambios en atuendos"), "recompensas"),
     "psportal": ("PLAYSTATION PORTAL", ("Conexión a internet", "PS Plus Premium", "Juegos compatibles", "Control parental"), "nube"),
     "fortnite-guia": ("GUÍA FORTNITE INFINITE", ("Victoria", "Racha", "Barrier Bay", "Zonas seguras", "Primera persona", "SpriteDeck", "Recompensas", "Pausa"), "racha"),
     "suscripciones-guia": ("JUEGOS EN NAVIDAD", ("Juegos mensuales", "Catálogo", "Biblioteca", "Juego en la nube", "Xbox Play Anywhere", "Retrocompatibilidad", "Comprueba condiciones"), "biblioteca"),
@@ -55,7 +55,10 @@ def crear(tema_id, directorio, formato, cantidad, escenas=None):
         acento=((58,222,215),(111,151,255),(239,108,184),(241,196,83))[i%4]
         for j in range(0,h,36):
             d.line((0,j,w,j),fill=(19,33,53),width=1)
-        d.text((w//2,int(h*.13)),titulo,anchor="mm",font=font(30 if w==720 else 38),fill=(235,245,255))
+        titulo_font=font(30 if w==720 else 38)
+        while d.textlength(titulo,font=titulo_font)>w*.86 and titulo_font.size>14:
+            titulo_font=font(titulo_font.size-2)
+        d.text((w//2,int(h*.13)),titulo,anchor="mm",font=titulo_font,fill=(235,245,255))
         cx,cy=w//2,int(h*.43)
         r=min(w,h)//5
         if estilo=="hielo":
@@ -71,10 +74,22 @@ def crear(tema_id, directorio, formato, cantidad, escenas=None):
                 d.rounded_rectangle((x,cy-r//2-k*r//5,x+int(w*.14),cy+r//2),radius=10,fill=acento if k==i%4 else (48,82,120))
             d.text((cx,cy+r), "Resumen personal · datos ilustrativos",anchor="mm",font=font(19),fill=(220,235,245))
         elif estilo=="recompensas":
-            for k in range(4):
-                x=int(w*.13+k*w*.19)
-                y=cy+int(r*.65)-int(r*(.4+k*.28))
-                d.rounded_rectangle((x,y,x+int(w*.14),cy+int(r*.65)),radius=12,fill=acento if k==i%4 else (48,82,120))
+            # Comparación de extremos descritos en el catálogo, no interpolar
+            # valores mensuales que no constan en los hechos del guion.
+            for k,(valor,rotulo) in enumerate(((1000,"Inicio"),(1600,"Tras 12 meses"))):
+                x=int(w*(.22+.35*k))
+                y=cy+int(r*.7)-int(r*1.6*valor/1600)
+                d.rounded_rectangle((x,y,x+int(w*.19),cy+int(r*.7)),radius=12,fill=acento if k==i%2 else (48,82,120))
+                d.text((x+int(w*.095),y-23),f"{valor:,}".replace(",","."),font=font(23),anchor="mm",fill=(245,249,255))
+                d.text((x+int(w*.095),cy+int(r*.7)+24),rotulo,font=font(18),anchor="mm",fill=(220,235,245))
+        elif estilo=="bloques":
+            paso=r//2
+            for k in range(3):
+                for j in range(2+(k==i%3)):
+                    x=cx-r+k*paso
+                    y=cy+r//2-j*paso
+                    d.rectangle((x,y,x+paso-3,y+paso-3),fill=(65,145,91) if j==0 else (139,107,74),outline=(210,235,208),width=2)
+            d.text((cx,cy+r),"Esquema de construcción",font=font(20),anchor="mm",fill=(220,235,245))
         elif estilo=="racha":
             for k in range(3):
                 x=int(w*(.23+.27*k))
