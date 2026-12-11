@@ -30,6 +30,13 @@ def comprobar(plan, selector=None, adaptar=None, persistir=False):
         else:
             with TemporaryDirectory() as d:
                 r=preparar(plan,escenas,d,descargar_imagenes,crear,declaradas)
+        if persistir and os.getenv("PF131_AUDITORIA")=="1" and tema.startswith("pf-nav26-"):
+            from banco_preflight_pf124 import cargar
+            from auditoria_semantica_pf131 import banco
+            recursos,originales=cargar(plan,raiz())
+            if originales:
+                raise RuntimeError("PF-131: se necesitan recursos reales")
+            banco(plan,recursos,declaradas)
         return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(declaradas),"ilustraciones_especificas":r["originales"],
                 "imagenes_validadas":r["distintas"],"recursos_preservados":persistir,"nota":"Gráficos originales no son gameplay; revisión humana pendiente."}
     if adaptar is None:
