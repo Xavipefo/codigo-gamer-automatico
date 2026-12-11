@@ -1,0 +1,73 @@
+name: "PF-123 - Short y documental piloto privados"
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf123_pilotos_privados.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf123-pilotos-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      falta_short: ${{ steps.validar.outputs.falta_short }}
+      falta_largo: ${{ steps.validar.outputs.falta_largo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest -v test_pf120_preflight test_pf122_recursos test_pf121_banco
+      - id: validar
+        env:
+          PF_ROCKSTAR_MEDIA: "1"
+        run: |
+          python - <<'PY'
+          import json,os
+          from editorial import cargar_elegibles,cargar_historial,preparar_plan
+          from preflight_visual_pf120 import comprobar
+          temas={t["id"]:t for t in cargar_elegibles()}
+          usados={(x["tema_id"],x["formato"]) for x in cargar_historial() if x.get("estado") in ("subido","publicado")}
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for ident,formato in [["pf-nav26-ps-wrapup","short"],["pf-nav26-minecraft-guia-deep-freeze","largo"]]:
+                  falta=(ident,formato) not in usados
+                  if falta:
+                      _,_,plan=preparar_plan(temas[ident],formato)
+                      r=comprobar(plan)
+                      assert r["imagenes_validadas"]>=3
+                  out.write(f"falta_{formato}={'true' if falta else 'false'}\n")
+          PY
+  short:
+    needs: comprobar
+    if: needs.comprobar.outputs.falta_short == 'true'
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-ps-wrapup
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  largo:
+    needs: [comprobar, short]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && (needs.short.result == 'success' || needs.short.result == 'skipped') && needs.comprobar.outputs.falta_largo == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-minecraft-guia-deep-freeze
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit

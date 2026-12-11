@@ -7884,5 +7884,72 @@
     "visuales_preferidos": [],
     "visuales_ilustrativos": true,
     "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay."
+  },
+  {
+    "id": "pf-nav26-minecraft-guia-deep-freeze",
+    "titulo": "Minecraft Deep Freeze: guía de cuevas, hielo y construcción",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "largo"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "gancho": "Deep Freeze no solo añade bloques: cambia la exploración de las cuevas heladas.",
+    "contexto": "Guía explicativa de las novedades anunciadas en la actualización de diciembre, con especial atención a Bedrock 26.70.",
+    "hechos": [
+      {
+        "texto": "Deep Freeze está disponible en Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      },
+      {
+        "texto": "Las cuevas de hielo contienen cristales que emiten luz y carámbanos que pueden caer.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los cristales pueden aparecer sobre hielo compacto y se rompen si se retira el bloque que los sostiene.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los carámbanos pueden causar daño cuando caen y crecen en condiciones de poca luz.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "El Frostbite lanza bolas de hielo que producen daño y empuje.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "El efecto de congelación reduce la altura del salto y puede causar daño; la armadura de cuero evita la acumulación de congelación, pero no elimina el efecto.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los ladrillos de nieve y de hielo compacto son decorativos y no se derriten.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "La calcita incorpora variantes decorativas, entre ellas escaleras, losas y pilares.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Un cofre sobre el tocadiscos permite reproducir discos musicales en el orden de sus espacios.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      }
+    ],
+    "esquema_largo": [
+      "Contexto y versiones de Deep Freeze",
+      "Exploración de las cuevas heladas",
+      "Cristales de hielo y su función como fuente luminosa",
+      "Carámbanos: crecimiento y riesgo de caída",
+      "Frostbite y bolas de hielo",
+      "Congelación y protección con cuero: qué hace y qué no",
+      "Construcción con nieve, hielo compacto y calcita",
+      "Listas musicales con tocadiscos y resumen práctico"
+    ],
+    "documental_profundo": false,
+    "texto_miniatura": "GUÍA DEEP FREEZE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía basada en las notas oficiales de Deep Freeze. Las ilustraciones originales son explicaciones visuales, no gameplay ni capturas del juego."
   }
 ]
