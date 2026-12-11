@@ -28,6 +28,11 @@ def main():
             dato["revision_humana_pendiente"]=True
         except (OSError,ValueError,KeyError,TypeError):
             dato["auditoria_visual"]="pendiente"
+    from revision_privada_pf147 import es_piloto
+    if es_piloto(dato["tema_id"]):
+        dato["derechos_pendientes"]=True
+        dato["no_programar"]=True
+        dato["listas_estado"]="excluido_revision"
     historial=json.loads(HISTORIAL.read_text(encoding="utf-8")) if HISTORIAL.exists() else []
     if not isinstance(historial,list):
         raise ValueError("Historial no válido")
