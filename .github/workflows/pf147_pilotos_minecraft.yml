@@ -1,4 +1,4 @@
-name: PF-147 - Generar dos Shorts Minecraft en revisión privada
+name: PF-147.1 - Generar dos Shorts Minecraft en revisión privada
 on:
   push:
     branches: [main]
@@ -60,7 +60,9 @@ jobs:
                   ok=True
                   print(tema,"listo para auditoría semántica y borrador privado",flush=True)
               except Exception as e:
-                  print(tema,"bloqueado",type(e).__name__,flush=True)
+                  msg=str(e)
+                  seguro=msg if msg.startswith(("Más de 5000","Paginación repetida","BLOQUEADO:","No se pudo identificar","No se pudo localizar","PF-147:","PF-127:","PF-124:","No se pudo validar","ya registrado")) else type(e).__name__
+                  print(tema,"bloqueado",seguro,flush=True)
               with open(os.environ["GITHUB_OUTPUT"],"a") as out:
                   out.write(f"{clave}={'true' if ok else 'false'}\n")
           PY
