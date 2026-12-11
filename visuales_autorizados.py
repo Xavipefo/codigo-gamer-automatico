@@ -106,7 +106,7 @@ def descargar_imagenes(tema_id, directorio):
         destino = directorio / f"autorizada_{i}.png"
         try:
             req = urllib.request.Request(
-                item["url"], headers={"User-Agent":"PixelFerozRightsChecked/1.0"}
+                item["url"], headers={"User-Agent":"PixelFerozRightsChecked/1.1 (https://github.com/Xavipefo/codigo-gamer-automatico)"}
             )
             with opener.open(req, timeout=30) as r:
                 tipo = r.headers.get("Content-Type","").lower()
