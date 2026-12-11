@@ -13,6 +13,21 @@ def main():
     dato=json.loads(archivo.read_text(encoding="utf-8"))
     if dato.get("estado")!="subido" or dato.get("privacidad_verificada")!="private":
         raise ValueError("Sólo se registran subidas con estado privado verificado")
+    # La subida ya se ha realizado: registrar siempre el ID incluso si falta
+    # algún informe. No volver a subir para reparar una incidencia de auditoría.
+    if dato.get("tema_id","").startswith("pf-nav26-"):
+        try:
+            import hashlib
+            informe=json.loads((OUT/"informe_pf131.json").read_text(encoding="utf-8"))
+            with (OUT/("pixel_feroz_"+dato["formato"]+".mp4")).open("rb") as f:
+                huella=hashlib.file_digest(f,"sha256").hexdigest()
+            ok=(informe["tema"]==dato["tema_id"] and informe["video_sha256"]==huella
+                and bool(informe["resultados"]) and all(x.get("estado")=="apto_modelo" for x in informe["resultados"])
+                and (dato["formato"]!="largo" or len(informe.get("variantes_ab",[]))==3))
+            dato["auditoria_visual"]="pf131_aprobada" if ok else "pendiente"
+            dato["revision_humana_pendiente"]=True
+        except (OSError,ValueError,KeyError,TypeError):
+            dato["auditoria_visual"]="pendiente"
     historial=json.loads(HISTORIAL.read_text(encoding="utf-8")) if HISTORIAL.exists() else []
     if not isinstance(historial,list):
         raise ValueError("Historial no válido")
