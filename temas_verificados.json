@@ -8515,5 +8515,180 @@
     "visuales_ilustrativos": false,
     "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.",
     "revision_editorial_privada": true
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "largo"
+    ],
+    "documental_profundo": false,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
+    "id": "pf151-documental-historia-021-027",
+    "titulo": "GTA VI HISTORIA: capítulos 021–027 | De Tourist Trap a Moses",
+    "prioridad": 990,
+    "gancho": "Una trampa cambia la vida de Jason y Lucia: siete capítulos desde Tourist Trap hasta Moses.",
+    "contexto": "Recapitulación narrada de los siete Shorts 021–027 registrados en el canal. No afirma orden obligatorio ni nueva comprobación de gameplay.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal.",
+        "fuente": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera.",
+        "fuente": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos.",
+        "fuente": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera.",
+        "fuente": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida.",
+        "fuente": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia.",
+        "fuente": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/"
+      },
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos.",
+        "fuente": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+      }
+    ],
+    "esquema_largo": [
+      "Introducción y aviso de spoilers",
+      "GTA VI HISTORIA #021 — Tourist Trap: la oferta de Mattia",
+      "GTA VI HISTORIA #022 — What's in the Bag?: el misterio de la bolsa",
+      "GTA VI HISTORIA #023 — Take Care of Jason: Lucia cuida de Jason",
+      "GTA VI HISTORIA #024 — Overnight Charges: la deuda del motel",
+      "GTA VI HISTORIA #025 — Just Moved In: empezar de nuevo",
+      "GTA VI HISTORIA #026 — Girl's Trip: la búsqueda de ayuda",
+      "GTA VI HISTORIA #027 — Moses: un nuevo aliado",
+      "Recapitulación sin adelantar el episodio 028"
+    ],
+    "escenas_largas": [
+      "Este documental reúne los episodios veintiuno al veintisiete de nuestra serie de GTA VI. Contiene spoilers de esas entregas, desde la trampa de Mattia hasta el encuentro con Moses. Seguimos el orden editorial de Píxel Feroz, no una numeración oficial de misiones. Las imágenes de Rockstar son ilustrativas y no corresponden necesariamente al momento narrado. La recapitulación se basa en los resúmenes y fuentes de los siete episodios anteriores.",
+      "Capítulo veintiuno, Tourist Trap. Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal. El encargo, que parecía una oportunidad, se convierte en el punto de ruptura de esta etapa. La pareja ya no puede limitarse a resolver trabajos pendientes: ahora la prioridad es escapar y buscar refugio. El episodio marca el paso de una situación de aparente control a otra de incertidumbre.",
+      "Capítulo veintidós, What's in the Bag? Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera. La bolsa introduce preguntas que todavía no tienen una respuesta definitiva en este tramo. No sabemos por esos objetos solos quién controla lo ocurrido ni qué información guarda el disco. El relato cambia de perspectiva al dejar que Lucia tome la iniciativa mientras Jason se recupera.",
+      "Capítulo veintitrés, Take Care of Jason. Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos. No se trata de un encargo aislado que quede resuelto de inmediato. El cuidado de Jason acompaña las demás actividades de Lucia y permite que la relación de ambos se vea también fuera de los momentos de acción. La necesidad de encontrar recursos y mantener el refugio sigue presente.",
+      "Capítulo veinticuatro, Overnight Charges. Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera. La escena pone de relieve que el refugio tiene un coste. El collar es una posibilidad condicionada por las decisiones anteriores, no un acontecimiento obligatorio para todos los jugadores. El dinero y el alojamiento se convierten en asuntos tan importantes como las amenazas que llevaron a la pareja hasta aquí.",
+      "Capítulo veinticinco, Just Moved In. Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida. Es un contraste con la tensión de los primeros episodios de este recopilatorio. Las compras y el cuidado de la habitación muestran una pareja que intenta recuperar cierta normalidad. Lucia ocupa el centro de la narración, no solo por los peligros que afronta, sino por las responsabilidades que ha asumido.",
+      "Capítulo veintiséis, Girl's Trip. Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia. La aparición de Vicki conecta la necesidad inmediata de Jason con una nueva red de relaciones para Lucia. La ciudad deja de ser solamente un lugar donde esconderse y empieza a ofrecer contactos. El episodio prepara el siguiente encuentro sin adelantar lo que ocurrirá después.",
+      "Capítulo veintisiete, Moses. Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos. El taller introduce una nueva posibilidad de movilidad y de interacción con el negocio de vehículos. En términos narrativos, Lucia dispone de más autonomía para afrontar los siguientes encargos. El encuentro cierra esta recapitulación, pero no resuelve los interrogantes de la bolsa ni los problemas que originaron la huida.",
+      "Así termina nuestro recorrido de siete episodios: una trampa, una retirada, la recuperación de Jason y los nuevos contactos de Lucia. El hilo común es el cambio de responsabilidades dentro de la pareja. De momento nos detenemos en Moses, sin mezclar misiones posteriores ni presentar imágenes promocionales como escenas reales. Si quieres seguir la historia en su orden editorial, encontrarás los episodios individuales de Píxel Feroz en la serie."
+    ],
+    "capitulos_recopilados": [
+      "historia-gtavi-021",
+      "historia-gtavi-022",
+      "historia-gtavi-023",
+      "historia-gtavi-024",
+      "historia-gtavi-025",
+      "historia-gtavi-026",
+      "historia-gtavi-027"
+    ],
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/",
+      "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/",
+      "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/take-care-of-jason",
+      "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough",
+      "https://www.gtabase.com/gta-6/missions/overnight-charges",
+      "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+      "https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/",
+      "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/girls-trip",
+      "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/moses"
+    ],
+    "spoilers": true,
+    "texto_miniatura": "HISTORIA 21–27",
+    "miniatura_opciones": [
+      "HISTORIA 21–27",
+      "LA TRAMPA DE MATTIA",
+      "7 CAPÍTULOS"
+    ],
+    "titulos_experimento": [
+      "GTA VI HISTORIA: capítulos 021–027 en un documental",
+      "GTA VI: de Tourist Trap a Moses | Historia 21–27",
+      "Jason y Lucia tras la trampa | GTA VI Historia 21–27"
+    ],
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "brian",
+      "cal",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "portada_categoria": "duo",
+    "portada_paleta": "fucsia",
+    "descripcion_personalizada": "SPOILERS de los episodios 021–027. Recapitulación original del canal basada en los siete Shorts y sus fuentes. Imágenes oficiales ilustrativas, no gameplay de las misiones. Numeración editorial, no orden obligatorio. Revisión humana antes de publicar."
   }
 ]
