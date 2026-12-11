@@ -169,6 +169,10 @@ def descargar_imagenes(tema_id, directorio):
                     data = r.read(LIMITE_IMAGEN + 1)
                 if len(data) > LIMITE_IMAGEN or len(data) < 150:
                     raise ValueError("Imagen vacía o demasiado grande")
+                if item.get("git_blob_sha"):
+                    import hashlib
+                    if hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()!=item["git_blob_sha"]:
+                        raise ValueError("PF-149: captura de documentación distinta de la verificada")
                 if item.get("sha256"):
                     import hashlib
                     if hashlib.sha256(data).hexdigest()!=item["sha256"]:
@@ -210,7 +214,7 @@ def descargar_imagenes(tema_id, directorio):
 
 def creditos_para_descripcion(tema_id):
     return list(dict.fromkeys(
-        (f"{x['credito']} — {x['fuente_publica']}" + (f" — {x['licencia_url']} (recorte, escala y montaje editorial)" if x.get("licencia_url") else "")) for x in catalogo(tema_id)
+        (f"{x['credito']} — {x['fuente_publica']}" + (f" — {x['licencia_url']} (recorte, escala y montaje editorial)" if x.get("licencia_url") else "") + (" — "+x["nota"] if x.get("nota") else "") + ("\n"+x["licencia_texto"] if x.get("licencia_texto") else "")) for x in catalogo(tema_id)
     ))
 
 
