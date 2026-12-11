@@ -1,0 +1,91 @@
+name: PF-125 - Recuperar tres Shorts pendientes semana 14-20 diciembre
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf125_recuperar_semana_14_20.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest -v test_pf120_preflight test_pf122_recursos test_pf124_banco test_pf121_banco
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          from preparar_contenido import validar_tema
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x.get("tema_id"),x.get("formato")) for x in hist if x.get("estado") in ("subido","publicado")}
+          cola=json.load(open("colas/shorts.json"))
+          plan=json.load(open("colas/plan_semana_14_20_diciembre_2026.json"))
+          previstos={x["tema_id"] for x in plan["shorts"]}
+          assert plan["publicacion_automatica"] is False
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for i,ident in enumerate(["pf-nav26-xbox-gamepass-dic","pf-nav26-minecraft-frostbite","pf-nav26-xbox-devkit"],1):
+                  t=validar_tema(temas[ident])
+                  assert ident in previstos and "short" in t["formatos"] and not t.get("publicacion_automatica",False)
+                  falta=(ident,"short") not in usados
+                  assert not falta or ident in cola
+                  f.write(f"falta{i}={'true' if falta else 'false'}\n")
+          PY
+  video1:
+    name: "Short - pf-nav26-xbox-gamepass-dic"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-xbox-gamepass-dic
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video2:
+    name: "Short - pf-nav26-minecraft-frostbite"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-frostbite
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video3:
+    name: "Short - pf-nav26-xbox-devkit"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-xbox-devkit
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
