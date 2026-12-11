@@ -1,4 +1,4 @@
-name: PF-136 - Validación real del nuevo montaje y auditoría visual
+name: PF-136.1 - Validación real del nuevo montaje y auditoría visual
 on:
   push:
     branches: [main]
