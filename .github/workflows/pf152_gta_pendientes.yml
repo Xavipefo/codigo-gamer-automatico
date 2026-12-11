@@ -1,0 +1,90 @@
+name: PF-152 - Shorts GTA pendientes semana 14-20 diciembre
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf152_gta_pendientes.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf152-gta-pendientes
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          from preparar_contenido import validar_tema
+          ids=["gta6-port-gellhorn-galeria","gta6-grassrivers-oficial","gta6-ambrosia-imagenes","gta6-mount-kalaga-parque"]
+          temas={t["id"]:t for t in json.load(open("temas_verificados.json"))}
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in hist if x.get("estado") in ("subido","publicado")}
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,ident in enumerate(ids,1):
+                  assert "short" in validar_tema(temas[ident])["formatos"]
+                  out.write(f"falta{i}={'false' if (ident,'short') in usados else 'true'}\n")
+          PY
+  video1:
+    name: "Short - gta6-port-gellhorn-galeria"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-port-gellhorn-galeria
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  video2:
+    name: "Short - gta6-grassrivers-oficial"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-grassrivers-oficial
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  video3:
+    name: "Short - gta6-ambrosia-imagenes"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-ambrosia-imagenes
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  video4:
+    name: "Short - gta6-mount-kalaga-parque"
+    needs: [comprobar,video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-mount-kalaga-parque
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
