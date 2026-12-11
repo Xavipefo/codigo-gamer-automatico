@@ -1,0 +1,220 @@
+name: PF-126 - Validar listas, auditar banco real y recuperar vídeos privados
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf126_auditar_recuperar.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      apto1: ${{ steps.banco.outputs.apto1 }}
+      apto2: ${{ steps.banco.outputs.apto2 }}
+      apto3: ${{ steps.banco.outputs.apto3 }}
+      apto4: ${{ steps.banco.outputs.apto4 }}
+      apto5: ${{ steps.banco.outputs.apto5 }}
+      apto6: ${{ steps.banco.outputs.apto6 }}
+      apto7: ${{ steps.banco.outputs.apto7 }}
+      apto8: ${{ steps.banco.outputs.apto8 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias de prueba
+        run: python -m pip install -r requirements.txt
+      - name: Validar sin subir
+        run: |
+          python -m py_compile *.py
+          python -m unittest -v test_pf126 test_pf124_banco test_pf120_preflight test_portadas_gta_neon test_experimentos_portadas test_subida_segura
+      - name: Verificar los nombres de las nueve listas sin escribir en YouTube
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        continue-on-error: true
+        run: python playlists_pf126.py --verificar
+      - name: Comprobar material real, visibilidad actual y duplicados
+        id: banco
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_ROCKSTAR_MEDIA: "1"
+        run: |
+          python - <<'PY'
+          import json,os,tempfile
+          from pathlib import Path
+          from editorial import cargar_elegibles,preparar_plan
+          from franquicias_pf126 import exige_capturas
+          from preflight_visual_pf120 import comprobar
+          from visuales_autorizados import catalogo,descargar_imagenes
+          from subir_youtube_privado import cliente,verificar_identidad
+          from PIL import Image
+          import hashlib
+          temas={t["id"]:t for t in cargar_elegibles()}
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]):x for x in hist if x.get("estado") in ("subido","publicado")}
+          api=cliente()
+          verificar_identidad(api)
+          print("Permiso separado de playlists configurado:",bool(os.getenv("YOUTUBE_PLAYLIST_OAUTH_JSON")))
+          for i,(ident,formato,anterior) in enumerate([["pf-nav26-xbox-gamepass-dic","short",None],["pf-nav26-xbox-devkit","short",None],["pf-nav26-minecraft-frostbite","short",None],["pf-nav26-minecraft-hielo-pf126-corregido","short","pf-nav26-minecraft-hielo"],["pf-nav26-minecraft-guia-deep-freeze-pf126-corregido","largo","pf-nav26-minecraft-guia-deep-freeze"],["pf-nav26-fortnite-infinite-pf126-corregido","short","pf-nav26-fortnite-infinite"],["pf-nav26-fortnite-crew-pf126-corregido","short","pf-nav26-fortnite-crew"],["pf-nav26-fortnite-guia-pf126-corregido","largo","pf-nav26-fortnite-guia"]],1):
+              apto=False
+              motivo="pendiente"
+              try:
+                  if (ident,formato) in usados:
+                      motivo="ya generado; no duplicar"
+                  else:
+                      assert ident in temas and formato in temas[ident]["formatos"]
+                      if anterior:
+                          dato=usados[(anterior,formato)]
+                          video=api.videos().list(part="status",id=dato["video_id"]).execute().get("items",[])
+                          if len(video)!=1 or video[0]["status"].get("privacyStatus")!="private" or video[0]["status"].get("publishAt"):
+                              raise ValueError("Original publicado, programado o no localizable; revisar manualmente")
+                      if exige_capturas(ident):
+                          declaraciones=catalogo(ident)
+                          if len(declaraciones)<3:
+                              raise ValueError("No hay tres capturas reales autorizadas")
+                          with tempfile.TemporaryDirectory() as d:
+                              fotos=descargar_imagenes(ident,Path(d))
+                              huellas=set()
+                              for ruta,_ in fotos:
+                                  with Image.open(ruta) as im:
+                                      if min(im.size)<400:raise ValueError("Captura demasiado pequeña")
+                                      rgb=im.convert("RGB")
+                                      huellas.add(hashlib.sha256(str(rgb.size).encode()+rgb.tobytes()).hexdigest())
+                              if len(huellas)<3:
+                                  raise ValueError("Banco real insuficiente")
+                      else:
+                          _,_,plan=preparar_plan(temas[ident],formato)
+                          comprobar(plan)
+                      apto=True
+                      motivo="apto para generar en privado"
+              except Exception as e:
+                  motivo="bloqueado por preflight ("+type(e).__name__+")"
+                  if isinstance(e,ValueError) and str(e) in ("No hay tres capturas reales autorizadas","Banco real insuficiente","Original publicado, programado o no localizable; revisar manualmente"):
+                      motivo=str(e)
+              print(ident,":",motivo,flush=True)
+              with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+                  out.write(f"apto{i}={'true' if apto else 'false'}\n")
+          PY
+  video1:
+    name: "short - pf-nav26-xbox-gamepass-dic"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-xbox-gamepass-dic
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video2:
+    name: "short - pf-nav26-xbox-devkit"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-xbox-devkit
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video3:
+    name: "short - pf-nav26-minecraft-frostbite"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-frostbite
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video4:
+    name: "short - pf-nav26-minecraft-hielo-pf126-corregido"
+    needs: [comprobar,video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-hielo-pf126-corregido
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video5:
+    name: "largo - pf-nav26-minecraft-guia-deep-freeze-pf126-corregido"
+    needs: [comprobar,video4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-minecraft-guia-deep-freeze-pf126-corregido
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video6:
+    name: "short - pf-nav26-fortnite-infinite-pf126-corregido"
+    needs: [comprobar,video5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-infinite-pf126-corregido
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video7:
+    name: "short - pf-nav26-fortnite-crew-pf126-corregido"
+    needs: [comprobar,video6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-crew-pf126-corregido
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video8:
+    name: "largo - pf-nav26-fortnite-guia-pf126-corregido"
+    needs: [comprobar,video7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-fortnite-guia-pf126-corregido
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
