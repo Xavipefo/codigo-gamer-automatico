@@ -615,9 +615,11 @@ def montar(plan, guion):
                 encoding="utf-8"
             )
 
+        argumentos_portada = {"plan": plan}
+        if not usa_rockstar and imagenes_autorizadas:
+            argumentos_portada["foto_validada"] = imagenes_autorizadas[0][0]
         crear_miniatura(plan.get("texto_miniatura", plan["titulo_propuesto"]),
-                        formato, SALIDA / "miniatura.jpg", plan=plan,
-                        foto_validada=imagenes_autorizadas[0][0] if not usa_rockstar and imagenes_autorizadas else None)
+                        formato, SALIDA / "miniatura.jpg", **argumentos_portada)
         if plan["tema_id"].startswith("pf-nav26-") and not usa_rockstar:
             from banco_preflight_pf124 import clave
             informe={"tema":plan["tema_id"],"franquicia":franquicia(plan["tema_id"]),
