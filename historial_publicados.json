@@ -1599,5 +1599,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "8qHy_5fPUI8",
+    "url": "https://www.youtube.com/watch?v=8qHy_5fPUI8",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-minecraft-frostbite-pf147-piloto",
+    "formato": "short",
+    "fecha": "2026-12-11T17:32:37.953546+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf131_aprobada",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
