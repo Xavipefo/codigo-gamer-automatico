@@ -1,0 +1,126 @@
+name: PF-135 - Inventario de recuperación y piloto privado por tema
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf135_recuperacion_visual.yml"]
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: Tema original que se quiere recuperar
+        type: choice
+        required: true
+        default: pf-nav26-minecraft-hielo
+        options:
+          - pf-nav26-fortnite-infinite
+          - pf-nav26-ps-wrapup
+          - pf-nav26-minecraft-hielo
+          - pf-nav26-xbox-gamepass-dic
+          - pf-nav26-psplus-mensuales
+          - pf-nav26-psplus-catalogo
+          - pf-nav26-fortnite-crew
+          - pf-nav26-minecraft-frostbite
+          - pf-nav26-psportal
+          - pf-nav26-xbox-devkit
+          - pf-nav26-minecraft-guia-deep-freeze
+          - pf-nav26-fortnite-guia
+          - pf-nav26-suscripciones-guia
+      producir:
+        description: Generar un piloto privado SOLO si el banco es apto
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    outputs:
+      apto: ${{ steps.inventario.outputs.apto }}
+      tema: ${{ steps.inventario.outputs.tema }}
+      formato: ${{ steps.inventario.outputs.formato }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
+      - name: Validar código sin subir
+        run: python -m unittest discover -s . -p 'test_*.py' -v
+      - name: Inventario y protección de vídeos existentes
+        id: inventario
+        env:
+          PF127_BANCO_REAL: "1"
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          SELECCION: ${{ inputs.tema || 'pf-nav26-minecraft-hielo' }}
+          PRODUCIR: ${{ inputs.producir || false }}
+        run: |
+          python - <<'PY'
+          import json,os,tempfile
+          from pathlib import Path
+          from banco_multimedia_pf127 import exigir_cobertura
+          from visuales_autorizados import catalogo,descargar_imagenes
+          from banco_preflight_pf124 import preparar
+          from editorial import cargar_elegibles
+          from subir_youtube_privado import cliente,verificar_identidad
+          plan=[["pf-nav26-fortnite-infinite","short"],["pf-nav26-ps-wrapup","short"],["pf-nav26-minecraft-hielo","short"],["pf-nav26-xbox-gamepass-dic","short"],["pf-nav26-psplus-mensuales","short"],["pf-nav26-psplus-catalogo","short"],["pf-nav26-fortnite-crew","short"],["pf-nav26-minecraft-frostbite","short"],["pf-nav26-psportal","short"],["pf-nav26-xbox-devkit","short"],["pf-nav26-minecraft-guia-deep-freeze","largo"],["pf-nav26-fortnite-guia","largo"],["pf-nav26-suscripciones-guia","largo"]]
+          hist=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]):x for x in hist if x.get("estado") in ("subido","publicado")}
+          elegibles={t["id"]:t for t in cargar_elegibles()}
+          seleccion=os.environ["SELECCION"]
+          salida={"apto":"false","tema":"","formato":""}
+          for original,formato in plan:
+              candidato=original+"-pf126-corregido" if (original,formato) in usados else original
+              motivo="pendiente"
+              try:
+                  if (candidato,formato) in usados:
+                      motivo="ya generado; no duplicar"
+                  else:
+                      if candidato not in elegibles:
+                          raise RuntimeError("Tema no vigente")
+                      fichas=catalogo(candidato)
+                      exigir_cobertura(candidato,fichas)
+                      if original==seleccion and os.environ["PRODUCIR"]=="true":
+                          if (original,formato) in usados:
+                              api=cliente()
+                              verificar_identidad(api)
+                              items=api.videos().list(part="status",id=usados[(original,formato)]["video_id"]).execute().get("items",[])
+                              if len(items)!=1 or items[0]["status"].get("privacyStatus")!="private" or items[0]["status"].get("publishAt"):
+                                  raise RuntimeError("Original publicado, programado o no localizable")
+                          with tempfile.TemporaryDirectory() as d:
+                              preparar({"tema_id":candidato,"formato":formato},[],d,descargar_imagenes,None,fichas)
+                          salida={"apto":"true","tema":candidato,"formato":formato}
+                      motivo="cobertura declarada apta; falta validación semántica real"
+              except Exception as e:
+                  motivo="bloqueado ("+type(e).__name__+")"
+                  if isinstance(e,RuntimeError) and str(e).startswith(("PF-127:","Tema no vigente","Original publicado")):
+                      motivo=str(e)
+              print(original,formato,":",motivo,flush=True)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for k,v in salida.items():
+                  f.write(f"{k}={v}\n")
+          PY
+  piloto:
+    needs: comprobar
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.producir && needs.comprobar.outputs.apto == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: ${{ needs.comprobar.outputs.formato }}
+      tema: ${{ needs.comprobar.outputs.tema }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
