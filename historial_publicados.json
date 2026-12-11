@@ -1584,5 +1584,20 @@
     "miniatura_confirmada": true,
     "listas_estado": "pendientes",
     "listas_incidencia": "RuntimeError"
+  },
+  {
+    "video_id": "l8lxa5CaLPI",
+    "url": "https://www.youtube.com/watch?v=l8lxa5CaLPI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-minecraft-hielo-pf147-piloto",
+    "formato": "short",
+    "fecha": "2026-12-11T17:24:31.606382+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf131_aprobada",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
