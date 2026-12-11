@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-11",
-  "run_id": 48856899241,
-  "nota": "257 asignaciones de archivos comprobados por descarga y SHA; NO acreditan licencia ni pertinencia de todos los archivos. Conservar separados de catalogo_pf127.json.",
+  "run_id": 48860144157,
+  "nota": "Referencias comprobadas por descarga y SHA; NO acreditan licencia ni pertinencia de todos los archivos. Conservar separados de catalogo_pf127.json.",
   "recursos": [
     {
       "tema": "pf-nav26-psplus-mensuales",
@@ -640,6 +640,18 @@
       "bytes": 100119
     },
     {
+      "tema": "pf-nav26-fortnite-infinite",
+      "url": "https://fortniteinsider.gg/wp-content/uploads/2026/12/fortnite-infinite-202612051117.webp",
+      "fuente": "https://fortniteinsider.gg/infinite/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1200,
+      "alto": 675,
+      "sha256": "210cdf58ea6de1c03e6f03b1f5117c13a9883c34a4f70887724ac8d13aef682b",
+      "bytes": 96230
+    },
+    {
       "tema": "pf-nav26-psplus-mensuales",
       "url": "https://blog.playstation.com/tachyon/2026/11/bc4af3b9af7eabe20204f2228edee81050b007ef.jpg",
       "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker",
@@ -806,6 +818,138 @@
       "alto": 1080,
       "sha256": "4ee549c9f90e2fa048eed642ff6860455849549bc054ce4c7e748a903f99fce3",
       "bytes": 797242
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://brand.tonyhawkthegame.com/content/dam/atvi/tony-hawk/chicago/meta/thps-primary-key-art-meta.png",
+      "fuente": "https://brand.tonyhawkthegame.com/content/atvi/tony-hawk/brand/web/en/home.html",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "2515a752228aedf1e02fb8ffb58071f2796b10b2c863a6ca4d2b7fbbdd38de28",
+      "bytes": 812970
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://static.bandainamcoent.eu/high/dragon-ball/dragonball-xenoverse-2/00-page-setup/dbxv2_banner.jpg",
+      "fuente": "https://en.bandainamcoent.eu/dragon-ball/dragon-ball-xenoverse-2/press",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 650,
+      "sha256": "09951ce4ec239c6a5438989e2d76f3aeb0a5495eefed712ddc712a9cdf6c23d9",
+      "bytes": 194185
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/6_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "0e22e3085182be16a908dcd630f68231e621cb24def776aca7c3f57511f64705",
+      "bytes": 73828
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/6_1-p-800.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 800,
+      "alto": 450,
+      "sha256": "39fdee135660d932705066c2e1317d31639a95cbf08c21ddc8c9f0b8636b5af0",
+      "bytes": 13736
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/6_1-p-1080.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1080,
+      "alto": 608,
+      "sha256": "ff23995b2353898b3de37d46f9b092f945e71d1aecd48938dfb743566b3a62eb",
+      "bytes": 25512
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/6_1-p-1600.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1600,
+      "alto": 900,
+      "sha256": "fdd30cbd9c64253f5ab42e5b6b1eea63a9759dde6a31cc5e12736e69d31c0fc8",
+      "bytes": 51502
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/5_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "1bd11b9e6d05cee8c68993d2672acda769c9817a18bef0c02adb6bbdea8c0a88",
+      "bytes": 76200
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/5_1-p-800.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 800,
+      "alto": 450,
+      "sha256": "03149f76274d9b87335174ad84438fb7a109a7188f6402f051fc4f81d6236391",
+      "bytes": 17038
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/5_1-p-1080.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1080,
+      "alto": 608,
+      "sha256": "d3008beb60442489a7d7f8ef40952f311863fe2a74f3a79b9606b52c33fab728",
+      "bytes": 28534
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/5_1-p-1600.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1600,
+      "alto": 900,
+      "sha256": "2116f5670735d57c5429931f220f7db242ba0fb374af3706ccc3d72f517f24d4",
+      "bytes": 56224
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "url": "https://amnesiathebunker.com/images/3_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "6837fa5342cb9cfa58b9d1d0a5dafd7d74528a7a5d0c819b89b69e3c9bcd0f53",
+      "bytes": 55034
     },
     {
       "tema": "pf-nav26-psplus-catalogo",
@@ -1262,6 +1406,18 @@
       "alto": 612,
       "sha256": "2c08dd7178744c2d9698d2f0a97a40716e39a9bbf4f8e84ed1c4b6c732e409f3",
       "bytes": 81788
+    },
+    {
+      "tema": "pf-nav26-fortnite-guia",
+      "url": "https://fortniteinsider.gg/wp-content/uploads/2026/12/fortnite-infinite-202612051117.webp",
+      "fuente": "https://fortniteinsider.gg/infinite/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1200,
+      "alto": 675,
+      "sha256": "210cdf58ea6de1c03e6f03b1f5117c13a9883c34a4f70887724ac8d13aef682b",
+      "bytes": 96230
     },
     {
       "tema": "pf-nav26-suscripciones-guia",
@@ -1912,6 +2068,18 @@
       "bytes": 90126
     },
     {
+      "tema": "pf-nav26-psportal",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/PlayStation_Portal.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal.jpg",
+      "etiqueta_fuente": "portal pantalla dispositivo portatil",
+      "tipo_declarado": "documentacion_o_foto_licenciada",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1280,
+      "alto": 423,
+      "sha256": "ab60af720cbd81ed831ebbc014670cf0af8a8104d8bc896e5c1d2c3f0d20c8b0",
+      "bytes": 33814
+    },
+    {
       "tema": "pf-nav26-suscripciones-guia",
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2545710/8b6b1072bd6d96bd37949e4bfb8c3a229f3ef337/ss_8b6b1072bd6d96bd37949e4bfb8c3a229f3ef337.1920x1080.jpg?t=1771354447",
       "fuente": "https://store.steampowered.com/app/2545710/",
@@ -2237,6 +2405,138 @@
     },
     {
       "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://brand.tonyhawkthegame.com/content/dam/atvi/tony-hawk/chicago/meta/thps-primary-key-art-meta.png",
+      "fuente": "https://brand.tonyhawkthegame.com/content/atvi/tony-hawk/brand/web/en/home.html",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "2515a752228aedf1e02fb8ffb58071f2796b10b2c863a6ca4d2b7fbbdd38de28",
+      "bytes": 812970
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://static.bandainamcoent.eu/high/dragon-ball/dragonball-xenoverse-2/00-page-setup/dbxv2_banner.jpg",
+      "fuente": "https://en.bandainamcoent.eu/dragon-ball/dragon-ball-xenoverse-2/press",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 650,
+      "sha256": "09951ce4ec239c6a5438989e2d76f3aeb0a5495eefed712ddc712a9cdf6c23d9",
+      "bytes": 194185
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/6_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "0e22e3085182be16a908dcd630f68231e621cb24def776aca7c3f57511f64705",
+      "bytes": 73828
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/6_1-p-800.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 800,
+      "alto": 450,
+      "sha256": "39fdee135660d932705066c2e1317d31639a95cbf08c21ddc8c9f0b8636b5af0",
+      "bytes": 13736
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/6_1-p-1080.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1080,
+      "alto": 608,
+      "sha256": "ff23995b2353898b3de37d46f9b092f945e71d1aecd48938dfb743566b3a62eb",
+      "bytes": 25512
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/6_1-p-1600.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1600,
+      "alto": 900,
+      "sha256": "fdd30cbd9c64253f5ab42e5b6b1eea63a9759dde6a31cc5e12736e69d31c0fc8",
+      "bytes": 51502
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/5_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "1bd11b9e6d05cee8c68993d2672acda769c9817a18bef0c02adb6bbdea8c0a88",
+      "bytes": 76200
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/5_1-p-800.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 800,
+      "alto": 450,
+      "sha256": "03149f76274d9b87335174ad84438fb7a109a7188f6402f051fc4f81d6236391",
+      "bytes": 17038
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/5_1-p-1080.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1080,
+      "alto": 608,
+      "sha256": "d3008beb60442489a7d7f8ef40952f311863fe2a74f3a79b9606b52c33fab728",
+      "bytes": 28534
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/5_1-p-1600.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1600,
+      "alto": 900,
+      "sha256": "2116f5670735d57c5429931f220f7db242ba0fb374af3706ccc3d72f517f24d4",
+      "bytes": 56224
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://amnesiathebunker.com/images/3_1.webp",
+      "fuente": "https://amnesiathebunker.com/",
+      "etiqueta_fuente": "  ",
+      "tipo_declarado": "referencia",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "6837fa5342cb9cfa58b9d1d0a5dafd7d74528a7a5d0c819b89b69e3c9bcd0f53",
+      "bytes": 55034
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
       "fuente": "https://www.playstation.com/en-us/games/astro-bot/",
       "etiqueta_fuente": "  ",
@@ -2354,6 +2654,18 @@
       "alto": 612,
       "sha256": "9e0cc7b851a56a336b24f714b75e22e1496bbcff88040448c4fc5e47a5a80dfc",
       "bytes": 90314
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/PlayStation_Portal.jpg",
+      "fuente": "https://commons.wikimedia.org/wiki/File:PlayStation_Portal.jpg",
+      "etiqueta_fuente": "portal pantalla dispositivo portatil",
+      "tipo_declarado": "documentacion_o_foto_licenciada",
+      "estado": "archivo_verificado_pendiente_permiso_y_revision",
+      "ancho": 1280,
+      "alto": 423,
+      "sha256": "ab60af720cbd81ed831ebbc014670cf0af8a8104d8bc896e5c1d2c3f0d20c8b0",
+      "bytes": 33814
     },
     {
       "tema": "pf-nav26-minecraft-hielo",
