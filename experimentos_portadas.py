@@ -40,14 +40,16 @@ def titulos_originales(plan, tema):
         propuestos = [titulo_corto(x) for x in oficiales]
     else:
         base = titulo_corto(plan["titulo_propuesto"])
-        propuesta = titulo_corto("GTA VI explicado: " + tema["texto_miniatura"])
+        from franquicias_pf126 import nombre
+        juego = nombre(plan.get("tema_id"))
+        propuesta = titulo_corto(juego + " explicado: " + tema["texto_miniatura"])
         gancho = titulo_corto(tema["gancho"])
         propuestos = [base, propuesta, gancho]
         if len(set(x.casefold() for x in propuestos)) != 3:
             propuestos = [
                 base,
-                titulo_corto("GTA VI: datos confirmados por Rockstar"),
-                titulo_corto("GTA VI: análisis de la información oficial"),
+                titulo_corto(juego + ": datos confirmados"),
+                titulo_corto(juego + ": análisis de la información oficial"),
             ]
     if any(not 8 <= len(x) <= 100 for x in propuestos):
         raise ValueError("Título A/B fuera de los límites de YouTube")
@@ -92,7 +94,14 @@ def _fondo(imagen, variante, colores):
 def crear_portada(texto, variante, formato, destino, plan=None):
     """Tres composiciones con captura real y colores neón GTA VI."""
     from portadas_gta_neon import crear_portada_gta
-    return crear_portada_gta(plan or {}, texto, formato, destino, variante=variante)
+    from franquicias_pf126 import franquicia
+    from banco_preflight_pf124 import cargar, raiz
+    import os
+    foto = None
+    if plan and franquicia(plan.get("tema_id")) != "gta_vi" and os.getenv("PF124_BANCO_VALIDADO") == "1":
+        recursos, _ = cargar(plan, raiz())
+        foto = recursos[variante % len(recursos)][0]
+    return crear_portada_gta(plan or {}, texto, formato, destino, variante=variante, foto_validada=foto)
 
 
 
@@ -105,11 +114,10 @@ def generar(plan, tema, directorio):
     if opciones and (not isinstance(opciones, list) or len(opciones) != 3):
         raise ValueError("Se requieren tres titulares cortos de portada")
     base = tema.get("texto_miniatura", plan["titulo_propuesto"])
-    rotulos = opciones if opciones else [base, "GTA VI EN DETALLE", "LOS HECHOS"]
+    from franquicias_pf126 import nombre
+    rotulos = opciones if opciones else [base, nombre(plan.get("tema_id")).upper() + " EN DETALLE", "LOS HECHOS"]
     estilo = dict(plan)
-    estilo["portada_paleta"] = tema.get("portada_paleta", plan.get("portada_paleta", "fucsia"))
-    estilo["portada_categoria"] = tema.get("portada_categoria", plan.get("portada_categoria"))
-    estilo["visuales_preferidos"] = tema.get("visuales_preferidos", plan.get("visuales_preferidos", []))
+    # Conservar exactamente el plan firmado por el preflight visual.
     for i, letra in enumerate(etiquetas):
         crear_portada(rotulos[i], i, formato,
                       directorio / f"miniatura_{letra}.jpg", plan=estilo)
