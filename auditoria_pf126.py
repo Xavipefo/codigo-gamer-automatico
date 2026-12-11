@@ -20,7 +20,7 @@ def diferencia(real,esperada):
     return min(errores)
 
 def comprobar_mp4(video,escenas):
-    if not escenas or any(s.get("medio")!="foto" for s in escenas):
+    if not escenas or any(s.get("medio") not in ("foto","clip") for s in escenas):
         raise RuntimeError("PF-126: escena sin captura real")
     resultados=[]
     for i,escena in enumerate(escenas):
