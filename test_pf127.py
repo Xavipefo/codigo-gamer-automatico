@@ -42,5 +42,6 @@ class PF127(unittest.TestCase):
     def test_candidatos_no_se_autorizan(self):
         p=Extraer()
         p.feed('<img src="https://example.org/captura.jpg" alt="Frostbite">')
-        self.assertEqual(p.items,[("https://example.org/captura.jpg","Frostbite")])
+        p.feed('<img src="https://example.org/otra.jpg" alt><meta property="og:image" content>')
+        self.assertEqual(p.items,[("https://example.org/captura.jpg","Frostbite"),("https://example.org/otra.jpg","")])
         self.assertEqual(recursos("pf-nav26-minecraft-frostbite"),[])
