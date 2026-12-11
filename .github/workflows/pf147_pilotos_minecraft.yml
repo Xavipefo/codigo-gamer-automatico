@@ -1,0 +1,92 @@
+name: PF-147 - Generar dos Shorts Minecraft en revisión privada
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf147_pilotos_minecraft.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      hielo: ${{ steps.banco.outputs.hielo }}
+      frostbite: ${{ steps.banco.outputs.frostbite }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
+      - name: Pruebas sin subir
+        run: |
+          python -m py_compile *.py
+          python -m unittest -v test_pf147_revision test_pf137_recuperacion test_pf130_133 test_pf126
+      - name: Verificar archivos y banco por tema antes de generar
+        id: banco
+        env:
+          PF147_REVISION_PRIVADA: "1"
+          PF127_BANCO_REAL: "1"
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python - <<'PY'
+          import json,os,tempfile
+          from pathlib import Path
+          from visuales_autorizados import catalogo,descargar_imagenes
+          from banco_multimedia_pf127 import exigir_cobertura
+          from banco_preflight_pf124 import preparar
+          from subir_youtube_privado import cliente,verificar_identidad,rechazar_subida_duplicada
+          hist=json.load(open("historial_publicados.json"))
+          api=cliente()
+          verificar_identidad(api)
+          for clave in ("hielo","frostbite"):
+              tema="pf-nav26-minecraft-"+clave+"-pf147-piloto"
+              ok=False
+              try:
+                  if any(x.get("tema_id")==tema for x in hist):raise RuntimeError("ya registrado")
+                  rechazar_subida_duplicada(api,tema,"short")
+                  fichas=catalogo(tema)
+                  exigir_cobertura(tema,fichas)
+                  with tempfile.TemporaryDirectory() as d:
+                      preparar({"tema_id":tema,"formato":"short"},[],d,descargar_imagenes,None,fichas)
+                  ok=True
+                  print(tema,"listo para auditoría semántica y borrador privado",flush=True)
+              except Exception as e:
+                  print(tema,"bloqueado",type(e).__name__,flush=True)
+              with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+                  out.write(f"{clave}={'true' if ok else 'false'}\n")
+          PY
+  hielo:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.hielo == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-hielo-pf147-piloto
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  frostbite:
+    needs: [comprobar,hielo]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.frostbite == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-minecraft-frostbite-pf147-piloto
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
