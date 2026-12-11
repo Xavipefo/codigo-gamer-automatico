@@ -35,10 +35,25 @@ def catalogo(tema_id):
     elementos = datos.get(tema_id, datos.get(original_id, []))
     if not isinstance(elementos, list):
         raise ValueError("El banco por tema debe ser una lista")
-    if os.getenv("PF127_BANCO_REAL")=="1":
+    estricto=os.getenv("PF127_BANCO_REAL")=="1" and tema_id.startswith("pf-nav26-")
+    if estricto:
+        from banco_multimedia_pf127 import recursos,normalizar_id
+        from video_material import catalogo_clips
+        compartidos=datos.get("_banco",[])
+        if not isinstance(compartidos,list) or not all(isinstance(x,dict) and isinstance(x.get("temas"),list) for x in compartidos):
+            raise ValueError("PF-133: banco compartido de imágenes inválido")
+        elementos=elementos+[x for x in compartidos if normalizar_id(tema_id) in x["temas"]]
+        if not all(isinstance(x,dict) and "derivado_clip" not in x for x in elementos):
+            raise ValueError("PF-133: ficha de imagen inválida")
+        elementos+=recursos(tema_id)
+        for clip in catalogo_clips(tema_id):
+            for captura in clip.get("capturas",[]):
+                elementos.append({**clip,"derivado_clip":True,"segundo":captura["segundo"],"etiquetas":captura["etiquetas"]})
+        # Identidad por archivo y fotograma; distintos instantes pueden proceder de un único vídeo.
+        elementos=list({(x.get("url"),x.get("segundo") if x.get("derivado_clip") else None):x for x in elementos}.values())
+    elif os.getenv("PF127_BANCO_REAL")=="1":
         from banco_multimedia_pf127 import recursos
-        # Primero las capturas propias/autorizadas; no se mezclan otros temas.
-        elementos = list({x.get("url"):x for x in elementos + recursos(tema_id)}.values()) if all(isinstance(x,dict) for x in elementos) else elementos
+        elementos+=recursos(tema_id)
     if len(elementos)>40:
         raise ValueError("Máximo 40 imágenes por tema")
     for i,item in enumerate(elementos):
@@ -57,12 +72,16 @@ def catalogo(tema_id):
                 raise ValueError("PF-126: captura real del juego exacto y derechos obligatorios")
         if os.getenv("PF127_BANCO_REAL")=="1" and tema_id.startswith("pf-nav26-"):
             from franquicias_pf126 import franquicia
-            if item.get("juego") != franquicia(tema_id) or item.get("tipo_material") not in ("captura_real","foto_real","interfaz_real"):
+            if item.get("origen")=="ia_original" or item.get("juego") != franquicia(tema_id) or item.get("tipo_material") not in ("captura_real","foto_real","interfaz_real"):
                 raise ValueError("PF-127: recurso no real o de otra franquicia")
             etiquetas=item.get("etiquetas")
             if not isinstance(etiquetas,list) or not etiquetas or not all(isinstance(x,str) and x.strip() for x in etiquetas):
                 raise ValueError("PF-127: faltan etiquetas de escena")
-        _validar_url_descarga(item.get("url"))
+        if item.get("derivado_clip") is True and estricto:
+            from video_material import url_segura
+            url_segura(item.get("url"))
+        else:
+            _validar_url_descarga(item.get("url"))
     return elementos
 
 
@@ -102,21 +121,41 @@ def descargar_imagenes(tema_id, directorio):
     directorio.mkdir(parents=True, exist_ok=True)
     recursos = []
     opener = urllib.request.build_opener(SinRedirecciones())
+    clips_descargados={}
     for i, item in enumerate(lista):
         destino = directorio / f"autorizada_{i}.png"
         try:
-            req = urllib.request.Request(
-                item["url"], headers={"User-Agent":"PixelFerozRightsChecked/1.1 (https://github.com/Xavipefo/codigo-gamer-automatico)"}
-            )
-            with opener.open(req, timeout=30) as r:
-                tipo = r.headers.get("Content-Type","").lower()
-                if not tipo.startswith("image/"):
-                    raise ValueError("El recurso no es una imagen")
-                data = r.read(LIMITE_IMAGEN + 1)
-            if len(data) > LIMITE_IMAGEN or len(data) < 150:
-                raise ValueError("Imagen vacía o demasiado grande")
-            temporal = destino.with_suffix(".part")
-            temporal.write_bytes(data)
+            if item.get("derivado_clip"):
+                from video_material import _download_verificado
+                from clips_multijuego_pf132 import extraer
+                url=item["url"]
+                if url not in clips_descargados:
+                    sufijo=Path(urllib.parse.urlsplit(url).path).suffix.lower()
+                    clip=directorio/"fuentes_clips"/f"fuente_{len(clips_descargados)}{sufijo}"
+                    duracion=_download_verificado(item,clip)
+                    clips_descargados[url]=(clip,duracion)
+                clip,duracion=clips_descargados[url]
+                if not 0<=item["segundo"]<duracion-.05:
+                    raise ValueError("PF-133: fotograma fuera del clip")
+                temporal=destino.with_suffix(".frame.png")
+                extraer(clip,item["segundo"],temporal)
+            else:
+                req = urllib.request.Request(
+                    item["url"], headers={"User-Agent":"PixelFerozRightsChecked/1.1 (https://github.com/Xavipefo/codigo-gamer-automatico)"}
+                )
+                with opener.open(req, timeout=30) as r:
+                    tipo = r.headers.get("Content-Type","").lower()
+                    if not tipo.startswith("image/"):
+                        raise ValueError("El recurso no es una imagen")
+                    data = r.read(LIMITE_IMAGEN + 1)
+                if len(data) > LIMITE_IMAGEN or len(data) < 150:
+                    raise ValueError("Imagen vacía o demasiado grande")
+                if item.get("sha256"):
+                    import hashlib
+                    if hashlib.sha256(data).hexdigest()!=item["sha256"]:
+                        raise ValueError("PF-133: imagen distinta de la autorizada")
+                temporal = destino.with_suffix(".part")
+                temporal.write_bytes(data)
             try:
                 with Image.open(temporal) as im:
                     im.verify()
