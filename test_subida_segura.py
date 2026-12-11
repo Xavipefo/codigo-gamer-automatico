@@ -47,6 +47,19 @@ class PruebasSubidaSegura(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "canal autorizado"):
             rechazar_subida_duplicada(api, "gta6-jason-lucia")
 
+    def test_busca_mas_de_600_videos(self):
+        api=self.crear_api_falsa("")
+        api.playlistItems().list().execute.side_effect=[
+            {"items":[{"contentDetails":{"videoId":"video_"+str(i)}}],"nextPageToken":str(i+1)} for i in range(13)
+        ]+[{"items":[]}]
+        rechazar_subida_duplicada(api,"gta6-jason-lucia")
+        self.assertEqual(api.playlistItems().list().execute.call_count,14)
+    def test_bloquea_paginacion_repetida(self):
+        api=self.crear_api_falsa("")
+        api.playlistItems().list().execute.return_value={"items":[],"nextPageToken":"misma"}
+        with self.assertRaisesRegex(RuntimeError,"Paginación repetida"):
+            rechazar_subida_duplicada(api,"gta6-jason-lucia")
+
 
 if __name__ == "__main__":
     unittest.main()
