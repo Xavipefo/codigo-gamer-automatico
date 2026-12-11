@@ -26,6 +26,14 @@ def recursos(ident):
     for f in leer(CAT)["recursos"]:
         if tema not in f["temas"] or f["estado"]!="aprobado":
             continue
+        if f.get("proveedor")=="documentacion_abierta":
+            u=urllib.parse.urlsplit(f["url"])
+            if u.hostname!="raw.githubusercontent.com" or u.scheme!="https" or not re.fullmatch(r"[a-f0-9]{40}",f.get("git_blob_sha","")) or not f.get("evidencia_licencia"):
+                raise ValueError("PF-149: ficha de documentación inválida")
+            if not ((u.path.startswith("/dannevesdantas/windows-uwp/docs/uwp/xbox-apps/images/") and f["licencia_url"]=="https://creativecommons.org/licenses/by/4.0/") or (u.path.startswith("/microsoft/Xbox-GDK-Samples/main/Samples/Graphics/HlslCompile/media/") and f["licencia_url"]=="https://github.com/microsoft/Xbox-GDK-Samples/blob/main/LICENSE" and f.get("licencia_texto"))):
+                raise ValueError("PF-149: fuente o licencia de documentación no autorizada")
+            salida.append({**f,"credito":f["autor"],"derechos_confirmados":True})
+            continue
         if f["licencia_url"] not in ("https://creativecommons.org/licenses/by/2.0/","https://creativecommons.org/licenses/by/3.0/","https://creativecommons.org/licenses/by/4.0/"):
             raise ValueError("PF-127: licencia no autorizada para este adaptador")
         archivo=f["archivo"]
