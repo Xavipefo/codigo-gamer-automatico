@@ -1,0 +1,198 @@
+name: PF-154 - Recuperar 10 vídeos en revisión privada
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf154_revision_semanal.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf154-revision-semanal
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+      falta5: ${{ steps.hist.outputs.falta5 }}
+      falta6: ${{ steps.hist.outputs.falta6 }}
+      falta7: ${{ steps.hist.outputs.falta7 }}
+      falta8: ${{ steps.hist.outputs.falta8 }}
+      falta9: ${{ steps.hist.outputs.falta9 }}
+      falta10: ${{ steps.hist.outputs.falta10 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          hist=json.load(open("historial_publicados.json"))
+          ids={(x.get("tema_id"),x.get("formato")) for x in hist if x.get("estado") in ("subido","publicado")}
+          previstos=[["pf-nav26-fortnite-infinite-pf154-revision","short"],["pf-nav26-fortnite-crew-pf154-revision","short"],["pf-nav26-ps-wrapup-pf154-revision","short"],["pf-nav26-psplus-mensuales-pf154-revision","short"],["pf-nav26-psplus-catalogo-pf154-revision","short"],["pf-nav26-psportal-pf154-revision","short"],["pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision","short"],["pf-nav26-minecraft-guia-deep-freeze-pf154-revision","largo"],["pf-nav26-fortnite-guia-pf154-revision","largo"],["pf-nav26-suscripciones-guia-pf154-revision","largo"]]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,(ident,formato) in enumerate(previstos,1):
+                  out.write(f"falta{i}={'false' if (ident,formato) in ids else 'true'}\n")
+          PY
+  video1:
+    name: "short - fortnite-infinite"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-infinite-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video2:
+    name: "short - fortnite-crew"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-crew-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video3:
+    name: "short - ps-wrapup"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-ps-wrapup-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video4:
+    name: "short - psplus-mensuales"
+    needs: [comprobar,video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psplus-mensuales-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video5:
+    name: "short - psplus-catalogo"
+    needs: [comprobar,video4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psplus-catalogo-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video6:
+    name: "short - psportal"
+    needs: [comprobar,video5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-psportal-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video7:
+    name: "short - xbox-gamepass-dic-sin-ddlc"
+    needs: [comprobar,video6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video8:
+    name: "largo - minecraft-guia-deep-freeze"
+    needs: [comprobar,video7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-minecraft-guia-deep-freeze-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video9:
+    name: "largo - fortnite-guia"
+    needs: [comprobar,video8]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-fortnite-guia-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  video10:
+    name: "largo - suscripciones-guia"
+    needs: [comprobar,video9]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-suscripciones-guia-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  resultado:
+    needs: [comprobar,video1,video2,video3,video4,video5,video6,video7,video8,video9,video10]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-24.04
+    env:
+      RESULTADOS: ${{ toJSON(needs) }}
+    steps:
+      - name: Resumen de producciones de revisión
+        run: |
+          python - <<'PY'
+          import json,os
+          r=json.loads(os.environ["RESULTADOS"])
+          for k,v in r.items():
+              print(k,v["result"])
+          if any(v["result"] not in ("success","skipped") for v in r.values()):
+              raise SystemExit("Quedan borradores pendientes; no aprobar automáticamente.")
+          PY
