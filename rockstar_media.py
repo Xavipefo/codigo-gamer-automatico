@@ -219,9 +219,12 @@ def elegir_imagenes(plan, escenas, base=BASE):
         ):
             raise ValueError("Categorías visuales exclusivas desconocidas")
         fotos=[x for x in fotos if x["categoria"] in exclusivas]
-        if len(fotos)<max(5,(len(escenas)+1)//2):
+        minimo=max(5,(len(escenas)+1)//2)
+        disponibles=len({x["archivo"] for x in fotos})
+        if disponibles<minimo:
             raise RuntimeError(
                 "No hay suficientes fotografías OFICIALES del tema concreto; "
+                f"{disponibles}/{minimo} distintas para {exclusivas}; "
                 "se bloquea en lugar de mostrar zonas ajenas"
             )
     usados = set()

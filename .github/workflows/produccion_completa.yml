@@ -115,12 +115,14 @@ jobs:
       # La galería oficial se descarga y valida antes de cargar el modelo TTS.
       # No se almacena material de Rockstar en el repositorio Git.
       - name: Restaurar banco oficial GTA VI desde caché
+        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') }}
         uses: actions/cache@v4
         with:
           path: .cache/rockstar
           key: pixel-feroz-gta6-rockstar-screenshots-20261118-v2
 
       - name: Descargar, verificar y clasificar capturas oficiales de GTA VI
+        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') }}
         run: |
           python rockstar_media.py --preparar
           python rockstar_extras.py --preparar
@@ -129,14 +131,14 @@ jobs:
       # Los clips oficiales son opcionales. Si el ZIP está temporalmente
       # inaccesible, se usan capturas reales con cortes cada siete segundos.
       - name: Restaurar clips oficiales GTA VI
-        if: ${{ inputs.formato == 'largo' }}
+        if: ${{ inputs.formato == 'largo' && !startsWith(inputs.tema, 'pf-nav26-') }}
         uses: actions/cache@v4
         with:
           path: .cache/rockstar_clips
           key: pixel-feroz-gta6-clips-oficiales-20261118-v1
 
       - name: Preparar clips oficiales para largos (sin bloqueo si fallan)
-        if: ${{ inputs.formato == 'largo' }}
+        if: ${{ inputs.formato == 'largo' && !startsWith(inputs.tema, 'pf-nav26-') }}
         shell: bash
         run: |
           if python rockstar_clips.py --preparar; then
@@ -178,6 +180,13 @@ jobs:
           FORMATO: ${{ inputs.formato }}
         run: python generar_guion_ia.py --formato "$FORMATO"
 
+      - name: PF-120 - Validar cobertura del guion real antes de cargar TTS
+        env:
+          PF_ROCKSTAR_MEDIA: "1"
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: python preflight_visual_pf120.py --plan salida/plan.json
+     
       - name: Restaurar pesos públicos de Qwen3-TTS Ryan
         if: ${{ inputs.motor_tts == 'qwen' }}
         uses: actions/cache@v4
