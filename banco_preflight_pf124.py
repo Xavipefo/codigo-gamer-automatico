@@ -12,6 +12,10 @@ def raiz():
 def clave(plan):
     return hashlib.sha256(json.dumps(plan,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
 
+def huella_declaraciones(fichas):
+    # No publicar URLs secretas: solo una huella de las declaraciones.
+    return hashlib.sha256(json.dumps(fichas,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode()).hexdigest()
+
 def preparar(plan,escenas,destino,descargar,crear,declaradas):
     destino=Path(destino)
     destino.mkdir(parents=True,exist_ok=True)
@@ -28,7 +32,9 @@ def preparar(plan,escenas,destino,descargar,crear,declaradas):
         pixeles.add(h)
         registros.append({"archivo":ruta.name,"sha256":hashlib.sha256(ruta.read_bytes()).hexdigest(),"credito":credito})
     if len(pixeles)<3:raise RuntimeError("PF-124: menos de tres recursos distintos")
-    data={"plan_sha":clave(plan),"tema":plan["tema_id"],"originales":not bool(declaradas),"registros":registros,"distintas":len(pixeles)}
+    if declaradas and len(registros)!=len(declaradas):
+        raise RuntimeError("PF-127: recursos descargados no coinciden con declaraciones")
+    data={"plan_sha":clave(plan),"tema":plan["tema_id"],"originales":not bool(declaradas),"registros":registros,"distintas":len(pixeles),"declaraciones_sha":huella_declaraciones(declaradas)}
     (destino/"manifest.json").write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
     return data
 
@@ -38,7 +44,7 @@ def cargar(plan,destino):
     if data["plan_sha"]!=clave(plan) or data["tema"]!=plan["tema_id"]:raise RuntimeError("PF-124: guion distinto al validado")
     from visuales_autorizados import catalogo
     declaradas=catalogo(plan["tema_id"])
-    if bool(declaradas)==data["originales"]:raise RuntimeError("PF-124: ha cambiado la declaración de derechos")
+    if bool(declaradas)==data["originales"] or data.get("declaraciones_sha")!=huella_declaraciones(declaradas):raise RuntimeError("PF-124: ha cambiado la declaración de derechos")
     recursos=[]
     for f in data["registros"]:
         n=f["archivo"]
