@@ -49,6 +49,7 @@ jobs:
       HF_HOME: ${{ github.workspace }}/.hf-qwen
       HF_HUB_DISABLE_TELEMETRY: "1"
       PF124_BANCO_VALIDADO: "1"
+      PF127_BANCO_REAL: "1"
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
     steps:
@@ -102,6 +103,7 @@ jobs:
         env:
           PF_TTS_PROVIDER: ""
           PF124_BANCO_VALIDADO: "0"
+          PF127_BANCO_REAL: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
