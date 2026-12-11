@@ -1,0 +1,27 @@
+{
+  "fecha": "2026-12-11",
+  "run_id": 48830158870,
+  "nota": "Referencias no aprobadas para producción. Solo metadatos de archivos descargados temporalmente.",
+  "recursos": [
+    {
+      "juego": "minecraft",
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Tiled-Hero_Blocks_01_1920x1080.jpg?v=1795630692677",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "A towering blue ice castle rises above a snowy hill dotted with spruce trees, under a pink and purple sky.  ",
+      "ancho": 1920,
+      "alto": 1080,
+      "sha256": "95c1f165edd20ea1dc7d452495add90194b9d3d7c76ff1bf332b01a85a4487ec",
+      "estado": "referencia_pendiente_permiso_y_clasificacion"
+    },
+    {
+      "juego": "minecraft",
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Tiled-Hero_Items_04_1280x720.jpg?v=1795630692756",
+      "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "descripcion": "A player in an orange hooded coat walks through a snowy forest holding a blue music disc.  ",
+      "ancho": 1280,
+      "alto": 720,
+      "sha256": "6fe3d106f653fd058da2c4b10246ba73bf18e9733c6a61d560cb583a451ead2c",
+      "estado": "referencia_pendiente_permiso_y_clasificacion"
+    }
+  ]
+}
