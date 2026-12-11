@@ -97,9 +97,10 @@ class Extraer(HTMLParser):
         if tag=="img":
             for k in ("data-src","src"):
                 if a.get(k):
-                    self.items.append((a[k],a.get("alt","")[:300]))
+                    self.items.append((a[k],(a.get("alt") or "")[:300]))
         elif tag=="meta" and a.get("property") in ("og:image","og:image:url"):
-            self.items.append((a.get("content",""),"Imagen editorial; revisar si es captura o arte"))
+            if a.get("content"):
+                self.items.append((a["content"],"Imagen editorial; revisar si es captura o arte"))
 
 class SinRedirecciones(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):
@@ -127,7 +128,7 @@ def descubrir(tema):
                 q=urllib.parse.urlsplit(u)
                 if q.scheme=="https" and q.hostname in cfg["dominios_imagenes"] and not q.username and not q.password and q.port in (None,443) and q.path.lower().endswith((".jpg",".jpeg",".png",".webp")):
                     salida.append({"tema":tema["id"],"url":u,"fuente_publica":pagina,"descripcion_fuente":alt,"estado":"pendiente_revision_derechos_y_contenido"})
-        except (OSError,ValueError) as e:
+        except (OSError,ValueError,TypeError) as e:
             print("PF-127: fuente no disponible",p.hostname,type(e).__name__,flush=True)
     return list({x["url"]:x for x in salida}.values())[:40]
 
