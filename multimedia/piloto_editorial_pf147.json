@@ -1,0 +1,66 @@
+{
+  "nota": "Referencias oficiales para revisión privada exclusivamente. No son licencias confirmadas. La auditoría debe verificar si corresponden a capturas y no a ilustraciones. Prohibido programar o publicar sin aprobación posterior.",
+  "recursos": [
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Frostbite_3-2_1920x1280.png",
+      "sha256": "eeccbaf84fbe63bac3407b1222181d38772ebcf2b698c840c236da310deb1620",
+      "temas": [
+        "pf-nav26-minecraft-frostbite"
+      ],
+      "etiquetas": [
+        "frostbite"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Ice-Balls_3-2_1920x1280.png",
+      "sha256": "6c553a264129401a3be3f36dd66ec1e914e4d7a93f53ff77dc77bce680c0d25c",
+      "temas": [
+        "pf-nav26-minecraft-frostbite"
+      ],
+      "etiquetas": [
+        "bolas de hielo"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Freezing-Effect_3-2_1920x1280.png",
+      "sha256": "4655d6619ef24ce7628b3993ae77d889bae5de2afd717e9ec01dccf6a1712fb3",
+      "temas": [
+        "pf-nav26-minecraft-frostbite"
+      ],
+      "etiquetas": [
+        "congelación"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Calcite-Blockset_1-1_960x960.png",
+      "sha256": "bd436196fd2692f8e9afe0750133126fb4295ef9043058d77f84df65cfde66e4",
+      "temas": [
+        "pf-nav26-minecraft-hielo-pf126-corregido"
+      ],
+      "etiquetas": [
+        "calcita"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Packed-Ice-Blockset_1-1_960x960.png",
+      "sha256": "28a87e41bfec4e5feaa75896d1910c837be6e1685e134e643891e61830f35492",
+      "temas": [
+        "pf-nav26-minecraft-hielo-pf126-corregido"
+      ],
+      "etiquetas": [
+        "hielo compacto",
+        "ladrillos de hielo"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
+    }
+  ]
+}
