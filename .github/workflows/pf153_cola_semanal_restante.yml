@@ -1,0 +1,291 @@
+name: PF-153 - Cola restante 14-20 diciembre y adquisición de multimedia
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf153_cola_semanal_restante.yml"
+      - "multimedia/catalogo_pf127.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: write
+    outputs:
+      bloqueados: ${{ steps.banco.outputs.bloqueados }}
+      apto1: ${{ steps.banco.outputs.apto1 }}
+      tema1: ${{ steps.banco.outputs.tema1 }}
+      apto2: ${{ steps.banco.outputs.apto2 }}
+      tema2: ${{ steps.banco.outputs.tema2 }}
+      apto3: ${{ steps.banco.outputs.apto3 }}
+      tema3: ${{ steps.banco.outputs.tema3 }}
+      apto4: ${{ steps.banco.outputs.apto4 }}
+      tema4: ${{ steps.banco.outputs.tema4 }}
+      apto5: ${{ steps.banco.outputs.apto5 }}
+      tema5: ${{ steps.banco.outputs.tema5 }}
+      apto6: ${{ steps.banco.outputs.apto6 }}
+      tema6: ${{ steps.banco.outputs.tema6 }}
+      apto7: ${{ steps.banco.outputs.apto7 }}
+      tema7: ${{ steps.banco.outputs.tema7 }}
+      apto8: ${{ steps.banco.outputs.apto8 }}
+      tema8: ${{ steps.banco.outputs.tema8 }}
+      apto9: ${{ steps.banco.outputs.apto9 }}
+      tema9: ${{ steps.banco.outputs.tema9 }}
+      apto10: ${{ steps.banco.outputs.apto10 }}
+      tema10: ${{ steps.banco.outputs.tema10 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Evitar el lote de cuatro temas sustituidos en el calendario
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          estado="$(gh api "repos/$GH_REPO/actions/runs/48859323988" --jq .status)"
+          if [[ "$estado" == pending || "$estado" == queued || "$estado" == waiting ]]; then
+            gh run cancel 48859323988 --repo "$GH_REPO"
+          else
+            echo "Lote anterior: $estado; no alterar vídeos ya iniciados ni subidos."
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias y validación de código
+        run: |
+          python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
+          python -m py_compile *.py
+          python -m unittest discover -s . -p 'test_*.py'
+      - name: Descargar y comprobar referencias por tema
+        run: python adquirir_bancos_pf148.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pf153-referencias-verificadas
+          path: salida/banco_referencias_pf148.json
+          retention-days: 7
+      - name: Resolver la cola sin duplicar subidas y sin aprobar derechos automáticamente
+        id: banco
+        env:
+          PF127_BANCO_REAL: "1"
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from editorial import cargar_elegibles
+          from recuperacion_visual_pf137 import validar_banco
+          from subir_youtube_privado import cliente,verificar_identidad,rechazar_subida_duplicada
+          cola=json.loads(Path("colas/recuperacion_14_20_pf153.json").read_text())
+          assert cola["publicacion_automatica"] is False
+          hist=json.loads(Path("historial_publicados.json").read_text())
+          usados={(x["tema_id"],x["formato"]):x for x in hist if x.get("estado") in ("subido","publicado")}
+          elegibles={t["id"]:t for t in cargar_elegibles()}
+          api=cliente()
+          verificar_identidad(api)
+          filas=[]
+          bloqueados=0
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,x in enumerate(cola["pendientes"],1):
+                  tema,formato=x["tema"],x["formato"]
+                  revision=tema+"-pf126-corregido"
+                  candidato=None
+                  if (revision,formato) in usados or usados.get((tema,formato),{}).get("auditoria_visual")=="pf131_aprobada":
+                      motivo="ya generado; no duplicar"
+                  else:
+                      t=revision if (tema,formato) in usados else tema
+                      try:
+                          if t not in elegibles or formato not in elegibles[t]["formatos"]:
+                              raise RuntimeError("tema no elegible")
+                          rechazar_subida_duplicada(api,t,formato)
+                          validar_banco(t,formato)
+                          candidato=t
+                          motivo="apto para generar"
+                      except Exception as e:
+                          msg=str(e)
+                          motivo=msg if msg.startswith(("PF-127:","PF-124:","PF-138:","tema no elegible")) else type(e).__name__
+                          bloqueados+=1
+                  out.write(f"apto{i}={'true' if candidato else 'false'}\n")
+                  out.write(f"tema{i}={candidato or ''}\n")
+                  filas.append({"tema":tema,"formato":formato,"candidato":candidato,"resultado":motivo})
+              out.write(f"bloqueados={bloqueados}\n")
+          for fila in filas:
+              print(json.dumps(fila,ensure_ascii=False),flush=True)
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+              f.write(f"## PF-153: {bloqueados} temas bloqueados\n")
+              for fila in filas:
+                  f.write(f"- {fila['tema']}: {fila['resultado']}\n")
+          PY
+  video1:
+    name: "short - pf-nav26-fortnite-infinite"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema1 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video2:
+    name: "short - pf-nav26-ps-wrapup"
+    needs: [comprobar,video1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema2 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video3:
+    name: "short - pf-nav26-xbox-gamepass-dic"
+    needs: [comprobar,video2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema3 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video4:
+    name: "short - pf-nav26-psplus-mensuales"
+    needs: [comprobar,video3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema4 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video5:
+    name: "short - pf-nav26-psplus-catalogo"
+    needs: [comprobar,video4]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema5 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video6:
+    name: "short - pf-nav26-fortnite-crew"
+    needs: [comprobar,video5]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema6 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video7:
+    name: "short - pf-nav26-psportal"
+    needs: [comprobar,video6]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ needs.comprobar.outputs.tema7 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video8:
+    name: "largo - pf-nav26-minecraft-guia-deep-freeze"
+    needs: [comprobar,video7]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema8 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video9:
+    name: "largo - pf-nav26-fortnite-guia"
+    needs: [comprobar,video8]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema9 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  video10:
+    name: "largo - pf-nav26-suscripciones-guia"
+    needs: [comprobar,video9]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.apto10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: ${{ needs.comprobar.outputs.tema10 }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      exigir_multimedia: false
+    secrets: inherit
+  resultado:
+    needs: [comprobar,video1,video2,video3,video4,video5,video6,video7,video8,video9,video10]
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-24.04
+    permissions: {}
+    env:
+      BLOQUEADOS: ${{ needs.comprobar.outputs.bloqueados }}
+      RESULTADOS: ${{ toJSON(needs) }}
+    steps:
+      - name: No declarar éxito con bancos bloqueados
+        run: |
+          python - <<'PY'
+          import json,os
+          datos=json.loads(os.environ["RESULTADOS"])
+          if datos["comprobar"]["result"]!="success":
+              raise SystemExit("PF-153: la comprobación inicial no terminó correctamente.")
+          bloqueados=int(os.environ["BLOQUEADOS"])
+          fallos=sum(x["result"] in ("failure","cancelled") for k,x in datos.items() if k.startswith("video"))
+          print(f"Temas bloqueados: {bloqueados}; producciones fallidas: {fallos}")
+          if bloqueados or fallos:
+              raise SystemExit("PF-153: quedan temas pendientes de recuperar; consultar resumen.")
+          PY
