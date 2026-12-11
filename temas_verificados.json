@@ -7951,5 +7951,165 @@
     "visuales_preferidos": [],
     "visuales_ilustrativos": true,
     "descripcion_personalizada": "Guía basada en las notas oficiales de Deep Freeze. Las ilustraciones originales son explicaciones visuales, no gameplay ni capturas del juego."
+  },
+  {
+    "id": "pf-nav26-steam-familias",
+    "titulo": "Steam Families: cómo compartir juegos sin comprar otra copia",
+    "gancho": "¿Sabías que Steam permite compartir juegos compatibles en familia?",
+    "contexto": "Los grupos familiares reúnen las funciones de préstamo y control parental.",
+    "hechos": [
+      {
+        "texto": "Los miembros pueden jugar a distintos juegos compartidos al mismo tiempo.",
+        "fuente": "https://help.steampowered.com/en/faqs/view/054C-3167-DD7F-49D4"
+      },
+      {
+        "texto": "No todos los títulos admiten el préstamo familiar.",
+        "fuente": "https://help.steampowered.com/en/faqs/view/054C-3167-DD7F-49D4"
+      },
+      {
+        "texto": "Steam permite configurar controles parentales sobre los juegos disponibles para menores.",
+        "fuente": "https://help.steampowered.com/en/faqs/view/054C-3167-DD7F-49D4"
+      }
+    ],
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "texto_miniatura": "COMPARTE TU BIBLIOTECA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía editorial basada en documentación oficial. Los gráficos propios son explicativos y no representan capturas de videojuegos."
+  },
+  {
+    "id": "pf-nav26-nintendo-prestamo",
+    "titulo": "Nintendo Switch: presta juegos digitales a tu familia",
+    "gancho": "Los juegos digitales de Switch pueden prestarse a familiares compatibles.",
+    "contexto": "Nintendo utiliza las tarjetas de juego virtuales.",
+    "hechos": [
+      {
+        "texto": "El préstamo se limita a integrantes del grupo familiar de la cuenta Nintendo.",
+        "fuente": "https://www.nintendo.com/es-es/Ayuda/Nintendo-Switch-2/Guia-de-tarjetas-de-juego-virtuales-2812485.html"
+      },
+      {
+        "texto": "El plazo máximo del préstamo es de catorce días.",
+        "fuente": "https://www.nintendo.com/es-es/Ayuda/Nintendo-Switch-2/Guia-de-tarjetas-de-juego-virtuales-2812485.html"
+      },
+      {
+        "texto": "Mientras el juego está prestado, no puedes cargar esa tarjeta en tu consola.",
+        "fuente": "https://www.nintendo.com/es-es/Ayuda/Nintendo-Switch-2/Guia-de-tarjetas-de-juego-virtuales-2812485.html"
+      }
+    ],
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "texto_miniatura": "PRÉSTAMO DIGITAL",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía editorial basada en documentación oficial. Los gráficos propios son explicativos y no representan capturas de videojuegos."
+  },
+  {
+    "id": "pf-nav26-ps-remote-pc",
+    "titulo": "Cómo jugar a tu PS5 desde un ordenador con Remote Play",
+    "gancho": "Puedes controlar tu PS5 desde un PC o un Mac compatible.",
+    "contexto": "PS Remote Play transmite el juego desde tu consola.",
+    "hechos": [
+      {
+        "texto": "Activa el uso a distancia en los ajustes de sistema de PS5.",
+        "fuente": "https://www.playstation.com/es-es/support/games/playstation-remote-play-on-pc-and-mac/"
+      },
+      {
+        "texto": "Inicia sesión con la misma cuenta en la aplicación del ordenador.",
+        "fuente": "https://www.playstation.com/es-es/support/games/playstation-remote-play-on-pc-and-mac/"
+      },
+      {
+        "texto": "Sony recomienda una conexión de al menos quince megabits por segundo para un mejor rendimiento.",
+        "fuente": "https://www.playstation.com/es-es/support/games/playstation-remote-play-on-pc-and-mac/"
+      }
+    ],
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "texto_miniatura": "PS5 EN TU PC",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía editorial basada en documentación oficial. Los gráficos propios son explicativos y no representan capturas de videojuegos."
+  },
+  {
+    "id": "pf-nav26-xbox-play-anywhere",
+    "titulo": "Xbox Play Anywhere: comprueba si tu juego sirve en consola y PC",
+    "gancho": "Antes de comprar otra copia de un juego, revisa si admite Play Anywhere.",
+    "contexto": "La función se aplica a determinados títulos digitales.",
+    "hechos": [
+      {
+        "texto": "Puedes utilizar un juego digital compatible en consola Xbox y PC Windows compatible sin otra compra.",
+        "fuente": "https://www.xbox.com/en-us/games/xbox-play-anywhere"
+      },
+      {
+        "texto": "También se admite el contenido descargable comprado o conseguido para los juegos compatibles.",
+        "fuente": "https://www.xbox.com/en-us/games/xbox-play-anywhere"
+      },
+      {
+        "texto": "No todos los títulos admiten esta característica: comprueba su ficha.",
+        "fuente": "https://www.xbox.com/en-us/games/xbox-play-anywhere"
+      }
+    ],
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "texto_miniatura": "UNA COMPRA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía editorial basada en documentación oficial. Los gráficos propios son explicativos y no representan capturas de videojuegos."
+  },
+  {
+    "id": "pf-nav26-minecraft-modos",
+    "titulo": "Minecraft creativo o supervivencia: qué modo elegir",
+    "gancho": "Construir y sobrevivir son experiencias diferentes en Minecraft.",
+    "contexto": "Elige el modo según lo que quieras hacer.",
+    "hechos": [
+      {
+        "texto": "El modo creativo permite construir con acceso a numerosos bloques y materiales.",
+        "fuente": "https://www.minecraft.net/en-us/article/creative-vs-survival-mode"
+      },
+      {
+        "texto": "En supervivencia debes reunir recursos y protegerte de los peligros.",
+        "fuente": "https://www.minecraft.net/en-us/article/creative-vs-survival-mode"
+      },
+      {
+        "texto": "La exploración también es posible en ambos modos.",
+        "fuente": "https://www.minecraft.net/en-us/article/creative-vs-survival-mode"
+      }
+    ],
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "texto_miniatura": "CREATIVO O SUPERVIVENCIA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Guía editorial basada en documentación oficial. Los gráficos propios son explicativos y no representan capturas de videojuegos."
   }
 ]

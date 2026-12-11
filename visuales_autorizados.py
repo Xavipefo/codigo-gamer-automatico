@@ -32,7 +32,8 @@ def catalogo(tema_id):
         raise ValueError("PF_IMAGENES_JSON no contiene JSON válido") from None
     if not isinstance(datos, dict):
         raise ValueError("PF_IMAGENES_JSON debe ser un objeto")
-    elementos = datos.get(tema_id, [])
+    from banco_autorizado_pf125 import seleccionar
+    elementos = seleccionar(datos, tema_id)
     if not isinstance(elementos, list) or len(elementos) > 10:
         raise ValueError("Máximo 10 imágenes por tema")
     for i,item in enumerate(elementos):

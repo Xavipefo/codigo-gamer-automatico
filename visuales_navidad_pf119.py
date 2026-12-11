@@ -6,6 +6,12 @@ from PIL import Image, ImageDraw, ImageFont
 import hashlib
 
 TEMAS = {
+    "steam-familias": ("STEAM FAMILIES", ("Biblioteca compartida", "Juegos compatibles", "Partidas simultáneas", "Controles parentales"), "biblioteca"),
+    "nintendo-prestamo": ("TARJETAS VIRTUALES", ("Grupo familiar", "Préstamo de 14 días", "Tarjeta digital", "Devolver juego"), "biblioteca"),
+    "ps-remote-pc": ("PS REMOTE PLAY", ("Activar uso a distancia", "Misma cuenta", "PC o Mac", "Conexión de red"), "nube"),
+    "xbox-play-anywhere": ("XBOX PLAY ANYWHERE", ("Juego digital compatible", "Consola Xbox", "PC Windows", "Contenido descargable"), "racha"),
+    "minecraft-modos": ("MODOS DE MINECRAFT", ("Construcción creativa", "Recursos", "Supervivencia", "Exploración"), "hielo"),
+
     "minecraft-guia-deep-freeze": ("GUÍA DEEP FREEZE", ("Cuevas de hielo", "Cristales luminosos", "Carámbanos", "Bolas de hielo", "Congelación", "Armadura de cuero", "Construcción", "Lista musical"), "hielo"),
     "ps-wrapup": ("TU AÑO EN PLAYSTATION", ("Juegos favoritos", "Horas de juego", "Trofeos", "Hasta el 8 de enero"), "estadisticas"),
     "xbox-gamepass-dic": ("GAME PASS DICIEMBRE", ("There Are No Ghosts at the Grand", "Schedule I", "Doki Doki Literature Club Plus", "Consulta tu suscripción"), "biblioteca"),

@@ -25,6 +25,9 @@ def preparar(plan,escenas,destino,descargar,crear,declaradas):
             if min(im.size)<400:raise ValueError("PF-124: recurso pequeño")
             rgb=im.convert("RGB")
             h=hashlib.sha256(str(rgb.size).encode()+rgb.tobytes()).hexdigest()
+        if declaradas and h in pixeles:
+            # No contar ni montar la misma foto bajo nombres distintos.
+            continue
         pixeles.add(h)
         registros.append({"archivo":ruta.name,"sha256":hashlib.sha256(ruta.read_bytes()).hexdigest(),"credito":credito})
     if len(pixeles)<3:raise RuntimeError("PF-124: menos de tres recursos distintos")
