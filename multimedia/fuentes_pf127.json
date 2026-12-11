@@ -13,7 +13,11 @@
     "blog.playstation.com",
     "news.xbox.com",
     "store.epicgames.com",
-    "www.epicgames.com"
+    "www.epicgames.com",
+    "brand.tonyhawkthegame.com",
+    "amnesiathebunker.com",
+    "www.playstation.com",
+    "serenityforge.com"
   ],
   "dominios_imagenes": [
     "www.minecraft.net",
@@ -28,7 +32,32 @@
     "i0.wp.com",
     "i1.wp.com",
     "i2.wp.com",
-    "news.xbox.com"
+    "news.xbox.com",
+    "brand.tonyhawkthegame.com",
+    "amnesiathebunker.com",
+    "www.playstation.com",
+    "serenityforge.com"
   ],
-  "nota": "El descubrimiento no autoriza la reutilización. Los candidatos se conservan como enlaces, no se usan en producción hasta recibir ficha de derechos y clasificación visual."
+  "nota": "El descubrimiento no autoriza la reutilización. Los candidatos se conservan como enlaces, no se usan en producción hasta recibir ficha de derechos y clasificación visual.",
+  "fuentes_adicionales": {
+    "pf-nav26-minecraft-hielo": [
+      "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+    ],
+    "pf-nav26-minecraft-frostbite": [
+      "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+    ],
+    "pf-nav26-psplus-mensuales": [
+      "https://brand.tonyhawkthegame.com/content/atvi/tony-hawk/brand/web/en/home.html",
+      "https://amnesiathebunker.com/"
+    ],
+    "pf-nav26-psplus-catalogo": [
+      "https://www.playstation.com/es-es/games/astro-bot/"
+    ],
+    "pf-nav26-xbox-gamepass-dic": [
+      "https://serenityforge.com/games/doki-doki-literature-club-plus/press-kit"
+    ],
+    "pf-nav26-suscripciones-guia": [
+      "https://news.xbox.com/en-us/media/"
+    ]
+  }
 }
