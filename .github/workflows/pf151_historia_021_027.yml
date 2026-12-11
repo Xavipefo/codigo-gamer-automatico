@@ -24,7 +24,7 @@ jobs:
           python - <<'PY'
           import json,os
           from preparar_contenido import validar_tema
-          ident="pf151-documental-historia-021-027"
+          ident="gta6-historia-recopilacion-021-027"
           temas={x["id"]:x for x in json.load(open("temas_verificados.json"))}
           t=validar_tema(temas[ident])
           hist=json.load(open("historial_publicados.json"))
@@ -40,7 +40,7 @@ jobs:
     uses: ./.github/workflows/produccion_completa.yml
     with:
       formato: largo
-      tema: pf151-documental-historia-021-027
+      tema: gta6-historia-recopilacion-021-027
       linea_editorial: general
       subir_privado: true
       confirmacion: SUBIR_PRIVADO
