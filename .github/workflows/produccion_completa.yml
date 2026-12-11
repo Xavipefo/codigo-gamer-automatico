@@ -101,6 +101,7 @@ jobs:
         # Los tests Qwen activan el proveedor local dentro de su contexto.
         env:
           PF_TTS_PROVIDER: ""
+          PF124_BANCO_VALIDADO: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
@@ -307,6 +308,8 @@ jobs:
 
       - name: Preparar tres títulos y miniaturas A/B para vídeo largo
         if: ${{ inputs.formato == 'largo' }}
+        env:
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
         run: python experimentos_portadas.py
 
       # El repositorio es PÚBLICO: estas portadas se generan solo con hechos
@@ -345,6 +348,12 @@ jobs:
           PF_SUBIR_PRIVADO: "SI"
         shell: bash
         run: python subir_youtube_privado.py --formato "$FORMATO"
+
+      - name: PF-126 - Añadir a listas existentes después de subir en privado
+        if: ${{ inputs.subir_privado }}
+        env:
+          YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
+        run: python playlists_pf126.py
 
       - name: Registrar subida verificada
         if: ${{ inputs.subir_privado }}
