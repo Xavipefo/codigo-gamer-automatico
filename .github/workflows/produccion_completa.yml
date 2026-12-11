@@ -99,8 +99,11 @@ jobs:
       - name: Instalar sistema multimedia
         shell: bash
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || [ ! -f /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            test -f /etc/apt/sources.list.d/ubuntu.sources
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- -o Acquire::Retries=3 update -qq
+            sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- -o Acquire::Retries=3 install -y ffmpeg fonts-dejavu-core
+          fi
           python -m pip install --disable-pip-version-check -r requirements.txt
 
       - name: Comprobar fuentes y Python
@@ -170,6 +173,13 @@ jobs:
             exit 1
           fi
           echo "La clave de Gemini está disponible sin exponerla."
+
+      - name: PF-154 - Construir banco real para revisión privada
+        if: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf154-revision') }}
+        env:
+          TEMA: ${{ inputs.tema }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python revision_multimedia_pf154.py "$TEMA"
 
       - name: Elegir y preparar tema verificado
         env:
