@@ -109,6 +109,79 @@
       ],
       "estado": "aprobado",
       "origen": "licenciado"
+    },
+    {
+      "id": "xbox-dev-mode-app",
+      "url": "https://raw.githubusercontent.com/dannevesdantas/windows-uwp/docs/uwp/xbox-apps/images/devkit-activation-1.png",
+      "git_blob_sha": "ff8ec33d9b2806e85dd6c82f6d117a9a05f0ca8d",
+      "fuente_publica": "https://github.com/dannevesdantas/windows-uwp/blob/docs/uwp/xbox-apps/devkit-activation.md",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "evidencia_licencia": "https://github.com/dannevesdantas/windows-uwp/blob/docs/LICENSE",
+      "etiquetas": [
+        "modo de desarrollo",
+        "dev mode",
+        "app de activación"
+      ],
+      "nota": "Captura de documentación de 2023; no demuestra la novedad de 2026.",
+      "autor": "Microsoft Corporation",
+      "juego": "xbox",
+      "tipo_material": "interfaz_real",
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado",
+      "proveedor": "documentacion_abierta"
+    },
+    {
+      "id": "xbox-dev-home",
+      "url": "https://raw.githubusercontent.com/dannevesdantas/windows-uwp/docs/uwp/xbox-apps/images/activation-step-13-rs4.png",
+      "git_blob_sha": "f4f58a977977b7f67e59ad2287d3ca8a368649a0",
+      "fuente_publica": "https://github.com/dannevesdantas/windows-uwp/blob/docs/uwp/xbox-apps/devkit-activation.md",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "evidencia_licencia": "https://github.com/dannevesdantas/windows-uwp/blob/docs/LICENSE",
+      "etiquetas": [
+        "modo de desarrollo",
+        "dev mode",
+        "dev home"
+      ],
+      "nota": "Captura de documentación anterior; no presentar como interfaz nueva.",
+      "autor": "Microsoft Corporation",
+      "juego": "xbox",
+      "tipo_material": "interfaz_real",
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado",
+      "proveedor": "documentacion_abierta"
+    },
+    {
+      "id": "xbox-shader-muestra",
+      "url": "https://raw.githubusercontent.com/microsoft/Xbox-GDK-Samples/main/Samples/Graphics/HlslCompile/media/image3.png",
+      "git_blob_sha": "843ac793b2b167cf3de28b16fbe2b29cc17ef435",
+      "fuente_publica": "https://github.com/microsoft/Xbox-GDK-Samples/blob/main/Samples/Graphics/HlslCompile/readme.md",
+      "licencia": "MIT",
+      "licencia_url": "https://github.com/microsoft/Xbox-GDK-Samples/blob/main/LICENSE",
+      "evidencia_licencia": "https://github.com/microsoft/Xbox-GDK-Samples/blob/main/LICENSE",
+      "licencia_texto": "MIT License\n\nCopyright (c) Microsoft Corporation.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE",
+      "etiquetas": [
+        "sombreadores",
+        "shaders",
+        "muestra de compilación"
+      ],
+      "nota": "Muestra HlslCompile de Microsoft; cifras de la captura pueden estar desactualizadas; no evidencia de mejora ACO.",
+      "autor": "Microsoft Corporation",
+      "juego": "xbox",
+      "tipo_material": "interfaz_real",
+      "temas": [
+        "pf-nav26-xbox-devkit"
+      ],
+      "estado": "aprobado",
+      "origen": "licenciado",
+      "proveedor": "documentacion_abierta"
     }
   ]
 }
