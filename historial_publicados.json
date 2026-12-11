@@ -1614,5 +1614,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "o_jjuAdo7Vg",
+    "url": "https://www.youtube.com/watch?v=o_jjuAdo7Vg",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-xbox-devkit-pf126-corregido",
+    "formato": "short",
+    "fecha": "2026-12-11T19:26:03.458942+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "pendientes",
+    "listas_incidencia": "RuntimeError",
+    "auditoria_visual": "pf131_aprobada",
+    "revision_humana_pendiente": true
   }
 ]
