@@ -8186,5 +8186,267 @@
     ],
     "documental_profundo": false,
     "reemplaza_tema": "pf-nav26-fortnite-guia"
+  },
+  {
+    "id": "pf-nav26-ps-wrapup-pf126-corregido",
+    "titulo": "PlayStation Wrap-Up 2026: descubre tu año de juego",
+    "gancho": "¿Cuántas horas has jugado este año en PlayStation?",
+    "contexto": "Sony ha anunciado su resumen de 2026.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "El resumen muestra tus juegos y géneros más jugados, además del tiempo dedicado a partidas individuales y multijugador.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "También recoge hitos de trofeos y el mando DualSense más utilizado.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "La experiencia seguirá actualizándose hasta el ocho de enero.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      }
+    ],
+    "texto_miniatura": "TU AÑO EN PS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.",
+    "reemplaza_tema": "pf-nav26-ps-wrapup"
+  },
+  {
+    "id": "pf-nav26-psplus-mensuales-pf126-corregido",
+    "titulo": "Los tres juegos de PlayStation Plus que puedes reclamar en diciembre",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Si tienes PlayStation Plus, revisa estos tres juegos antes de enero.",
+    "contexto": "Sony anunció las incorporaciones mensuales para todos los niveles.",
+    "hechos": [
+      {
+        "texto": "Tony Hawk’s Pro Skater 3+4 y Dragon Ball Xenoverse 2 forman parte de la selección.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "Amnesia: The Bunker completa el trío de juegos mensuales.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "El plazo anunciado va del primero de diciembre al cuatro de enero.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      }
+    ],
+    "texto_miniatura": "3 JUEGOS PS PLUS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca",
+    "reemplaza_tema": "pf-nav26-psplus-mensuales"
+  },
+  {
+    "id": "pf-nav26-psplus-catalogo-pf126-corregido",
+    "titulo": "Astro Bot llega al catálogo de PlayStation Plus",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Astro Bot encabeza una nueva selección del catálogo de PlayStation Plus.",
+    "contexto": "Sony anunció las incorporaciones el nueve de diciembre.",
+    "hechos": [
+      {
+        "texto": "La lista anunciada incluye Astro Bot y Mass Effect Legendary Edition.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "Dynasty Warriors: Origins también figura entre las incorporaciones anunciadas.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "Comprueba qué juegos corresponden a tu modalidad de suscripción antes de descargarlos.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      }
+    ],
+    "texto_miniatura": "ASTRO BOT Y MÁS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca",
+    "reemplaza_tema": "pf-nav26-psplus-catalogo"
+  },
+  {
+    "id": "pf-nav26-psportal-pf126-corregido",
+    "titulo": "PlayStation Portal amplía el juego en la nube",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "PlayStation Portal incorpora una novedad importante para las cuentas infantiles.",
+    "contexto": "Sony anunció una actualización del sistema el siete de diciembre.",
+    "hechos": [
+      {
+        "texto": "Las cuentas infantiles con PlayStation Plus Premium pueden usar streaming de juegos compatibles de PS5.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "Los controles parentales siguen gestionándose con PlayStation Family.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "La actualización también incluye un menú rápido rediseñado.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      }
+    ],
+    "texto_miniatura": "PORTAL SE ACTUALIZA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "nube",
+    "reemplaza_tema": "pf-nav26-psportal"
+  },
+  {
+    "id": "pf-nav26-xbox-gamepass-dic-pf126-corregido",
+    "titulo": "Game Pass: nuevos juegos anunciados para diciembre",
+    "gancho": "Xbox ha anunciado más juegos para cerrar el año.",
+    "contexto": "La selección fue anunciada el uno de diciembre.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Entre los títulos anunciados figuran There Are No Ghosts at the Grand, Schedule I y Doki Doki Literature Club Plus.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "El anuncio incluye un paquete de World of Tanks Heat para Xbox Series y PC desde el dos de diciembre.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "Consulta el catálogo y tu modalidad de suscripción antes de instalar.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      }
+    ],
+    "texto_miniatura": "NUEVOS JUEGOS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.",
+    "reemplaza_tema": "pf-nav26-xbox-gamepass-dic"
+  },
+  {
+    "id": "pf-nav26-xbox-devkit-pf126-corregido",
+    "titulo": "Xbox facilita crear juegos desde una consola comercial",
+    "gancho": "Xbox quiere facilitar que más equipos desarrollen videojuegos.",
+    "contexto": "Microsoft anunció cambios para desarrolladores el dos de diciembre.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Los desarrolladores pueden activar una consola comercial Xbox como equipo de desarrollo.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "Esto permite comenzar a construir y probar juegos sin solicitar primero hardware específico.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "También se ha anunciado la opción de entregar sombreadores precompilados a usuarios de Xbox en PC.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      }
+    ],
+    "texto_miniatura": "CREA EN XBOX",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.",
+    "reemplaza_tema": "pf-nav26-xbox-devkit"
+  },
+  {
+    "id": "pf-nav26-suscripciones-guia-pf126-corregido",
+    "titulo": "Qué jugar estas navidades: guía de PlayStation Plus y Xbox",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Antes de comprar más juegos, comprueba qué opciones tienes ya en tu biblioteca o suscripción.",
+    "contexto": "Una guía práctica para distinguir catálogo, juegos mensuales y licencias compatibles.",
+    "hechos": [
+      {
+        "texto": "Sony anunció tres juegos mensuales de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "El plazo de los juegos mensuales anunciado por Sony termina el cuatro de enero.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins aparecen en el anuncio del catálogo de diciembre.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "PlayStation Portal admite streaming de juegos compatibles para cuentas infantiles con Premium, sujeto a controles parentales.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "Xbox anunció en abril más de mil quinientos títulos compatibles con Xbox Play Anywhere.",
+        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+      },
+      {
+        "texto": "Los juegos Xbox Play Anywhere adquiridos permiten alternar entre consola, PC y dispositivos compatibles sin otro coste por la copia.",
+        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+      },
+      {
+        "texto": "Xbox anunció en julio la extensión de compatibilidad hacia PC y dispositivos portátiles para determinados juegos clásicos.",
+        "fuente": "https://news.xbox.com/en-us/2026/07/22/xbox-backward-compatibility-on-pc/"
+      }
+    ],
+    "texto_miniatura": "QUÉ JUGAR EN NAVIDAD",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "biblioteca",
+    "esquema_largo": [
+      "Diferencias entre reclamar, comprar y acceder por suscripción",
+      "Tres juegos mensuales de PlayStation Plus",
+      "Cómo distinguir catálogo de juegos mensuales",
+      "Qué comprobar antes de descargar un juego de catálogo",
+      "PlayStation Portal: qué significa juego en la nube",
+      "Xbox Play Anywhere y dispositivos compatibles",
+      "Retrocompatibilidad: comprobar cada título",
+      "Cómo elegir según biblioteca, gustos y tiempo disponible"
+    ],
+    "documental_profundo": false,
+    "reemplaza_tema": "pf-nav26-suscripciones-guia"
   }
 ]
