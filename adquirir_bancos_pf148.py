@@ -28,8 +28,10 @@ PAGES={
 "psplus-catalogo":["https://www.playstation.com/en-us/games/astro-bot/"],
 "fortnite-infinite":["https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning","https://fortniteinfinite.app/es/fortnite-infinite-map-barrier-bay"],
 "fortnite-crew":["https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5","https://fortniteinsider.gg/fortnite-crew/"],
+"fortnite-guia":["https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning","https://fortniteinfinite.app/es/fortnite-infinite-map-barrier-bay"],
+"xbox-devkit":["https://learn.microsoft.com/en-us/windows/uwp/xbox-apps/devkit-activation","https://learn.microsoft.com/en-us/windows/uwp/xbox-apps/dev-home"],
 }
-HOSTS={"blog.playstation.com","live.staticflickr.com","i0.wp.com","i1.wp.com","i2.wp.com","news.xbox.com","www.playstation.com","gmedia.playstation.com","image.api.playstation.com","cdn2.unrealengine.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com","cms-assets.unrealengine.com","images.contentstack.io","fortnite-api.com","media.fortnite-api.com","cdn.fortnite-api.com","fortniteinfinite.app","fortniteinsider.gg","www.minecraft.net","shared.fastly.steamstatic.com","shared.akamai.steamstatic.com","cdn.akamai.steamstatic.com","cdn.fastly.steamstatic.com","steamcdn-a.akamaihd.net","store.akamai.steamstatic.com","store.fastly.steamstatic.com"}
+HOSTS={"raw.githubusercontent.com","upload.wikimedia.org","learn.microsoft.com","blog.playstation.com","live.staticflickr.com","i0.wp.com","i1.wp.com","i2.wp.com","news.xbox.com","www.playstation.com","gmedia.playstation.com","image.api.playstation.com","cdn2.unrealengine.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com","cms-assets.unrealengine.com","images.contentstack.io","fortnite-api.com","media.fortnite-api.com","cdn.fortnite-api.com","fortniteinfinite.app","fortniteinsider.gg","www.minecraft.net","shared.fastly.steamstatic.com","shared.akamai.steamstatic.com","cdn.akamai.steamstatic.com","cdn.fastly.steamstatic.com","steamcdn-a.akamaihd.net","store.akamai.steamstatic.com","store.fastly.steamstatic.com"}
 def row(tema,url,fuente,etiqueta,clase="referencia"):
     return {"tema":"pf-nav26-"+tema,"url":url,"fuente":fuente,"etiqueta_fuente":etiqueta[:180],"tipo_declarado":clase,"estado":"pendiente_permiso_y_revision"}
 def safe_json(url):
@@ -78,7 +80,7 @@ def paginas():
     temas=json.loads((BASE/"temas_verificados.json").read_text())
     for t in temas:
         ident=t["id"]
-        if not ident.startswith("pf-nav26-") or normalizar_id(ident)!=ident or "minecraft" in ident or "suscripciones" in ident:continue
+        if not ident.startswith("pf-nav26-") or normalizar_id(ident)!=ident or "minecraft" in ident:continue
         clave=ident.removeprefix("pf-nav26-")
         for page in list(dict.fromkeys([h["fuente"] for h in t.get("hechos",[])]+PAGES.get(clave,[]))):
             try:
@@ -117,6 +119,17 @@ def verificar(x):
     except Exception:return None
 def main():
     rows=steam()+epic()+paginas()
+    # Incorporar fichas licenciadas ya verificadas como referencias, sin modificar sus permisos.
+    from banco_multimedia_pf127 import recursos
+    for tema in ("xbox-devkit","psportal"):
+        for f in recursos("pf-nav26-"+tema):
+            rows.append(row(tema,f["url"],f["fuente_publica"]," ".join(f["etiquetas"]),"documentacion_o_foto_licenciada"))
+    # Compartir solamente candidatos pertinentes entre artículos relacionados; su revisión sigue pendiente.
+    for x in list(rows):
+        if x["tema"]=="pf-nav26-fortnite-infinite":
+            rows.append({**x,"tema":"pf-nav26-fortnite-guia"})
+        if x["tema"] in ("pf-nav26-psplus-mensuales","pf-nav26-psplus-catalogo","pf-nav26-psportal"):
+            rows.append({**x,"tema":"pf-nav26-suscripciones-guia"})
     # incorporar archivos de Minecraft ya localizados, incluidos los seis de pilotos
     for f in ("referencias_deep_freeze_pf139.json","referencias_pf140141.json"):
         for x in json.loads((BASE/"multimedia"/f).read_text())["recursos"]:
