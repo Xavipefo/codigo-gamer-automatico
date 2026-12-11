@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "politicas": {
+    "minecraft": "https://www.minecraft.net/en-us/usage-guidelines",
+    "fortnite": "https://legal.epicgames.com/epicgames/fan-art-policy",
+    "playstation": "https://sonyinteractive.com/en/terms-of-service/",
+    "xbox": "https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions",
+    "epic": "https://legal.epicgames.com/epicgames/fan-art-policy"
+  },
+  "dominios_articulos": [
+    "www.minecraft.net",
+    "www.fortnite.com",
+    "blog.playstation.com",
+    "news.xbox.com",
+    "store.epicgames.com",
+    "www.epicgames.com"
+  ],
+  "dominios_imagenes": [
+    "www.minecraft.net",
+    "minecraft.net",
+    "images.contentstack.io",
+    "cdn2.unrealengine.com",
+    "cdn1.epicgames.com",
+    "cdn2.epicgames.com",
+    "static-assets-prod.epicgames.com",
+    "blog.playstation.com",
+    "live.staticflickr.com",
+    "i0.wp.com",
+    "i1.wp.com",
+    "i2.wp.com",
+    "news.xbox.com"
+  ],
+  "nota": "El descubrimiento no autoriza la reutilización. Los candidatos se conservan como enlaces, no se usan en producción hasta recibir ficha de derechos y clasificación visual."
+}
