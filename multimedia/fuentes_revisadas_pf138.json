@@ -1,0 +1,83 @@
+{
+  "fecha_revision": "2026-12-11",
+  "nota": "Referencias comprobadas; no son fichas autorizadas para producción ni permisos de descarga de plataformas.",
+  "fuentes": [
+    {
+      "juego": "Minecraft",
+      "temas": [
+        "pf-nav26-minecraft-hielo",
+        "pf-nav26-minecraft-frostbite",
+        "pf-nav26-minecraft-guia-deep-freeze"
+      ],
+      "pagina": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "politica": "https://www.minecraft.net/en-us/usage-guidelines",
+      "estado": "pendiente_autorizacion_material_exacto",
+      "alternativa": "https://news.xbox.com/en-us/media/",
+      "candidato_gameplay": "https://www.youtube.com/watch?v=hX1xv78OXLg",
+      "nota": "Solicitar al autor licencia para archivo original y comprobar derechos del juego. No descargar de YouTube."
+    },
+    {
+      "juego": "Fortnite",
+      "temas": [
+        "pf-nav26-fortnite-infinite",
+        "pf-nav26-fortnite-guia"
+      ],
+      "pagina": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US",
+      "politica": "https://legal.epicgames.com/epicgames/fan-art-policy",
+      "estado": "pendiente_autorizacion_material_exacto",
+      "referencia": "https://www.youtube.com/watch?v=L4jlkKECJcQ",
+      "nota": "Material de la temporada actual; distinguir gameplay de cinemática; evitar IP de colaboraciones no autorizadas."
+    },
+    {
+      "juego": "Fortnite Crew",
+      "temas": [
+        "pf-nav26-fortnite-crew"
+      ],
+      "pagina": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US",
+      "politica": "https://legal.epicgames.com/epicgames/fan-art-policy",
+      "estado": "pendiente_autorizacion_material_exacto"
+    },
+    {
+      "juego": "PlayStation",
+      "temas": [
+        "pf-nav26-ps-wrapup",
+        "pf-nav26-psportal",
+        "pf-nav26-psplus-catalogo",
+        "pf-nav26-psplus-mensuales"
+      ],
+      "pagina": "https://sonyinteractive.com/en/news/asset-library/",
+      "contacto": "https://www.playstation.com/en-us/media-inquiry-form/",
+      "estado": "pendiente_condiciones_del_kit"
+    },
+    {
+      "juego": "Amnesia: The Bunker",
+      "temas": [
+        "pf-nav26-psplus-mensuales"
+      ],
+      "pagina": "https://amnesiathebunker.com/",
+      "contacto": "https://frictionalgames.com/press-kit/",
+      "estado": "pendiente_condiciones_del_kit"
+    },
+    {
+      "juego": "Xbox",
+      "temas": [
+        "pf-nav26-xbox-devkit",
+        "pf-nav26-xbox-gamepass-dic",
+        "pf-nav26-suscripciones-guia"
+      ],
+      "pagina": "https://news.xbox.com/en-us/media/",
+      "politica": "https://www.microsoft.com/en-us/legal/intellectualproperty/copyright/permissions",
+      "estado": "pendiente_condiciones_del_kit"
+    },
+    {
+      "juego": "Doki Doki Literature Club Plus",
+      "temas": [
+        "pf-nav26-xbox-gamepass-dic"
+      ],
+      "pagina": "https://serenityforge.com/games/doki-doki-literature-club-plus/press-kit",
+      "politica": "https://teamsalvato.com/ip-guidelines",
+      "estado": "bloqueado_ia_generativa",
+      "nota": "No enviar assets a Gemini ni producir obra principalmente con IA para monetizar; se requiere tratamiento manual o permiso adicional del titular."
+    }
+  ]
+}
