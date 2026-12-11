@@ -24,10 +24,8 @@ LIMITE_IMAGEN = 8 * 1024 * 1024
 
 def catalogo(tema_id):
     raw = os.environ.get("PF_IMAGENES_JSON", "").strip()
-    if not raw:
-        return []
     try:
-        datos = json.loads(raw)
+        datos = json.loads(raw) if raw else {}
     except (ValueError, TypeError):
         raise ValueError("PF_IMAGENES_JSON no contiene JSON válido") from None
     if not isinstance(datos, dict):
@@ -35,8 +33,14 @@ def catalogo(tema_id):
     # La revisión corregida utiliza exclusivamente el banco autorizado del tema original.
     original_id = tema_id.removesuffix("-pf126-corregido")
     elementos = datos.get(tema_id, datos.get(original_id, []))
-    if not isinstance(elementos, list) or len(elementos) > 10:
-        raise ValueError("Máximo 10 imágenes por tema")
+    if not isinstance(elementos, list):
+        raise ValueError("El banco por tema debe ser una lista")
+    if os.getenv("PF127_BANCO_REAL")=="1":
+        from banco_multimedia_pf127 import recursos
+        # Primero las capturas propias/autorizadas; no se mezclan otros temas.
+        elementos = list({x.get("url"):x for x in elementos + recursos(tema_id)}.values()) if all(isinstance(x,dict) for x in elementos) else elementos
+    if len(elementos)>40:
+        raise ValueError("Máximo 40 imágenes por tema")
     for i,item in enumerate(elementos):
         if not isinstance(item, dict):
             raise ValueError("Cada imagen necesita ficha de licencia")
@@ -51,6 +55,13 @@ def catalogo(tema_id):
         if exige_capturas(tema_id):
             if item.get("juego") != franquicia(tema_id) or item.get("tipo_material") != "captura_real" or item.get("origen") == "ia_original":
                 raise ValueError("PF-126: captura real del juego exacto y derechos obligatorios")
+        if os.getenv("PF127_BANCO_REAL")=="1" and tema_id.startswith("pf-nav26-"):
+            from franquicias_pf126 import franquicia
+            if item.get("juego") != franquicia(tema_id) or item.get("tipo_material") not in ("captura_real","foto_real","interfaz_real"):
+                raise ValueError("PF-127: recurso no real o de otra franquicia")
+            etiquetas=item.get("etiquetas")
+            if not isinstance(etiquetas,list) or not etiquetas or not all(isinstance(x,str) and x.strip() for x in etiquetas):
+                raise ValueError("PF-127: faltan etiquetas de escena")
         _validar_url_descarga(item.get("url"))
     return elementos
 
@@ -112,7 +123,14 @@ def descargar_imagenes(tema_id, directorio):
                 with Image.open(temporal) as im:
                     if im.width * im.height > 18_000_000 or min(im.size) < 400:
                         raise ValueError("Imagen demasiado grande o de baja resolución")
-                    limpio = ImageOps.exif_transpose(im).convert("RGB")
+                    orientada=ImageOps.exif_transpose(im)
+                    if "A" in orientada.getbands() or "transparency" in orientada.info:
+                        rgba=orientada.convert("RGBA")
+                        fondo=Image.new("RGBA",rgba.size,(22,30,44,255))
+                        fondo.alpha_composite(rgba)
+                        limpio=fondo.convert("RGB")
+                    else:
+                        limpio=orientada.convert("RGB")
                     limpio.thumbnail((2400,1600))
                     limpio.save(destino, format="PNG")
             finally:
@@ -128,7 +146,7 @@ def descargar_imagenes(tema_id, directorio):
 
 def creditos_para_descripcion(tema_id):
     return list(dict.fromkeys(
-        f"{x['credito']} — {x['fuente_publica']}" for x in catalogo(tema_id)
+        (f"{x['credito']} — {x['fuente_publica']}" + (f" — {x['licencia_url']} (recorte, escala y montaje editorial)" if x.get("licencia_url") else "")) for x in catalogo(tema_id)
     ))
 
 
