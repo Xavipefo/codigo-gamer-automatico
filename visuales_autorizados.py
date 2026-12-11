@@ -45,6 +45,10 @@ def catalogo(tema_id):
         origen = urllib.parse.urlsplit(item.get("fuente_publica", ""))
         if origen.scheme != "https" or not origen.hostname:
             raise ValueError("Imagen sin fuente pública HTTPS para atribución")
+        from franquicias_pf126 import exige_capturas, franquicia
+        if exige_capturas(tema_id):
+            if item.get("juego") != franquicia(tema_id) or item.get("tipo_material") != "captura_real" or item.get("origen") == "ia_original":
+                raise ValueError("PF-126: captura real del juego exacto y derechos obligatorios")
         _validar_url_descarga(item.get("url"))
     return elementos
 
