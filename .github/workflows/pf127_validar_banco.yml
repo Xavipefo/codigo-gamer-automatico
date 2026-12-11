@@ -1,0 +1,84 @@
+name: PF-127 - Inventario multimedia real y validación sin subir
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf127_validar_banco.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pf127-inventario
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias
+        run: python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
+      - name: Suite completa sin APIs ni subida
+        run: |
+          python -m py_compile *.py
+          python -m unittest discover -s . -p 'test_*.py' -v
+      - name: Descargar las fotografías aprobadas y medir cobertura real
+        env:
+          PF127_BANCO_REAL: "1"
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+        run: |
+          python - <<'PY'
+          import json, tempfile, hashlib
+          from pathlib import Path
+          from PIL import Image
+          from banco_multimedia_pf127 import recursos,cobertura
+          from visuales_autorizados import catalogo,descargar_imagenes
+          temas=json.load(open("temas_verificados.json"))
+          informe=[]
+          for t in temas:
+              ident=t["id"]
+              if not ident.startswith("pf-nav26-") or ident.endswith("-corregido"):
+                  continue
+              n=0
+              distintas=0
+              faltan=[]
+              error=None
+              try:
+                  fichas=catalogo(ident)
+                  n=len(fichas)
+                  faltan=cobertura(ident,fichas)
+                  if n:
+                      with tempfile.TemporaryDirectory() as d:
+                          fotos=descargar_imagenes(ident,Path(d))
+                          huellas=set()
+                          for ruta,_ in fotos:
+                              with Image.open(ruta) as im:
+                                  rgb=im.convert("RGB")
+                                  huellas.add(hashlib.sha256(str(rgb.size).encode()+rgb.tobytes()).hexdigest())
+                          distintas=len(huellas)
+              except Exception as e:
+                  error=type(e).__name__
+              listo=error is None and distintas>=3 and not faltan
+              row={"tema":ident,"fichas":n,"descargas_distintas":distintas,"faltan":faltan,"estado":"apto_preflight" if listo else "bloqueado","error":error}
+              informe.append(row)
+              print(json.dumps(row,ensure_ascii=False),flush=True)
+          Path("salida").mkdir(exist_ok=True)
+          Path("salida/inventario_real_pf127.json").write_text(json.dumps(informe,ensure_ascii=False,indent=2),encoding="utf-8")
+          print("TEMAS APTOS:",sum(x["estado"]=="apto_preflight" for x in informe),"/",len(informe))
+          PY
+      - name: Localizar candidatos en páginas de titulares (sin descargar ni aprobar imágenes)
+        run: python banco_multimedia_pf127.py --descubrir --salida salida/candidatos_pf127.json
+      - name: Guardar inventario de metadatos sin material protegido
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf127-inventario-multimedia
+          path: |
+            salida/inventario_real_pf127.json
+            salida/candidatos_pf127.json
+          retention-days: 7
+          if-no-files-found: warn
