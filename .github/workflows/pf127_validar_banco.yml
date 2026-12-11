@@ -1,4 +1,4 @@
-name: PF-127 - Inventario multimedia real y validación sin subir
+name: PF-127.1 - Inventario multimedia real y validación sin subir
 on:
   push:
     branches: [main]
