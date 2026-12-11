@@ -102,6 +102,9 @@ def seleccionado(identificador, formato):
     for tema in cargar_elegibles():
         if identificador and tema["id"] != identificador:
             continue
+        from revision_privada_pf147 import es_piloto, activo
+        if es_piloto(tema["id"]) and (not identificador or not activo(tema["id"])):
+            continue
         if formato not in tema.get("formatos", ["short"]):
             continue
         if (tema["id"], formato) in usados:
