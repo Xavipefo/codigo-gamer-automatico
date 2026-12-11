@@ -1,0 +1,46 @@
+import unittest
+from unittest.mock import patch
+from banco_multimedia_pf127 import recursos,cobertura,exigir_cobertura,elegir_indice,Extraer
+from preflight_visual_pf120 import comprobar
+from visuales_autorizados import catalogo,creditos_para_descripcion
+
+class PF127(unittest.TestCase):
+    def test_banco_real_por_tema(self):
+        xbox=recursos("pf-nav26-xbox-devkit")
+        self.assertEqual(len(xbox),3)
+        self.assertEqual(recursos("pf-nav26-xbox-devkit-pf126-corregido"),xbox)
+        self.assertEqual(recursos("pf-nav26-minecraft-hielo"),[])
+        self.assertTrue(all(x["url"].startswith("https://upload.wikimedia.org/") and x["licencia_url"].startswith("https://creativecommons.org/") for x in xbox))
+
+    def test_hardware_no_prueba_dev_mode(self):
+        fichas=recursos("pf-nav26-xbox-devkit")
+        faltan=cobertura("pf-nav26-xbox-devkit",fichas)
+        self.assertIn(["modo de desarrollo","dev mode"],faltan)
+        self.assertIn(["sombreadores","shaders"],faltan)
+        with self.assertRaises(RuntimeError):
+            exigir_cobertura("pf-nav26-xbox-devkit",fichas)
+
+    def test_cobertura_y_escenas_concretas(self):
+        fichas=[{"etiquetas":["hielo compacto"]},{"etiquetas":["ladrillos de nieve"]},{"etiquetas":["calcita"]}]
+        tema="pf-nav26-minecraft-hielo"
+        self.assertTrue(exigir_cobertura(tema,fichas))
+        self.assertEqual(elegir_indice(fichas,"Los ladrillos de calcita",[0],tema),2)
+        self.assertEqual(elegir_indice(fichas,"La nieve permite construir",[2],tema),1)
+        with self.assertRaises(RuntimeError):
+            elegir_indice(fichas[:2],"La calcita permite construir",[],tema)
+
+    def test_produccion_bloqueada_sin_recursos(self):
+        with patch.dict("os.environ",{"PF127_BANCO_REAL":"1","PF_IMAGENES_JSON":""}):
+            with self.assertRaisesRegex(RuntimeError,"recursos reales"):
+                comprobar({"tema_id":"pf-nav26-minecraft-hielo","formato":"short"},persistir=True)
+
+    def test_creditos_con_licencia(self):
+        with patch.dict("os.environ",{"PF127_BANCO_REAL":"1","PF_IMAGENES_JSON":""}),patch("visuales_autorizados._validar_url_descarga"):
+            self.assertEqual(len(catalogo("pf-nav26-xbox-devkit")),3)
+            self.assertTrue(all("creativecommons.org/licenses/by/" in x for x in creditos_para_descripcion("pf-nav26-xbox-devkit")))
+
+    def test_candidatos_no_se_autorizan(self):
+        p=Extraer()
+        p.feed('<img src="https://example.org/captura.jpg" alt="Frostbite">')
+        self.assertEqual(p.items,[("https://example.org/captura.jpg","Frostbite")])
+        self.assertEqual(recursos("pf-nav26-minecraft-frostbite"),[])
