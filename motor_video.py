@@ -347,7 +347,17 @@ def montar(plan, guion):
             imagenes_autorizadas = crear(plan["tema_id"], directorio / "ilustraciones_nav26", formato, len(escenas), escenas=escenas)
             visual_nav26 = bool(imagenes_autorizadas)
         from franquicias_pf126 import exige_capturas, franquicia
-        capturas_obligatorias = exige_capturas(plan["tema_id"])
+        banco_real_pf127 = os.getenv("PF127_BANCO_REAL")=="1" and plan["tema_id"].startswith("pf-nav26-")
+        capturas_obligatorias = exige_capturas(plan["tema_id"]) or banco_real_pf127
+        fichas_pf127 = []
+        usadas_pf127 = []
+        if banco_real_pf127:
+            from visuales_autorizados import catalogo
+            from banco_multimedia_pf127 import exigir_cobertura, elegir_indice
+            fichas_pf127 = catalogo(plan["tema_id"])
+            exigir_cobertura(plan["tema_id"],fichas_pf127)
+            if len(fichas_pf127)!=len(imagenes_autorizadas):
+                raise RuntimeError("PF-127: fichas y banco visual no coinciden")
         if capturas_obligatorias:
             if visual_nav26 or len(imagenes_autorizadas)<3:
                 raise RuntimeError("PF-126: banco de capturas reales insuficiente")
@@ -481,9 +491,12 @@ def montar(plan, guion):
                 if usa_rockstar:
                     foto, credito, titulo_foto = fotos_rockstar[indice]
                 else:
-                    foto, credito = imagenes_autorizadas[
-                        (indice if visual_nav26 else indice // 2) % len(imagenes_autorizadas)
-                    ]
+                    if banco_real_pf127:
+                        elegido=elegir_indice(fichas_pf127,escena["texto"],usadas_pf127,plan["tema_id"])
+                        usadas_pf127.append(elegido)
+                    else:
+                        elegido=(indice if visual_nav26 else indice // 2) % len(imagenes_autorizadas)
+                    foto, credito = imagenes_autorizadas[elegido]
                     titulo_foto = foto.stem
                 escena_con_foto(escena_visible, formato, foto, credito, imagen)
             elif formato == "short":
@@ -623,6 +636,8 @@ def montar(plan, guion):
         if plan["tema_id"].startswith("pf-nav26-") and not usa_rockstar:
             from banco_preflight_pf124 import clave
             informe={"tema":plan["tema_id"],"franquicia":franquicia(plan["tema_id"]),
+                     "banco_pf127":banco_real_pf127,"recursos_utilizados":len(set(usadas_pf127)),
+                     "revision_semantica_pendiente":True,
                      "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias,
                      "fotos":visuales_usados["foto"],"tarjetas":visuales_usados["tarjeta"],
                      "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
