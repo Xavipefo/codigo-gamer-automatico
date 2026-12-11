@@ -38,6 +38,9 @@ def titular_breve(texto):
 
 def elegir_foto(plan, banco=BANCO_ROCKSTAR):
     """Selecciona por categoría comprobable, no por nombre inventado."""
+    from franquicias_pf126 import franquicia
+    if franquicia(plan.get("tema_id")) != "gta_vi":
+        return None
     banco = Path(banco)
     indice = banco / "catalogo.json"
     if not indice.is_file():
@@ -91,7 +94,7 @@ def ajustar_fuente(draw, texto, ancho, max_lineas, inicio):
     raise ValueError("Titular demasiado ancho para miniatura")
 
 
-def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROCKSTAR):
+def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROCKSTAR, foto_validada=None):
     if formato not in ("short", "largo"):
         raise ValueError("Formato de portada inválido")
     if not 0 <= variante <= 2:
@@ -107,7 +110,9 @@ def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROC
         paleta = PALETAS[claves[(base_idx + variante) % len(claves)]]
     neon, secundario, tinta = paleta["neon"], paleta["secondary"], paleta["ink"]
     img = Image.new("RGB", (w, h), tinta)
-    foto = elegir_foto(plan, banco=banco)
+    from franquicias_pf126 import franquicia, nombre
+    es_gta = franquicia(plan.get("tema_id")) == "gta_vi"
+    foto = elegir_foto(plan, banco=banco) if es_gta else foto_validada
     if foto is not None:
         try:
             with Image.open(foto) as original:
@@ -154,7 +159,7 @@ def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROC
                         radius=11, fill=(*tinta, 220), outline=secundario, width=3)
     d.text((35, 35), "PÍXEL FEROZ", font=fuente_dejavu(20, True), fill=secundario)
     # Titular 2–5 palabras, trazo y sombra; sin tapar media fotografía.
-    titulo = titular_breve(texto)
+    titulo = titular_breve(texto or nombre(plan.get("tema_id")))
     if formato == "largo":
         x0, y0, ancho = 54, 218, int(w*.52)
         tam, max_lineas = 105, 3
@@ -175,7 +180,7 @@ def crear_portada_gta(plan, texto, formato, destino, variante=0, banco=BANCO_ROC
     ybarra = int(h*.91) if formato == "short" else int(h*.87)
     d.rounded_rectangle((x0, ybarra, x0+int(w*.24), ybarra+13),
                         radius=6, fill=secundario)
-    d.text((x0, ybarra+23), "GTA VI", font=fuente_dejavu(30 if formato=="largo" else 28, True), fill=neon)
+    d.text((x0, ybarra+23), nombre(plan.get("tema_id")).upper(), font=fuente_dejavu(30 if formato=="largo" else 28, True), fill=neon)
     destino.parent.mkdir(parents=True, exist_ok=True)
     # JPEG RGB, calidad optimizada y segura para el límite de 2 MB.
     resultado = img.convert("RGB")
