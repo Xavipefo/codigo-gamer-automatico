@@ -8527,7 +8527,7 @@
     "visuales_ilustrativos": true,
     "revision_gameplay_requerida": false,
     "nota_derechos": "Material promocional oficial como ilustración; no atribuirlo a misiones o menús concretos. No usar gameplay de terceros ni música protegida; revisión humana de datos y derechos antes de publicar.",
-    "id": "pf151-documental-historia-021-027",
+    "id": "gta6-historia-recopilacion-021-027",
     "titulo": "GTA VI HISTORIA: capítulos 021–027 | De Tourist Trap a Moses",
     "prioridad": 990,
     "gancho": "Una trampa cambia la vida de Jason y Lucia: siete capítulos desde Tourist Trap hasta Moses.",
@@ -8542,8 +8542,12 @@
         "fuente": "https://www.rockstargames.com/VI"
       },
       {
-        "texto": "Tras los encargos pendientes relacionados con Donnie y Cal, Mattia propone recoger una bolsa en un centro de visitantes. La pareja cae en una trampa policial. Jason resulta herido y Lucia consigue escapar con él hacia la casa de Cal.",
-        "fuente": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
       },
       {
         "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
@@ -8554,8 +8558,12 @@
         "fuente": "https://www.rockstargames.com/VI"
       },
       {
-        "texto": "Después de abandonar su casa y de la huida del hospital, la pareja se refugia en un motel. Lucia examina la bolsa: hay una pequeña estatua con una nota y un disco duro que no pueden consultar sin ordenador. Comienza el segundo capítulo, centrado en Lucia mientras Jason se recupera.",
-        "fuente": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/"
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
       },
       {
         "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
@@ -8566,10 +8574,6 @@
         "fuente": "https://www.rockstargames.com/VI"
       },
       {
-        "texto": "Lucia debe visitar regularmente a Jason en el motel Starlet. Las escenas de cuidado fortalecen su relación. Esta misión transcurre durante el segundo capítulo y no termina al instante: avanza mientras Lucia completa otros encargos.",
-        "fuente": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/"
-      },
-      {
         "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
         "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
       },
@@ -8578,44 +8582,12 @@
         "fuente": "https://www.rockstargames.com/VI"
       },
       {
-        "texto": "Lucia pregunta a Linda en recepción cuánto deben por la habitación del motel Starlet. Linda exige el pago; si Jason compró antes el collar para Lucia, este puede quedar como garantía. El alojamiento se convierte en una presión económica mientras Jason se recupera.",
-        "fuente": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough"
-      },
-      {
         "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
         "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
       },
       {
         "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
         "fuente": "https://www.rockstargames.com/VI"
-      },
-      {
-        "texto": "Desde el motel Starlet, Lucia va a la tienda Alpha a por provisiones, entre ellas comida y material para cuidar a Jason. Regresa a la habitación con las compras. Es una pausa doméstica que muestra cómo la pareja intenta reconstruir su vida tras la huida.",
-        "fuente": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/"
-      },
-      {
-        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
-        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
-      },
-      {
-        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
-        "fuente": "https://www.rockstargames.com/VI"
-      },
-      {
-        "texto": "Jason necesita analgésicos después de la operación. Lucia pregunta en el motel y conoce a Vicki, que le ofrece unas pastillas. Las dos salen después juntas por Port Gellhorn. El encuentro abre nuevas oportunidades y contactos para Lucia.",
-        "fuente": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/"
-      },
-      {
-        "texto": "Rockstar presenta a Lucia buscando una vida mejor tras salir de prisión.",
-        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
-      },
-      {
-        "texto": "La premisa oficial presenta a Jason y Lucia unidos frente a una conspiración criminal en Leonida.",
-        "fuente": "https://www.rockstargames.com/VI"
-      },
-      {
-        "texto": "Tras Girl's Trip, Lucia visita el taller de Moses, un mecánico de Port Gellhorn. Moses introduce el registro de vehículos personales y su negocio de compraventa dentro del juego. Lucia consigue acceso a un vehículo propio y más opciones para continuar sus encargos.",
-        "fuente": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
       }
     ],
     "esquema_largo": [
