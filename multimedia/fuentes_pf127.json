@@ -17,7 +17,8 @@
     "brand.tonyhawkthegame.com",
     "amnesiathebunker.com",
     "www.playstation.com",
-    "serenityforge.com"
+    "serenityforge.com",
+    "sonyinteractive.com"
   ],
   "dominios_imagenes": [
     "www.minecraft.net",
@@ -36,7 +37,8 @@
     "brand.tonyhawkthegame.com",
     "amnesiathebunker.com",
     "www.playstation.com",
-    "serenityforge.com"
+    "serenityforge.com",
+    "sonyinteractive.com"
   ],
   "nota": "El descubrimiento no autoriza la reutilización. Los candidatos se conservan como enlaces, no se usan en producción hasta recibir ficha de derechos y clasificación visual.",
   "fuentes_adicionales": {
@@ -51,7 +53,8 @@
       "https://amnesiathebunker.com/"
     ],
     "pf-nav26-psplus-catalogo": [
-      "https://www.playstation.com/es-es/games/astro-bot/"
+      "https://www.playstation.com/es-es/games/astro-bot/",
+      "https://sonyinteractive.com/en/news/asset-library/"
     ],
     "pf-nav26-xbox-gamepass-dic": [
       "https://serenityforge.com/games/doki-doki-literature-club-plus/press-kit"
