@@ -50,6 +50,7 @@ jobs:
       HF_HUB_DISABLE_TELEMETRY: "1"
       PF124_BANCO_VALIDADO: "1"
       PF127_BANCO_REAL: "1"
+      PF131_AUDITORIA: "1"
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
     steps:
@@ -104,6 +105,7 @@ jobs:
           PF_TTS_PROVIDER: ""
           PF124_BANCO_VALIDADO: "0"
           PF127_BANCO_REAL: "0"
+          PF131_AUDITORIA: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
@@ -184,8 +186,9 @@ jobs:
           FORMATO: ${{ inputs.formato }}
         run: python generar_guion_ia.py --formato "$FORMATO"
 
-      - name: PF-120 - Validar cobertura del guion real antes de cargar TTS
+      - name: PF-120/PF-131 - Validar cobertura y contenido visual antes de cargar TTS
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PF_ROCKSTAR_MEDIA: "1"
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
@@ -297,10 +300,21 @@ jobs:
       - name: PF-49 - Revisar regiones del manifiesto antes de YouTube
         run: python auditoria_visual_pf49.py
 
+      - name: Determinar política de exportación visual
+        id: exportacion_visual
+        run: |
+          python - <<'PY'
+          import json,os
+          from franquicias_pf126 import franquicia
+          plan=json.load(open("salida/plan.json"))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("rockstar="+str(franquicia(plan["tema_id"])=="gta_vi").lower()+"\n")
+          PY
+
       # Solo previews e imágenes oficiales seleccionadas; nunca MP4 privado.
       # El artefacto sirve para analizar la composición como en Dato Nebular.
       - name: Descargar revisión visual de Short o largo
-        if: ${{ always() }}
+        if: ${{ always() && (github.event.repository.private || steps.exportacion_visual.outputs.rockstar == 'true') }}
         uses: actions/upload-artifact@v4
         with:
           name: pixel-feroz-${{ inputs.formato }}-imagenes-y-mosaico-${{ github.run_id }}
@@ -314,11 +328,36 @@ jobs:
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
         run: python experimentos_portadas.py
 
+      - name: PF-131 - Verificar informe visual y portadas alternativas antes de subir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          from franquicias_pf126 import franquicia
+          from auditoria_semantica_pf131 import auditar
+          base=Path("salida")
+          plan=json.loads((base/"plan.json").read_text())
+          if plan["tema_id"].startswith("pf-nav26-"):
+              informe=json.loads((base/"informe_pf131.json").read_text())
+              video=base/("pixel_feroz_"+plan["formato"]+".mp4")
+              if informe["tema"]!=plan["tema_id"] or informe["video_sha256"]!=hashlib.sha256(video.read_bytes()).hexdigest():
+                  raise RuntimeError("PF-131: informe de otro vídeo")
+              if not informe["resultados"]:
+                  raise RuntimeError("PF-131: auditoría vacía")
+              if plan["formato"]=="largo":
+                  portadas=[base/"experimento"/f"miniatura_{x}.jpg" for x in "abc"]
+                  resultados=auditar([{"id":f"ab-{i}","juego":franquicia(plan["tema_id"]),"tipo":"miniatura con imagen real","contexto":plan["titulo_propuesto"],"ruta":p} for i,p in enumerate(portadas)])
+                  informe["variantes_ab"]=resultados
+                  (base/"informe_pf131.json").write_text(json.dumps(informe,ensure_ascii=False,indent=2))
+          PY
+
       # El repositorio es PÚBLICO: estas portadas se generan solo con hechos
       # oficiales que ya están en temas_verificados.json. NUNCA exportar aquí
       # guion, vídeos, imágenes de juego no publicadas o credenciales.
       - name: Descargar paquete de propuestas A/B de vídeo largo
-        if: ${{ inputs.formato == 'largo' }}
+        if: ${{ inputs.formato == 'largo' && (github.event.repository.private || steps.exportacion_visual.outputs.rockstar == 'true') }}
         uses: actions/upload-artifact@v4
         with:
           name: pixel-feroz-ab-largo-${{ github.run_id }}
