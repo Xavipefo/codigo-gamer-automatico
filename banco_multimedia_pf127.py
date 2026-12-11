@@ -46,6 +46,42 @@ def elegir_indice(fichas, texto, usadas):
         raise ValueError("PF-127: no hay fichas")
     return max(range(len(fichas)),key=lambda i:(len(consulta & tokens(" ".join(fichas[i].get("etiquetas",[]))))*3-usadas.count(i),-usadas.count(i),-i))
 
+# Cada grupo requiere al menos una ficha cuyo contenido esté etiquetado
+# explícitamente; el nombre del artículo no demuestra lo que muestra la foto.
+REQUISITOS={
+    "minecraft-hielo":[["hielo compacto","ladrillos de hielo"],["nieve","ladrillos de nieve"],["calcita"]],
+    "minecraft-frostbite":[["frostbite"],["bolas de hielo"],["nieve en polvo","congelacion"]],
+    "minecraft-guia-deep-freeze":[["cuevas de hielo"],["cristales de hielo"],["carambanos"],["frostbite"],["congelacion","armadura de cuero"],["calcita"],["tocadiscos"]],
+    "fortnite-infinite":[["victoria","victory royale"],["equipamiento","loadout"],["armas infinite"],["vestibulo","racha"]],
+    "fortnite-guia":[["victoria","victory royale"],["armas infinite"],["barrier bay"],["zonas seguras"],["primera persona"],["spritedeck"],["recompensas"],["vestibulo","racha"]],
+    "fortnite-crew":[["crew","membresia"],["pavos","v-bucks"],["experiencia"],["atuendos"]],
+    "psplus-mensuales":[["tony hawk"],["dragon ball xenoverse 2"],["amnesia the bunker"]],
+    "psplus-catalogo":[["astro bot"],["mass effect"],["dynasty warriors"]],
+    "ps-wrapup":[["wrap-up","wrap up"],["trofeos"],["horas de juego","estadisticas"]],
+    "psportal":[["portal"],["streaming","juego en la nube"],["menu rapido","controles parentales"]],
+    "xbox-gamepass-dic":[["there are no ghosts at the grand"],["schedule i"],["doki doki literature club"],["world of tanks heat"]],
+    "xbox-devkit":[["consola","hardware"],["modo de desarrollo","dev mode"],["sombreadores","shaders"]],
+    "suscripciones-guia":[["ps plus","playstation plus"],["game pass","xbox"],["portal"],["play anywhere"]],
+}
+
+def grupos(tema_id):
+    return REQUISITOS.get(normalizar_id(tema_id).removeprefix("pf-nav26-"),[])
+
+def cubre(ficha,grupo):
+    palabras=tokens(" ".join(ficha.get("etiquetas",[])))
+    return any(tokens(x)<=palabras for x in grupo)
+
+def cobertura(tema_id,fichas):
+    return [g for g in grupos(tema_id) if not any(cubre(f,g) for f in fichas)]
+
+def exigir_cobertura(tema_id,fichas):
+    if len(fichas)<3:
+        raise RuntimeError("PF-127: menos de tres recursos reales autorizados")
+    faltan=cobertura(tema_id,fichas)
+    if faltan:
+        raise RuntimeError("PF-127: faltan recursos de "+", ".join("/".join(x) for x in faltan))
+    return True
+
 class Extraer(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -101,7 +137,7 @@ def main():
             continue
         fichas=recursos(t["id"])
         c=descubrir(t) if args.descubrir else []
-        informe.append({"tema":t["id"],"aprobados":len(fichas),"candidatos":c})
+        informe.append({"tema":t["id"],"aprobados":len(fichas),"faltan":cobertura(t["id"],fichas),"candidatos":c})
         print(t["id"],"aprobados",len(fichas),"candidatos",len(c),flush=True)
     args.salida.parent.mkdir(parents=True,exist_ok=True)
     args.salida.write_text(json.dumps(informe,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
