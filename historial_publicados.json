@@ -1572,5 +1572,17 @@
     "miniatura_confirmada": true,
     "listas_estado": "pendientes",
     "listas_incidencia": "RuntimeError"
+  },
+  {
+    "video_id": "_jTXTe50bbk",
+    "url": "https://www.youtube.com/watch?v=_jTXTe50bbk",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-xbox-devkit",
+    "formato": "short",
+    "fecha": "2026-12-11T16:05:13.134892+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "pendientes",
+    "listas_incidencia": "RuntimeError"
   }
 ]
