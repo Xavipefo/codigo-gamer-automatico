@@ -173,13 +173,13 @@ def imagen_horizontal(escena, i, total, titulo, ruta):
     img.save(ruta)
 
 
-def crear_miniatura(titulo, formato, ruta, plan=None):
+def crear_miniatura(titulo, formato, ruta, plan=None, foto_validada=None):
     """Miniatura con foto oficial GTA VI si está disponible y acentos neón.
 
     La ausencia del banco no se disfraza con una foto falsa: fondo original.
     """
     from portadas_gta_neon import crear_portada_gta
-    return crear_portada_gta(plan or {}, titulo, formato, ruta)
+    return crear_portada_gta(plan or {}, titulo, formato, ruta, foto_validada=foto_validada)
 
 
 
@@ -346,6 +346,13 @@ def montar(plan, guion):
             from visuales_navidad_pf119 import crear
             imagenes_autorizadas = crear(plan["tema_id"], directorio / "ilustraciones_nav26", formato, len(escenas), escenas=escenas)
             visual_nav26 = bool(imagenes_autorizadas)
+        from franquicias_pf126 import exige_capturas, franquicia
+        capturas_obligatorias = exige_capturas(plan["tema_id"])
+        if capturas_obligatorias:
+            if originales_preflight or len(imagenes_autorizadas)<3:
+                raise RuntimeError("PF-126: banco de capturas reales insuficiente")
+            # Los clips no tienen todavía ficha de identidad PF-126: usar fotos verificadas.
+            clips_autorizados = []
         # Si el modo oficial está apagado, conservar el motor anterior.
         if not imagenes_autorizadas and formato == "largo":
             imagenes_autorizadas = crear_banco_original(
@@ -441,6 +448,8 @@ def montar(plan, guion):
                 indice, escena["tipo"],
                 len(clips_autorizados), len(imagenes_autorizadas)
             )
+            if capturas_obligatorias:
+                medio = "foto"
             if visual_nav26 and medio == "tarjeta" and escena["tipo"] != "cierre":
                 medio = "foto"
             if usa_rockstar:
@@ -488,7 +497,7 @@ def montar(plan, guion):
                     plan["titulo_propuesto"], imagen
                 )
 
-            if usa_rockstar:
+            if usa_rockstar or plan["tema_id"].startswith("pf-nav26-"):
                 revision_escenas.append({
                     "pantalla": imagen,
                     "medio": medio,
@@ -606,7 +615,17 @@ def montar(plan, guion):
             )
 
         crear_miniatura(plan.get("texto_miniatura", plan["titulo_propuesto"]),
-                        formato, SALIDA / "miniatura.jpg", plan=plan)
+                        formato, SALIDA / "miniatura.jpg", plan=plan,
+                        foto_validada=imagenes_autorizadas[0][0] if not usa_rockstar and imagenes_autorizadas else None)
+        if plan["tema_id"].startswith("pf-nav26-") and not usa_rockstar:
+            from banco_preflight_pf124 import clave
+            informe={"tema":plan["tema_id"],"franquicia":franquicia(plan["tema_id"]),
+                     "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias,
+                     "fotos":visuales_usados["foto"],"tarjetas":visuales_usados["tarjeta"],
+                     "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
+            (SALIDA/"informe_pf126.json").write_text(json.dumps(informe,ensure_ascii=False),encoding="utf-8")
+            if capturas_obligatorias and (not informe["miniatura_mismo_banco"] or informe["tarjetas"] or not informe["fotos"]):
+                raise RuntimeError("PF-126: montaje sin cobertura real suficiente")
         if usa_rockstar:
             if (formato == "short" and revision_escenas
                     and revision_escenas[0]["medio"] != "foto"):
