@@ -28,6 +28,11 @@ on:
         type: string
         required: false
         default: qwen
+      revision_editorial:
+        description: "Borrador PF-147 exclusivo de revisión privada; no publicar"
+        type: boolean
+        required: false
+        default: false
       exigir_multimedia:
         description: "Bloquear producción de largos sin fotos y clips autorizados"
         type: boolean
@@ -51,6 +56,7 @@ jobs:
       PF124_BANCO_VALIDADO: "1"
       PF127_BANCO_REAL: "1"
       PF131_AUDITORIA: "1"
+      PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
     steps:
@@ -106,6 +112,7 @@ jobs:
           PF124_BANCO_VALIDADO: "0"
           PF127_BANCO_REAL: "0"
           PF131_AUDITORIA: "0"
+          PF147_REVISION_PRIVADA: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
@@ -392,7 +399,7 @@ jobs:
         run: python subir_youtube_privado.py --formato "$FORMATO"
 
       - name: PF-126 - Añadir a listas existentes después de subir en privado
-        if: ${{ inputs.subir_privado }}
+        if: ${{ inputs.subir_privado && !inputs.revision_editorial }}
         env:
           YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
         continue-on-error: true
