@@ -107,7 +107,7 @@ class SinRedirecciones(urllib.request.HTTPRedirectHandler):
 
 def descubrir(tema):
     cfg=leer(FUENTES)
-    paginas=list(dict.fromkeys(x["fuente"] for x in tema.get("hechos",[])))
+    paginas=list(dict.fromkeys([x["fuente"] for x in tema.get("hechos",[])]+cfg.get("fuentes_adicionales",{}).get(normalizar_id(tema["id"]),[])))
     salida=[]
     for pagina in paginas:
         p=urllib.parse.urlsplit(pagina)
