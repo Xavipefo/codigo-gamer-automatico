@@ -37,6 +37,9 @@ def comprobar(plan, selector=None, adaptar=None, persistir=False):
             if originales:
                 raise RuntimeError("PF-131: se necesitan recursos reales")
             banco(plan,recursos,declaradas)
+        if persistir and os.getenv("PF127_BANCO_REAL")=="1" and tema.startswith("pf-nav26-"):
+            from clips_multijuego_pf132 import preparar as preparar_clips
+            preparar_clips(plan,raiz()/"clips",auditar=os.getenv("PF131_AUDITORIA")=="1")
         return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(declaradas),"ilustraciones_especificas":r["originales"],
                 "imagenes_validadas":r["distintas"],"recursos_preservados":persistir,"nota":"Gráficos originales no son gameplay; revisión humana pendiente."}
     if adaptar is None:
