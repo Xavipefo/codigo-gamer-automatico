@@ -353,6 +353,7 @@ jobs:
         if: ${{ inputs.subir_privado }}
         env:
           YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
+        continue-on-error: true
         run: python playlists_pf126.py
 
       - name: Registrar subida verificada
