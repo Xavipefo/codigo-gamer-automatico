@@ -130,8 +130,9 @@ def construir_descripcion(tema, formato):
     from video_material import creditos_clips
     creditos_imagenes = creditos_para_descripcion(tema["id"])
     creditos_video = creditos_clips(tema["id"])
+    es_revision = tema["id"].endswith("-pf147-piloto")
     bloque_creditos = (
-        "\n\nIMÁGENES CON DERECHOS CONFIRMADOS:\n"
+        ("\n\nREFERENCIAS OFICIALES PARA REVISIÓN PRIVADA; PERMISOS PENDIENTES:\n" if es_revision else "\n\nIMÁGENES CON DERECHOS CONFIRMADOS:\n")
         + "\n".join(creditos_imagenes)
     ) if creditos_imagenes else ""
     if creditos_video:
