@@ -1,0 +1,26 @@
+name: PF-139 - Adquirir referencias reales Deep Freeze
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf139_adquirir_referencias.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adquirir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install Pillow
+      - run: python adquirir_referencias_pf139.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pf139-referencias-metadatos
+          path: salida/referencias_pf139.json
+          retention-days: 7
