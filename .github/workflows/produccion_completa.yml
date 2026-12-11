@@ -326,6 +326,7 @@ jobs:
         if: ${{ inputs.formato == 'largo' }}
         env:
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
         run: python experimentos_portadas.py
 
       - name: PF-131 - Verificar informe visual y portadas alternativas antes de subir
