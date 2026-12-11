@@ -1,4 +1,4 @@
-name: PF-127.1 - Inventario multimedia real y validación sin subir
+name: PF-138 - Búsqueda multimedia ampliada y validación sin subir
 on:
   push:
     branches: [main]
@@ -72,6 +72,17 @@ jobs:
           PY
       - name: Localizar candidatos en páginas de titulares (sin descargar ni aprobar imágenes)
         run: python banco_multimedia_pf127.py --descubrir --salida salida/candidatos_pf127.json
+      - name: Mostrar mejores referencias públicas por tema
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path("salida/candidatos_pf127.json").read_text())
+          for t in d:
+              print(t["tema"],"candidatos",len(t["candidatos"]),flush=True)
+              for c in t["candidatos"][:4]:
+                  print(json.dumps({"tema":t["tema"],"url":c["url"],"alt":c["descripcion_fuente"],"estado":c["estado"]},ensure_ascii=False),flush=True)
+          PY
       - name: Guardar inventario de metadatos sin material protegido
         if: always()
         uses: actions/upload-artifact@v4
