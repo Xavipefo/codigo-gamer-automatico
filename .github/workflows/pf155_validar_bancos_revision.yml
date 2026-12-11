@@ -1,0 +1,57 @@
+name: PF-155 - Validar los diez bancos de revisión sin subir vídeos
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf155_validar_bancos_revision.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pf155-validar-bancos
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    name: "Banco ${{ matrix.tema }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        tema: ["pf-nav26-fortnite-infinite-pf154-revision", "pf-nav26-fortnite-crew-pf154-revision", "pf-nav26-ps-wrapup-pf154-revision", "pf-nav26-psplus-mensuales-pf154-revision", "pf-nav26-psplus-catalogo-pf154-revision", "pf-nav26-psportal-pf154-revision", "pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision", "pf-nav26-minecraft-guia-deep-freeze-pf154-revision", "pf-nav26-fortnite-guia-pf154-revision", "pf-nav26-suscripciones-guia-pf154-revision"]
+    env:
+      PF147_REVISION_PRIVADA: "1"
+      PF127_BANCO_REAL: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TEMA: ${{ matrix.tema }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias de imágenes
+        run: python -m pip install Pillow requests
+      - name: Clasificar y comprobar cobertura exacta
+        run: python revision_multimedia_pf154.py "$TEMA"
+      - name: Comprobar descargas, huellas y cobertura de nuevo
+        run: |
+          python - <<'PY'
+          import os,tempfile
+          from visuales_autorizados import catalogo,descargar_imagenes
+          from banco_multimedia_pf127 import exigir_cobertura
+          from banco_preflight_pf124 import preparar
+          tema=os.environ["TEMA"]
+          fichas=catalogo(tema)
+          exigir_cobertura(tema,fichas)
+          with tempfile.TemporaryDirectory() as d:
+              r=preparar({"tema_id":tema,"formato":"largo" if "guia" in tema else "short"},[],d,descargar_imagenes,None,fichas)
+          print("PF-155: banco de revisión comprobado:",tema,r["distintas"],"recursos distintos")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: banco-${{ matrix.tema }}
+          path: ${{ runner.temp }}/pf154-${{ matrix.tema }}.json
+          if-no-files-found: error
+          retention-days: 7
