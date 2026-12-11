@@ -39,7 +39,7 @@ def evaluar(temas,comprobar=None):
             if t.get("serie") or t["id"].startswith("historia-gtavi-"):raise ValueError("Historia excluida")
             _,_,plan=preparar_plan(t,"short")
             r=comprobar(plan)
-            apto=r["estado"]=="cobertura_rockstar_validada" or bool(r.get("ilustraciones_especificas"))
+            apto=r["estado"]=="cobertura_rockstar_validada" or int(r.get("imagenes_validadas",0))>=3
             # Una ficha externa declarada no demuestra descarga ni derechos reales.
             resultados.append({"tema":t["id"],"titulo":t["titulo"],"estado":"cobertura_aprobada" if apto else "requiere_validar_material_externo","detalle":r})
         except (RuntimeError,ValueError,OSError,KeyError,TypeError) as e:

@@ -6,6 +6,10 @@ from PIL import Image, ImageDraw, ImageFont
 import hashlib
 
 TEMAS = {
+    "ps-wrapup": ("TU AÑO EN PLAYSTATION", ("Juegos favoritos", "Horas de juego", "Trofeos", "Hasta el 8 de enero"), "estadisticas"),
+    "xbox-gamepass-dic": ("GAME PASS DICIEMBRE", ("There Are No Ghosts at the Grand", "Schedule I", "Doki Doki Literature Club Plus", "Consulta tu suscripción"), "biblioteca"),
+    "minecraft-frostbite": ("FROSTBITE", ("Variante de zombi", "Bolas de hielo", "Inmune a congelación", "Java y Bedrock"), "hielo"),
+    "xbox-devkit": ("DESARROLLO EN XBOX", ("Consola comercial", "Modo de desarrollo", "Pruebas", "Sombreadores precompilados"), "racha"),
     "fortnite-infinite": ("FORTNITE INFINITE", ("Victoria", "Nueva partida", "Equipamiento", "Racha"), "racha"),
     "minecraft-hielo": ("DEEP FREEZE", ("Hielo compacto", "Nieve", "Calcita", "Pilares"), "hielo"),
     "psplus-mensuales": ("JUEGOS MENSUALES", ("Tony Hawk 3+4", "Dragon Ball Xenoverse 2", "Amnesia: The Bunker", "Hasta el 4 de enero"), "biblioteca"),
@@ -43,6 +47,11 @@ def crear(tema_id, directorio, formato, cantidad):
                 d.polygon([(x,y-r//2),(x+r//2,y-r),(x+r,y-r//2),(x+r//2,y)],fill=(175,231,247),outline=(240,251,255))
                 d.polygon([(x,y-r//2),(x+r//2,y),(x+r//2,y+r),(x,y+r//2)],fill=(62,139,185))
                 d.polygon([(x+r//2,y),(x+r,y-r//2),(x+r,y+r//2),(x+r//2,y+r)],fill=(90,184,220))
+        elif estilo=="estadisticas":
+            for k in range(4):
+                x=int(w*(.13+.19*k))
+                d.rounded_rectangle((x,cy-r//2-k*r//5,x+int(w*.14),cy+r//2),radius=10,fill=acento if k==i%4 else (48,82,120))
+            d.text((cx,cy+r), "Resumen personal · datos ilustrativos",anchor="mm",font=font(19),fill=(220,235,245))
         elif estilo=="recompensas":
             for k in range(4):
                 x=int(w*.13+k*w*.19)

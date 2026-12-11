@@ -12,12 +12,23 @@ def comprobar(plan, selector=None, adaptar=None):
     if tema.startswith("historia-gtavi-"):
         return {"tema":tema,"estado":"historia_sin_cambios"}
     if not modo_rockstar(tema,os.environ.get("PF_ROCKSTAR_MEDIA","1")):
-        from visuales_autorizados import catalogo
-        autorizadas=catalogo(tema)
-        from visuales_navidad_pf119 import TEMAS
-        tiene_ilustraciones=tema.startswith("pf-nav26-") and tema.removeprefix("pf-nav26-") in TEMAS
-        return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(autorizadas),"ilustraciones_especificas":tiene_ilustraciones,
-                "nota":"Los recursos externos se validan en el motor, no se presume permiso de gameplay."}
+        from visuales_autorizados import catalogo, descargar_imagenes
+        from visuales_navidad_pf119 import crear
+        from tempfile import TemporaryDirectory
+        from PIL import Image
+        import hashlib
+        declaradas=catalogo(tema)
+        with TemporaryDirectory() as d:
+            recursos=descargar_imagenes(tema,d) if declaradas else crear(tema,d,formato,max(4,len(plan.get("escenas",[]))))
+            hashes=set()
+            for ruta,_ in recursos:
+                with Image.open(ruta) as im:
+                    if min(im.size)<400:raise ValueError("PF-122: recurso pequeño")
+                    hashes.add(hashlib.sha256(im.convert("RGB").tobytes()).hexdigest())
+            if len(hashes)<3:
+                raise RuntimeError("PF-122: menos de tres imágenes o ilustraciones específicas distintas")
+        return {"tema":tema,"estado":"editorial_no_rockstar","imagenes_declaradas":len(declaradas),"ilustraciones_especificas":not bool(declaradas),
+                "imagenes_validadas":len(hashes),"nota":"Gráficos originales no son gameplay; material externo exige derechos confirmados y revisión."}
     if adaptar is None:
         from motor_video import adaptar_escenas as adaptar
     if selector is None:

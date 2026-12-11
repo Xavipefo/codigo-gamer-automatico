@@ -16,8 +16,9 @@
     {
       "fecha": "2026-12-14",
       "hora": "23:30",
-      "tema_id": "gta6-port-gellhorn-galeria",
-      "estado": "solicitado_privado"
+      "tema_id": "pf-nav26-ps-wrapup",
+      "estado": "pendiente_validacion",
+      "tema_sustituido": "gta6-port-gellhorn-galeria"
     },
     {
       "fecha": "2026-12-15",
@@ -28,8 +29,9 @@
     {
       "fecha": "2026-12-15",
       "hora": "23:30",
-      "tema_id": "gta6-grassrivers-oficial",
-      "estado": "solicitado_privado"
+      "tema_id": "pf-nav26-xbox-gamepass-dic",
+      "estado": "pendiente_validacion",
+      "tema_sustituido": "gta6-grassrivers-oficial"
     },
     {
       "fecha": "2026-12-16",
@@ -52,8 +54,9 @@
     {
       "fecha": "2026-12-18",
       "hora": "23:30",
-      "tema_id": "gta6-ambrosia-imagenes",
-      "estado": "solicitado_privado"
+      "tema_id": "pf-nav26-minecraft-frostbite",
+      "estado": "pendiente_validacion",
+      "tema_sustituido": "gta6-ambrosia-imagenes"
     },
     {
       "fecha": "2026-12-19",
@@ -64,8 +67,9 @@
     {
       "fecha": "2026-12-20",
       "hora": "23:30",
-      "tema_id": "gta6-mount-kalaga-parque",
-      "estado": "solicitado_privado"
+      "tema_id": "pf-nav26-xbox-devkit",
+      "estado": "pendiente_validacion",
+      "tema_sustituido": "gta6-mount-kalaga-parque"
     }
   ],
   "reservas_epic": [
@@ -106,5 +110,5 @@
       "tema_id": "pf-nav26-suscripciones-guia"
     }
   ],
-  "nota": "Reserva flexible según anuncio oficial. No son horarios de generación ni disparadores automáticos. Gráficos originales para temas sin recursos autorizados; revisar antes de publicar."
+  "nota": "Reserva flexible según anuncio oficial. No son horarios de generación ni disparadores automáticos. Gráficos originales para temas sin recursos autorizados; revisar antes de publicar. Cuatro temas regionales reservados por cobertura insuficiente, reemplazados por noticias verificadas. No se toca historia ni reservas Epic."
 }

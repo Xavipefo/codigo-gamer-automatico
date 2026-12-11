@@ -7756,5 +7756,133 @@
       "Cómo elegir según biblioteca, gustos y tiempo disponible"
     ],
     "documental_profundo": false
+  },
+  {
+    "id": "pf-nav26-ps-wrapup",
+    "titulo": "PlayStation Wrap-Up 2026: descubre tu año de juego",
+    "gancho": "¿Cuántas horas has jugado este año en PlayStation?",
+    "contexto": "Sony ha anunciado su resumen de 2026.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "El resumen muestra tus juegos y géneros más jugados, además del tiempo dedicado a partidas individuales y multijugador.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "También recoge hitos de trofeos y el mando DualSense más utilizado.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "La experiencia seguirá actualizándose hasta el ocho de enero.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      }
+    ],
+    "texto_miniatura": "TU AÑO EN PS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay."
+  },
+  {
+    "id": "pf-nav26-xbox-gamepass-dic",
+    "titulo": "Game Pass: nuevos juegos anunciados para diciembre",
+    "gancho": "Xbox ha anunciado más juegos para cerrar el año.",
+    "contexto": "La selección fue anunciada el uno de diciembre.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Entre los títulos anunciados figuran There Are No Ghosts at the Grand, Schedule I y Doki Doki Literature Club Plus.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "El anuncio incluye un paquete de World of Tanks Heat para Xbox Series y PC desde el dos de diciembre.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "Consulta el catálogo y tu modalidad de suscripción antes de instalar.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      }
+    ],
+    "texto_miniatura": "NUEVOS JUEGOS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay."
+  },
+  {
+    "id": "pf-nav26-minecraft-frostbite",
+    "titulo": "Minecraft: así funciona el Frostbite de Deep Freeze",
+    "gancho": "Cuidado con el nuevo zombi helado de Minecraft.",
+    "contexto": "La actualización Deep Freeze ya está disponible.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "El Frostbite es una variante de zombi que lanza bolas de hielo.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Es inmune a la congelación y no se ralentiza por la nieve en polvo.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Deep Freeze está disponible en Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      }
+    ],
+    "texto_miniatura": "ZOMBI HELADO",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay."
+  },
+  {
+    "id": "pf-nav26-xbox-devkit",
+    "titulo": "Xbox facilita crear juegos desde una consola comercial",
+    "gancho": "Xbox quiere facilitar que más equipos desarrollen videojuegos.",
+    "contexto": "Microsoft anunció cambios para desarrolladores el dos de diciembre.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Los desarrolladores pueden activar una consola comercial Xbox como equipo de desarrollo.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "Esto permite comenzar a construir y probar juegos sin solicitar primero hardware específico.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "También se ha anunciado la opción de entregar sombreadores precompilados a usuarios de Xbox en PC.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      }
+    ],
+    "texto_miniatura": "CREA EN XBOX",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay."
   }
 ]
