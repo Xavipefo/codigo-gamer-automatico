@@ -113,7 +113,11 @@ def rechazar_subida_duplicada(youtube, tema_id, formato='short'):
         raise RuntimeError("No se pudo identificar la lista de subidas")
 
     pagina = None
-    for numero in range(12):
+    paginas_vistas=set()
+    for numero in range(100):
+        if pagina in paginas_vistas:
+            raise RuntimeError("Paginación repetida de YouTube; no se puede descartar duplicado")
+        paginas_vistas.add(pagina)
         params = dict(part="contentDetails", playlistId=uploads, maxResults=50)
         if pagina:
             params["pageToken"] = pagina
@@ -137,7 +141,7 @@ def rechazar_subida_duplicada(youtube, tema_id, formato='short'):
         if not pagina:
             return
     raise RuntimeError(
-        "Más de 600 vídeos encontrados. Revisar duplicados manualmente; "
+        "Más de 5000 vídeos encontrados. Revisar duplicados manualmente; "
         "la búsqueda automática no puede asegurar unicidad."
     )
 
