@@ -74,6 +74,9 @@ def catalogo(tema_id):
             from franquicias_pf126 import franquicia
             if item.get("origen")=="ia_original" or item.get("juego") != franquicia(tema_id) or item.get("tipo_material") not in ("captura_real","foto_real","interfaz_real"):
                 raise ValueError("PF-127: recurso no real o de otra franquicia")
+            licencia=urllib.parse.urlsplit(item.get("licencia_url",""))
+            if licencia.scheme!="https" or not licencia.hostname:
+                raise ValueError("PF-133: falta referencia HTTPS de permiso o licencia")
             etiquetas=item.get("etiquetas")
             if not isinstance(etiquetas,list) or not etiquetas or not all(isinstance(x,str) and x.strip() for x in etiquetas):
                 raise ValueError("PF-127: faltan etiquetas de escena")
