@@ -8448,5 +8448,72 @@
     ],
     "documental_profundo": false,
     "reemplaza_tema": "pf-nav26-suscripciones-guia"
+  },
+  {
+    "id": "pf-nav26-minecraft-hielo-pf147-piloto",
+    "titulo": "Minecraft Deep Freeze: las novedades de la actualización",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Minecraft estrena una actualización con nuevos bloques para construir en el hielo.",
+    "contexto": "Deep Freeze llegó el ocho de diciembre.",
+    "hechos": [
+      {
+        "texto": "La actualización está disponible sin coste adicional para Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/article/play-deep-freeze"
+      },
+      {
+        "texto": "Incluye nuevas familias de ladrillos de hielo compacto y nieve.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      },
+      {
+        "texto": "También incorpora un conjunto de bloques de calcita, incluidos pilares.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      }
+    ],
+    "texto_miniatura": "NUEVO HIELO",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.",
+    "visual_editorial": "hielo",
+    "revision_editorial_privada": true
+  },
+  {
+    "id": "pf-nav26-minecraft-frostbite-pf147-piloto",
+    "titulo": "Minecraft: así funciona el Frostbite de Deep Freeze",
+    "gancho": "Cuidado con el nuevo zombi helado de Minecraft.",
+    "contexto": "La actualización Deep Freeze ya está disponible.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "El Frostbite es una variante de zombi que lanza bolas de hielo.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Es inmune a la congelación y no se ralentiza por la nieve en polvo.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Deep Freeze está disponible en Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      }
+    ],
+    "texto_miniatura": "ZOMBI HELADO",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.",
+    "revision_editorial_privada": true
   }
 ]
