@@ -61,6 +61,18 @@
       ],
       "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
       "estado": "referencia_privada_pendiente_permiso"
+    },
+    {
+      "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/WGD-26_Media-Block-B_Snowbricks-Blockset_1-1_960x960.png",
+      "sha256": "be7b2812e933bc46cad251bd8c50ed341a895eece74b1ce2ac2893bd30e1d202",
+      "temas": [
+        "pf-nav26-minecraft-hielo-pf147-piloto"
+      ],
+      "etiquetas": [
+        "ladrillos de nieve"
+      ],
+      "fuente_publica": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "estado": "referencia_privada_pendiente_permiso"
     }
   ]
 }
