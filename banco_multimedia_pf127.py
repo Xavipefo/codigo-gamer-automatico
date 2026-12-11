@@ -95,9 +95,15 @@ class Extraer(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=="img":
+            alt=(a.get("alt") or "")[:300]
             for k in ("data-src","src"):
                 if a.get(k):
-                    self.items.append((a[k],(a.get("alt") or "")[:300]))
+                    self.items.append((a[k],alt))
+            for k in ("data-srcset","srcset"):
+                for candidato in (a.get(k) or "").split(","):
+                    campos=candidato.strip().split()
+                    if campos:
+                        self.items.append((campos[0],alt))
         elif tag=="meta" and a.get("property") in ("og:image","og:image:url"):
             if a.get("content"):
                 self.items.append((a["content"],"Imagen editorial; revisar si es captura o arte"))
@@ -130,7 +136,18 @@ def descubrir(tema):
                     salida.append({"tema":tema["id"],"url":u,"fuente_publica":pagina,"descripcion_fuente":alt,"estado":"pendiente_revision_derechos_y_contenido"})
         except (OSError,ValueError,TypeError) as e:
             print("PF-127: fuente no disponible",p.hostname,type(e).__name__,flush=True)
-    return list({x["url"]:x for x in salida}.values())[:40]
+    # Priorizar descripciones de sujetos sobre cabeceras, logotipos o
+    # recursos de navegación. La coincidencia no concede derechos.
+    claves=tokens(" ".join(" ".join(g) for g in grupos(tema["id"])))
+    claves|=tokens("frostbite ice snow calcite freezing ice cave icicle packed ice gameplay victory loadout crew v-bucks rewards astro bot trophy streaming development shaders screenshot")
+    def puntuacion(x):
+        alt=tokens(x["descripcion_fuente"])
+        return len(alt&claves)*3+bool(alt)-3*bool(alt&{"logo","icon","banner","navigation"})
+    unicos={}
+    for x in salida:
+        if x["url"] not in unicos or puntuacion(x)>puntuacion(unicos[x["url"]]):
+            unicos[x["url"]]=x
+    return sorted(unicos.values(),key=puntuacion,reverse=True)[:40]
 
 def main():
     p=argparse.ArgumentParser()
