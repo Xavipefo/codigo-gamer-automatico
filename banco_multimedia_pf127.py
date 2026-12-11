@@ -17,7 +17,7 @@ def leer(p):
     return json.loads(p.read_text(encoding="utf-8"))
 
 def normalizar_id(ident):
-    return ident.removesuffix("-pf126-corregido").removesuffix("-pf127-corregido")
+    return ident.removesuffix("-pf126-corregido").removesuffix("-pf127-corregido").removesuffix("-pf147-piloto")
 
 def recursos(ident):
     """Solo fichas aprobadas, del tema exacto. No promover candidatos."""
