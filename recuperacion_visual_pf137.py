@@ -39,6 +39,8 @@ def decidir(original,formato,usados,elegibles,estado_video,validar_banco):
     return candidato,"apto_preflight"
 
 def validar_banco(tema,formato):
+    from politica_titulares_pf138 import comprobar_produccion_ia
+    comprobar_produccion_ia(tema)
     fichas=catalogo(tema)
     exigir_cobertura(tema,fichas)
     with tempfile.TemporaryDirectory() as d:
@@ -64,7 +66,7 @@ def main():
                 candidato,motivo=decidir(tema,formato,usados,elegibles,estados.get,validar_banco)
             except Exception as e:
                 candidato=None
-                motivo=str(e) if isinstance(e,RuntimeError) and str(e).startswith(("PF-127:","PF-124:")) else "bloqueado_"+type(e).__name__
+                motivo=str(e) if isinstance(e,RuntimeError) and str(e).startswith(("PF-127:","PF-124:","PF-138:")) else "bloqueado_"+type(e).__name__
             out.write(f"apto{i}={'true' if candidato else 'false'}\n")
             out.write(f"tema{i}={candidato or ''}\n")
             fila={"tema":tema,"formato":formato,"candidato":candidato,"resultado":motivo}
