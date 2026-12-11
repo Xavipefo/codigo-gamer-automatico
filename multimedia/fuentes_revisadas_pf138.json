@@ -14,7 +14,17 @@
       "estado": "pendiente_autorizacion_material_exacto",
       "alternativa": "https://news.xbox.com/en-us/media/",
       "candidato_gameplay": "https://www.youtube.com/watch?v=hX1xv78OXLg",
-      "nota": "Solicitar al autor licencia para archivo original y comprobar derechos del juego. No descargar de YouTube."
+      "nota": "Solicitar al autor licencia para archivo original y comprobar derechos del juego. No descargar de YouTube.",
+      "galeria_referencia": "https://mcbe.news/w/Deep_Freeze",
+      "sujetos_localizados": [
+        "construcción con ladrillos de hielo compacto y nieve",
+        "estatuas de ladrillos de nieve",
+        "construcción de calcita y tocadiscos",
+        "Frostbite en cueva de hielo",
+        "efecto de congelación",
+        "cristales y carámbanos"
+      ],
+      "nota_galeria": "La galería atribuye imágenes a Mojang; utilizar para localizar el original y obtener condiciones, no como licencia."
     },
     {
       "juego": "Fortnite",
