@@ -299,9 +299,13 @@ def montar(plan, guion):
     with contexto as temporal:
         directorio = Path(temporal)
         directorio.mkdir(parents=True, exist_ok=True)
-        clips_autorizados = descargar_clips(
-            plan["tema_id"], directorio / "clips_autorizados"
-        )
+        banco_real_pf127 = os.getenv("PF127_BANCO_REAL")=="1" and plan["tema_id"].startswith("pf-nav26-")
+        if banco_real_pf127 and os.getenv("PF124_BANCO_VALIDADO")=="1":
+            from clips_multijuego_pf132 import cargar as cargar_clips_pf132
+            from banco_preflight_pf124 import raiz
+            clips_autorizados=cargar_clips_pf132(plan,raiz()/"clips")
+        else:
+            clips_autorizados = descargar_clips(plan["tema_id"], directorio / "clips_autorizados")
         imagenes_autorizadas = []
         originales_preflight = False
         from politica_visual_pf import modo_rockstar as modo_preflight
@@ -361,8 +365,10 @@ def montar(plan, guion):
         if capturas_obligatorias:
             if visual_nav26 or len(imagenes_autorizadas)<3:
                 raise RuntimeError("PF-126: banco de capturas reales insuficiente")
-            # Los clips no tienen todavía ficha de identidad PF-126: usar fotos verificadas.
-            clips_autorizados = []
+            # Solo los clips con manifiesto semántico PF-132 participan en el montaje.
+            if not banco_real_pf127 or os.getenv("PF124_BANCO_VALIDADO")!="1":
+                clips_autorizados = []
+        clips_usados_pf132=[]
         # Si el modo oficial está apagado, conservar el motor anterior.
         if not imagenes_autorizadas and formato == "largo":
             imagenes_autorizadas = crear_banco_original(
@@ -456,12 +462,13 @@ def montar(plan, guion):
                 continue
             if banco_real_pf127:
                 from montaje_multijuego_pf130 import preparar as preparar_pf130, renderizar as renderizar_pf130
-                tomas=preparar_pf130(plan["tema_id"],escena,formato,fotogramas,fps,imagenes_autorizadas,fichas_pf127,usadas_pf127,directorio,indice,duracion_total)
+                tomas=preparar_pf130(plan["tema_id"],escena,formato,fotogramas,fps,imagenes_autorizadas,fichas_pf127,usadas_pf127,directorio,indice,duracion_total,clips_autorizados,clips_usados_pf132)
                 revision_escenas.extend(tomas)
                 clip_escena=directorio / f"clip_{indice:03}.mp4"
                 # Reconstruir planos si cambian imágenes o etiquetas: nunca reutilizar un MP4 antiguo por duración.
                 renderizar_pf130(tomas,audio,clip_escena,formato,fps,comando)
-                visuales_usados["foto"]+=len(tomas)
+                for toma in tomas:
+                    visuales_usados[toma["medio"]]+=1
                 clips.append(clip_escena)
                 duracion_total+=duracion_escena
                 continue
@@ -654,7 +661,7 @@ def montar(plan, guion):
                      "banco_pf127":banco_real_pf127,"recursos_utilizados":len(set(usadas_pf127)),
                      "revision_semantica_pendiente":True,
                      "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias,
-                     "fotos":visuales_usados["foto"],"tarjetas":visuales_usados["tarjeta"],
+                     "fotos":visuales_usados["foto"],"clips":visuales_usados["clip"],"tarjetas":visuales_usados["tarjeta"],
                      "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
             if capturas_obligatorias:
                 from auditoria_pf126 import comprobar_mp4
