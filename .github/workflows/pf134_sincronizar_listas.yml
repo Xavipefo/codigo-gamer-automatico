@@ -1,0 +1,44 @@
+name: PF-134 - Sincronizar listas de reproducción sin resubir
+on:
+  workflow_dispatch:
+    inputs:
+      aplicar:
+        description: Añadir vídeos aptos a listas existentes (falso solo revisa)
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: pf119-semana-14-20-privados
+  cancel-in-progress: false
+jobs:
+  sincronizar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -r requirements.txt
+      - name: Sincronizar sin regenerar
+        env:
+          APLICAR: ${{ inputs.aplicar }}
+          YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
+        run: |
+          if [ "$APLICAR" = "true" ]; then
+            python sincronizar_listas_pf134.py --aplicar
+          else
+            python sincronizar_listas_pf134.py
+          fi
+      - name: Registrar cambios de listas
+        if: ${{ always() && inputs.aplicar }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add historial_publicados.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "PF-134: sincronizar listas verificadas"
+          git push origin HEAD:main
