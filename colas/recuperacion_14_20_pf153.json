@@ -1,0 +1,88 @@
+{
+  "periodo": [
+    "2026-12-14",
+    "2026-12-20"
+  ],
+  "modo": "recuperacion_privada",
+  "publicacion_automatica": false,
+  "nota": "La cola persiste aunque un banco no supere preflight. Una referencia descargable no es una licencia. Los originales y los dos pilotos de Minecraft no se modifican. Las cuatro reservas Epic dependen del anuncio oficial; no se inventan títulos.",
+  "pendientes": [
+    {
+      "tema": "pf-nav26-fortnite-infinite",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-ps-wrapup",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-xbox-gamepass-dic",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-psplus-mensuales",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-psplus-catalogo",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-fortnite-crew",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-psportal",
+      "formato": "short",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-minecraft-guia-deep-freeze",
+      "formato": "largo",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-fortnite-guia",
+      "formato": "largo",
+      "estado": "reservado_hasta_preflight"
+    },
+    {
+      "tema": "pf-nav26-suscripciones-guia",
+      "formato": "largo",
+      "estado": "reservado_hasta_preflight"
+    }
+  ],
+  "reservas_epic": [
+    {
+      "fecha": "2026-12-17",
+      "hora": "19:00",
+      "estado": "pendiente_anuncio_oficial",
+      "generar": false
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "estado": "pendiente_anuncio_oficial",
+      "generar": false
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "estado": "pendiente_anuncio_oficial",
+      "generar": false
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "19:00",
+      "estado": "pendiente_anuncio_oficial",
+      "generar": false
+    }
+  ],
+  "gta_recopilatorio": "gta6-historia-recopilacion-021-027"
+}
