@@ -145,6 +145,19 @@ def descargar_imagenes(tema_id, directorio):
                     raise ValueError("PF-133: fotograma fuera del clip")
                 temporal=destino.with_suffix(".frame.png")
                 extraer(clip,item["segundo"],temporal)
+            elif item.get("origen")=="referencia_editorial":
+                # Mismo cliente que verificó los seis originales. Solo referencias
+                # explícitas de un piloto; nunca concede derechos ni ignora SHA.
+                from revision_privada_pf147 import activo
+                from adquirir_referencias_pf139 import obtener
+                if not activo(tema_id):
+                    raise ValueError("PF-147: referencia fuera de borrador")
+                data=obtener(item["url"],LIMITE_IMAGEN)
+                import hashlib
+                if hashlib.sha256(data).hexdigest()!=item["sha256"]:
+                    raise ValueError("PF-147: la referencia cambió desde su verificación")
+                temporal=destino.with_suffix(".part")
+                temporal.write_bytes(data)
             else:
                 req = urllib.request.Request(
                     item["url"], headers={"User-Agent":"PixelFerozRightsChecked/1.1 (https://github.com/Xavipefo/codigo-gamer-automatico)"}
@@ -181,7 +194,13 @@ def descargar_imagenes(tema_id, directorio):
             finally:
                 temporal.unlink(missing_ok=True)
             recursos.append((destino, item["credito"]))
-        except (OSError, urllib.error.URLError, ValueError):
+        except (OSError, urllib.error.URLError, ValueError) as e:
+            if item.get("origen")=="referencia_editorial":
+                # Solo URL pública de lista fija; no imprimir cuerpo HTTP ni secretos.
+                msg=str(e)
+                if msg.startswith("PF-147:"):
+                    raise RuntimeError(msg) from None
+                raise RuntimeError("PF-147: descarga o lectura de referencia "+str(i)+" fallida ("+type(e).__name__+")") from None
             # Fallar cerrado: si hay configuración de imagen, no usar de
             # modo silencioso una foto inválida o sin licencia.
             raise RuntimeError("No se pudo validar una imagen declarada autorizada") from None
