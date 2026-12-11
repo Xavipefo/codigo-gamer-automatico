@@ -32,7 +32,9 @@ def catalogo(tema_id):
         raise ValueError("PF_IMAGENES_JSON no contiene JSON válido") from None
     if not isinstance(datos, dict):
         raise ValueError("PF_IMAGENES_JSON debe ser un objeto")
-    elementos = datos.get(tema_id, [])
+    # La revisión corregida utiliza exclusivamente el banco autorizado del tema original.
+    original_id = tema_id.removesuffix("-pf126-corregido")
+    elementos = datos.get(tema_id, datos.get(original_id, []))
     if not isinstance(elementos, list) or len(elementos) > 10:
         raise ValueError("Máximo 10 imágenes por tema")
     for i,item in enumerate(elementos):
