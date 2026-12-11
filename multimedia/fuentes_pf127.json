@@ -18,7 +18,8 @@
     "amnesiathebunker.com",
     "www.playstation.com",
     "serenityforge.com",
-    "sonyinteractive.com"
+    "sonyinteractive.com",
+    "frictionalgames.com"
   ],
   "dominios_imagenes": [
     "www.minecraft.net",
@@ -38,28 +39,46 @@
     "amnesiathebunker.com",
     "www.playstation.com",
     "serenityforge.com",
-    "sonyinteractive.com"
+    "sonyinteractive.com",
+    "frictionalgames.com"
   ],
   "nota": "El descubrimiento no autoriza la reutilización. Los candidatos se conservan como enlaces, no se usan en producción hasta recibir ficha de derechos y clasificación visual.",
   "fuentes_adicionales": {
     "pf-nav26-minecraft-hielo": [
-      "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "https://www.minecraft.net/en-us/article/play-deep-freeze"
     ],
     "pf-nav26-minecraft-frostbite": [
-      "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+      "https://www.minecraft.net/en-us/article/play-deep-freeze"
     ],
     "pf-nav26-psplus-mensuales": [
       "https://brand.tonyhawkthegame.com/content/atvi/tony-hawk/brand/web/en/home.html",
-      "https://amnesiathebunker.com/"
+      "https://amnesiathebunker.com/",
+      "https://frictionalgames.com/press-kit/",
+      "https://sonyinteractive.com/en/news/asset-library/"
     ],
     "pf-nav26-psplus-catalogo": [
       "https://www.playstation.com/es-es/games/astro-bot/",
       "https://sonyinteractive.com/en/news/asset-library/"
     ],
     "pf-nav26-xbox-gamepass-dic": [
-      "https://serenityforge.com/games/doki-doki-literature-club-plus/press-kit"
+      "https://serenityforge.com/games/doki-doki-literature-club-plus/press-kit",
+      "https://news.xbox.com/en-us/media/"
     ],
     "pf-nav26-suscripciones-guia": [
+      "https://news.xbox.com/en-us/media/"
+    ],
+    "pf-nav26-minecraft-guia-deep-freeze": [
+      "https://www.minecraft.net/en-us/article/play-deep-freeze"
+    ],
+    "pf-nav26-ps-wrapup": [
+      "https://sonyinteractive.com/en/news/asset-library/"
+    ],
+    "pf-nav26-psportal": [
+      "https://sonyinteractive.com/en/news/asset-library/"
+    ],
+    "pf-nav26-xbox-devkit": [
       "https://news.xbox.com/en-us/media/"
     ]
   }
