@@ -32,11 +32,11 @@ jobs:
         with:
           python-version: "3.11"
       - name: Instalar dependencias de prueba
-        run: python -m pip install -r requirements.txt
+        run: python -m pip install -r requirements.txt "numpy>=1.26,<3" "soundfile>=0.13,<1"
       - name: Validar sin subir
         run: |
           python -m py_compile *.py
-          python -m unittest -v test_pf126 test_pf124_banco test_pf120_preflight test_portadas_gta_neon test_experimentos_portadas test_subida_segura
+          python -m unittest discover -s . -p "test_*.py" -v
       - name: Verificar los nombres de las nueve listas sin escribir en YouTube
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
