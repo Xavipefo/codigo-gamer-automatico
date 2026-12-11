@@ -77,7 +77,9 @@ def catalogo_clips(tema_id):
         raise ValueError("PF_CLIPS_JSON no contiene JSON válido") from None
     if not isinstance(manifiesto, dict):
         raise ValueError("PF_CLIPS_JSON debe ser un objeto por temas")
-    grupo = manifiesto.get(tema_id)
+    estricto=os.getenv("PF127_BANCO_REAL")=="1" and tema_id.startswith("pf-nav26-")
+    from banco_multimedia_pf127 import normalizar_id
+    grupo = manifiesto.get(tema_id,manifiesto.get(normalizar_id(tema_id)) if estricto else None)
     if grupo is None:
         return []
     lista = [grupo] if isinstance(grupo, dict) else grupo
@@ -100,13 +102,22 @@ def catalogo_clips(tema_id):
             u = urllib.parse.urlsplit(item.get("fuente_publica", ""))
             if u.scheme != "https" or not u.hostname:
                 raise ValueError("Falta página pública para atribución del clip")
+        if estricto:
+            from franquicias_pf126 import franquicia
+            if antiguo or item.get("origen")=="ia_original" or item.get("juego")!=franquicia(tema_id) or item.get("tipo_material") not in ("captura_real","foto_real","interfaz_real"):
+                raise ValueError("PF-132: clip sin identidad o procedencia real")
+            etiquetas=item.get("etiquetas")
+            if not isinstance(etiquetas,list) or not etiquetas or not all(isinstance(x,str) and x.strip() for x in etiquetas):
+                raise ValueError("PF-132: clip sin etiquetas semánticas")
+            if not isinstance(item.get("licencia_url"),str) or not item["licencia_url"].startswith("https://"):
+                raise ValueError("PF-132: clip sin referencia de licencia")
         url_segura(item.get("url"))
     return lista
 
 
 def creditos_clips(tema_id):
     return list(dict.fromkeys(
-        f"{x['credito']} — {x['fuente_publica']}"
+        f"{x['credito']} — {x['fuente_publica']}" + (f" — {x['licencia_url']} (fragmentos, sin audio original)" if x.get("licencia_url") else "")
         for x in catalogo_clips(tema_id)
         if x.get("credito") and x.get("fuente_publica")
     ))
@@ -152,6 +163,10 @@ def _download_verificado(item, destino):
         duracion = float(meta.get("format", {}).get("duration", 0))
         if not math.isfinite(duracion) or not 2 <= duracion <= 180:
             raise ValueError("Clip no apto: duración fuera de 2–180 s")
+        if item.get("sha256"):
+            import hashlib
+            if hashlib.sha256(temporal.read_bytes()).hexdigest()!=item["sha256"]:
+                raise ValueError("PF-132: clip distinto del archivo autorizado")
         temporal.replace(destino)
         return duracion
     finally:
