@@ -358,6 +358,8 @@ def montar(plan, guion):
         planos_pf41 = []
         cierre_pf41 = 0.0
         visuales_usados = {"clip": 0, "foto": 0, "tarjeta": 0}
+        revision_general=[]
+        from checkpoint_pf127 import firma,coincide,guardar as guardar_checkpoint
         for indice, escena in enumerate(escenas):
             audio = directorio / f"audio_{indice:03}.wav"
             if formato == "short" and usa_rockstar and escena["tipo"] == "cierre":
@@ -497,7 +499,11 @@ def montar(plan, guion):
                     "titulo": titulo_foto if medio == "foto" else ""
                 })
             clip = directorio / f"clip_{indice:03}.mp4"
-            if clip.is_file() and validar_clip_checkpoint(
+            clave_checkpoint=None
+            if not usa_rockstar and not plan["tema_id"].startswith("historia-gtavi-"):
+                clave_checkpoint=firma(plan,escena,indice,formato,fps,fotogramas,imagen,audio,recurso_clip["ruta"] if usa_material else None)
+                revision_general.append({"indice":indice,"texto":escena["texto"],"inicio":round(duracion_total,3),"duracion":round(duracion_escena,3),"medio":medio,"recurso":(Path(foto).name if medio=="foto" else Path(recurso_clip["ruta"]).name if medio=="clip" else None),"ilustracion_original":bool(visual_nav26 and medio=="foto"),"firma":clave_checkpoint,"revision_humana_pendiente":True})
+            if clip.is_file() and (clave_checkpoint is None or coincide(clip,clave_checkpoint)) and validar_clip_checkpoint(
                 clip, duracion_escena, formato
             ):
                 print(
@@ -559,6 +565,10 @@ def montar(plan, guion):
             ])
             if clip.stat().st_size < 1000:
                 raise RuntimeError(f"El fragmento {indice} no se generó")
+            if clave_checkpoint is not None:
+                if not validar_clip_checkpoint(clip,duracion_escena,formato):
+                    raise RuntimeError("PF-127: fragmento nuevo no supera control técnico")
+                guardar_checkpoint(clip,clave_checkpoint)
             clips.append(clip)
             duracion_total += duracion_escena
 
@@ -605,6 +615,8 @@ def montar(plan, guion):
                 encoding="utf-8"
             )
 
+        if revision_general:
+            (SALIDA/"informe_escenas_pf127.json").write_text(json.dumps({"tema":plan["tema_id"],"formato":formato,"escenas":revision_general,"duracion_total":round(duracion_total,3),"revision_humana_pendiente":True},ensure_ascii=False,indent=2),encoding="utf-8")
         crear_miniatura(plan.get("texto_miniatura", plan["titulo_propuesto"]),
                         formato, SALIDA / "miniatura.jpg", plan=plan)
         if usa_rockstar:
