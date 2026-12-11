@@ -18,6 +18,9 @@ def comprobar(plan, selector=None, adaptar=None, persistir=False):
         from banco_preflight_pf124 import preparar, raiz
         from motor_video import adaptar_escenas
         declaradas=catalogo(tema)
+        if os.getenv("PF127_BANCO_REAL")=="1" and tema.startswith("pf-nav26-"):
+            from banco_multimedia_pf127 import exigir_cobertura
+            exigir_cobertura(tema,declaradas)
         from franquicias_pf126 import exige_capturas
         if persistir and exige_capturas(tema) and len(declaradas)<3:
             raise RuntimeError("PF-126: faltan tres capturas reales distintas y autorizadas del juego; no usar ilustraciones ni cargar TTS")
