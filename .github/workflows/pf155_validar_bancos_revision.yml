@@ -1,4 +1,4 @@
-name: PF-155 - Validar los diez bancos de revisión sin subir vídeos
+name: PF-156 - Revalidar bancos con clasificador corregido
 on:
   push:
     branches: [main]
@@ -33,7 +33,7 @@ jobs:
           python-version: "3.11"
       - name: Instalar dependencias de imágenes
         run: python -m pip install Pillow requests
-      - name: Clasificar y comprobar cobertura exacta
+      - name: Clasificar y comprobar cobertura exacta (PF-156)
         run: python revision_multimedia_pf154.py "$TEMA"
       - name: Comprobar descargas, huellas y cobertura de nuevo
         run: |
