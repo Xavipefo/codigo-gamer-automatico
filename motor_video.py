@@ -349,7 +349,7 @@ def montar(plan, guion):
         from franquicias_pf126 import exige_capturas, franquicia
         capturas_obligatorias = exige_capturas(plan["tema_id"])
         if capturas_obligatorias:
-            if originales_preflight or len(imagenes_autorizadas)<3:
+            if visual_nav26 or len(imagenes_autorizadas)<3:
                 raise RuntimeError("PF-126: banco de capturas reales insuficiente")
             # Los clips no tienen todavía ficha de identidad PF-126: usar fotos verificadas.
             clips_autorizados = []
@@ -500,6 +500,7 @@ def montar(plan, guion):
             if usa_rockstar or plan["tema_id"].startswith("pf-nav26-"):
                 revision_escenas.append({
                     "pantalla": imagen,
+                    "segundo": duracion_total + duracion_escena / 2,
                     "medio": medio,
                     "foto": foto if medio == "foto" else None,
                     "credito": credito if medio == "foto" else "",
@@ -623,6 +624,9 @@ def montar(plan, guion):
                      "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias,
                      "fotos":visuales_usados["foto"],"tarjetas":visuales_usados["tarjeta"],
                      "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
+            if capturas_obligatorias:
+                from auditoria_pf126 import comprobar_mp4
+                informe["fotogramas_mp4"]=comprobar_mp4(salida, revision_escenas)
             (SALIDA/"informe_pf126.json").write_text(json.dumps(informe,ensure_ascii=False),encoding="utf-8")
             if capturas_obligatorias and (not informe["miniatura_mismo_banco"] or informe["tarjetas"] or not informe["fotos"]):
                 raise RuntimeError("PF-126: montaje sin cobertura real suficiente")
