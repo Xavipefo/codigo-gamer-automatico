@@ -80,9 +80,16 @@ def catalogo_clips(tema_id):
     estricto=os.getenv("PF127_BANCO_REAL")=="1" and tema_id.startswith("pf-nav26-")
     from banco_multimedia_pf127 import normalizar_id
     grupo = manifiesto.get(tema_id,manifiesto.get(normalizar_id(tema_id)) if estricto else None)
-    if grupo is None:
+    compartidos=manifiesto.get("_banco",[]) if estricto else []
+    if not isinstance(compartidos,list) or not all(isinstance(x,dict) and isinstance(x.get("temas"),list) for x in compartidos):
+        raise ValueError("PF-132: banco compartido de clips inválido")
+    comunes=[x for x in compartidos if normalizar_id(tema_id) in x["temas"]]
+    if grupo is None and not comunes:
         return []
-    lista = [grupo] if isinstance(grupo, dict) else grupo
+    lista = [grupo] if isinstance(grupo, dict) else (grupo if grupo is not None else [])
+    if not isinstance(lista,list):
+        raise ValueError("Banco de clips inválido")
+    lista=lista+comunes
     if not isinstance(lista, list) or not 1 <= len(lista) <= MAX_CLIPS:
         raise ValueError("Se admiten de 1 a 6 clips por tema")
     for item in lista:
@@ -111,6 +118,15 @@ def catalogo_clips(tema_id):
                 raise ValueError("PF-132: clip sin etiquetas semánticas")
             if not isinstance(item.get("licencia_url"),str) or not item["licencia_url"].startswith("https://"):
                 raise ValueError("PF-132: clip sin referencia de licencia")
+            capturas=item.get("capturas",[])
+            if not isinstance(capturas,list) or len(capturas)>30:
+                raise ValueError("PF-133: máximo 30 fotogramas etiquetados por clip")
+            for captura in capturas:
+                if not isinstance(captura,dict) or not isinstance(captura.get("segundo"),(int,float)) or isinstance(captura["segundo"],bool) or not math.isfinite(captura["segundo"]) or not 0<=captura["segundo"]<=179:
+                    raise ValueError("PF-133: instante inválido")
+                tags=captura.get("etiquetas")
+                if not isinstance(tags,list) or not tags or not all(isinstance(t,str) and t.strip() for t in tags):
+                    raise ValueError("PF-133: fotograma sin etiquetas")
         url_segura(item.get("url"))
     return lista
 
