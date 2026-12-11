@@ -7951,5 +7951,240 @@
     "visuales_preferidos": [],
     "visuales_ilustrativos": true,
     "descripcion_personalizada": "Guía basada en las notas oficiales de Deep Freeze. Las ilustraciones originales son explicaciones visuales, no gameplay ni capturas del juego."
+  },
+  {
+    "id": "pf-nav26-minecraft-hielo-pf126-corregido",
+    "titulo": "Minecraft Deep Freeze: las novedades de la actualización",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Minecraft estrena una actualización con nuevos bloques para construir en el hielo.",
+    "contexto": "Deep Freeze llegó el ocho de diciembre.",
+    "hechos": [
+      {
+        "texto": "La actualización está disponible sin coste adicional para Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/article/play-deep-freeze"
+      },
+      {
+        "texto": "Incluye nuevas familias de ladrillos de hielo compacto y nieve.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      },
+      {
+        "texto": "También incorpora un conjunto de bloques de calcita, incluidos pilares.",
+        "fuente": "https://www.minecraft.net/nb-no/article/deep-freeze-official-release-date"
+      }
+    ],
+    "texto_miniatura": "NUEVO HIELO",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.",
+    "visual_editorial": "hielo",
+    "reemplaza_tema": "pf-nav26-minecraft-hielo"
+  },
+  {
+    "id": "pf-nav26-minecraft-guia-deep-freeze-pf126-corregido",
+    "titulo": "Minecraft Deep Freeze: guía de cuevas, hielo y construcción",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "largo"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "gancho": "Deep Freeze no solo añade bloques: cambia la exploración de las cuevas heladas.",
+    "contexto": "Guía explicativa de las novedades anunciadas en la actualización de diciembre, con especial atención a Bedrock 26.70.",
+    "hechos": [
+      {
+        "texto": "Deep Freeze está disponible en Java y Bedrock.",
+        "fuente": "https://www.minecraft.net/en-us/updates/deep-freeze-drop"
+      },
+      {
+        "texto": "Las cuevas de hielo contienen cristales que emiten luz y carámbanos que pueden caer.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los cristales pueden aparecer sobre hielo compacto y se rompen si se retira el bloque que los sostiene.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los carámbanos pueden causar daño cuando caen y crecen en condiciones de poca luz.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "El Frostbite lanza bolas de hielo que producen daño y empuje.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "El efecto de congelación reduce la altura del salto y puede causar daño; la armadura de cuero evita la acumulación de congelación, pero no elimina el efecto.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Los ladrillos de nieve y de hielo compacto son decorativos y no se derriten.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "La calcita incorpora variantes decorativas, entre ellas escaleras, losas y pilares.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      },
+      {
+        "texto": "Un cofre sobre el tocadiscos permite reproducir discos musicales en el orden de sus espacios.",
+        "fuente": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog"
+      }
+    ],
+    "esquema_largo": [
+      "Contexto y versiones de Deep Freeze",
+      "Exploración de las cuevas heladas",
+      "Cristales de hielo y su función como fuente luminosa",
+      "Carámbanos: crecimiento y riesgo de caída",
+      "Frostbite y bolas de hielo",
+      "Congelación y protección con cuero: qué hace y qué no",
+      "Construcción con nieve, hielo compacto y calcita",
+      "Listas musicales con tocadiscos y resumen práctico"
+    ],
+    "documental_profundo": false,
+    "texto_miniatura": "GUÍA DEEP FREEZE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.",
+    "reemplaza_tema": "pf-nav26-minecraft-guia-deep-freeze"
+  },
+  {
+    "id": "pf-nav26-fortnite-infinite-pf126-corregido",
+    "titulo": "Fortnite cambia las victorias: así funciona Infinite",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Ganar una partida de Fortnite ya puede ser el comienzo de otra.",
+    "contexto": "La nueva etapa presenta Barrier Bay.",
+    "hechos": [
+      {
+        "texto": "Al ganar, puedes entrar en otra partida en curso con tu equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada activa una onda que desbloquea armas de rareza Infinite para los jugadores.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Puedes interrumpir la racha desde el vestíbulo y retomarla más tarde.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "GANA Y SIGUE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.",
+    "visual_editorial": "racha",
+    "reemplaza_tema": "pf-nav26-fortnite-infinite"
+  },
+  {
+    "id": "pf-nav26-fortnite-crew-pf126-corregido",
+    "titulo": "Fortnite Crew cambia los paVos y las recompensas",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Crew ha cambiado sus recompensas según el tiempo que lleves suscrito.",
+    "contexto": "Los cambios comenzaron el cinco de diciembre.",
+    "hechos": [
+      {
+        "texto": "La cantidad mensual empieza en mil paVos y puede llegar a mil seiscientos tras doce meses.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      },
+      {
+        "texto": "La membresía concede veinte por ciento adicional de experiencia y un diez por ciento a compañeros sin Crew que jueguen contigo.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      },
+      {
+        "texto": "Los atuendos mensuales de Crew terminan con el paquete de diciembre.",
+        "fuente": "https://www.fortnite.com/news/big-changes-to-fortnite-crew-launching-december-5?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "CREW CAMBIA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.",
+    "visual_editorial": "recompensas",
+    "reemplaza_tema": "pf-nav26-fortnite-crew"
+  },
+  {
+    "id": "pf-nav26-fortnite-guia-pf126-corregido",
+    "titulo": "Fortnite Infinite: guía de la nueva etapa y sus cambios",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Infinite cambia la forma de encadenar partidas y de explorar el mapa.",
+    "contexto": "Esta guía explica las reglas anunciadas y qué conviene comprobar en cada partida, sin inventar resultados de pruebas.",
+    "hechos": [
+      {
+        "texto": "Una victoria en Battle Royale permite entrar en una partida activa con el equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada desbloquea armas Infinite para otros jugadores mediante una onda.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Barrier Bay combina campos, pueblos costeros, un lago y montañas.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La tormenta puede dividir el mapa en varias zonas seguras, cada una con su ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Existe un modo temporal de Battle Royale sin construcción en primera persona.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "SpriteDeck permite seguir los sprites y consultar novedades del calendario.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Eliminar Infinites permite avanzar en una serie de recompensas; cada diez eliminaciones hay una nueva recompensa.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La racha se puede pausar desde el vestíbulo y continuar después.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "FORTNITE: NUEVA ERA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.",
+    "visual_editorial": "racha",
+    "esquema_largo": [
+      "Qué es Infinite y diferencia frente a una partida normal",
+      "Qué ocurre al ganar y al entrar en otra partida",
+      "Barrier Bay y zonas seguras: cómo interpretar el anuncio",
+      "Primera persona sin construcción y límites del modo temporal",
+      "SpriteDeck y novedades del mapa",
+      "Recompensas por eliminar Infinites y gestión de la racha",
+      "Consejos de preparación sin prometer ventajas no comprobadas",
+      "Resumen de cambios y qué verificar dentro del juego"
+    ],
+    "documental_profundo": false,
+    "reemplaza_tema": "pf-nav26-fortnite-guia"
   }
 ]
