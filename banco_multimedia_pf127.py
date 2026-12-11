@@ -39,12 +39,18 @@ def recursos(ident):
 def tokens(texto):
     return set(re.findall(r"[a-z0-9]+","".join(c for c in unicodedata.normalize("NFKD",str(texto).casefold()) if not unicodedata.combining(c))))
 
-def elegir_indice(fichas, texto, usadas):
-    """Prioriza coincidencias de escena y variedad; no afirma comprensión visual."""
+def elegir_indice(fichas, texto, usadas, tema_id=""):
+    """Prioriza sujetos exactos de la escena, después variedad."""
     consulta=tokens(texto)
     if not fichas:
         raise ValueError("PF-127: no hay fichas")
-    return max(range(len(fichas)),key=lambda i:(len(consulta & tokens(" ".join(fichas[i].get("etiquetas",[]))))*3-usadas.count(i),-usadas.count(i),-i))
+    grupos_escena=[g for g in grupos(tema_id) if any(tokens(x)<=consulta for x in g)]
+    indices=[i for i,f in enumerate(fichas) if not grupos_escena or any(cubre(f,g) for g in grupos_escena)]
+    if not indices:
+        raise RuntimeError("PF-129: escena sin recurso del sujeto concreto")
+    if len(indices)>1 and usadas and usadas[-1] in indices:
+        indices.remove(usadas[-1])
+    return max(indices,key=lambda i:(len(consulta & tokens(" ".join(fichas[i].get("etiquetas",[]))))*3-usadas.count(i),-usadas.count(i),-i))
 
 # Cada grupo requiere al menos una ficha cuyo contenido esté etiquetado
 # explícitamente; el nombre del artículo no demuestra lo que muestra la foto.
