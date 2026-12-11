@@ -1628,5 +1628,17 @@
     "listas_incidencia": "RuntimeError",
     "auditoria_visual": "pf131_aprobada",
     "revision_humana_pendiente": true
+  },
+  {
+    "video_id": "DaL7paenkr0",
+    "url": "https://www.youtube.com/watch?v=DaL7paenkr0",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-historia-recopilacion-021-027",
+    "formato": "largo",
+    "fecha": "2026-12-11T20:22:47.252772+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "pendientes",
+    "listas_incidencia": "RuntimeError"
   }
 ]
