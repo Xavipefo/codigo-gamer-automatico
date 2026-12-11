@@ -1,4 +1,4 @@
-name: PF-137 - Recuperación semanal con banco real y auditoría
+name: PF-137.1 - Recuperación semanal con banco real y auditoría
 on:
   push:
     branches: [main]
