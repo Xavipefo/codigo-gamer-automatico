@@ -12,6 +12,9 @@ def main():
         base=Path(d)
         fichas=catalogo(tema)
         fotos=descargar_imagenes(tema,base/"fotos")
+        pares=[(f,p) for f,p in zip(fichas,fotos) if f["tipo_material"]=="foto_real"]
+        fichas=[f for f,p in pares]
+        fotos=[p for f,p in pares]
         if len(fichas)!=3 or len(fotos)!=3:
             raise RuntimeError("PF-136: prueba de tres fotografías públicas no disponible")
         items=[{"id":f"foto-{i}","juego":"xbox","tipo":"foto real de consola","contexto":"Fotografía de hardware Xbox Series X o Series S, no interfaz de desarrollo","ruta":foto[0]} for i,foto in enumerate(fotos)]
