@@ -660,7 +660,8 @@ def montar(plan, guion):
             informe={"tema":plan["tema_id"],"franquicia":franquicia(plan["tema_id"]),
                      "banco_pf127":banco_real_pf127,"recursos_utilizados":len(set(usadas_pf127)),
                      "revision_semantica_pendiente":True,
-                     "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias,
+                     "plan_sha":clave(plan),"capturas_reales":capturas_obligatorias and not plan["tema_id"].endswith("-pf147-piloto"),
+                     "referencias_editoriales":plan["tema_id"].endswith("-pf147-piloto"),
                      "fotos":visuales_usados["foto"],"clips":visuales_usados["clip"],"tarjetas":visuales_usados["tarjeta"],
                      "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
             if capturas_obligatorias:
