@@ -7,13 +7,15 @@ from visuales_autorizados import catalogo,creditos_para_descripcion
 class PF127(unittest.TestCase):
     def test_banco_real_por_tema(self):
         xbox=recursos("pf-nav26-xbox-devkit")
-        self.assertEqual(len(xbox),3)
+        self.assertEqual(len(xbox),6)
         self.assertEqual(recursos("pf-nav26-xbox-devkit-pf126-corregido"),xbox)
         self.assertEqual(recursos("pf-nav26-minecraft-hielo"),[])
-        self.assertTrue(all(x["url"].startswith("https://upload.wikimedia.org/") and x["licencia_url"].startswith("https://creativecommons.org/") for x in xbox))
+        self.assertEqual(sum(x["url"].startswith("https://upload.wikimedia.org/") for x in xbox),3)
+        self.assertEqual(sum(x.get("proveedor")=="documentacion_abierta" for x in xbox),3)
+        self.assertTrue(exigir_cobertura("pf-nav26-xbox-devkit",xbox))
 
     def test_hardware_no_prueba_dev_mode(self):
-        fichas=recursos("pf-nav26-xbox-devkit")
+        fichas=[x for x in recursos("pf-nav26-xbox-devkit") if x["tipo_material"]=="foto_real"]
         faltan=cobertura("pf-nav26-xbox-devkit",fichas)
         self.assertIn(["modo de desarrollo","dev mode"],faltan)
         self.assertIn(["sombreadores","shaders"],faltan)
@@ -36,8 +38,10 @@ class PF127(unittest.TestCase):
 
     def test_creditos_con_licencia(self):
         with patch.dict("os.environ",{"PF127_BANCO_REAL":"1","PF_IMAGENES_JSON":""}),patch("visuales_autorizados._validar_url_descarga"):
-            self.assertEqual(len(catalogo("pf-nav26-xbox-devkit")),3)
-            self.assertTrue(all("creativecommons.org/licenses/by/" in x for x in creditos_para_descripcion("pf-nav26-xbox-devkit")))
+            self.assertEqual(len(catalogo("pf-nav26-xbox-devkit")),6)
+            creditos=creditos_para_descripcion("pf-nav26-xbox-devkit")
+            self.assertEqual(sum("creativecommons.org/licenses/by/" in x for x in creditos),5)
+            self.assertTrue(any("MIT License" in x and "Microsoft Corporation" in x for x in creditos))
 
     def test_candidatos_no_se_autorizan(self):
         p=Extraer()
