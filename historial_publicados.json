@@ -1640,5 +1640,20 @@
     "miniatura_confirmada": true,
     "listas_estado": "pendientes",
     "listas_incidencia": "RuntimeError"
+  },
+  {
+    "video_id": "d9iqedjAn6o",
+    "url": "https://www.youtube.com/watch?v=d9iqedjAn6o",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-infinite-pf157-editorial",
+    "formato": "short",
+    "fecha": "2026-12-13T20:11:23.002580+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf157_editorial_revision_pendiente",
+    "modo_visual": "ilustracion_original_no_gameplay",
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
