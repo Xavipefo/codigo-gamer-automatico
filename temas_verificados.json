@@ -9102,5 +9102,150 @@
     "documental_profundo": false,
     "reemplaza_tema": "pf-nav26-suscripciones-guia",
     "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+  },
+  {
+    "id": "pf-nav26-fortnite-infinite-pf157-editorial",
+    "titulo": "Fortnite cambia las victorias: así funciona Infinite",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Ganar una partida de Fortnite ya puede ser el comienzo de otra.",
+    "contexto": "La nueva etapa presenta Barrier Bay.",
+    "hechos": [
+      {
+        "texto": "Al ganar, puedes entrar en otra partida en curso con tu equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada activa una onda que desbloquea armas de rareza Infinite para los jugadores.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Puedes interrumpir la racha desde el vestíbulo y retomarla más tarde.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "GANA Y SIGUE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Versión editorial de emergencia con ilustraciones originales específicas de cada escena; no contiene gameplay ni capturas de la interfaz. Fuentes oficiales enlazadas. Subida privada y revisión humana antes de programar.",
+    "visual_editorial": "racha",
+    "reemplaza_tema": "pf-nav26-fortnite-infinite",
+    "nota_derechos": "Gráficos propios. No afirmar que son capturas reales. Revisión privada."
+  },
+  {
+    "id": "pf-nav26-ps-wrapup-pf157-editorial",
+    "titulo": "PlayStation Wrap-Up 2026: descubre tu año de juego",
+    "gancho": "¿Cuántas horas has jugado este año en PlayStation?",
+    "contexto": "Sony ha anunciado su resumen de 2026.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "El resumen muestra tus juegos y géneros más jugados, además del tiempo dedicado a partidas individuales y multijugador.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "También recoge hitos de trofeos y el mando DualSense más utilizado.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      },
+      {
+        "texto": "La experiencia seguirá actualizándose hasta el ocho de enero.",
+        "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      }
+    ],
+    "texto_miniatura": "TU AÑO EN PS",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Versión editorial de emergencia con ilustraciones originales específicas de cada escena; no contiene gameplay ni capturas de la interfaz. Fuentes oficiales enlazadas. Subida privada y revisión humana antes de programar.",
+    "reemplaza_tema": "pf-nav26-ps-wrapup",
+    "nota_derechos": "Gráficos propios. No afirmar que son capturas reales. Revisión privada."
+  },
+  {
+    "id": "pf-nav26-fortnite-guia-pf157-editorial",
+    "titulo": "Fortnite Infinite: guía de la nueva etapa y sus cambios",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Infinite cambia la forma de encadenar partidas y de explorar el mapa.",
+    "contexto": "Esta guía explica las reglas anunciadas y qué conviene comprobar en cada partida, sin inventar resultados de pruebas.",
+    "hechos": [
+      {
+        "texto": "Una victoria en Battle Royale permite entrar en una partida activa con el equipamiento ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La llegada desbloquea armas Infinite para otros jugadores mediante una onda.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Barrier Bay combina campos, pueblos costeros, un lago y montañas.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La tormenta puede dividir el mapa en varias zonas seguras, cada una con su ganador.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Existe un modo temporal de Battle Royale sin construcción en primera persona.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "SpriteDeck permite seguir los sprites y consultar novedades del calendario.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Eliminar Infinites permite avanzar en una serie de recompensas; cada diez eliminaciones hay una nueva recompensa.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "La racha se puede pausar desde el vestíbulo y continuar después.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "FORTNITE: NUEVA ERA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Versión editorial de emergencia con ilustraciones originales específicas de cada escena; no contiene gameplay ni capturas de la interfaz. Fuentes oficiales enlazadas. Subida privada y revisión humana antes de programar.",
+    "visual_editorial": "racha",
+    "esquema_largo": [
+      "Qué es Infinite y diferencia frente a una partida normal",
+      "Qué ocurre al ganar y al entrar en otra partida",
+      "Barrier Bay y zonas seguras: cómo interpretar el anuncio",
+      "Primera persona sin construcción y límites del modo temporal",
+      "SpriteDeck y novedades del mapa",
+      "Recompensas por eliminar Infinites y gestión de la racha",
+      "Consejos de preparación sin prometer ventajas no comprobadas",
+      "Resumen de cambios y qué verificar dentro del juego"
+    ],
+    "documental_profundo": false,
+    "reemplaza_tema": "pf-nav26-fortnite-guia",
+    "nota_derechos": "Gráficos propios. No afirmar que son capturas reales. Revisión privada.",
+    "titulos_experimento": [
+      "Fortnite Infinite: guía completa de los cambios de la nueva etapa",
+      "Fortnite Infinite explicado: victorias, Barrier Bay y recompensas",
+      "Fortnite Infinite: lo que necesitas saber antes de volver a jugar"
+    ],
+    "miniatura_opciones": [
+      "FORTNITE NUEVA ERA",
+      "GANA Y SIGUE",
+      "GUÍA INFINITE"
+    ]
   }
 ]
