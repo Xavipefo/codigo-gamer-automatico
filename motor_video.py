@@ -88,7 +88,8 @@ def adaptar_escenas(plan):
         raise ValueError("Formato desconocido")
     # Menos peticiones con bloques equilibrados de hasta 100 palabras.
     # Antes un reportaje requería ~40 peticiones y alcanzaba HTTP 429.
-    limite = 100 if formato == "largo" else 18
+    from editorial_pf157 import activo as editorial_activo
+    limite = (42 if editorial_activo(plan.get("tema_id")) else 100) if formato == "largo" else 18
     salida = []
     for esc in plan["escenas"]:
         for trozo in fragmentar(esc["texto"], limite):
@@ -476,7 +477,8 @@ def montar(plan, guion):
                 indice, escena["tipo"],
                 len(clips_autorizados), len(imagenes_autorizadas)
             )
-            if capturas_obligatorias:
+            from editorial_pf157 import activo as editorial_activo
+            if capturas_obligatorias or editorial_activo(plan["tema_id"]):
                 medio = "foto"
             if visual_nav26 and medio == "tarjeta" and escena["tipo"] != "cierre":
                 medio = "foto"
@@ -671,6 +673,10 @@ def montar(plan, guion):
                 from auditoria_semantica_pf131 import final
                 final(plan,salida,revision_escenas,[SALIDA/"miniatura.jpg"],SALIDA/"informe_pf131.json")
                 informe["revision_semantica_pendiente"]=False
+            from editorial_pf157 import activo as editorial_activo, verificar_montaje
+            if editorial_activo(plan["tema_id"]):
+                verificar_montaje(plan,salida,revision_escenas,SALIDA/"miniatura.jpg",SALIDA/"informe_pf157.json")
+                informe["modo_editorial_no_gameplay"]=True
             (SALIDA/"informe_pf126.json").write_text(json.dumps(informe,ensure_ascii=False),encoding="utf-8")
             if capturas_obligatorias and (not informe["miniatura_mismo_banco"] or informe["tarjetas"] or not informe["fotos"]):
                 raise RuntimeError("PF-126: montaje sin cobertura real suficiente")
