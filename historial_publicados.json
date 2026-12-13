@@ -1655,5 +1655,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "cR77vYu8a34",
+    "url": "https://www.youtube.com/watch?v=cR77vYu8a34",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-ps-wrapup-pf157-editorial",
+    "formato": "short",
+    "fecha": "2026-12-13T20:16:46.378794+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf157_editorial_revision_pendiente",
+    "modo_visual": "ilustracion_original_no_gameplay",
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
