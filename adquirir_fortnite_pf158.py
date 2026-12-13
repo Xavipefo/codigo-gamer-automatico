@@ -4,7 +4,7 @@ No descarga vídeos de plataformas ni convierte referencias en licencias.
 import concurrent.futures,hashlib,html,io,ipaddress,json,re,socket,urllib.parse,urllib.request
 from pathlib import Path
 from PIL import Image
-from adquirir_referencias_pf139 import Parser
+from adquirir_referencias_pf139 import Parser, obtener
 from adquirir_bancos_pf148 import recorrer
 from visuales_autorizados import _validar_url_descarga,SinRedirecciones
 
@@ -161,7 +161,7 @@ def verificar(item):
     u,p,e,temas=item
     try:
         _validar_url_descarga(u)
-        data=descargar(u,8*1024*1024)
+        data=obtener(u,8*1024*1024)
         with Image.open(io.BytesIO(data)) as im:
             im.verify()
         with Image.open(io.BytesIO(data)) as im:
