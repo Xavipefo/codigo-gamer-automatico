@@ -228,9 +228,13 @@ def escena_con_foto(escena, formato, foto, credito, destino):
 
     w, h = (720, 1280) if formato == "short" else (1280, 720)
     with Image.open(foto) as original:
-        fondo = ImageOps.fit(
-            original.convert("RGB"), (w, h), method=Image.Resampling.LANCZOS
-        )
+        rgb=original.convert("RGB")
+        fondo = ImageOps.fit(rgb, (w,h), method=Image.Resampling.LANCZOS)
+        if formato=="short" and os.getenv("PF160_ENCUADRE_COMPLETO")=="1":
+            from PIL import ImageFilter,ImageEnhance
+            fondo=ImageEnhance.Brightness(fondo.filter(ImageFilter.GaussianBlur(25))).enhance(.58)
+            foto_completa=ImageOps.contain(rgb,(w-32,int(h*.69)),method=Image.Resampling.LANCZOS)
+            fondo.paste(foto_completa,((w-foto_completa.width)//2, int(h*.11)+(int(h*.69)-foto_completa.height)//2))
     capa = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(capa)
     d.rounded_rectangle(
