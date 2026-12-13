@@ -9278,5 +9278,36 @@
     "visual_editorial": "racha",
     "reemplaza_tema": "pf-nav26-fortnite-infinite",
     "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+  },
+  {
+    "id": "pf-nav26-fortnite-infinite-armas-variedad-pf154-revision",
+    "titulo": "Fortnite Infinite: las nuevas armas y el equipamiento",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-10",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "Fortnite Infinite introduce una rareza de armas que cambia el equipamiento.",
+    "contexto": "La novedad afecta a los jugadores de Battle Royale.",
+    "hechos": [
+      {
+        "texto": "Los Infinites llegan a una partida activa con el equipamiento de su partida anterior.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      },
+      {
+        "texto": "Su llegada activa una onda que desbloquea armas de rareza Infinite para los jugadores.",
+        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+      }
+    ],
+    "texto_miniatura": "ARMAS INFINITE",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Nueva revisión privada del Short de Fortnite Infinite con al menos ocho imágenes distintas verificadas de armas y equipamiento. Material de referencia acreditado; no atribuirlo a gameplay propio. Permisos y revisión humana pendientes.",
+    "visual_editorial": "racha",
+    "reemplaza_tema": "pf-nav26-fortnite-infinite-armas-pf154-revision",
+    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
   }
 ]
