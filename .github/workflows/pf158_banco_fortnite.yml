@@ -1,4 +1,4 @@
-name: PF-158 - Completar banco Fortnite real y validar cobertura
+name: PF-159 - Ampliar capturas actuales y verificar Fortnite
 on:
   push:
     branches: [main]
@@ -30,7 +30,7 @@ jobs:
           r=extraer('<img src="https://cdn2.unrealengine.com/imagen-prueba.jpg" alt="Captura de la partida">',p)
           assert len(r)==1
           assert not extraer('<img src="https://example.com/imagen-prueba.jpg">',p)
-          print("PF158: pruebas de extracción correctas")
+          print("PF159: pruebas de extracción correctas")
           PY
       - name: Adquirir imágenes reales de las fuentes y comprobar huellas
         run: python adquirir_fortnite_pf158.py
