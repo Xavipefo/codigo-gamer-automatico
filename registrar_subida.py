@@ -28,6 +28,10 @@ def main():
             dato["revision_humana_pendiente"]=True
         except (OSError,ValueError,KeyError,TypeError):
             dato["auditoria_visual"]="pendiente"
+    from editorial_pf157 import es_editorial
+    if es_editorial(dato["tema_id"]):
+        dato["auditoria_visual"]="pf157_editorial_revision_pendiente"
+        dato["modo_visual"]="ilustracion_original_no_gameplay"
     from revision_privada_pf147 import es_piloto
     if es_piloto(dato["tema_id"]):
         dato["derechos_pendientes"]=True
