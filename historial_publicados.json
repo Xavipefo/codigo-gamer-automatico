@@ -1685,5 +1685,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "t19iqTrc2qk",
+    "url": "https://www.youtube.com/watch?v=t19iqTrc2qk",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-infinite-armas-pf154-revision",
+    "formato": "short",
+    "fecha": "2026-12-13T22:15:47.630894+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf131_aprobada",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
