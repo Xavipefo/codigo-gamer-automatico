@@ -54,7 +54,7 @@ jobs:
       HF_HOME: ${{ github.workspace }}/.hf-qwen
       HF_HUB_DISABLE_TELEMETRY: "1"
       PF124_BANCO_VALIDADO: "1"
-      PF127_BANCO_REAL: "1"
+      PF127_BANCO_REAL: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf157-editorial') && '0' || '1' }}
       PF131_AUDITORIA: "1"
       PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
       OMP_NUM_THREADS: "4"
@@ -357,7 +357,18 @@ jobs:
           from auditoria_semantica_pf131 import auditar
           base=Path("salida")
           plan=json.loads((base/"plan.json").read_text())
-          if plan["tema_id"].startswith("pf-nav26-"):
+          from editorial_pf157 import activo as editorial_activo, verificar_portadas
+          if editorial_activo(plan["tema_id"]):
+              informe=json.loads((base/"informe_pf157.json").read_text())
+              video=base/("pixel_feroz_"+plan["formato"]+".mp4")
+              with video.open("rb") as f:
+                  huella=hashlib.file_digest(f,"sha256").hexdigest()
+              if informe["tema"]!=plan["tema_id"] or informe["video_sha256"]!=huella or not informe["fotogramas"]:
+                  raise RuntimeError("PF-157: informe de otro vídeo o vacío")
+              if plan["formato"]=="largo":
+                  verificar_portadas([base/"experimento"/f"miniatura_{x}.jpg" for x in "abc"])
+              print("PF-157: comprobación técnica de ilustraciones; no es aprobación PF-131.")
+          elif plan["tema_id"].startswith("pf-nav26-"):
               informe=json.loads((base/"informe_pf131.json").read_text())
               video=base/("pixel_feroz_"+plan["formato"]+".mp4")
               if informe["tema"]!=plan["tema_id"] or informe["video_sha256"]!=hashlib.sha256(video.read_bytes()).hexdigest():
