@@ -1670,5 +1670,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "Q3BDQw9ZcP4",
+    "url": "https://www.youtube.com/watch?v=Q3BDQw9ZcP4",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-guia-pf157-editorial",
+    "formato": "largo",
+    "fecha": "2026-12-13T21:03:38.911483+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "pf157_editorial_revision_pendiente",
+    "modo_visual": "ilustracion_original_no_gameplay",
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
