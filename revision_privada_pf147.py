@@ -5,12 +5,15 @@ IDS=frozenset(("pf-nav26-minecraft-hielo-pf147-piloto","pf-nav26-minecraft-frost
 POLITICA="https://www.minecraft.net/en-us/usage-guidelines"
 def es_piloto(tema):
     from revision_multimedia_pf154 import TEMAS
-    return tema in IDS or tema in TEMAS
+    from editorial_pf157 import es_editorial
+    return tema in IDS or tema in TEMAS or es_editorial(tema)
 def activo(tema):
     return es_piloto(tema) and os.getenv("PF147_REVISION_PRIVADA")=="1"
 def referencias(tema):
     if not activo(tema):
         raise RuntimeError("PF-147: borrador no habilitado para revisión privada")
+    from editorial_pf157 import es_editorial
+    if es_editorial(tema):return []
     from revision_multimedia_pf154 import TEMAS, ruta
     if tema in TEMAS:
         fichas=json.loads(ruta(tema).read_text(encoding="utf-8"))
