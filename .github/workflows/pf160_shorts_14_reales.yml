@@ -1,0 +1,59 @@
+name: PF-160 - Shorts del 14 con imágenes reales
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf160_shorts_14_reales.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf160-shorts-14-reales
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      fortnite: ${{ steps.hist.outputs.fortnite }}
+      playstation: ${{ steps.hist.outputs.playstation }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          h=json.load(open("historial_publicados.json"))
+          ids={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado") in ("subido","publicado")}
+          assert ("historia-gtavi-021","short") in ids,"Falta capítulo 21: revisar aparte"
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for k,t in [("fortnite","pf-nav26-fortnite-infinite-armas-pf154-revision"),("playstation","pf-nav26-ps-wrapup-pf154-revision")]:
+                  out.write(k+"="+("false" if (t,"short") in ids else "true")+"\n")
+          PY
+  fortnite:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.fortnite == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-infinite-armas-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
+  playstation:
+    needs: [comprobar,fortnite]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.playstation == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-ps-wrapup-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
