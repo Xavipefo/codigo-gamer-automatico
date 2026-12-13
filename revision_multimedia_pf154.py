@@ -40,7 +40,9 @@ def origen(x,tema):
         return None
     if h=="www.minecraft.net" and f.hostname=="www.minecraft.net" and u.path.startswith("/content/dam/minecraftnet/games/minecraft/"):
         return ("Mojang Studios", "https://www.minecraft.net/en-us/usage-guidelines")
-    from adquirir_fortnite_pf158 import PAGES as FORT_PAGES
+    from adquirir_fortnite_pf158 import PAGES as FORT_PAGES, procedencia
+    if tema.startswith("pf-nav26-fortnite-") and x["fuente"] in FORT_PAGES and procedencia(x["url"],x["fuente"])=="imagen_de_medio_derechos_pendientes":
+        return ("Material editorial de "+f.hostname+"; titular y permisos pendientes","")
     if h in EPIC and (f.hostname in EPIC or f.hostname in ("www.fortnite.com","fortnitecontent-website-prod07.ol.epicgames.com","communities.epicgames.com","store.epicgames.com") or x["fuente"] in FORT_PAGES):
         return ("Epic Games (referencia)", "https://legal.epicgames.com/epicgames/fan-art-policy")
     if h in STEAM and f.hostname=="store.steampowered.com":
@@ -64,6 +66,11 @@ def candidatos(tema):
     for x in datos:
         if x["tema"]!=base:continue
         if x.get("estado")!="archivo_verificado_pendiente_permiso_y_revision":continue
+        if tema.startswith("pf-nav26-fortnite-"):
+            from adquirir_fortnite_pf158 import CMS, ACTUAL, OBSOLETO
+            contexto=x["url"]+" "+x.get("etiqueta_fuente","")
+            if OBSOLETO.search(contexto) or (x["fuente"].startswith(CMS) and not ACTUAL.search(contexto)):
+                continue
         o=origen(x,tema)
         if not o or x["sha256"] in vistos:continue
         vistos.add(x["sha256"])
@@ -190,11 +197,15 @@ def preparar(tema):
     requisitos=grupos(tema)
     if not requisitos:raise RuntimeError("PF-154: tema sin requisitos")
     fichas=[]; pendientes=[]
-    for x,o in candidatos(tema):
+    inventario=candidatos(tema)
+    print("PF-159 referencias elegibles:",len(inventario),flush=True)
+    for x,o in inventario:
         try:
             _validar_url_descarga(x["url"])
             data=obtener(x["url"],8*1024*1024)
-            if hashlib.sha256(data).hexdigest()!=x["sha256"]:continue
+            if hashlib.sha256(data).hexdigest()!=x["sha256"]:
+                print("PF-159: huella de referencia cambió",urllib.parse.urlsplit(x["url"]).hostname,flush=True)
+                continue
             pendientes.append((x,o,data))
         except (OSError,ValueError):continue
     if "fortnite" in tema or "suscripciones" in tema or len(pendientes)<3:
