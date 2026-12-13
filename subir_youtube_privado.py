@@ -289,6 +289,9 @@ def main():
     if es_piloto(plan["tema_id"]):
         if not activo(plan["tema_id"]) or (plan["tema_id"].endswith("-pf147-piloto") and args.formato!="short"):
             raise RuntimeError("PF-147: subida de revisión no habilitada")
+        from editorial_pf157 import activo as editorial_activo
+        if editorial_activo(plan["tema_id"]):
+            descripcion="VERSIÓN EDITORIAL: ilustraciones originales, no gameplay ni capturas de interfaz. Revisión humana pendiente.\n\n"+descripcion
         titulo=("[REVISIÓN - NO PUBLICAR] "+titulo)[:100]
         if plan["tema_id"].startswith("pf-nav26-fortnite-"):
             descripcion="Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.\n\n"+descripcion
