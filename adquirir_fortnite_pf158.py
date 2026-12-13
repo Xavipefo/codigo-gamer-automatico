@@ -121,12 +121,13 @@ def main():
         if k not in registros:
             print("PF158_ARCHIVO "+json.dumps(x,ensure_ascii=False),flush=True)
             registros[k]=x
+    numero_nuevos=len(registros)-len(old["recursos"])
     old["recursos"]=list(registros.values())
     old["nota"]="Referencias descargadas verificadas por SHA; la pertenencia exacta y los permisos requieren revisión separada."
     CAT.write_text(json.dumps(old,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     for t in ("fortnite-infinite","fortnite-guia","fortnite-crew"):
         filas=[x for x in old["recursos"] if x["tema"]=="pf-nav26-"+t]
         print("PF158_TOTAL",t,len(filas),flush=True)
-    print("PF158_NUEVOS",len(registros)-len({(x["tema"],x["sha256"]) for x in old["recursos"] if x not in nuevas}),flush=True)
+    print("PF158_NUEVOS",numero_nuevos,flush=True)
 
 if __name__=="__main__":main()
