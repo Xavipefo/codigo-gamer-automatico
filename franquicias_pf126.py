@@ -28,6 +28,8 @@ def franquicia(tema_id):
     return "gaming"
 
 def exige_capturas(tema_id):
+    from editorial_pf157 import activo
+    if activo(tema_id):return False
     return franquicia(tema_id) in {"minecraft","fortnite"}
 
 def nombre(tema_id):
