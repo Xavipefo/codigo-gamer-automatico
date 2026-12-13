@@ -58,6 +58,9 @@ def elegir_indice(fichas, texto, usadas, tema_id=""):
         raise RuntimeError("PF-129: escena sin recurso del sujeto concreto")
     if len(indices)>1 and usadas and usadas[-1] in indices:
         indices.remove(usadas[-1])
+    if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision":
+        nuevas=[i for i in indices if i not in usadas]
+        if nuevas:indices=nuevas
     return max(indices,key=lambda i:(len(consulta & tokens(" ".join(fichas[i].get("etiquetas",[]))))*3-usadas.count(i),-usadas.count(i),-i))
 
 # Cada grupo requiere al menos una ficha cuyo contenido esté etiquetado
@@ -66,6 +69,7 @@ REQUISITOS={
     "minecraft-hielo":[["hielo compacto","ladrillos de hielo"],["nieve","ladrillos de nieve"],["calcita"]],
     "minecraft-frostbite":[["frostbite"],["bolas de hielo"],["nieve en polvo","congelacion"]],
     "minecraft-guia-deep-freeze":[["cuevas de hielo"],["cristales de hielo"],["carambanos"],["frostbite"],["congelacion","armadura de cuero"],["calcita"],["tocadiscos"]],
+    "fortnite-infinite-armas-variedad":[["equipamiento","loadout"],["armas infinite"]],
     "fortnite-infinite-armas":[["equipamiento","loadout"],["armas infinite"]],
     "fortnite-infinite":[["victoria","victory royale"],["equipamiento","loadout"],["armas infinite"],["vestibulo","racha"]],
     "fortnite-guia":[["victoria","victory royale"],["armas infinite"],["barrier bay"],["zonas seguras"],["primera persona"],["spritedeck"],["recompensas"],["vestibulo","racha"]],
@@ -91,6 +95,8 @@ def cobertura(tema_id,fichas):
     return [g for g in grupos(tema_id) if not any(cubre(f,g) for f in fichas)]
 
 def exigir_cobertura(tema_id,fichas):
+    if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" and len(fichas)<8:
+        raise RuntimeError("PF-161: se necesitan al menos ocho imágenes distintas verificadas")
     if len(fichas)<3:
         raise RuntimeError("PF-127: menos de tres recursos reales autorizados")
     faltan=cobertura(tema_id,fichas)
