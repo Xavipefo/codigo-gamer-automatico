@@ -666,6 +666,10 @@ def montar(plan, guion):
                      "referencias_editoriales":plan["tema_id"].endswith("-pf147-piloto"),
                      "fotos":visuales_usados["foto"],"clips":visuales_usados["clip"],"tarjetas":visuales_usados["tarjeta"],
                      "miniatura_mismo_banco":bool(imagenes_autorizadas),"revision_humana_pendiente":True}
+            if plan["tema_id"]=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision":
+                if len(set(usadas_pf127))<8:
+                    raise RuntimeError("PF-161: el MP4 no usa ocho imágenes diferentes")
+                print("PF-161 imágenes distintas usadas:",len(set(usadas_pf127)),flush=True)
             if capturas_obligatorias:
                 from auditoria_pf126 import comprobar_mp4
                 informe["fotogramas_mp4"]=comprobar_mp4(salida, revision_escenas)
