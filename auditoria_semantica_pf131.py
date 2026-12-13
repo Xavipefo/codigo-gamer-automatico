@@ -60,7 +60,7 @@ def auditar(items,api_key=None,solicitar=None):
 def banco(plan,recursos,fichas):
     if len(recursos)!=len(fichas):
         raise RuntimeError("PF-131: fichas y archivos no coinciden")
-    items=[{"id":f"recurso-{i}","juego":f["juego"],"tipo":f["tipo_material"],"contexto":("Interfaz o material del resumen PlayStation Wrap-Up 2026; debe mostrar: " if "ps-wrapup" in plan["tema_id"] else "Debe mostrar: ")+", ".join(f["etiquetas"]),"ruta":r[0]} for i,(r,f) in enumerate(zip(recursos,fichas))]
+    items=[{"id":f"recurso-{i}","juego":f["juego"],"tipo":f["tipo_material"],"contexto":("Interfaz o material del resumen PlayStation Wrap-Up 2026; debe mostrar: " if "ps-wrapup" in plan.get("tema_id","") else "Debe mostrar: ")+", ".join(f["etiquetas"]),"ruta":r[0]} for i,(r,f) in enumerate(zip(recursos,fichas))]
     return auditar(items)
 
 def final(plan,video,escenas,portadas,destino):
