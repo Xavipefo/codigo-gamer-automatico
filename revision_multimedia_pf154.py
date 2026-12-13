@@ -16,7 +16,7 @@ TEMAS=frozenset("pf-nav26-"+x+SUFIJO for x in (
     "fortnite-infinite","fortnite-crew","ps-wrapup","psplus-mensuales",
     "psplus-catalogo","psportal","xbox-gamepass-dic-sin-ddlc",
     "minecraft-guia-deep-freeze","fortnite-guia","suscripciones-guia"))
-EPIC={"cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com",
+EPIC={"cdn1.unrealengine.com","images.contentstack.io","portals.fortnite.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com",
       "cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com",
       "cdn.fortnite-api.com"}
 STEAM={"shared.fastly.steamstatic.com","shared.akamai.steamstatic.com",
@@ -40,7 +40,8 @@ def origen(x,tema):
         return None
     if h=="www.minecraft.net" and f.hostname=="www.minecraft.net" and u.path.startswith("/content/dam/minecraftnet/games/minecraft/"):
         return ("Mojang Studios", "https://www.minecraft.net/en-us/usage-guidelines")
-    if h in EPIC and (f.hostname in EPIC or f.hostname in ("www.fortnite.com","fortnitecontent-website-prod07.ol.epicgames.com","communities.epicgames.com","store.epicgames.com")):
+    from adquirir_fortnite_pf158 import PAGES as FORT_PAGES
+    if h in EPIC and (f.hostname in EPIC or f.hostname in ("www.fortnite.com","fortnitecontent-website-prod07.ol.epicgames.com","communities.epicgames.com","store.epicgames.com") or x["fuente"] in FORT_PAGES):
         return ("Epic Games (referencia)", "https://legal.epicgames.com/epicgames/fan-art-policy")
     if h in STEAM and f.hostname=="store.steampowered.com":
         m=re.match(r"/app/(\d+)/",f.path)
@@ -100,7 +101,8 @@ def adicionales(tema):
         entradas.append(("https://xboxwire.thesourcemediaassets.com/sites/2/2026/04/FY26-SYOG-Social_SYOG_APRIL_1920x1080-2e607d8df0312ea428cc.jpg","https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/","Xbox Stream Your Own Game"))
     for page in paginas:
         try:
-            _validar_url_descarga(page)
+            # Las páginas HTML no pasan por el validador de archivos de imagen.
+            if urllib.parse.urlsplit(page).scheme!="https":continue
             raw=obtener(page,10_000_000).decode("utf-8",errors="replace")
             parser=Parser();parser.feed(raw)
             raw=html.unescape(raw).replace("\\/","/")
@@ -156,7 +158,7 @@ def clasificar(lote,requisitos,tema,clave):
     if not re.fullmatch(r"[a-zA-Z0-9._-]{3,80}",model):raise ValueError("modelo inválido")
     payload={"contents":[{"parts":partes}],"generationConfig":{"temperature":0.0,"responseMimeType":"application/json","responseSchema":schema,"maxOutputTokens":4096}}
     req=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models/"+model+":generateContent",data=json.dumps(payload).encode(),headers={"Content-Type":"application/json","x-goog-api-key":clave},method="POST")
-    r=solicitar_json(req,timeout=90,max_intentos=2,contexto="PF-154 selección de referencias")
+    r=solicitar_json(req,timeout=90,max_intentos=4,contexto="PF-154 selección de referencias")
     c=r.get("candidates",[])
     if len(c)!=1 or c[0].get("finishReason")!="STOP":raise RuntimeError("PF-154: respuesta incompleta")
     obj=json.loads("".join(p["text"] for p in c[0]["content"]["parts"] if "text" in p and not p.get("thought")))
