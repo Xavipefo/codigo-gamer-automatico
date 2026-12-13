@@ -13,7 +13,7 @@ from gemini_reintentos import solicitar_json
 SUFIJO="-pf154-revision"
 BASE=Path(__file__).resolve().parent
 TEMAS=frozenset("pf-nav26-"+x+SUFIJO for x in (
-    "fortnite-infinite","fortnite-infinite-armas","fortnite-crew","ps-wrapup","psplus-mensuales",
+    "fortnite-infinite","fortnite-infinite-armas","fortnite-infinite-armas-variedad","fortnite-crew","ps-wrapup","psplus-mensuales",
     "psplus-catalogo","psportal","xbox-gamepass-dic-sin-ddlc",
     "minecraft-guia-deep-freeze","fortnite-guia","suscripciones-guia"))
 EPIC={"cdn1.unrealengine.com","images.contentstack.io","portals.fortnite.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com",
@@ -61,7 +61,7 @@ def origen(x,tema):
 
 def candidatos(tema):
     base=normalizar_id(tema).removesuffix("-sin-ddlc")
-    if base=="pf-nav26-fortnite-infinite-armas":base="pf-nav26-fortnite-infinite"
+    if base in ("pf-nav26-fortnite-infinite-armas","pf-nav26-fortnite-infinite-armas-variedad"):base="pf-nav26-fortnite-infinite"
     datos=json.loads((BASE/"multimedia/banco_referencias_pf148.json").read_text())["recursos"]
     filas=[]; vistos=set()
     for x in datos:
@@ -78,7 +78,7 @@ def candidatos(tema):
         # Excluir imágenes de navegación, avisos antiguos y recursos ajenos.
         if re.search(r"chapter 2|account secure|lego pass|rocket pass|music pass",x.get("etiqueta_fuente",""),re.I):
             continue
-        if re.search(r"796fc186abc54a2faa08bcf0836eaaf04c7ae963|929ee8195a1e184f8d9525dbc596f11fce6db1fb",x["url"]):
+        if not tema.startswith("pf-nav26-ps-wrapup") and re.search(r"796fc186abc54a2faa08bcf0836eaaf04c7ae963|929ee8195a1e184f8d9525dbc596f11fce6db1fb",x["url"]):
             continue
         filas.append((x,o))
     return filas[:90]
@@ -88,7 +88,7 @@ def adicionales(tema):
     from adquirir_referencias_pf139 import Parser
     import html
     base=normalizar_id(tema).removesuffix("-sin-ddlc")
-    if base=="pf-nav26-fortnite-infinite-armas":base="pf-nav26-fortnite-infinite"
+    if base in ("pf-nav26-fortnite-infinite-armas","pf-nav26-fortnite-infinite-armas-variedad"):base="pf-nav26-fortnite-infinite"
     fortnite=["https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US",
               "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80?lang=en-US",
               "https://www.fortnite.com/%40epic/battle-royale?lang=en-US",
@@ -162,7 +162,7 @@ def clasificar(lote,requisitos,tema,clave):
     for i,(x,_,data) in enumerate(lote):
         partes.append({"text":json.dumps({"id":"ref-"+str(i),"etiqueta_fuente":x.get("etiqueta_fuente","")},ensure_ascii=False)})
         partes.append(parte_imagen(data))
-    schema={"type":"OBJECT","required":["resultados"],"properties":{"resultados":{"type":"ARRAY","items":{"type":"OBJECT","required":["id","grupos","certeza","tipo"],"properties":{"id":{"type":"STRING"},"grupos":{"type":"ARRAY","items":{"type":"INTEGER"}},"certeza":{"type":"STRING","enum":["alta","baja"]},"tipo":{"type":"STRING","enum":["captura real","foto real","arte oficial","mapa oficial","documentacion","no identificada"]}}}}}}
+    schema={"type":"OBJECT","required":["resultados"],"properties":{"resultados":{"type":"ARRAY","items":{"type":"OBJECT","required":["id","grupos","certeza","tipo"],"properties":{"id":{"type":"STRING"},"grupos":{"type":"ARRAY","items":{"type":"INTEGER"}},"certeza":{"type":"STRING","enum":["alta","baja"]},"tipo":{"type":"STRING","enum":["captura real","interfaz real","foto real","arte oficial","mapa oficial","documentacion","no identificada"]}}}}}}
     model=os.getenv("PF131_MODELO","gemini-3.1-flash-lite")
     if not re.fullmatch(r"[a-zA-Z0-9._-]{3,80}",model):raise ValueError("modelo inválido")
     payload={"contents":[{"parts":partes}],"generationConfig":{"temperature":0.0,"responseMimeType":"application/json","responseSchema":schema,"maxOutputTokens":4096}}
@@ -215,6 +215,12 @@ def preparar(tema):
         for item in adicionales(tema):
             if item[0]["sha256"] not in huellas:
                 pendientes.append(item);huellas.add(item[0]["sha256"])
+    if tema in ("pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision"):
+        from adquirir_shorts_pf161 import adquirir
+        huellas={x[0]["sha256"] for x in pendientes}
+        for item in adquirir(tema):
+            if item[0]["sha256"] not in huellas:
+                pendientes.append(item);huellas.add(item[0]["sha256"])
     print("PF-154 candidatos íntegros:",len(pendientes),flush=True)
     for i in range(0,len(pendientes),6):
         lote=pendientes[i:i+6]
@@ -229,7 +235,7 @@ def preparar(tema):
                 "estado":"referencia_privada_pendiente_permiso","derechos_confirmados":False,
                 "origen":"referencia_editorial","credito":o[0],"licencia_url":o[1],
                 "juego":franquicia(tema),"tipo_material":r["tipo"]+" de referencia; no atribuir a gameplay propio"})
-    if tema in ("pf-nav26-fortnite-infinite-armas-pf154-revision","pf-nav26-ps-wrapup-pf154-revision"):
+    if tema in ("pf-nav26-fortnite-infinite-armas-pf154-revision","pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision"):
         # Auditar una por una ANTES de escoger las fichas; no abortar por una
         # imagen rechazada. Conservar cobertura y no cambiar derechos.
         from auditoria_semantica_pf131 import auditar
@@ -249,15 +255,24 @@ def preparar(tema):
                     mini=rgb.resize((48,48))
                     if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.045 for v in vistas):continue
                     p=Path(d)/f"{i}.jpg";rgb.save(p,"JPEG",quality=95)
-                try:
-                    auditar([{"id":"candidato","juego":f["juego"],"tipo":f["tipo_material"],"contexto":"Debe mostrar: "+", ".join(f["etiquetas"]),"ruta":p}])
-                except RuntimeError as e:
-                    if str(e).startswith(("PF-131: material ambiguo","PF-131: faltan comprobaciones","PF-131: respuesta incompleta")):
-                        print("PF-160 descartado por auditoría",i,flush=True)
-                        continue
-                    raise
-                aptas.append(f);vistas.append(mini)
-                if len(aptas)>=6 and not cobertura(tema,aptas):break
+                etiquetas=[]
+                for etiqueta in f["etiquetas"]:
+                    contexto="Debe mostrar: "+etiqueta
+                    if "ps-wrapup" in tema:
+                        contexto="Interfaz o material oficial del resumen PlayStation Wrap-Up 2026; debe mostrar "+etiqueta+". Los títulos de juegos dentro de estadísticas auténticas del resumen no son otra plataforma."
+                    elif "variedad" in tema:
+                        contexto="Fortnite Infinite temporada 1: debe mostrar "+etiqueta+". Distingue la captura del juego de una imagen oficial de sus objetos."
+                    try:
+                        auditar([{"id":"candidato","juego":f["juego"],"tipo":f["tipo_material"],"contexto":contexto,"ruta":p}])
+                        etiquetas.append(etiqueta)
+                    except RuntimeError as e:
+                        if not str(e).startswith(("PF-131: material ambiguo","PF-131: faltan comprobaciones","PF-131: respuesta incompleta")):raise
+                if not etiquetas:
+                    print("PF-161 descartado por auditoría",i,flush=True)
+                    continue
+                aptas.append({**f,"etiquetas":etiquetas});vistas.append(mini)
+                objetivo=12 if "variedad" in tema else 6
+                if len(aptas)>=objetivo and not cobertura(tema,aptas):break
         fichas=aptas
         print("PF-160 referencias auditadas y distintas:",len(fichas),flush=True)
     # No inventar cobertura. Seleccionar variedad mínima por sujeto.
@@ -268,7 +283,7 @@ def preparar(tema):
         for f in coinciden[:2]:
             if f not in elegidas:elegidas.append(f)
     for f in fichas:
-        if len(elegidas)>=(6 if tema in ("pf-nav26-fortnite-infinite-armas-pf154-revision","pf-nav26-ps-wrapup-pf154-revision") else 3):break
+        if len(elegidas)>=(12 if "variedad" in tema else 6 if tema in ("pf-nav26-fortnite-infinite-armas-pf154-revision","pf-nav26-ps-wrapup-pf154-revision") else 3):break
         if f not in elegidas:elegidas.append(f)
     exigir_cobertura(tema,elegidas)
     ruta(tema).write_text(json.dumps(elegidas,ensure_ascii=False),encoding="utf-8")
