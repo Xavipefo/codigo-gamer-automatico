@@ -30,7 +30,8 @@ def comprobar(plan, selector=None, adaptar=None, persistir=False):
         else:
             with TemporaryDirectory() as d:
                 r=preparar(plan,escenas,d,descargar_imagenes,crear,declaradas)
-        if persistir and os.getenv("PF131_AUDITORIA")=="1" and tema.startswith("pf-nav26-"):
+        from editorial_pf157 import activo as editorial_activo
+        if persistir and os.getenv("PF131_AUDITORIA")=="1" and tema.startswith("pf-nav26-") and not editorial_activo(tema):
             from banco_preflight_pf124 import cargar
             from auditoria_semantica_pf131 import banco
             recursos,originales=cargar(plan,raiz())
