@@ -1856,5 +1856,20 @@
     "formato": "largo",
     "fecha": "2026-12-14T19:30:20.855554+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "o01-0EX7Tz0",
+    "url": "https://www.youtube.com/watch?v=o01-0EX7Tz0",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf171-tonyhawk-parques-pf154-revision",
+    "formato": "short",
+    "fecha": "2026-12-14T19:37:46.064153+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
