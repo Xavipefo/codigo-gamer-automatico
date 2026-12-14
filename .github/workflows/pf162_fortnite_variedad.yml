@@ -1,4 +1,4 @@
-name: PF-163 - Fortnite Infinite ocho imagenes fuentes oficiales
+name: PF-164 - Fortnite Infinite ocho imagenes con CDN corregido
 on:
   push:
     branches: [main]
@@ -37,7 +37,7 @@ jobs:
               assert "ocho" in str(e), str(e)
           else:
               raise AssertionError("El mínimo de ocho imágenes no se está aplicando")
-          print("PF163 fuentes oficiales y mínimo de ocho verificados")
+          print("PF164 fuentes oficiales y mínimo de ocho verificados")
           h=json.load(open("historial_publicados.json"))
           ids={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado") in ("subido","publicado")}
           assert ("historia-gtavi-021","short") in ids,"Falta capítulo 21: revisar aparte"
