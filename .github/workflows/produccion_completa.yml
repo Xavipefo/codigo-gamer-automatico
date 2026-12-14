@@ -73,6 +73,7 @@ jobs:
       PF131_AUDITORIA: ${{ (inputs.revision_manual_pf165 || inputs.revision_manual_pf167 || inputs.revision_manual_pf169) && '0' || '1' }}
       PF169_CURADO: ${{ inputs.revision_manual_pf169 && '1' || '0' }}
       PF171_CURADO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf171-')) && '1' || '0' }}
+      PF174_CURADO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf174-')) && '1' || '0' }}
       PF167_WRAPUP_MANUAL: ${{ inputs.revision_manual_pf167 && '1' || '0' }}
       PF165_REVISION_MANUAL: ${{ inputs.revision_manual_pf165 && '1' || '0' }}
       PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
@@ -228,7 +229,7 @@ jobs:
           from preparar_lote_pf169 import config
           t=os.environ["TEMA"]
           c=config()[t]
-          assert os.environ["FORMATO"]==("largo" if c["minimo"]>=24 else "short")
+          assert os.environ["FORMATO"]==c.get("formato", "largo" if c["minimo"]>=24 else "short")
           PY
           python preparar_lote_pf169.py --tema "$TEMA"
 
