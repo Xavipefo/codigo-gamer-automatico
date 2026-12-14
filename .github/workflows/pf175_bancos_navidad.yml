@@ -1,4 +1,4 @@
-name: PF-175 - Preparar bancos multimedia Navidad 22-26 sin generar
+name: PF-176 - Completar bancos multimedia Navidad 22-26 sin generar
 on:
   push:
     branches: [main]
@@ -12,7 +12,7 @@ concurrency:
 jobs:
   bancos:
     runs-on: ubuntu-24.04
-    timeout-minutes: 50
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,7 +22,8 @@ jobs:
           python-version: "3.11"
       - name: Validar plan y preparar dependencias
         run: |
-          python -m pip install --disable-pip-version-check "Pillow==11.3.0"
+          python -m pip install --disable-pip-version-check "Pillow==11.3.0" playwright
+          python -m playwright install --with-deps chromium
           python -m py_compile preparar_bancos_pf175.py
           python - <<'PY'
           import json
