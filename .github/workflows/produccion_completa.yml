@@ -46,7 +46,6 @@ on:
 
 permissions:
   contents: write
-  actions: read
 
 concurrency:
   group: pixel-feroz-produccion
@@ -200,9 +199,7 @@ jobs:
         if: ${{ inputs.revision_manual_pf165 }}
         uses: actions/download-artifact@v4
         with:
-          name: pf164-fortnite-referencias-49326850503
-          run-id: 49326850503
-          github-token: ${{ github.token }}
+          name: pf165-banco-recuperado
           path: ${{ runner.temp }}/pf165_recuperado
 
       - name: PF-165 - Verificar huellas, resolución y ocho imágenes distintas
