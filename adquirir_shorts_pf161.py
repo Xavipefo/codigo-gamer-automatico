@@ -75,6 +75,21 @@ DIRECTAS=[
 ("https://assets.games.gg/fortnite_infinite_rarity_explained_how_to_get_infi_inline_1_7d58eb2bb6_763bdf4ef5.webp","https://games.gg/fortnite/guides/fortnite-infinite-rarity-explained-how-to-get-infinite-rarity-items/","Invasion Level 1 Infinite Arrival"),
 ("https://assets.games.gg/fortnite_infinite_rarity_explained_how_to_get_infi_inline_2_cf03a5c1b8_a8e9553c12.webp","https://games.gg/fortnite/guides/fortnite-infinite-rarity-explained-how-to-get-infinite-rarity-items/","Entrada de cámara al pie de torre Infinite"),
 ]
+# PF-167: fuentes de la edición 2026, no de resúmenes de otros años.
+PS.update({
+    "https://blog.es.playstation.com/2026/12/08/revivid-vuestro-ano-de-gaming-con-playstation-wrap-up-2026-disponible-a-partir-de-esta-semana/":{"blog.es.playstation.com","blog.playstation.com","i0.wp.com","i1.wp.com","i2.wp.com"},
+    "https://doctorglitch.com/how-to-see-playstation-wrap-up-2026/":{"doctorglitch.com","www.doctorglitch.com","i0.wp.com"},
+    "https://everytechever.com/playstation-wrap-up-2026/":{"everytechever.com","www.everytechever.com","i0.wp.com"},
+    "https://mp1st.com/news/playstation-wrap-up-2026-launches-this-week":{"mp1st.com","www.mp1st.com","cdn.mp1st.com"},
+    "https://www.psxnetwork.com/news/playstation-wrap-up-2026-is-live/":{"www.psxnetwork.com","psxnetwork.com"},
+    "https://insider-gaming.com/playstation-wrap-up-2026-2/":{"insider-gaming.com"},
+    "https://www.playstationlifestyle.net/2026/12/08/playstation-wrap-up-2026-how-to-check-gaming-stats/xwp_curated_content":{"www.playstationlifestyle.net","cdn.playstationlifestyle.net"},
+})
+PS_OFICIAL="https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+PS_DIRECTAS=[
+    ("https://blog.playstation.com/tachyon/2026/12/"+n,PS_OFICIAL,"Material oficial del artículo Wrap-Up 2026")
+    for n in ("796fc186abc54a2faa08bcf0836eaaf04c7ae963.png","929ee8195a1e184f8d9525dbc596f11fce6db1fb.png","1e2b7f43c1c776b9df8b9710735785225ac45a08.png")
+]
 PAGES={**FORT,**PS}
 EPIC={"cdn1.unrealengine.com","cdn2.unrealengine.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com","cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com","cdn.fortnite-api.com"}
 def permitido(url,page):
@@ -118,6 +133,9 @@ def pagina(page):
             score=3*bool(keys.search(alt))+2*bool(keys.search(u.path))+bool(alt.strip())
             if page in FORT:
                 score+=4*bool(re.search(r"infinite|vault|chest|weapon|loadout|loot|invasion|screenshot",alt+" "+u.path,re.I))
+            elif page in PS:
+                score+=6*bool(re.search(r"wrap.?up|summary.card|troph|trofe|horas|hours|stats|resumen|2026.wrap",alt+" "+u.path,re.I))
+                if re.search(r"202[0-5].{0,15}wrap|wrap.{0,15}202[0-5]",alt+" "+u.path,re.I):continue
             if re.search(r"-\d{2,4}x\d{2,4}\.",u.path):score-=1
             if re.search(r"resize=|width=|fit=",u.query):score-=1
             k=(u.hostname,u.path)
@@ -146,6 +164,8 @@ def adquirir(tema):
         unicos={}
         if "fortnite" in tema:
             unicos.update({u:(u,p,e) for u,p,e in DIRECTAS if permitido(u,p)})
+        elif "ps-wrapup" in tema:
+            unicos.update({u:(u,p,e) for u,p,e in PS_DIRECTAS if permitido(u,p)})
         for u,p,e in items:
             if u not in unicos or len(e)>len(unicos[u][2]):unicos[u]=(u,p,e)
         rows=[x for x in pool.map(lambda x:archivo(x,tema),list(unicos.values())[:480]) if x]
