@@ -670,6 +670,9 @@ def montar(plan, guion):
                 if len(set(usadas_pf127))<8:
                     raise RuntimeError("PF-161: el MP4 no usa ocho imágenes diferentes")
                 print("PF-161 imágenes distintas usadas:",len(set(usadas_pf127)),flush=True)
+            if plan["tema_id"]=="pf-nav26-ps-wrapup-pf154-revision" and os.getenv("PF167_WRAPUP_MANUAL")=="1":
+                if len(set(usadas_pf127))<6:raise RuntimeError("PF-167: el MP4 no usa seis pantallas diferentes")
+                print("PF-167 pantallas distintas usadas:",len(set(usadas_pf127)),flush=True)
             if capturas_obligatorias:
                 from auditoria_pf126 import comprobar_mp4
                 informe["fotogramas_mp4"]=comprobar_mp4(salida, revision_escenas)
