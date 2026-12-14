@@ -8877,10 +8877,10 @@
     "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
-    "id": "pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision",
+    "id": "pf-nav26-xbox-gamepass-dic-seleccion-pf154-revision",
     "titulo": "Game Pass: nuevos juegos de diciembre",
-    "gancho": "Tres juegos y una recompensa llegan a Game Pass en diciembre.",
-    "contexto": "Comprueba la plataforma y el nivel de Game Pass de cada título.",
+    "gancho": "Dos juegos y una recompensa destacan en Game Pass este diciembre.",
+    "contexto": "Selección parcial del anuncio oficial; comprueba la plataforma y el nivel de Game Pass.",
     "estado": "confirmado",
     "fecha_verificacion": "2026-12-11",
     "formatos": [
@@ -8890,11 +8890,11 @@
     "prioridad": 1,
     "hechos": [
       {
-        "texto": "There Are No Ghosts at the Grand llegó a PC el nueve de diciembre como acceso anticipado, y Schedule I el día diez.",
+        "texto": "There Are No Ghosts at the Grand llegó a PC el nueve de diciembre como acceso anticipado.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
       {
-        "texto": "Doki Doki Literature Club Plus llega el quince de diciembre.",
+        "texto": "Schedule I se incorporó el diez de diciembre.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
       {
@@ -9087,10 +9087,6 @@
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
       {
-        "texto": "Doki Doki Literature Club Plus llega el quince de diciembre.",
-        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
-      },
-      {
         "texto": "World of Tanks Heat ofrece un paquete de ventajas, no una nueva incorporación al catálogo.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
@@ -9120,7 +9116,7 @@
       "Astro Bot: catálogo Extra y Premium",
       "Mass Effect Legendary Edition y Dynasty Warriors Origins",
       "Game Pass: There Are No Ghosts at the Grand y Schedule I",
-      "Doki Doki Literature Club Plus y ventajas de World of Tanks Heat",
+      "Ventajas adicionales de World of Tanks Heat",
       "PlayStation Portal, restricciones y cómo elegir los juegos de Navidad"
     ],
     "documental_profundo": false,
