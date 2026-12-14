@@ -1973,5 +1973,19 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "2HiCjtduNaA",
+    "url": "https://www.youtube.com/watch?v=2HiCjtduNaA",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-029",
+    "formato": "short",
+    "fecha": "2026-12-14T23:20:22.573285+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
