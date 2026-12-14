@@ -16,9 +16,13 @@ HOSTS=("minecraft.net","nintendo.com","nintendo.net","nintendo-europe.com",
        "xbox.com","xboxwire.thesourcemediaassets.com","microsoft.com","microsoft.com.edgesuite.net",
        "fortnite.com","epicgames.com","unrealengine.com","contentstack.io",
        "epicgames.dev","steampowered.com","steamstatic.com","steamgames.com",
-       "steamcdn-a.akamaihd.net","upload.wikimedia.org","akamaihd.net")
+       "steamcdn-a.akamaihd.net","upload.wikimedia.org","akamaihd.net",
+       "steampowered.com","gamerguides.com","images.nintendolife.com",
+       "i.blogs.es","images.p-nintendo.com","images2.minutemediacdn.com")
 class NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self,*args,**kwargs): raise ValueError("redirección no prevista")
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        seguro(newurl)
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
 def seguro(url):
     p=urllib.parse.urlsplit(url)
     if p.scheme!="https" or not p.hostname or p.username or p.password or p.port not in (443,None):
@@ -48,7 +52,7 @@ class Parser(HTMLParser):
             for u in val.split(",") if "srcset" in k else [val]:
                 if u.strip():self.items.append((u.strip().split()[0],alt))
         if tag=="meta" and a.get("property") in ("og:image","og:image:url","og:image:secure_url"):
-            self.items.append((a.get("content") or "","imagen principal; contexto editorial"))
+            self.items.append((a.get("content") or "","og:image imagen principal; contexto editorial"))
 def ficha(url,source,tag,desc,kind="referencia editorial"):
     return {"url":url,"fuente":source,"etiquetas":[tag],"descripcion_fuente":desc[:400],"tipo_material":kind,
             "derechos_confirmados":False,"estado_visual":"pendiente_revision_humana"}
@@ -64,9 +68,9 @@ def pagina(p):
         try:
             u=urllib.parse.urljoin(p["url"],u);q=seguro_sin_dns(u)
             subject=urllib.parse.unquote(q.path+" "+alt)
-            if not re.search(p["match"],subject,re.I):continue
+            if not re.search(p["match"],subject,re.I) and not (p.get("meta_oficial_isla") and "og:image" in alt):continue
             if re.search(r"logo|favicon|avatar|author|tracking|sprite|rating|esrb|pegi|navigation|icon",q.path,re.I):continue
-            if not (re.search(r"\.(jpg|jpeg|png|webp)$",q.path,re.I) or "image" in q.path.lower()):continue
+            if not (re.search(r"\.(jpg|jpeg|png|webp)$",q.path,re.I) or "image" in q.path.lower() or "/media/" in q.path.lower() or "og:image" in alt):continue
             out.setdefault((q.hostname,q.path),ficha(u,p["url"],p["tag"],alt or q.path))
         except (ValueError,TypeError):continue
     return list(out.values())[:32]
@@ -84,6 +88,53 @@ def steam(s):
         if "/"+app+"/" in p.path and "ss_" in p.path:
             out.append(ficha(u,"https://store.steampowered.com/app/"+app+"/",s["tag"],"captura de la ficha oficial del juego","captura promocional"))
     return out[:10]
+def noticias_steam(s):
+    # Consultar el anuncio de editor exacto, no una colección de noticias antiguas.
+    from datetime import datetime,timezone
+    end=int(datetime.fromisoformat(s["date"]+"T23:59:59+00:00").timestamp())
+    url="https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid="+s["app"]+"&count=20&maxlength=0&enddate="+str(end)
+    j=json.loads(obtener(url,8_000_000))
+    out=[]
+    for n in j["appnews"]["newsitems"]:
+        if n.get("title","").strip().casefold()!=s["title"].casefold():continue
+        if datetime.fromtimestamp(n["date"],timezone.utc).date().isoformat()!=s["date"]:continue
+        body=html.unescape(n.get("contents","")).replace(r"\/","/")
+        body=body.replace("{STEAM_CLAN_IMAGE}","https://clan.cloudflare.steamstatic.com/images")
+        for u in re.findall(r'https://[^"\s<>\[\]\\]+?\.(?:jpg|jpeg|png|webp)(?:\?[^"\s<>\[\]\\]*)?',body,re.I):
+            try:seguro_sin_dns(u)
+            except ValueError:continue
+            out.append(ficha(u,n.get("url") or url,s["tag"],"imagen del anuncio exacto de editor "+s["date"],"referencia del anuncio oficial"))
+    return out
+def capturas_web(t):
+    # Capturas de páginas públicas, sin login, compras ni datos de usuario.
+    # No se presentan como capturas del evento futuro o de la interfaz del juego.
+    out=[]
+    if not t.get("capturas_web"):return out
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True)
+        for i,s in enumerate(t["capturas_web"]):
+            try:
+                seguro(s["url"])
+                page=browser.new_page(viewport={"width":1440,"height":960},locale="es-ES")
+                page.goto(s["url"],wait_until="domcontentloaded",timeout=35000)
+                page.wait_for_timeout(1500)
+                if page.locator("body").inner_text()[:10000].strip()=="" or "Access Denied" in page.title():raise ValueError("página vacía")
+                for offset in (0,720) if i==2 else (0,):
+                    page.evaluate("(y)=>window.scrollTo(0,y)",offset)
+                    page.wait_for_timeout(400)
+                    data=page.screenshot(type="png")
+                    with Image.open(io.BytesIO(data)) as im:
+                        w,h=im.size;mini=im.convert("RGB").resize((64,64))
+                    f=ficha(s["url"],s["url"],"steam",s["descripcion"],"captura de web pública, no evento futuro")
+                    f.update({"sha256":hashlib.sha256(data).hexdigest(),"ancho":w,"alto":h,"bytes":len(data),"captura_scroll_y":offset})
+                    out.append((f,mini))
+                page.close()
+            except Exception as e:
+                print("PF176_CAPTURA_WEB",s["url"],type(e).__name__,flush=True)
+        browser.close()
+    return out
+
 def descargar(f):
     try:
         data=obtener(f["url"],8*1024*1024)
@@ -118,11 +169,16 @@ def historia(t,usadas):
 def preparar(t,prev):
     candidatos=[];errors=[]
     for p in t["pages"]:
-        try:candidatos.extend(pagina(p))
+        try:candidatos.extend(pagina({**p,"meta_oficial_isla":t.get("paginas_islas_meta") and p["tag"]=="isla navidena"}))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"fuente":p["url"],"error":type(e).__name__})
     for s in t.get("steam_apps",[]):
         try:candidatos.extend(steam(s))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"juego":s["tag"],"error":type(e).__name__})
+    for f in t.get("referencias_directas",[]):
+        candidatos.append(ficha(f["url"],f["fuente"],f["tag"],f["descripcion"],"referencia específica; permisos pendientes"))
+    if t.get("steam_news"):
+        try:candidatos.extend(noticias_steam(t["steam_news"]))
+        except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"fuente":"Steam noticias del editor","error":type(e).__name__})
     if t.get("reutilizar_minecraft"):
         for x in prev:
             if x["tema"].startswith("pf-nav26-minecraft") and re.search(r"nieve|calcita|hielo_compacto|construcci",x.get("etiqueta_fuente",""),re.I):
@@ -143,6 +199,10 @@ def preparar(t,prev):
             if any(f["sha256"]==x["sha256"] for x in out):continue
             if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in minis):continue
             out.append(f);minis.append(mini)
+    for f,mini in capturas_web(t):
+        if any(f["sha256"]==x["sha256"] for x in out):continue
+        if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in minis):continue
+        out.append(f);minis.append(mini)
     # Selección equilibrada por juego o sujeto, no por orden de descarga.
     selected=[]
     for tag in t["groups"]:
