@@ -9664,5 +9664,94 @@
     "visuales_ilustrativos": true,
     "descripcion_personalizada": "Presentación editorial independiente. Capturas promocionales del editor, no gameplay propio. Borrador privado: comprobar derechos y calidad visual antes de publicar.",
     "nota_derechos": "No publicar ni programar hasta la revisión humana de los recursos y permisos. Sin música comercial."
+  },
+  {
+    "id": "pf-nav26-pf174-masseffect-decisiones-pf154-revision",
+    "titulo": "Mass Effect: por qué tus decisiones cambian toda la trilogía",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "gancho": "¿Y si una decisión del primer juego pudiera cambiar quién te acompaña en el tercero?",
+    "contexto": "Documental atemporal de diseño narrativo y evolución de Mass Effect Legendary Edition. Sin revelar desenlaces concretos, sin prometer que cada elección cambia todo y sin presentar capturas promocionales como gameplay propio.",
+    "hechos": [
+      {
+        "texto": "Legendary Edition reúne las campañas de los tres Mass Effect y más de 40 contenidos descargables.",
+        "fuente": "https://www.ea.com/games/mass-effect/mass-effect-legendary-edition"
+      },
+      {
+        "texto": "Las elecciones y el progreso de Shepard pueden trasladarse entre juegos.",
+        "fuente": "https://news.xbox.com/en-us/2021/05/14/mass-effect-legendary-edition-now-available/"
+      },
+      {
+        "texto": "El primer juego presenta la misión de Shepard a bordo de la Normandy; el segundo se centra en reunir un equipo para una misión peligrosa.",
+        "fuente": "https://news.xbox.com/en-us/2021/05/14/mass-effect-legendary-edition-now-available/"
+      },
+      {
+        "texto": "La tercera entrega recoge consecuencias de las decisiones previas, incluida la identidad de quienes apoyan a Shepard.",
+        "fuente": "https://blog.playstation.com/2021/04/06/mass-effect-legendary-edition-rebalancing-tuning--mechanical-improvements/"
+      },
+      {
+        "texto": "La edición incorpora los cómics interactivos Genesis como alternativa para establecer elecciones anteriores al empezar el segundo o tercer juego.",
+        "fuente": "https://blog.playstation.com/2021/04/06/mass-effect-legendary-edition-rebalancing-tuning--mechanical-improvements/"
+      },
+      {
+        "texto": "Los guardados siguen siendo independientes para cada juego, aunque se pueden importar decisiones.",
+        "fuente": "https://blog.playstation.com/2021/04/06/mass-effect-legendary-edition-rebalancing-tuning--mechanical-improvements/"
+      },
+      {
+        "texto": "BioWare ajustó la preparación galáctica para eliminar la dependencia de servicios externos y multijugador que no forman parte de la colección.",
+        "fuente": "https://blog.playstation.com/2021/04/06/mass-effect-legendary-edition-rebalancing-tuning--mechanical-improvements/"
+      },
+      {
+        "texto": "El creador de personajes se unificó y amplió para las tres entregas.",
+        "fuente": "https://news.xbox.com/en-us/2021/05/14/mass-effect-legendary-edition-now-available/"
+      },
+      {
+        "texto": "El primer juego recibió ajustes de puntería, órdenes al equipo, inventario y manejo del Mako.",
+        "fuente": "https://blog.playstation.com/2021/04/06/mass-effect-legendary-edition-rebalancing-tuning--mechanical-improvements/"
+      },
+      {
+        "texto": "El trabajo visual incluyó mejoras de texturas, iluminación, modelos y cinemáticas.",
+        "fuente": "https://blog.playstation.com/2021/04/13/mass-effect-legendary-edition-a-detailed-look-at-visual-enhancements-to-the-celebrated-trilogy/"
+      },
+      {
+        "texto": "Los desarrolladores explican que mantuvieron los cambios de aspecto de personajes recurrentes para conservar el paso del tiempo entre entregas.",
+        "fuente": "https://blog.playstation.com/2021/04/13/mass-effect-legendary-edition-a-detailed-look-at-visual-enhancements-to-the-celebrated-trilogy/"
+      }
+    ],
+    "esquema_largo": [
+      "Gancho: una historia conectada a través de tres juegos",
+      "El papel de Shepard y la Normandy",
+      "Qué significa trasladar decisiones entre entregas",
+      "Reunir compañeros y construir vínculos, sin spoilers",
+      "Consecuencias a largo plazo y preparación galáctica",
+      "Cómo funciona Genesis y qué no sustituye",
+      "Personalización y continuidad de Shepard",
+      "Mejoras del primer juego y del Mako",
+      "La remasterización visual y la identidad de los personajes",
+      "Por qué una trilogía conectada sigue siendo interesante y conclusión sin spoilers"
+    ],
+    "documental_profundo": false,
+    "texto_miniatura": "TUS DECISIONES IMPORTAN",
+    "miniatura_opciones": [
+      "TUS DECISIONES IMPORTAN",
+      "3 JUEGOS, UNA HISTORIA",
+      "EL EFECTO SHEPARD"
+    ],
+    "titulos_experimento": [
+      "Mass Effect: por qué tus decisiones cambian toda la trilogía",
+      "Mass Effect: el RPG donde tus decisiones te persiguen",
+      "Cómo Mass Effect conecta tres juegos en una sola historia"
+    ],
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "descripcion_personalizada": "Análisis original de Píxel Feroz basado en EA, BioWare, Xbox Wire y PlayStation Blog. Material promocional ilustrativo, no gameplay propio. Borrador privado, revisar calidad y derechos antes de publicar.",
+    "nota_derechos": "No usar música comercial ni gameplay de terceros. Capturas promocionales para revisión privada; derechos pendientes."
   }
 ]
