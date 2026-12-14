@@ -155,6 +155,9 @@ def descargar_imagenes(tema_id, directorio):
                 if item.get("revision_manual_pf166") is True:
                     from recuperar_fortnite_pf165 import leer_congelada
                     data=leer_congelada(tema_id,item)
+                elif item.get("revision_manual_pf167") is True:
+                    from preparar_wrapup_pf167 import leer_congelada
+                    data=leer_congelada(tema_id,item)
                 else:
                     data=obtener(item["url"],LIMITE_IMAGEN)
                 import hashlib
