@@ -9290,19 +9290,19 @@
     "prioridad": 1,
     "publicacion_automatica": false,
     "gancho": "Fortnite Infinite introduce una rareza de armas que cambia el equipamiento.",
-    "contexto": "Las cámaras Infinite son una nueva fuente de botín en Battle Royale.",
+    "contexto": "Las cámaras y torres Infinite contienen el equipo más potente de la temporada.",
     "hechos": [
       {
         "texto": "Los Infinites llegan a una partida activa con el equipamiento de su partida anterior.",
         "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
       },
       {
-        "texto": "La llegada de un Infinite activa cámaras y cofres donde aparecen armas de rareza Infinite.",
-        "fuente": "https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/"
+        "texto": "La llegada de un Infinite abre cofres cerrados y cámaras, y hace aparecer mejor botín.",
+        "fuente": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80/"
       },
       {
-        "texto": "Otros jugadores también pueden recoger ese equipamiento en las cámaras Infinite.",
-        "fuente": "https://www.destructoid.com/all-infinite-vault-and-tower-locations-in-fortnite-infinite-chapter-8-season-1/"
+        "texto": "Las armas Infinite se encuentran en cámaras y torres; también puedes recogerlas sin ser un Infinite.",
+        "fuente": "https://communities.epicgames.com/thread/v44-00-fortnite-infinite-update-notes/iN80/"
       }
     ],
     "texto_miniatura": "ARMAS INFINITE",
