@@ -39,7 +39,7 @@ def main():
         dato["derechos_pendientes"]=True
         dato["no_programar"]=True
         dato["listas_estado"]="excluido_revision"
-    if dato["tema_id"].startswith("gta6-pf169-"):
+    if (dato["tema_id"].startswith(("gta6-pf169-","gta6-pf179-")) or dato["tema_id"]=="gta6-historia-recopilacion-028-034" or dato["tema_id"] in {f"historia-gtavi-{n:03d}" for n in range(28,35)}):
         dato["revision_humana_pendiente"]=True
         dato["no_programar"]=True
         dato["listas_estado"]="excluido_revision"
