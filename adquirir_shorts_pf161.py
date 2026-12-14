@@ -27,6 +27,29 @@ PS={
 "https://www.infobae.com/tecno/2026/12/11/playstation-wrap-up-2026-como-ver-tu-resumen-anual-de-ps5-y-ps4/":{"www.infobae.com","www.infobae.com","cloudfront-us-east-1.images.arcpublishing.com","s3.amazonaws.com"},
 "https://www.playstationlifestyle.net/2026/12/08/playstation-wrap-up-2026-how-to-check-gaming-stats/":{"www.playstationlifestyle.net"},
 }
+# PF-162: guías de diciembre verificadas, con capturas específicas de invasiones, botín y cámaras acorazadas.
+for url in (
+    "https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/",
+    "https://beebom.com/fortnite-loot-pool-vaulted-unvaulted-weapons/",
+    "https://beebom.com/fortnite-infinite-vaults-towers-locations/amp/",
+    "https://beebom.com/fortnite-infinite-chest-locations/",
+    "https://beebom.com/fortnite-infinite-season-1-patch-notes/",
+    "https://beebom.com/fortnite-december-10-hotfix-buffs-marvel-weapons/",
+):
+    FORT[url]={"beebom.com","cdn.beebom.com","images.beebom.com","www.beebom.com"}
+for url in (
+    "https://www.destructoid.com/all-infinite-vault-and-tower-locations-in-fortnite-infinite-chapter-8-season-1/",
+    "https://www.destructoid.com/how-to-become-infinite-in-fortnite/",
+    "https://www.destructoid.com/when-should-you-continue-your-run-in-fortnite/",
+    "https://www.destructoid.com/how-to-get-infinite-weapons-in-fortnite-chapter-8-season-1/",
+    "https://www.destructoid.com/all-weapons-and-loot-in-fortnite-infinite-chapter-8-season-1/",
+):
+    FORT[url]={"www.destructoid.com","destructoid.com","cdn.destructoid.com","www.destructoid.com/wp-content"}
+FORT["https://www.gamesradar.com/fortnite-new-weapons-unvaulted/"]={"www.gamesradar.com","cdn.mos.cms.futurecdn.net"}
+FORT["https://fninfinite.wiki/infinite-vaults"]={"fninfinite.wiki"}
+FORT["https://fninfinite.wiki/"]={"fninfinite.wiki"}
+FORT["https://fortnitechapter.org/chapter-8/season-1/weapons"]={"fortnitechapter.org"}
+FORT["https://fortnitetracker.com/fortnite/articles/fortnite-chapter-8-season-1-new-weapons-stats"]={"fortnitetracker.com","cdn.tracker.gg","cdn.trackercdn.com","trackercdn.com"}
 PAGES={**FORT,**PS}
 EPIC={"cdn1.unrealengine.com","cdn2.unrealengine.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com","cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com","cdn.fortnite-api.com"}
 def permitido(url,page):
@@ -65,6 +88,8 @@ def pagina(page):
             if not u.path.lower().endswith((".jpg",".jpeg",".png",".webp")):continue
             # Priorizar alt de la captura y no el encabezado genérico del artículo.
             score=3*bool(keys.search(alt))+2*bool(keys.search(u.path))+bool(alt.strip())
+            if page in FORT:
+                score+=4*bool(re.search(r"infinite|vault|chest|weapon|loadout|loot|invasion|screenshot",alt+" "+u.path,re.I))
             if re.search(r"-\d{2,4}x\d{2,4}\.",u.path):score-=1
             if re.search(r"resize=|width=|fit=",u.query):score-=1
             k=(u.hostname,u.path)
@@ -92,7 +117,7 @@ def adquirir(tema):
         unicos={}
         for u,p,e in items:
             if u not in unicos or len(e)>len(unicos[u][2]):unicos[u]=(u,p,e)
-        rows=[x for x in pool.map(lambda x:archivo(x,tema),list(unicos.values())[:220]) if x]
+        rows=[x for x in pool.map(lambda x:archivo(x,tema),list(unicos.values())[:480]) if x]
     vistos=set();out=[]
     for r in rows:
         if r[0]["sha256"] not in vistos and r[1]:
