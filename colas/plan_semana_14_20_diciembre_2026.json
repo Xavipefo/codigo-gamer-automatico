@@ -114,7 +114,11 @@
     {
       "fecha": "2026-12-18",
       "hora": "22:00",
-      "tema_id": "pf-nav26-suscripciones-guia"
+      "tema_id": "pf-nav26-pf174-masseffect-decisiones-pf154-revision",
+      "tema_sustituido": "pf-nav26-suscripciones-guia",
+      "titulo_editorial": "Mass Effect: por qué tus decisiones cambian toda la trilogía",
+      "estado": "pendiente_generacion_privada",
+      "publicacion_automatica": false
     }
   ],
   "nota": "PF-171: Epic sólo como extra; cuatro Shorts de juegos en sus antiguos horarios. Resto de horarios e historia sin cambios. Publicación manual.",
