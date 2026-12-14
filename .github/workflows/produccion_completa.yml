@@ -33,6 +33,11 @@ on:
         type: boolean
         required: false
         default: false
+      revision_manual_pf165:
+        description: "Excepción puntual Fortnite PF-165; auditoría semántica manual, subida privada"
+        type: boolean
+        required: false
+        default: false
       exigir_multimedia:
         description: "Bloquear producción de largos sin fotos y clips autorizados"
         type: boolean
@@ -41,6 +46,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: pixel-feroz-produccion
@@ -55,7 +61,8 @@ jobs:
       HF_HUB_DISABLE_TELEMETRY: "1"
       PF124_BANCO_VALIDADO: "1"
       PF127_BANCO_REAL: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf157-editorial') && '0' || '1' }}
-      PF131_AUDITORIA: "1"
+      PF131_AUDITORIA: ${{ inputs.revision_manual_pf165 && '0' || '1' }}
+      PF165_REVISION_MANUAL: ${{ inputs.revision_manual_pf165 && '1' || '0' }}
       PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
       PF160_ENCUADRE_COMPLETO: ${{ (startsWith(inputs.tema, 'pf-nav26-fortnite-infinite-armas') || inputs.tema == 'pf-nav26-ps-wrapup-pf154-revision') && '1' || '0' }}
       OMP_NUM_THREADS: "4"
@@ -66,8 +73,15 @@ jobs:
           SUBIR: ${{ inputs.subir_privado }}
           CONFIRMACION: ${{ inputs.confirmacion }}
           REPO_PRIVADO: ${{ github.event.repository.private }}
+          PF165_TEMA: ${{ inputs.tema }}
+          PF165_FORMATO: ${{ inputs.formato }}
+          PF165_PRIVADA: ${{ inputs.revision_editorial }}
         shell: bash
         run: |
+          if [ "$PF165_REVISION_MANUAL" = "1" ] && { [ "$PF165_TEMA" != "pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" ] || [ "$PF165_FORMATO" != "short" ] || [ "$PF165_PRIVADA" != "true" ] || [ "$SUBIR" != "true" ]; }; then
+            echo "::error::PF-165 solo admite este Short en revisión privada."
+            exit 1
+          fi
           if [ "$SUBIR" = "true" ] && [ "$CONFIRMACION" != "SUBIR_PRIVADO" ]; then
             echo "::error::Debe escribir SUBIR_PRIVADO para permitir subida privada."
             exit 1
@@ -176,14 +190,27 @@ jobs:
           echo "La clave de Gemini está disponible sin exponerla."
 
       - name: PF-154 - Construir banco real para revisión privada
-        if: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf154-revision') }}
+        if: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf154-revision') && !inputs.revision_manual_pf165 }}
         env:
           TEMA: ${{ inputs.tema }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python revision_multimedia_pf154.py "$TEMA"
 
+      - name: PF-165 - Recuperar artefacto de ocho referencias aprobadas
+        if: ${{ inputs.revision_manual_pf165 }}
+        uses: actions/download-artifact@v4
+        with:
+          name: pf164-fortnite-referencias-49326850503
+          run-id: 49326850503
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pf165_recuperado
+
+      - name: PF-165 - Verificar huellas, resolución y ocho imágenes distintas
+        if: ${{ inputs.revision_manual_pf165 }}
+        run: python recuperar_fortnite_pf165.py "$RUNNER_TEMP/pf165_recuperado/pf164-fortnite-aprobadas.json"
+
       - name: PF-164 - Conservar referencias auditadas de Fortnite incluso si falta cobertura
-        if: ${{ always() && inputs.tema == 'pf-nav26-fortnite-infinite-armas-variedad-pf154-revision' }}
+        if: ${{ always() && inputs.tema == 'pf-nav26-fortnite-infinite-armas-variedad-pf154-revision' && !inputs.revision_manual_pf165 }}
         uses: actions/upload-artifact@v4
         with:
           name: pf164-fortnite-referencias-${{ github.run_id }}
@@ -362,14 +389,23 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python - <<'PY'
-          import json,hashlib
+          import json,hashlib,os
           from pathlib import Path
           from franquicias_pf126 import franquicia
           from auditoria_semantica_pf131 import auditar
           base=Path("salida")
           plan=json.loads((base/"plan.json").read_text())
           from editorial_pf157 import activo as editorial_activo, verificar_portadas
-          if editorial_activo(plan["tema_id"]):
+          if os.getenv("PF165_REVISION_MANUAL")=="1":
+              assert plan["tema_id"]=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" and plan["formato"]=="short"
+              informe=json.loads((base/"informe_pf126.json").read_text())
+              from banco_preflight_pf124 import clave
+              if informe["tema"]!=plan["tema_id"] or informe["plan_sha"]!=clave(plan) or informe["recursos_utilizados"]<8 or not informe["fotogramas_mp4"] or not informe["miniatura_mismo_banco"] or informe["tarjetas"]:
+                  raise RuntimeError("PF-165: fallo de comprobación técnica de las ocho imágenes")
+              video=base/"pixel_feroz_short.mp4"
+              (base/"informe_pf131.json").write_text(json.dumps({"tema":plan["tema_id"],"video_sha256":hashlib.sha256(video.read_bytes()).hexdigest(),"resultados":[],"revision_humana_pendiente":True,"estado":"omitida_expresamente_para_revision_manual"},ensure_ascii=False),encoding="utf-8")
+              print("PF-165: control técnico correcto; auditoría semántica no realizada, revisión humana obligatoria.")
+          elif editorial_activo(plan["tema_id"]):
               informe=json.loads((base/"informe_pf157.json").read_text())
               video=base/("pixel_feroz_"+plan["formato"]+".mp4")
               with video.open("rb") as f:
