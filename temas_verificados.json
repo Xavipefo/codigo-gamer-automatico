@@ -9283,22 +9283,26 @@
     "id": "pf-nav26-fortnite-infinite-armas-variedad-pf154-revision",
     "titulo": "Fortnite Infinite: las nuevas armas y el equipamiento",
     "estado": "confirmado",
-    "fecha_verificacion": "2026-12-10",
+    "fecha_verificacion": "2026-12-14",
     "formatos": [
       "short"
     ],
     "prioridad": 1,
     "publicacion_automatica": false,
     "gancho": "Fortnite Infinite introduce una rareza de armas que cambia el equipamiento.",
-    "contexto": "La novedad afecta a los jugadores de Battle Royale.",
+    "contexto": "Las cámaras Infinite son una nueva fuente de botín en Battle Royale.",
     "hechos": [
       {
         "texto": "Los Infinites llegan a una partida activa con el equipamiento de su partida anterior.",
         "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
       },
       {
-        "texto": "Su llegada activa una onda que desbloquea armas de rareza Infinite para los jugadores.",
-        "fuente": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning?lang=en-US"
+        "texto": "La llegada de un Infinite activa cámaras y cofres donde aparecen armas de rareza Infinite.",
+        "fuente": "https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/"
+      },
+      {
+        "texto": "Otros jugadores también pueden recoger ese equipamiento en las cámaras Infinite.",
+        "fuente": "https://www.destructoid.com/all-infinite-vault-and-tower-locations-in-fortnite-infinite-chapter-8-season-1/"
       }
     ],
     "texto_miniatura": "ARMAS INFINITE",
