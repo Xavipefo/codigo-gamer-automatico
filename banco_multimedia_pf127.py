@@ -56,6 +56,13 @@ def elegir_indice(fichas, texto, usadas, tema_id=""):
     indices=[i for i,f in enumerate(fichas) if not grupos_escena or any(cubre(f,g) for g in grupos_escena)]
     if not indices:
         raise RuntimeError("PF-129: escena sin recurso del sujeto concreto")
+    if tema_id=="pf-nav26-ps-wrapup-pf154-revision" and os.getenv("PF167_WRAPUP_MANUAL")=="1":
+        nuevas=[i for i in indices if i not in usadas]
+        # El banco sólo contiene pantallas auténticas del mismo resumen.
+        # Priorizar el sujeto exacto y después otras pantallas aún no vistas.
+        if not nuevas:
+            nuevas=[i for i,f in enumerate(fichas) if i not in usadas and cubre(f,["wrap-up"])]
+        if nuevas:indices=nuevas
     if len(indices)>1 and usadas and usadas[-1] in indices:
         indices.remove(usadas[-1])
     if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision":
@@ -97,6 +104,8 @@ def cobertura(tema_id,fichas):
 def exigir_cobertura(tema_id,fichas):
     if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" and len(fichas)<8:
         raise RuntimeError("PF-161: se necesitan al menos ocho imágenes distintas verificadas")
+    if tema_id=="pf-nav26-ps-wrapup-pf154-revision" and os.getenv("PF167_WRAPUP_MANUAL")=="1" and len(fichas)<6:
+        raise RuntimeError("PF-167: se necesitan seis pantallas distintas")
     if len(fichas)<3:
         raise RuntimeError("PF-127: menos de tres recursos reales autorizados")
     faltan=cobertura(tema_id,fichas)
