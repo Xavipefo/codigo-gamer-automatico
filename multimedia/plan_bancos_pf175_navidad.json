@@ -1,5 +1,5 @@
 {
-  "version": "PF-175",
+  "version": "PF-177",
   "periodo": "2026-12-22 a 2026-12-26 (publicación final 27 a las 00:00)",
   "modo": "solo_preparacion_multimedia",
   "publicacion_automatica": false,
@@ -53,6 +53,11 @@
           "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
           "tag": "construccion nieve",
           "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "match": "jday-thefrostvalley|jday-thewinterwonderland|jday-thenoorthernvillage|jday-snowynewyear"
         }
       ],
       "minimo": 6,
@@ -64,7 +69,33 @@
         "caminos y faroles",
         "plaza con árbol"
       ],
-      "nota": "Construcciones concretas requieren captura propia o permiso; no confundir castillo oficial con aldea propia."
+      "nota": "Construcciones concretas requieren captura propia o permiso; no confundir castillo oficial con aldea propia.",
+      "referencias_directas": [
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thefrostvalley.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Frost Valley, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thewinterwonderland.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Winter Wonderland, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thenoorthernvillage.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Northern Village, ejemplo de aldea invernal comunitaria; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-snowynewyear.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "Snowy New Year, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        }
+      ]
     },
     {
       "id": "pf175-gta-online-fiestas",
@@ -153,6 +184,16 @@
           "url": "https://www.nintendo.com/es-es/Noticias/2021/diciembre/-Pasad-un-invierno-de-lo-mas-acogedor-en-Animal-Crossing-New-Horizons--2095038.html",
           "tag": "decoracion",
           "match": "festiv|ornament|decor|winternews|tree|diy"
+        },
+        {
+          "url": "https://nookipedia.com/wiki/Festive_Series",
+          "tag": "decoracion",
+          "match": "(?=.*(?:NH|New.Horizons))(?=.*(?:Festive|illuminated|ornament|tree|room))"
+        },
+        {
+          "url": "https://nookipedia.com/wiki/Festive_Season",
+          "tag": "decoracion",
+          "match": "(?=.*(?:NH|New.Horizons))(?=.*(?:Festive|ornament|tree))"
         }
       ],
       "minimo": 6,
@@ -269,6 +310,11 @@
           "url": "https://www.nintendo.com/us/whatsnew/get-festive-with-custom-designs-for-ugly-holiday-sweaters/",
           "tag": "toy day",
           "match": "jingle|toy.?day|sweater"
+        },
+        {
+          "url": "https://nookipedia.com/wiki/Toy_Day",
+          "tag": "toy day",
+          "match": "(?=.*(?:NH|New.Horizons))(?=.*(?:Toy.Day|Jingle|Santa|gift|present|magic.bag))"
         }
       ],
       "minimo": 6,
@@ -366,6 +412,11 @@
           "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
           "tag": "construccion nieve",
           "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "match": "jday-thefrostvalley|jday-thewinterwonderland|jday-thenoorthernvillage|jday-snowynewyear"
         }
       ],
       "minimo": 6,
@@ -376,7 +427,33 @@
         "regalos de bloques",
         "guirnaldas y faroles"
       ],
-      "nota": "Capturas propias de las tres ideas o referencias con permiso necesarias."
+      "nota": "Capturas propias de las tres ideas o referencias con permiso necesarias.",
+      "referencias_directas": [
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thefrostvalley.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Frost Valley, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thewinterwonderland.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Winter Wonderland, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thenoorthernvillage.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Northern Village, ejemplo de aldea invernal comunitaria; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-snowynewyear.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "Snowy New Year, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        }
+      ]
     },
     {
       "id": "pf175-cooperativos",
@@ -552,6 +629,11 @@
           "url": "https://www.fortnite.com/%40conveastudios/4850-3089-5469",
           "tag": "isla navidena",
           "match": "christmas|winter|festiv|tycoon|chalet|escape|island|image"
+        },
+        {
+          "url": "https://www.fortnite.com/@epic/creative",
+          "tag": "busqueda",
+          "match": "search|discover|island.code"
         }
       ],
       "minimo": 6,
