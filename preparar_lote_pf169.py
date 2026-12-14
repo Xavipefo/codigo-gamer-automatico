@@ -11,6 +11,9 @@ from adquirir_referencias_pf139 import obtener
 BASE=Path(__file__).resolve().parent
 CONFIG=BASE/"multimedia/banco_curado_pf169.json"
 def config():
+    if os.getenv("PF179_NAVIDAD")=="1":
+        from preparar_navidad_pf179 import config as navidad
+        return navidad()
     archivo = CONFIG.with_name("banco_curado_pf171.json") if os.getenv("PF171_CURADO")=="1" else CONFIG
     if os.getenv("PF174_CURADO")=="1":
         archivo=CONFIG.with_name("banco_curado_pf174.json")
@@ -63,6 +66,9 @@ def descargar(x):
     return None
 
 def preparar(tema):
+    if os.getenv("PF179_NAVIDAD")=="1":
+        from preparar_navidad_pf179 import preparar as navidad
+        return navidad(tema)
     if not activo(tema):raise RuntimeError("PF-169: revisión privada explícita requerida")
     from revision_multimedia_pf154 import ruta
     from franquicias_pf126 import franquicia
