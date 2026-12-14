@@ -1,0 +1,78 @@
+name: PF-174 - Documental Mass Effect viernes 18 diciembre
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf174_largo_masseffect_viernes.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf174-largo-masseffect
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      pendiente: ${{ steps.historial.outputs.pendiente }}
+    env:
+      PF169_CURADO: "1"
+      PF174_CURADO: "1"
+      PF147_REVISION_PRIVADA: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Evitar subidas duplicadas
+        id: historial
+        run: |
+          python - <<'PY'
+          import json,os
+          tema="pf-nav26-pf174-masseffect-decisiones-pf154-revision"
+          h=json.load(open("historial_publicados.json"))
+          hecho=any(x.get("tema_id")==tema and x.get("formato")=="largo" and x.get("estado") in ("subido","publicado") for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("pendiente="+("false" if hecho else "true")+"\n")
+          PY
+      - uses: actions/setup-python@v5
+        if: ${{ steps.historial.outputs.pendiente == 'true' }}
+        with:
+          python-version: "3.11"
+      - name: Validar fuentes, esquema y bancos antes de producir
+        if: ${{ steps.historial.outputs.pendiente == 'true' }}
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          python -m py_compile *.py
+          python - <<'PY'
+          from pathlib import Path
+          from preparar_contenido import cargar_temas
+          from preparar_lote_pf169 import config
+          from revision_privada_pf147 import es_piloto
+          t=next(t for t in cargar_temas(Path("temas_verificados.json")) if t["id"]=="pf-nav26-pf174-masseffect-decisiones-pf154-revision")
+          assert es_piloto(t["id"]) and t["formatos"]==["largo"]
+          assert len(t["miniatura_opciones"])==3 and len(t["titulos_experimento"])==3
+          assert config()[t["id"]]["formato"]=="largo"
+          assert not t["publicacion_automatica"]
+          PY
+          python preparar_lote_pf169.py --todos --informe "$RUNNER_TEMP/pf174-banco.json"
+      - name: Conservar metadatos de preparación sin material de terceros
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf174-banco-${{ github.run_id }}
+          path: ${{ runner.temp }}/pf174-banco.json
+          if-no-files-found: warn
+          retention-days: 14
+  largo:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.pendiente == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-pf174-masseffect-decisiones-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
