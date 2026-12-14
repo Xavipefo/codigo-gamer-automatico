@@ -1,0 +1,114 @@
+name: PF-173 - Cuatro Shorts tras largo GTA VI, sustitución Epic
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf173_cuatro_shorts_tras_largo.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf173-cuatro-shorts
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PF169_CURADO: "1"
+      PF171_CURADO: "1"
+      PF147_REVISION_PRIVADA: "1"
+      PF131_AUDITORIA: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validar catálogo, calendario y bancos de cada juego
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          python -m py_compile *.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from preparar_contenido import cargar_temas
+          from preparar_lote_pf169 import config
+          from revision_privada_pf147 import es_piloto
+          temas={t["id"]:t for t in cargar_temas(Path("temas_verificados.json"))}
+          plan=json.load(open("colas/plan_semana_14_20_diciembre_2026.json"))
+          assert not plan["reservas_epic"]
+          assert len(config())==4
+          for i,t in enumerate(["pf-nav26-pf171-tonyhawk-parques-pf154-revision","pf-nav26-pf171-dragonball-personaje-pf154-revision","pf-nav26-pf171-amnesia-monstruo-pf154-revision","pf-nav26-pf171-masseffect-trilogia-pf154-revision"]):
+              assert t in temas and es_piloto(t)
+              assert not temas[t]["publicacion_automatica"]
+              assert len({x["url"] for x in config()[t]["recursos"]})>=5
+              assert any(x["tema_id"]==t and x["fecha"]==f"2026-12-{17+i}" and x["hora"]=="19:00" for x in plan["shorts"])
+          PY
+      - name: Preparar los cuatro bancos de capturas antes de producir
+        run: python preparar_lote_pf169.py --todos --informe "$RUNNER_TEMP/pf173-bancos.json"
+      - name: Conservar informe de bancos sin imágenes
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf173-bancos-${{ github.run_id }}
+          path: ${{ runner.temp }}/pf173-bancos.json
+          if-no-files-found: warn
+          retention-days: 14
+  liberar:
+    needs: preparar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    outputs:
+      matriz: ${{ steps.lista.outputs.matriz }}
+      cantidad: ${{ steps.lista.outputs.cantidad }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LARGO_RUN: "49358150272"
+    steps:
+      - name: Dar prioridad al largo y esperar a que finalice
+        shell: bash
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 1900); do
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$LARGO_RUN")
+            if [ "$(jq -r .status <<< "$run")" = completed ]; then
+              echo "Largo finalizado: $(jq -r .conclusion <<< "$run"). Liberar los Shorts sin duplicarlos."
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Liberar únicamente Shorts que no estén ya registrados
+        id: lista
+        run: |
+          python - <<'PY'
+          import json,os
+          h=json.load(open("historial_publicados.json"))
+          usados={x.get("tema_id") for x in h if x.get("formato")=="short" and x.get("estado") in ("subido","publicado")}
+          orden=["pf-nav26-pf171-tonyhawk-parques-pf154-revision","pf-nav26-pf171-dragonball-personaje-pf154-revision","pf-nav26-pf171-amnesia-monstruo-pf154-revision","pf-nav26-pf171-masseffect-trilogia-pf154-revision"]
+          items=[{"tema":t} for t in orden if t not in usados]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("matriz="+json.dumps({"include":items},separators=(",",":"))+"\n")
+              out.write("cantidad="+str(len(items))+"\n")
+          PY
+  producir:
+    needs: liberar
+    if: ${{ needs.liberar.result == 'success' && needs.liberar.outputs.cantidad != '0' }}
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJSON(needs.liberar.outputs.matriz) }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: ${{ matrix.tema }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
