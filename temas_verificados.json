@@ -9753,5 +9753,1209 @@
     "revision_gameplay_requerida": false,
     "descripcion_personalizada": "Análisis original de Píxel Feroz basado en EA, BioWare, Xbox Wire y PlayStation Blog. Material promocional ilustrativo, no gameplay propio. Borrador privado, revisar calidad y derechos antes de publicar.",
     "nota_derechos": "No usar música comercial ni gameplay de terceros. Capturas promocionales para revisión privada; derechos pendientes."
+  },
+  {
+    "id": "historia-gtavi-028",
+    "titulo": "GTA VI HISTORIA #028 — New Look",
+    "gancho": "Episodio 28: Un nuevo aspecto.",
+    "contexto": "Lucia visita Pearl House Hair Salon en Port Gellhorn y cambia su peinado. La tarea abre otra posibilidad de personalización mientras Jason se recupera.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "UN NUEVO ASPECTO",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. Lucia visita Pearl House Hair Salon en Port Gellhorn y cambia su peinado. La tarea abre otra posibilidad de personalización mientras Jason se recupera. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/new-look y https://www.gtaboom.com/gta-6-new-look-walkthrough-59af/. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 28,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/new-look",
+      "https://www.gtaboom.com/gta-6-new-look-walkthrough-59af/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia visita Pearl House Hair Salon en Port Gellhorn y cambia su peinado. La tarea abre otra posibilidad de personalización mientras Jason se recupera.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/new-look",
+          "https://www.gtaboom.com/gta-6-new-look-walkthrough-59af/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-029",
+    "titulo": "GTA VI HISTORIA #029 — How Do I Look?",
+    "gancho": "Episodio 29: Un cambio de ropa.",
+    "contexto": "Lucia acude a Bargain World para adquirir ropa. Es una tarea de personalización en Port Gellhorn, relacionada con el cambio de aspecto tras la huida.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "UN CAMBIO DE ROPA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. Lucia acude a Bargain World para adquirir ropa. Es una tarea de personalización en Port Gellhorn, relacionada con el cambio de aspecto tras la huida. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/how-do-i-look y https://gtaviceguides.com/missions/how-do-i-look/. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 29,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+      "https://gtaviceguides.com/missions/how-do-i-look/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia acude a Bargain World para adquirir ropa. Es una tarea de personalización en Port Gellhorn, relacionada con el cambio de aspecto tras la huida.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+          "https://gtaviceguides.com/missions/how-do-i-look/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-030",
+    "titulo": "GTA VI HISTORIA #030 — Painkiller Supplier",
+    "gancho": "Episodio 30: La espera de Dunk.",
+    "contexto": "Lucia espera noticias de Dunk sobre los analgésicos de Jason. La llamada puede tardar varios días del juego y otros encargos permiten avanzar mientras tanto.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "LA ESPERA DE DUNK",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. Lucia espera noticias de Dunk sobre los analgésicos de Jason. La llamada puede tardar varios días del juego y otros encargos permiten avanzar mientras tanto. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/ y https://leonidawaypoint.com/guides/walkthrough-painkiller-supplier. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 30,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+      "https://leonidawaypoint.com/guides/walkthrough-painkiller-supplier"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Lucia espera noticias de Dunk sobre los analgésicos de Jason. La llamada puede tardar varios días del juego y otros encargos permiten avanzar mientras tanto.",
+        "fuentes": [
+          "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+          "https://leonidawaypoint.com/guides/walkthrough-painkiller-supplier"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-031",
+    "titulo": "GTA VI HISTORIA #031 — Ambulance Chaser",
+    "gancho": "Episodio 31: El pasado vuelve.",
+    "contexto": "La ambulancia de la huida del hospital continúa cerca del motel. Lucia debe deshacerse de ese vehículo antes de que su presencia comprometa el refugio.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL PASADO VUELVE",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. La ambulancia de la huida del hospital continúa cerca del motel. Lucia debe deshacerse de ese vehículo antes de que su presencia comprometa el refugio. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/ambulance-chaser y https://gta6walkthrough.org/walkthrough/chapter-2-walkthrough/. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 31,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
+      "https://gta6walkthrough.org/walkthrough/chapter-2-walkthrough/"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "La ambulancia de la huida del hospital continúa cerca del motel. Lucia debe deshacerse de ese vehículo antes de que su presencia comprometa el refugio.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
+          "https://gta6walkthrough.org/walkthrough/chapter-2-walkthrough/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-032",
+    "titulo": "GTA VI HISTORIA #032 — Daily Driver",
+    "gancho": "Episodio 32: Un encargo de Moses.",
+    "contexto": "Moses pide recuperar un Canis Crawler del ochenta y dos. Lucia localiza el vehículo solicitado y se lo lleva, continuando la relación con el mecánico.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "UN ENCARGO DE MOSES",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. Moses pide recuperar un Canis Crawler del ochenta y dos. Lucia localiza el vehículo solicitado y se lo lleva, continuando la relación con el mecánico. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/daily-driver y https://thereplaylab.com/gta-6/walkthrough/all-missions. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 32,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/daily-driver",
+      "https://thereplaylab.com/gta-6/walkthrough/all-missions"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Moses pide recuperar un Canis Crawler del ochenta y dos. Lucia localiza el vehículo solicitado y se lo lleva, continuando la relación con el mecánico.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/daily-driver",
+          "https://thereplaylab.com/gta-6/walkthrough/all-missions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-033",
+    "titulo": "GTA VI HISTORIA #033 — Breakfast Run",
+    "gancho": "Episodio 33: El regreso de Jason.",
+    "contexto": "La tarea comienza al comprobar cómo está Jason en el motel. Su recuperación permite que la pareja vuelva a salir junta, en una nueva etapa del capítulo.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "EL REGRESO DE JASON",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. La tarea comienza al comprobar cómo está Jason en el motel. Su recuperación permite que la pareja vuelva a salir junta, en una nueva etapa del capítulo. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/breakfast-run y https://finalboss.io/gta-6-chapter-2-walkthrough. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 33,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/breakfast-run",
+      "https://finalboss.io/gta-6-chapter-2-walkthrough"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "La tarea comienza al comprobar cómo está Jason en el motel. Su recuperación permite que la pareja vuelva a salir junta, en una nueva etapa del capítulo.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/breakfast-run",
+          "https://finalboss.io/gta-6-chapter-2-walkthrough"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "historia-gtavi-034",
+    "titulo": "GTA VI HISTORIA #034 — Checking Out",
+    "gancho": "Episodio 34: Adiós al motel.",
+    "contexto": "Tras completar las tareas del capítulo y reunir el dinero exigido para preparar el viaje, Jason y Lucia abandonan el motel Starlet rumbo a Vice City.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia buscando una vida mejor.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "Jason y Lucia afrontan juntos una conspiración en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "ADIÓS AL MOTEL",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "lucia",
+      "duo",
+      "jason",
+      "port",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS. Tras completar las tareas del capítulo y reunir el dinero exigido para preparar el viaje, Jason y Lucia abandonan el motel Starlet rumbo a Vice City. Numeración editorial, orden no obligatorio. Guías consultadas: https://www.gtabase.com/gta-6/missions/checking-out y https://playgta6.gg/missions/checking-out. Imágenes promocionales ilustrativas, no gameplay de la misión. Revisión humana pendiente.",
+    "episodio_serie": 34,
+    "serie": "historia_gtavi",
+    "spoilers": true,
+    "revision_gameplay_requerida": false,
+    "portada_categoria": "lucia",
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/checking-out",
+      "https://playgta6.gg/missions/checking-out"
+    ],
+    "hechos_mision_contrastados": [
+      {
+        "texto": "Tras completar las tareas del capítulo y reunir el dinero exigido para preparar el viaje, Jason y Lucia abandonan el motel Starlet rumbo a Vice City.",
+        "fuentes": [
+          "https://www.gtabase.com/gta-6/missions/checking-out",
+          "https://playgta6.gg/missions/checking-out"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gta6-pf179-noche",
+    "titulo": "GTA VI: los detalles nocturnos de Leonida",
+    "gancho": "¿Qué nos cuentan las luces de la noche?",
+    "contexto": "Análisis visual de las capturas oficiales, no una prueba técnica del motor.",
+    "hechos": [
+      {
+        "texto": "La galería de lanzamiento de Rockstar reúne imágenes de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/launch-gallery"
+      },
+      {
+        "texto": "Vice City forma parte del mundo que Rockstar presenta en GTA VI.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/vice-city"
+      },
+      {
+        "texto": "Observa el contraste de iluminación y los elementos urbanos sin atribuirles métricas de rendimiento.",
+        "fuente": "https://www.rockstargames.com/VI/launch-gallery"
+      }
+    ],
+    "texto_miniatura": "LEONIDA DE NOCHE",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "vice_city",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "portada_categoria": "duo"
+  },
+  {
+    "id": "gta6-pf179-mundo",
+    "titulo": "GTA VI: cómo ha evolucionado el diseño del mundo abierto",
+    "gancho": "El mapa no es lo único que define un mundo abierto.",
+    "contexto": "Comparación editorial de los entornos presentados por Rockstar.",
+    "hechos": [
+      {
+        "texto": "GTA VI presenta Vice City y el estado de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La galería oficial diferencia áreas como Leonida Keys y otras localizaciones.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "GTA V presentó un mundo abierto con tres protagonistas.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o349k552514927/worldwide-grand-theft-auto-v-previews.html"
+      }
+    ],
+    "texto_miniatura": "MUNDO ABIERTO",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "vice_city",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "portada_categoria": "duo"
+  },
+  {
+    "id": "gta6-pf179-evolucion",
+    "titulo": "GTA VI vs GTA V: la evolución de sus mundos abiertos",
+    "gancho": "Dos juegos, dos maneras de presentar su mundo.",
+    "contexto": "Comparación de la ambientación sin cifras de tamaño ni promesas técnicas.",
+    "hechos": [
+      {
+        "texto": "GTA V se construye alrededor de Michael, Franklin y Trevor.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o349k552514927/worldwide-grand-theft-auto-v-previews.html"
+      },
+      {
+        "texto": "GTA VI centra su premisa en Jason y Lucia en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "Las galerías oficiales permiten comparar el enfoque visual de sus escenarios.",
+        "fuente": "https://www.rockstargames.com/VI/launch-gallery"
+      }
+    ],
+    "texto_miniatura": "GTA V VS GTA VI",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "vice_city",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "portada_categoria": "duo"
+  },
+  {
+    "id": "gta6-pf179-duo",
+    "titulo": "GTA VI: diferencias entre Jason y Lucia como protagonistas",
+    "gancho": "Jason y Lucia comparten una historia, pero no el mismo pasado.",
+    "contexto": "Contraste de las biografías oficiales sin inventar habilidades.",
+    "hechos": [
+      {
+        "texto": "Jason busca una vida más sencilla, aunque sus problemas se acumulan.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/jason"
+      },
+      {
+        "texto": "Lucia quiere construir una vida mejor y tomar sus propias decisiones.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      },
+      {
+        "texto": "La premisa los obliga a confiar el uno en el otro.",
+        "fuente": "https://www.rockstargames.com/VI"
+      }
+    ],
+    "texto_miniatura": "JASON VS LUCIA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "jason",
+      "lucia",
+      "vice_city",
+      "keys",
+      "leonida",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "portada_categoria": "duo"
+  },
+  {
+    "id": "pf-nav26-pf179-minecraft-aldea",
+    "titulo": "Minecraft: cómo construir una aldea navideña",
+    "gancho": "¿Una aldea navideña en Minecraft?",
+    "contexto": "Combina construcciones de invierno con ideas de decoración.",
+    "hechos": [
+      {
+        "texto": "Mojang propone organizar fiestas y construir escenarios navideños en Minecraft.",
+        "fuente": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft"
+      },
+      {
+        "texto": "Deep Freeze incorpora conjuntos de bloques de nieve, hielo compacto y calcita.",
+        "fuente": "https://www.minecraft.net/es-es/updates/deep-freeze-drop"
+      },
+      {
+        "texto": "Usa luces, caminos y una plaza como ideas de diseño propias.",
+        "fuente": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft"
+      }
+    ],
+    "texto_miniatura": "ALDEA DE NAVIDAD",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-minecraft-aldea"
+  },
+  {
+    "id": "pf-nav26-pf179-gta-online-fiestas",
+    "titulo": "GTA Online: cómo disfrutar de las fiestas navideñas",
+    "gancho": "GTA Online también tiene fiestas de invierno.",
+    "contexto": "Consulta las fechas y recompensas antes de entrar al juego.",
+    "hechos": [
+      {
+        "texto": "Rockstar anuncia actividades festivas y regalos en GTA Online.",
+        "fuente": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      },
+      {
+        "texto": "El Maibatsu MonstroCiti se anuncia gratis del diecisiete de diciembre al seis de enero.",
+        "fuente": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      },
+      {
+        "texto": "El anuncio incluye bonificaciones para determinadas actividades y encuentros con bolas de nieve.",
+        "fuente": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      }
+    ],
+    "texto_miniatura": "NAVIDAD EN GTA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-gta-online-fiestas"
+  },
+  {
+    "id": "pf-nav26-pf179-animal-decoracion",
+    "titulo": "Animal Crossing: cómo decorar tu isla para Navidad",
+    "gancho": "Tu isla puede transformarse para las fiestas.",
+    "contexto": "Ideas para decorar Animal Crossing New Horizons.",
+    "hechos": [
+      {
+        "texto": "Nintendo explica que puedes sacudir árboles decorados para obtener adornos.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/"
+      },
+      {
+        "texto": "Las manualidades festivas sirven para decorar espacios de la isla.",
+        "fuente": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/"
+      },
+      {
+        "texto": "También puedes crear muñecos de nieve cuando hay nieve en tu isla.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/how-to-make-a-snowboy-acnh/"
+      }
+    ],
+    "texto_miniatura": "ISLA NAVIDEÑA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-animal-decoracion"
+  },
+  {
+    "id": "pf-nav26-pf179-juegos-familia",
+    "titulo": "Cinco videojuegos para disfrutar en familia esta Navidad",
+    "gancho": "Cinco opciones para compartir la consola estas fiestas.",
+    "contexto": "Comprueba mandos y modos compatibles antes de comprar.",
+    "hechos": [
+      {
+        "texto": "Mario Kart 8 Deluxe y Super Mario Bros Wonder ofrecen experiencias para compartir.",
+        "fuente": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/"
+      },
+      {
+        "texto": "Nintendo Switch Sports y Super Mario Party Jamboree son alternativas de competición y minijuegos.",
+        "fuente": "https://www.nintendo.com/us/store/products/super-mario-party-jamboree-switch/"
+      },
+      {
+        "texto": "Kirby Return to Dream Land Deluxe añade otra opción de aventura familiar.",
+        "fuente": "https://www.nintendo.com/us/store/products/kirbys-return-to-dream-land-deluxe-switch/"
+      },
+      {
+        "texto": "Consulta las fichas de Wonder y Switch Sports para comprobar requisitos.",
+        "fuente": "https://www.nintendo.com/us/store/products/super-mario-bros-wonder-switch/"
+      },
+      {
+        "texto": "Switch Sports reúne disciplinas deportivas.",
+        "fuente": "https://www.nintendo.com/us/store/products/nintendo-switch-sports-switch/"
+      }
+    ],
+    "texto_miniatura": "5 JUEGOS EN FAMILIA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-juegos-familia"
+  },
+  {
+    "id": "pf-nav26-pf179-animal-juguetes",
+    "titulo": "Animal Crossing: el Día de los Juguetes",
+    "gancho": "Jingle llega en una de las tradiciones de Animal Crossing.",
+    "contexto": "El Día de los Juguetes es una celebración del juego.",
+    "hechos": [
+      {
+        "texto": "Nintendo presenta Toy Day como actividad de diciembre.",
+        "fuente": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/"
+      },
+      {
+        "texto": "Jingle visita la isla y pide ayuda para repartir alegría navideña.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/"
+      },
+      {
+        "texto": "Puedes preparar decoración y atuendos festivos para la ocasión.",
+        "fuente": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/"
+      }
+    ],
+    "texto_miniatura": "EL DÍA DE LOS JUGUETES",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-animal-juguetes"
+  },
+  {
+    "id": "pf-nav26-pf179-reddead-navidad",
+    "titulo": "Red Dead Online: una Navidad en el Salvaje Oeste",
+    "gancho": "El invierno también llega al Salvaje Oeste.",
+    "contexto": "Revisa las actividades anunciadas por Rockstar para estas fiestas.",
+    "hechos": [
+      {
+        "texto": "El anuncio oficial de diciembre presenta A Merry Call to Arms en Red Dead Online.",
+        "fuente": "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl"
+      },
+      {
+        "texto": "La celebración incluye actividades y recompensas festivas.",
+        "fuente": "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl"
+      },
+      {
+        "texto": "Comprueba las condiciones de cada actividad antes de jugar.",
+        "fuente": "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl"
+      }
+    ],
+    "texto_miniatura": "NAVIDAD EN EL OESTE",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-reddead-navidad"
+  },
+  {
+    "id": "pf-nav26-pf179-minecraft-decorar",
+    "titulo": "Minecraft: tres ideas para decorar tu mundo por Navidad",
+    "gancho": "Tres ideas para decorar tu mundo esta Navidad.",
+    "contexto": "Construcciones propias inspiradas en las guías de Mojang.",
+    "hechos": [
+      {
+        "texto": "Mojang propone construir un árbol navideño y colocar nieve a su alrededor.",
+        "fuente": "https://www.minecraft.net/en-us/article/treemendous-decorations"
+      },
+      {
+        "texto": "Puedes crear una plaza de invierno y un rincón de regalos como ideas propias.",
+        "fuente": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft"
+      },
+      {
+        "texto": "Los bloques de nieve y hielo compacto de Deep Freeze ofrecen materiales adicionales.",
+        "fuente": "https://www.minecraft.net/es-es/updates/deep-freeze-drop"
+      }
+    ],
+    "texto_miniatura": "3 IDEAS NAVIDEÑAS",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-minecraft-decorar"
+  },
+  {
+    "id": "pf-nav26-pf179-cooperativos",
+    "titulo": "Los mejores juegos cooperativos para estrenar en Navidad",
+    "gancho": "Cinco cooperativos para compartir estas fiestas.",
+    "contexto": "Selección editorial: comprueba la plataforma y si exige conexión.",
+    "hechos": [
+      {
+        "texto": "It Takes Two y Split Fiction son aventuras diseñadas para dos jugadores.",
+        "fuente": "https://store.steampowered.com/app/1426210/"
+      },
+      {
+        "texto": "Overcooked 2 y Moving Out 2 ofrecen cooperación alrededor de tareas compartidas.",
+        "fuente": "https://store.steampowered.com/app/728880/"
+      },
+      {
+        "texto": "Unravel Two propone superar obstáculos con dos personajes de hilo.",
+        "fuente": "https://store.steampowered.com/app/1225570/"
+      },
+      {
+        "texto": "Consulta los requisitos de Split Fiction.",
+        "fuente": "https://store.steampowered.com/app/2001120/"
+      },
+      {
+        "texto": "Revisa los modos de Moving Out 2.",
+        "fuente": "https://store.steampowered.com/app/1641700/"
+      }
+    ],
+    "texto_miniatura": "5 COOPERATIVOS",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-cooperativos"
+  },
+  {
+    "id": "pf-nav26-pf179-ps5-xbox",
+    "titulo": "PS5 y Xbox: qué hacer al estrenar tu consola estas Navidades",
+    "gancho": "¿Estrenas consola? Empieza por estos ajustes.",
+    "contexto": "Guía breve de configuración, sin prometer servicios gratuitos.",
+    "hechos": [
+      {
+        "texto": "PlayStation explica cómo conectar y configurar la PS5 y actualizar su software.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/ps5-get-started-set-up/"
+      },
+      {
+        "texto": "Xbox ofrece una guía para empezar con Series X y Series S.",
+        "fuente": "https://news.xbox.com/en-us/2024/11/15/getting-started-with-xbox-series-xs-2024/"
+      },
+      {
+        "texto": "Antes de descargar juegos revisa cuentas, almacenamiento y opciones familiares.",
+        "fuente": "https://news.xbox.com/en-us/2024/11/15/getting-started-with-xbox-series-xs-2024/"
+      }
+    ],
+    "texto_miniatura": "ESTRENA TU CONSOLA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-ps5-xbox"
+  },
+  {
+    "id": "pf-nav26-pf179-animal-snowboy",
+    "titulo": "Animal Crossing: cómo construir el muñeco de nieve perfecto",
+    "gancho": "El truco del muñeco de nieve es la proporción.",
+    "contexto": "Consejos para las islas con nieve.",
+    "hechos": [
+      {
+        "texto": "Nintendo explica que aparecen dos bolas de nieve en la isla durante el periodo invernal.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/how-to-make-a-snowboy-acnh/"
+      },
+      {
+        "texto": "Haz rodar cada bola para aumentar su tamaño y coloca la pequeña sobre la grande.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/how-to-make-a-snowboy-acnh/"
+      },
+      {
+        "texto": "La proporción entre cabeza y cuerpo determina si consigues un Snowboy perfecto.",
+        "fuente": "https://play.nintendo.com/news-tips/tips-tricks/how-to-make-a-snowboy-acnh/"
+      }
+    ],
+    "texto_miniatura": "MUÑECO PERFECTO",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-animal-snowboy"
+  },
+  {
+    "id": "pf-nav26-pf179-fortnite-creativo",
+    "titulo": "Fortnite: cómo encontrar experiencias navideñas en el modo Creativo",
+    "gancho": "Encuentra experiencias de invierno en Fortnite.",
+    "contexto": "No confundas las islas de creadores con un evento oficial.",
+    "hechos": [
+      {
+        "texto": "La documentación de Epic explica el sistema Descubrir de Fortnite.",
+        "fuente": "https://dev.epicgames.com/documentation/en-us/fortnite/how-discover-works-in-fortnite"
+      },
+      {
+        "texto": "Puedes explorar experiencias creadas por la comunidad y buscar islas por nombre o código.",
+        "fuente": "https://dev.epicgames.com/documentation/en-us/fortnite/how-discover-works-in-fortnite"
+      },
+      {
+        "texto": "Comprueba la descripción y el creador de cada isla navideña antes de entrar.",
+        "fuente": "https://www.fortnite.com/@epic/creative"
+      }
+    ],
+    "texto_miniatura": "ISLAS NAVIDEÑAS",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-fortnite-creativo"
+  },
+  {
+    "id": "pf-nav26-pf179-steam-rebajas",
+    "titulo": "Steam: cómo elegir juegos en las rebajas navideñas",
+    "gancho": "Antes de comprar en las rebajas, prepara tu lista.",
+    "contexto": "Compara precios y evita compras por impulso.",
+    "hechos": [
+      {
+        "texto": "Valve anuncia las rebajas de invierno del diecisiete de diciembre al cuatro de enero de dos mil veintisiete.",
+        "fuente": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      },
+      {
+        "texto": "El evento coincide con la votación de los Steam Awards.",
+        "fuente": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale"
+      },
+      {
+        "texto": "Revisa tu lista de deseados y el precio final antes de comprar; no todos los juegos tienen descuento.",
+        "fuente": "https://store.steampowered.com/"
+      }
+    ],
+    "texto_miniatura": "REBAJAS DE STEAM",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "banco_pf179": "pf175-steam-rebajas"
+  },
+  {
+    "id": "gta6-pf179-leonida-largo",
+    "titulo": "GTA VI a fondo: cómo Rockstar ha diseñado el mundo de Leonida",
+    "gancho": "El mundo de GTA VI es más que una ciudad.",
+    "contexto": "Análisis de entornos, identidad visual y narrativa a partir de material oficial, sin inferir resolución, tamaño o rendimiento.",
+    "hechos": [
+      {
+        "texto": "Rockstar sitúa GTA VI en Leonida, con Vice City como lugar central.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La galería oficial presenta imágenes de distintas zonas.",
+        "fuente": "https://www.rockstargames.com/VI/media/screenshots"
+      },
+      {
+        "texto": "Leonida Keys cuenta con su propia presentación oficial.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/leonida-keys"
+      },
+      {
+        "texto": "La galería de lanzamiento amplía el material visual oficial.",
+        "fuente": "https://www.rockstargames.com/VI/launch-gallery"
+      },
+      {
+        "texto": "Jason y Lucia son el centro de la premisa narrativa.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "GTA V se presentó con tres protagonistas interconectados.",
+        "fuente": "https://www.rockstargames.com/newswire/article/o349k552514927/worldwide-grand-theft-auto-v-previews.html"
+      }
+    ],
+    "texto_miniatura": "EL MUNDO DE LEONIDA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "vice_city",
+      "keys",
+      "port",
+      "grassrivers",
+      "ambrosia",
+      "mount_kalaga",
+      "duo",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "esquema_largo": [
+      "Introducción: leer una ciudad virtual",
+      "Vice City y su identidad visual",
+      "Leonida Keys y los contrastes de paisaje",
+      "Cómo el entorno ayuda a contar historias",
+      "Personajes y lugares en la promoción",
+      "Contraste con GTA V sin métricas inventadas",
+      "Qué no demuestran las capturas",
+      "Conclusión"
+    ],
+    "documental_profundo": false,
+    "portada_categoria": "vice_city",
+    "miniatura_opciones": [
+      "EL MUNDO DE LEONIDA",
+      "VICE CITY Y MUCHO MÁS",
+      "DISEÑO DE GTA VI"
+    ],
+    "titulos_experimento": [
+      "GTA VI a fondo: cómo Rockstar ha diseñado el mundo de Leonida",
+      "GTA VI: de Vice City a los paisajes de Leonida",
+      "El mundo abierto de GTA VI explicado a través de sus imágenes"
+    ]
+  },
+  {
+    "id": "pf-nav26-pf179-navidad-largo",
+    "titulo": "La Navidad en los videojuegos: de Minecraft a GTA Online",
+    "gancho": "Cada juego celebra la Navidad de una forma diferente.",
+    "contexto": "Un recorrido por construcción, decoración, actividades festivas y mundos compartidos.",
+    "hechos": [
+      {
+        "texto": "Minecraft propone escenarios y fiestas navideñas construidos por los jugadores.",
+        "fuente": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft"
+      },
+      {
+        "texto": "Deep Freeze amplía las opciones de construcción de invierno.",
+        "fuente": "https://www.minecraft.net/es-es/updates/deep-freeze-drop"
+      },
+      {
+        "texto": "Animal Crossing incluye Toy Day y actividades con nieve y adornos.",
+        "fuente": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/"
+      },
+      {
+        "texto": "GTA Online anuncia actividades y regalos de diciembre de 2026.",
+        "fuente": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      },
+      {
+        "texto": "Red Dead Online celebra A Merry Call to Arms.",
+        "fuente": "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl"
+      },
+      {
+        "texto": "Las actividades y recompensas tienen condiciones que conviene consultar.",
+        "fuente": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti"
+      }
+    ],
+    "texto_miniatura": "NAVIDAD GAMING",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "Análisis editorial original. Imágenes ilustrativas, no gameplay propio. Revisar fuentes, derechos y montaje antes de publicar.",
+    "esquema_largo": [
+      "Introducción: celebraciones dentro de los mundos virtuales",
+      "Minecraft y la construcción de invierno",
+      "Ideas para aldeas y árboles",
+      "Animal Crossing y las tradiciones de la isla",
+      "Toy Day y los muñecos de nieve",
+      "GTA Online y sus actividades de diciembre",
+      "Red Dead Online y el ambiente invernal",
+      "Comparación: creatividad frente a eventos temporales",
+      "Consejos para disfrutar sin compras impulsivas",
+      "Cierre"
+    ],
+    "documental_profundo": false,
+    "banco_pf179": "largo-navidad",
+    "miniatura_opciones": [
+      "NAVIDAD GAMING",
+      "FIESTAS EN LOS JUEGOS",
+      "MUNDOS DE INVIERNO"
+    ],
+    "titulos_experimento": [
+      "La Navidad en los videojuegos: de Minecraft a GTA Online",
+      "Cómo celebran la Navidad Minecraft, GTA Online y otros juegos",
+      "Navidad gaming: de las aldeas nevadas al Salvaje Oeste"
+    ]
+  },
+  {
+    "id": "gta6-historia-recopilacion-028-034",
+    "titulo": "La historia de GTA VI — Recopilación de los episodios 28 al 34",
+    "gancho": "Siete episodios cierran otra etapa de Jason y Lucia.",
+    "contexto": "Recapitulación narrada del orden editorial, sin afirmar una secuencia obligatoria.",
+    "hechos": [
+      {
+        "texto": "Rockstar presenta a Lucia y Jason unidos por su situación en Leonida.",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "La biografía oficial describe el deseo de Lucia de mejorar su vida.",
+        "fuente": "https://www.rockstargames.com/VI/only-in-leonida/lucia"
+      }
+    ],
+    "texto_miniatura": "HISTORIA 28–34",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "portada_paleta": "cian",
+    "visuales_preferidos": [
+      "duo",
+      "lucia",
+      "jason",
+      "port",
+      "vice_city",
+      "artwork"
+    ],
+    "nota_derechos": "Borrador privado. No usar gameplay de terceros ni música comercial. Referencias promocionales ilustrativas; revisar derechos y pertinencia antes de publicar.",
+    "descripcion_personalizada": "SPOILERS de los episodios 028–034. Recapitulación original basada en guías contrastadas y resúmenes de los Shorts. No es una lista exhaustiva ni un orden obligatorio. Imágenes promocionales ilustrativas, no gameplay de las misiones. Revisión humana pendiente.",
+    "documental_profundo": false,
+    "spoilers": true,
+    "capitulos_recopilados": [
+      "historia-gtavi-028",
+      "historia-gtavi-029",
+      "historia-gtavi-030",
+      "historia-gtavi-031",
+      "historia-gtavi-032",
+      "historia-gtavi-033",
+      "historia-gtavi-034"
+    ],
+    "investigacion_secundaria": [
+      "https://www.gtabase.com/gta-6/missions/new-look",
+      "https://www.gtaboom.com/gta-6-new-look-walkthrough-59af/",
+      "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+      "https://gtaviceguides.com/missions/how-do-i-look/",
+      "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+      "https://leonidawaypoint.com/guides/walkthrough-painkiller-supplier",
+      "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
+      "https://gta6walkthrough.org/walkthrough/chapter-2-walkthrough/",
+      "https://www.gtabase.com/gta-6/missions/daily-driver",
+      "https://thereplaylab.com/gta-6/walkthrough/all-missions",
+      "https://www.gtabase.com/gta-6/missions/breakfast-run",
+      "https://finalboss.io/gta-6-chapter-2-walkthrough",
+      "https://www.gtabase.com/gta-6/missions/checking-out",
+      "https://playgta6.gg/missions/checking-out"
+    ],
+    "esquema_largo": [
+      "Introducción y aviso de spoilers",
+      "New Look",
+      "How Do I Look?",
+      "Painkiller Supplier",
+      "Ambulance Chaser",
+      "Daily Driver",
+      "Breakfast Run",
+      "Checking Out",
+      "Conclusión sin adelantar el siguiente episodio"
+    ],
+    "portada_categoria": "duo",
+    "miniatura_opciones": [
+      "HISTORIA 28–34",
+      "ADIÓS AL MOTEL",
+      "7 CAPÍTULOS"
+    ],
+    "titulos_experimento": [
+      "GTA VI HISTORIA: episodios 028–034 en un documental",
+      "De New Look a Checking Out | GTA VI Historia 28–34",
+      "Jason y Lucia: del motel a Vice City | Historia GTA VI"
+    ],
+    "escenas_largas": [
+      "En esta recapitulación seguimos los episodios veintiocho al treinta y cuatro de nuestra serie de GTA VI. Contiene spoilers de las tareas que presentamos esta semana, desde los cambios de aspecto de Lucia hasta la salida del motel. La numeración es propia de Píxel Feroz y no equivale a la de todas las guías. Algunas tareas se pueden intercalar con otros encargos. Las imágenes oficiales sirven como contexto ilustrativo, no como prueba de que cada fotograma corresponda a la misión narrada.",
+      "Capítulo veintiocho, New Look. Lucia visita la peluquería Pearl House en Port Gellhorn para cambiar su peinado. Es una tarea breve que nos sitúa en la vida cotidiana del nuevo entorno. Después de la huida, la recuperación de Jason y la necesidad de mantenerse a salvo siguen condicionando las decisiones de la pareja. Un cambio de apariencia introduce posibilidades de personalización. No es necesario interpretar cada peinado como una transformación narrativa definitiva; lo importante aquí es la nueva relación de Lucia con los servicios de la ciudad.",
+      "Capítulo veintinueve, How Do I Look. El segundo cambio de aspecto pasa por la tienda Bargain World. Lucia puede adquirir ropa y modificar su presentación. Estas dos tareas muestran que la historia también deja espacio para acciones pequeñas entre encargos mayores. Los cambios de aspecto y vestuario forman parte de la adaptación al entorno de Port Gellhorn. El jugador puede elegir entre las opciones disponibles y las guías no siempre presentan ambas tareas exactamente en el mismo orden. No atribuimos una prenda concreta a todas las partidas.",
+      "Capítulo treinta, Painkiller Supplier. La situación de Jason sigue presente mientras Lucia intenta conseguir analgésicos. La historia deja una tarea en espera relacionada con Dunk. No siempre se resuelve en el mismo momento: las guías describen el paso de días dentro del juego y la posibilidad de avanzar con otros objetivos disponibles. Esto crea una etapa narrativa que transcurre a la vez que otros encargos. No hay que confundir la llamada de contacto con la resolución completa de los acontecimientos posteriores relacionados con Dunk.",
+      "Capítulo treinta y uno, Ambulance Chaser. La ambulancia utilizada durante la huida del hospital continúa siendo un problema para la pareja. Lucia debe resolver el asunto del vehículo, cuya presencia puede comprometer el refugio. El episodio conecta los problemas actuales con las consecuencias de la etapa anterior. No estamos ante una amenaza nueva desconectada de lo que ya ha pasado. Mientras Jason se recupera, Lucia tiene que atender riesgos pendientes y seguir construyendo sus contactos. La cronología de esta tarea varía entre las guías consultadas.",
+      "Capítulo treinta y dos, Daily Driver. Moses vuelve a estar relacionado con los encargos de Lucia. En esta ocasión solicita un Canis Crawler del ochenta y dos. Ella debe encontrar el vehículo concreto y entregárselo. El encargo ayuda a dar continuidad a la relación con el mecánico que conocimos en la semana anterior. La movilidad y los contactos del entorno tienen relevancia para la pareja, pero no afirmamos que todos los jugadores obtengan exactamente el mismo resultado en las tareas opcionales.",
+      "Capítulo treinta y tres, Breakfast Run. La guía de esta misión empieza con el objetivo de comprobar cómo está Jason. Su recuperación permite que él y Lucia vuelvan a salir juntos. Es un cambio significativo respecto a los primeros momentos en que el motel era principalmente un refugio y Lucia se ocupaba de las necesidades inmediatas de ambos. La pareja vuelve a compartir actividades en la narración. Aquí destacamos la transición de responsabilidades sin confundir los encargos posteriores con una secuencia obligatoria para todos.",
+      "Capítulo treinta y cuatro, Checking Out. La salida del motel marca el final de una etapa. Las guías sitúan la tarea después de completar los objetivos necesarios y alcanzar la cantidad requerida para preparar el traslado. Jason y Lucia dejan atrás el Starlet y se encaminan a Vice City. El refugio que había servido para recuperarse ya no será su hogar. La decisión representa un punto de transición hacia otro capítulo. No adelantamos los sucesos de esa nueva etapa ni confundimos esta selección editorial con una lista completa de misiones.",
+      "Así concluyen los siete episodios de esta semana. Hemos pasado por la personalización de Lucia, los contactos que ayudan a Jason, los problemas pendientes de la huida y el cambio de refugio. El hilo común es una pareja que intenta adaptarse mientras sus circunstancias cambian. Nuestra recopilación no sustituye una guía completa del juego ni asegura que los objetivos aparezcan siempre en este orden. Puedes consultar los Shorts anteriores para volver a cada episodio y continuar la serie en la siguiente entrega."
+    ]
   }
 ]
