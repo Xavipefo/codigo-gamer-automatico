@@ -1833,5 +1833,18 @@
     "revision_humana_pendiente": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "A1OBGd-tgwM",
+    "url": "https://www.youtube.com/watch?v=A1OBGd-tgwM",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-pf169-fps-vs-cargas",
+    "formato": "short",
+    "fecha": "2026-12-14T18:12:53.081116+00:00",
+    "miniatura_confirmada": true,
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
