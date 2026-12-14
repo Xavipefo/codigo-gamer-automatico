@@ -1,0 +1,43 @@
+name: PF-172 - Largo GTA VI Justice corregido
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf172_largo_justice_corregido.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf172-largo-justice
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      pendiente: ${{ steps.historial.outputs.pendiente }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Evitar una segunda subida
+        id: historial
+        run: |
+          python - <<'PY'
+          import json,os
+          tema="gta6-justice-score-lanzamiento-20261214"
+          h=json.load(open("historial_publicados.json"))
+          hecho=any(x.get("tema_id")==tema and x.get("formato")=="largo" and x.get("estado") in ("subido","publicado") for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("pendiente="+("false" if hecho else "true")+"\n")
+          PY
+  largo:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.pendiente == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-justice-score-lanzamiento-20261214
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
