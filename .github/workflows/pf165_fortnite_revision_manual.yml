@@ -1,0 +1,77 @@
+name: PF-165 - Fortnite Infinite ocho imagenes revision manual
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf165_fortnite_revision_manual.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf165-fortnite-revision-manual
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      fortnite: ${{ steps.hist.outputs.fortnite }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import cargar_temas, comprobar_enlace
+          from banco_multimedia_pf127 import exigir_cobertura, grupos
+          temas=cargar_temas(Path("temas_verificados.json"))
+          tema="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision"
+          t=next(x for x in temas if x["id"]==tema)
+          assert all(comprobar_enlace(x["fuente"]) for x in t["hechos"])
+          assert len(grupos(tema))==3
+          try:
+              exigir_cobertura(tema,[{"etiquetas":[g[0] for g in grupos(tema)]} for _ in range(7)])
+          except RuntimeError as e:
+              assert "ocho" in str(e), str(e)
+          else:
+              raise AssertionError("El mínimo de ocho imágenes no se está aplicando")
+          print("PF164 fuentes oficiales y mínimo de ocho verificados")
+          h=json.load(open("historial_publicados.json"))
+          ids={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado") in ("subido","publicado")}
+          assert ("historia-gtavi-021","short") in ids,"Falta capítulo 21: revisar aparte"
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for k,t in [("fortnite","pf-nav26-fortnite-infinite-armas-variedad-pf154-revision")]:
+                  out.write(k+"="+("false" if (t,"short") in ids else "true")+"\n")
+          PY
+      - name: Recuperar las ocho referencias del lote PF-164
+        if: ${{ steps.hist.outputs.fortnite == 'true' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: pf164-fortnite-referencias-49326850503
+          run-id: 49326850503
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pf165_recuperado
+      - name: Transferir metadatos recuperados al job de producción
+        if: ${{ steps.hist.outputs.fortnite == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf165-banco-recuperado
+          path: ${{ runner.temp }}/pf165_recuperado/pf164-fortnite-aprobadas.json
+          if-no-files-found: error
+          retention-days: 7
+  fortnite:
+    needs: comprobar
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.fortnite == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-fortnite-infinite-armas-variedad-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf165: true
+    secrets: inherit
