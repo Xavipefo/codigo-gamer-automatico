@@ -1,0 +1,297 @@
+{
+  "periodo": [
+    "2026-12-21",
+    "2026-12-27"
+  ],
+  "zona_horaria": "Europe/Madrid",
+  "publicacion_automatica": false,
+  "politica_epic": "Solo extra al confirmarse oferta",
+  "slots": [
+    {
+      "fecha_editorial": "2026-12-21",
+      "fecha": "2026-12-21",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-028",
+      "titulo": "GTA VI HISTORIA #028 — New Look",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-21",
+      "fecha": "2026-12-21",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "gta6-pf179-noche",
+      "titulo": "GTA VI: los detalles nocturnos de Leonida",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-21",
+      "fecha": "2026-12-21",
+      "hora": "22:00",
+      "formato": "largo",
+      "tema_id": "gta6-pf179-leonida-largo",
+      "titulo": "GTA VI a fondo: cómo Rockstar ha diseñado el mundo de Leonida",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-21",
+      "fecha": "2026-12-22",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "gta6-pf179-mundo",
+      "titulo": "GTA VI: cómo ha evolucionado el diseño del mundo abierto",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-22",
+      "fecha": "2026-12-22",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-029",
+      "titulo": "GTA VI HISTORIA #029 — How Do I Look?",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-22",
+      "fecha": "2026-12-22",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-minecraft-aldea",
+      "titulo": "Minecraft: cómo construir una aldea navideña",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-22",
+      "fecha": "2026-12-23",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-gta-online-fiestas",
+      "titulo": "GTA Online: cómo disfrutar de las fiestas navideñas",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-23",
+      "fecha": "2026-12-23",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-030",
+      "titulo": "GTA VI HISTORIA #030 — Painkiller Supplier",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-23",
+      "fecha": "2026-12-23",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-animal-decoracion",
+      "titulo": "Animal Crossing: cómo decorar tu isla para Navidad",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-23",
+      "fecha": "2026-12-24",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-juegos-familia",
+      "titulo": "Cinco videojuegos para disfrutar en familia esta Navidad",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-24",
+      "fecha": "2026-12-24",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-031",
+      "titulo": "GTA VI HISTORIA #031 — Ambulance Chaser",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-24",
+      "fecha": "2026-12-24",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-animal-juguetes",
+      "titulo": "Animal Crossing: el Día de los Juguetes",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-24",
+      "fecha": "2026-12-25",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-reddead-navidad",
+      "titulo": "Red Dead Online: una Navidad en el Salvaje Oeste",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-25",
+      "fecha": "2026-12-25",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-032",
+      "titulo": "GTA VI HISTORIA #032 — Daily Driver",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-25",
+      "fecha": "2026-12-25",
+      "hora": "17:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-minecraft-decorar",
+      "titulo": "Minecraft: tres ideas para decorar tu mundo por Navidad",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-25",
+      "fecha": "2026-12-25",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-cooperativos",
+      "titulo": "Los mejores juegos cooperativos para estrenar en Navidad",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-25",
+      "fecha": "2026-12-25",
+      "hora": "22:00",
+      "formato": "largo",
+      "tema_id": "pf-nav26-pf179-navidad-largo",
+      "titulo": "La Navidad en los videojuegos: de Minecraft a GTA Online",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-25",
+      "fecha": "2026-12-26",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-ps5-xbox",
+      "titulo": "PS5 y Xbox: qué hacer al estrenar tu consola estas Navidades",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-26",
+      "fecha": "2026-12-26",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-033",
+      "titulo": "GTA VI HISTORIA #033 — Breakfast Run",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-26",
+      "fecha": "2026-12-26",
+      "hora": "17:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-animal-snowboy",
+      "titulo": "Animal Crossing: cómo construir el muñeco de nieve perfecto",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-26",
+      "fecha": "2026-12-26",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-fortnite-creativo",
+      "titulo": "Fortnite: cómo encontrar experiencias navideñas en el modo Creativo",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-26",
+      "fecha": "2026-12-27",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "pf-nav26-pf179-steam-rebajas",
+      "titulo": "Steam: cómo elegir juegos en las rebajas navideñas",
+      "linea_editorial": "general",
+      "navidad": true,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-27",
+      "fecha": "2026-12-27",
+      "hora": "16:15",
+      "formato": "short",
+      "tema_id": "historia-gtavi-034",
+      "titulo": "GTA VI HISTORIA #034 — Checking Out",
+      "linea_editorial": "historia",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-27",
+      "fecha": "2026-12-27",
+      "hora": "21:00",
+      "formato": "short",
+      "tema_id": "gta6-pf179-evolucion",
+      "titulo": "GTA VI vs GTA V: la evolución de sus mundos abiertos",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-27",
+      "fecha": "2026-12-27",
+      "hora": "22:00",
+      "formato": "largo",
+      "tema_id": "gta6-historia-recopilacion-028-034",
+      "titulo": "La historia de GTA VI — Recopilación de los episodios 28 al 34",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    },
+    {
+      "fecha_editorial": "2026-12-27",
+      "fecha": "2026-12-28",
+      "hora": "00:00",
+      "formato": "short",
+      "tema_id": "gta6-pf179-duo",
+      "titulo": "GTA VI: diferencias entre Jason y Lucia como protagonistas",
+      "linea_editorial": "general",
+      "navidad": false,
+      "publicacion_automatica": false
+    }
+  ]
+}
