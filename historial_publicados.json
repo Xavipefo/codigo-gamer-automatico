@@ -1820,5 +1820,18 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "IM2oD2_wwwI",
+    "url": "https://www.youtube.com/watch?v=IM2oD2_wwwI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-pf169-mapa-fisico-digital",
+    "formato": "short",
+    "fecha": "2026-12-14T18:05:27.513870+00:00",
+    "miniatura_confirmada": true,
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
