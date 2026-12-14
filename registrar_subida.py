@@ -24,7 +24,8 @@ def main():
             ok=(informe["tema"]==dato["tema_id"] and informe["video_sha256"]==huella
                 and bool(informe["resultados"]) and all(x.get("estado")=="apto_modelo" for x in informe["resultados"])
                 and (dato["formato"]!="largo" or len(informe.get("variantes_ab",[]))==3))
-            dato["auditoria_visual"]="pf131_aprobada" if ok else "pendiente"
+            manual=(informe.get("estado")=="omitida_expresamente_para_revision_manual" and informe["tema"]==dato["tema_id"]=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" and informe["video_sha256"]==huella and dato["formato"]=="short" and not informe["resultados"])
+            dato["auditoria_visual"]="pf131_aprobada" if ok else "revision_visual_manual_pendiente" if manual else "pendiente"
             dato["revision_humana_pendiente"]=True
         except (OSError,ValueError,KeyError,TypeError):
             dato["auditoria_visual"]="pendiente"
