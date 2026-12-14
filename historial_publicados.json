@@ -1945,5 +1945,19 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "RXGcsNvLDYM",
+    "url": "https://www.youtube.com/watch?v=RXGcsNvLDYM",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-pf179-noche",
+    "formato": "short",
+    "fecha": "2026-12-14T23:06:29.380772+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
