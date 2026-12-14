@@ -673,6 +673,12 @@ def montar(plan, guion):
             if plan["tema_id"]=="pf-nav26-ps-wrapup-pf154-revision" and os.getenv("PF167_WRAPUP_MANUAL")=="1":
                 if len(set(usadas_pf127))<6:raise RuntimeError("PF-167: el MP4 no usa seis pantallas diferentes")
                 print("PF-167 pantallas distintas usadas:",len(set(usadas_pf127)),flush=True)
+            if os.getenv("PF169_CURADO")=="1":
+                from preparar_lote_pf169 import config
+                c=config().get(plan["tema_id"])
+                if c and len(set(usadas_pf127))<c["minimo"]:
+                    raise RuntimeError("PF-169: el MP4 no alcanza el mínimo de imágenes diferentes")
+                if c:print("PF169_IMAGENES_USADAS",len(set(usadas_pf127)),flush=True)
             if capturas_obligatorias:
                 from auditoria_pf126 import comprobar_mp4
                 informe["fotogramas_mp4"]=comprobar_mp4(salida, revision_escenas)
