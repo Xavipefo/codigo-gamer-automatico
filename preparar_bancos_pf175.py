@@ -18,7 +18,8 @@ HOSTS=("minecraft.net","nintendo.com","nintendo.net","nintendo-europe.com",
        "epicgames.dev","steampowered.com","steamstatic.com","steamgames.com",
        "steamcdn-a.akamaihd.net","upload.wikimedia.org","akamaihd.net",
        "steampowered.com","gamerguides.com","images.nintendolife.com",
-       "i.blogs.es","images.p-nintendo.com","images2.minutemediacdn.com")
+       "i.blogs.es","images.p-nintendo.com","images2.minutemediacdn.com",
+       "nookipedia.com","dodo.ac")
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         seguro(newurl)
