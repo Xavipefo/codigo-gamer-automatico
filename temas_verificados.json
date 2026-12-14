@@ -9454,5 +9454,83 @@
     "prioridad": 611,
     "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar. Nueva versión privada de revisión.",
     "reemplaza_tema": "pf117-fps-vs-cargas"
+  },
+  {
+    "id": "gta6-justice-score-lanzamiento-20261214",
+    "titulo": "GTA VI: la música de Justice y el sonido de Leonida",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 900,
+    "publicacion_automatica": false,
+    "gancho": "La música original de GTA VI acaba de salir: 51 pistas que no deben confundirse con las canciones de su radio.",
+    "contexto": "Análisis editorial del lanzamiento del 11 de diciembre y de la diferencia entre música original, álbum de canciones, emisoras y pódcasts. Explicar conceptos sin afirmar que se ha probado el juego, sin reproducir música protegida ni inventar escenas o activadores musicales.",
+    "hechos": [
+      {
+        "texto": "El álbum Original Score de GTA VI, compuesto por Justice, se publicó el 11 de diciembre de 2026.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+      },
+      {
+        "texto": "La edición digital suma 51 pistas.",
+        "fuente": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now"
+      },
+      {
+        "texto": "Justice está integrado por Gaspard Augé y Xavier de Rosnay.",
+        "fuente": "https://www.rockstargames.com/newswire/article/39ak8a12395591/grand-theft-auto-vi-original-score-by-justice"
+      },
+      {
+        "texto": "La banda sonora original se diferencia de Grand Theft Auto VI: The Album, que reúne 34 canciones originales de diversos artistas.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Rockstar ofrece información y adelantos de emisoras de radio y pódcasts en la sección musical oficial.",
+        "fuente": "https://www.rockstargames.com/VI/music"
+      },
+      {
+        "texto": "Los créditos oficiales atribuyen la composición, producción e interpretación del score a Justice.",
+        "fuente": "https://www.rockstargames.com/VI/credits"
+      },
+      {
+        "texto": "La web oficial ofrece imágenes y material promocional del mundo de Leonida.",
+        "fuente": "https://www.rockstargames.com/VI/media"
+      }
+    ],
+    "esquema_largo": [
+      "La novedad del 11 de diciembre: lanzamiento de Original Score",
+      "Quiénes son Justice y qué papel acredita Rockstar",
+      "Qué significa una banda sonora original en un videojuego",
+      "Las 51 pistas de la edición digital y la escucha fuera del juego",
+      "Diferencia entre Original Score y The Album de 34 canciones",
+      "La radio y los pódcasts como ambientación de Leonida",
+      "Cómo la música puede reforzar ritmo, tensión y contraste en un mundo abierto: explicación general, sin inventar sistemas específicos",
+      "Qué sabemos y qué exigiría una prueba directa dentro del juego",
+      "Dónde consultar las fuentes y conclusión sin spoilers"
+    ],
+    "documental_profundo": false,
+    "texto_miniatura": "EL SONIDO DE GTA VI",
+    "miniatura_opciones": [
+      "51 PISTAS",
+      "EL SONIDO DE LEONIDA",
+      "JUSTICE EN GTA VI"
+    ],
+    "titulos_experimento": [
+      "GTA VI: la música de Justice y el sonido de Leonida",
+      "GTA VI estrena 51 pistas: así se diferencia su banda sonora de la radio",
+      "La nueva banda sonora de GTA VI: Justice, radios y el mundo de Leonida"
+    ],
+    "visuales_preferidos": [
+      "vice",
+      "leonida",
+      "artwork",
+      "duo"
+    ],
+    "portada_categoria": "vice",
+    "portada_paleta": "fucsia",
+    "visuales_ilustrativos": true,
+    "revision_gameplay_requerida": false,
+    "descripcion_personalizada": "Análisis independiente de Píxel Feroz basado en las fuentes oficiales de Rockstar. Material promocional ilustrativo. No se reproduce música comercial ni se presenta gameplay como propio. Revisión privada antes de publicar.",
+    "nota_derechos": "Utilizar únicamente recursos visuales del banco oficial ya verificado y música de fondo autorizada, nunca canciones ni score de GTA VI. Revisión de derechos antes de publicación."
   }
 ]
