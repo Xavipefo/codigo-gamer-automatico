@@ -1715,5 +1715,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "gjyaQJ8tk6Q",
+    "url": "https://www.youtube.com/watch?v=gjyaQJ8tk6Q",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-ps-wrapup-pf154-revision",
+    "formato": "short",
+    "fecha": "2026-12-14T16:57:57.292037+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
