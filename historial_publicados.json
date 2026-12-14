@@ -1959,5 +1959,19 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "My2bWvF5wpM",
+    "url": "https://www.youtube.com/watch?v=My2bWvF5wpM",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-pf179-mundo",
+    "formato": "short",
+    "fecha": "2026-12-14T23:13:50.752864+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
