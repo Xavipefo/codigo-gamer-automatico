@@ -9532,5 +9532,137 @@
     "revision_gameplay_requerida": false,
     "descripcion_personalizada": "Análisis independiente de Píxel Feroz basado en las fuentes oficiales de Rockstar. Material promocional ilustrativo. No se reproduce música comercial ni se presenta gameplay como propio. Revisión privada antes de publicar.",
     "nota_derechos": "Utilizar únicamente recursos visuales del banco oficial ya verificado y música de fondo autorizada, nunca canciones ni score de GTA VI. Revisión de derechos antes de publicación."
+  },
+  {
+    "id": "pf-nav26-pf171-tonyhawk-parques-pf154-revision",
+    "titulo": "Tony Hawk's Pro Skater 3 + 4: el regreso de los parques clásicos",
+    "gancho": "¿Y si pudieras volver a los parques de Tony Hawk con controles modernos?",
+    "contexto": "Los clásicos del skate regresan con escenarios reconstruidos y nuevas pistas.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "La recopilación reconstruye los parques de Pro Skater 3 y Pro Skater 4.",
+        "fuente": "https://store.steampowered.com/app/2545710/"
+      },
+      {
+        "texto": "También incorpora parques nuevos y herramientas de creación y personalización ampliadas.",
+        "fuente": "https://store.steampowered.com/app/2545710/"
+      },
+      {
+        "texto": "El formato clásico de dos minutos vuelve con objetivos adaptados.",
+        "fuente": "https://store.steampowered.com/app/2545710/"
+      }
+    ],
+    "texto_miniatura": "VUELVEN LOS CLÁSICOS",
+    "portada_paleta": "amarillo",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Presentación editorial independiente. Capturas promocionales del editor, no gameplay propio. Borrador privado: comprobar derechos y calidad visual antes de publicar.",
+    "nota_derechos": "No publicar ni programar hasta la revisión humana de los recursos y permisos. Sin música comercial."
+  },
+  {
+    "id": "pf-nav26-pf171-dragonball-personaje-pf154-revision",
+    "titulo": "Dragon Ball Xenoverse 2: crea tu personaje y cambia la historia",
+    "gancho": "En Xenoverse 2 no tienes que jugar solo con Goku: puedes crear tu propio personaje.",
+    "contexto": "El juego combina personalización, combates y aventuras por la historia de Dragon Ball.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Puedes crear tu propio personaje y recorrer Conton City.",
+        "fuente": "https://store.steampowered.com/app/454650/"
+      },
+      {
+        "texto": "Personajes conocidos de Dragon Ball pueden entrenarte como maestros.",
+        "fuente": "https://store.steampowered.com/app/454650/"
+      },
+      {
+        "texto": "La aventura te lleva a combatir para proteger el curso de la historia.",
+        "fuente": "https://store.steampowered.com/app/454650/"
+      }
+    ],
+    "texto_miniatura": "TU PROPIO GUERRERO",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Presentación editorial independiente. Capturas promocionales del editor, no gameplay propio. Borrador privado: comprobar derechos y calidad visual antes de publicar.",
+    "nota_derechos": "No publicar ni programar hasta la revisión humana de los recursos y permisos. Sin música comercial."
+  },
+  {
+    "id": "pf-nav26-pf171-amnesia-monstruo-pf154-revision",
+    "titulo": "Amnesia: The Bunker, el terror que reacciona a tus acciones",
+    "gancho": "En Amnesia The Bunker, el monstruo no se limita a esperar detrás de una puerta.",
+    "contexto": "El terror en primera persona se desarrolla en un búnker de la Primera Guerra Mundial.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Una criatura dinámica reacciona a las acciones del jugador.",
+        "fuente": "https://store.steampowered.com/app/1944430/"
+      },
+      {
+        "texto": "La ambientación es un búnker de la Primera Guerra Mundial.",
+        "fuente": "https://store.steampowered.com/app/1944430/"
+      },
+      {
+        "texto": "El juego permite resolver problemas de varias maneras y exige gestionar los recursos.",
+        "fuente": "https://store.steampowered.com/app/1944430/"
+      }
+    ],
+    "texto_miniatura": "EL TERROR TE ESCUCHA",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Presentación editorial independiente. Capturas promocionales del editor, no gameplay propio. Borrador privado: comprobar derechos y calidad visual antes de publicar.",
+    "nota_derechos": "No publicar ni programar hasta la revisión humana de los recursos y permisos. Sin música comercial."
+  },
+  {
+    "id": "pf-nav26-pf171-masseffect-trilogia-pf154-revision",
+    "titulo": "Mass Effect Legendary Edition: tres juegos en una sola aventura",
+    "gancho": "La historia del comandante Shepard reúne tres juegos en una sola edición.",
+    "contexto": "Legendary Edition recupera la trilogía para un jugador con mejoras visuales y jugables.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-14",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Incluye las campañas de Mass Effect, Mass Effect 2 y Mass Effect 3.",
+        "fuente": "https://store.steampowered.com/app/1328670/"
+      },
+      {
+        "texto": "La recopilación incorpora contenidos adicionales de historia, armas y armaduras.",
+        "fuente": "https://store.steampowered.com/app/1328670/"
+      },
+      {
+        "texto": "La edición remasteriza la trilogía para un jugador.",
+        "fuente": "https://store.steampowered.com/app/1328670/"
+      }
+    ],
+    "texto_miniatura": "TRES JUEGOS EN UNO",
+    "portada_paleta": "cian",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": true,
+    "descripcion_personalizada": "Presentación editorial independiente. Capturas promocionales del editor, no gameplay propio. Borrador privado: comprobar derechos y calidad visual antes de publicar.",
+    "nota_derechos": "No publicar ni programar hasta la revisión humana de los recursos y permisos. Sin música comercial."
   }
 ]
