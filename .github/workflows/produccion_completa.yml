@@ -72,6 +72,7 @@ jobs:
       PF127_BANCO_REAL: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf157-editorial') && '0' || '1' }}
       PF131_AUDITORIA: ${{ (inputs.revision_manual_pf165 || inputs.revision_manual_pf167 || inputs.revision_manual_pf169) && '0' || '1' }}
       PF169_CURADO: ${{ inputs.revision_manual_pf169 && '1' || '0' }}
+      PF171_CURADO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf171-')) && '1' || '0' }}
       PF167_WRAPUP_MANUAL: ${{ inputs.revision_manual_pf167 && '1' || '0' }}
       PF165_REVISION_MANUAL: ${{ inputs.revision_manual_pf165 && '1' || '0' }}
       PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
