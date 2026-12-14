@@ -1,7 +1,7 @@
 """PF-130: montaje multijuego con subplanos de fotos reales verificadas.
 El audio se sintetiza una sola vez por escena. No se repite ni recorta la voz.
 """
-import math
+import math,os
 from pathlib import Path
 from banco_multimedia_pf127 import elegir_indice
 from visuales_autorizados import escena_con_foto
@@ -24,7 +24,8 @@ def preparar(tema,escena,formato,frames,fps,fotos,fichas,usadas,directorio,indic
     if len(fotos)!=len(fichas):
         raise RuntimeError("PF-130: banco inconsistente")
     variedad=tema in ("pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision")
-    reparto=repartir(frames,formato,fps,2 if variedad else None)
+    curado=os.getenv("PF169_CURADO")=="1" and tema.startswith("pf-nav26-")
+    reparto=repartir(frames,formato,fps,(2 if formato=="short" else 5) if curado else 2 if variedad else None)
     partes=trozos(escena["texto"],len(reparto))
     tomas=[]
     clips=clips or []
@@ -53,6 +54,10 @@ def preparar(tema,escena,formato,frames,fps,fotos,fichas,usadas,directorio,indic
                 tomas.append({"pantalla":archivo,"medio":"clip","ruta":recurso["ruta"],"capa":capa,"credito":recurso["credito"],"titulo":"Clip autorizado","segundo":offset+(cursor+n/2)/fps,"frames":n,"texto":contexto,"tipo_material":recurso["tipo_material"]})
                 cursor+=n
                 continue
+        if curado:
+            from banco_multimedia_pf127 import grupos,tokens
+            if not any(tokens(tag)<=tokens(contexto) for grupo in grupos(tema) for tag in grupo):
+                contexto=escena["texto"]
         k=elegir_indice(fichas,contexto,usadas,tema)
         usadas.append(k)
         foto,credito=fotos[k]
