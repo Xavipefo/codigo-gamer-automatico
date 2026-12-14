@@ -185,7 +185,10 @@
           ],
           "type": "material oficial de Astro Bot (arte o captura promocional, no gameplay propio)",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/4a982bfbdf936406e63590b72d1091563c3872f2.jpeg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/tachyon/2025/06/6f3ef446f99282275bd065485598dc68c7a308f7.jpg?resize=1088,612&crop_strategy=smart",
@@ -329,169 +332,6 @@
           "type": "cabecera oficial del catálogo",
           "credit": "Sony Interactive Entertainment; material editorial",
           "prioridad": 0
-        }
-      ]
-    },
-    "pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision": {
-      "minimo": 6,
-      "objetivo": 8,
-      "grupos": [
-        [
-          "there are no ghosts at the grand"
-        ],
-        [
-          "schedule i"
-        ],
-        [
-          "doki doki literature club"
-        ],
-        [
-          "world of tanks heat"
-        ]
-      ],
-      "recursos": [
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/2c7bb6e54f833bcb2e573dbb9b9f19c3ce7d7d09/ss_2c7bb6e54f833bcb2e573dbb9b9f19c3ce7d7d09.1920x1080.jpg?t=1794676386",
-          "source": "https://store.steampowered.com/app/3725190/",
-          "tags": [
-            "there are no ghosts at the grand",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/06238e40fdbf65a4e5397552794c39dd2ab1b602/ss_06238e40fdbf65a4e5397552794c39dd2ab1b602.1920x1080.jpg?t=1794676386",
-          "source": "https://store.steampowered.com/app/3725190/",
-          "tags": [
-            "there are no ghosts at the grand",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/92ef68827cfaa2da44505b0b6c6519c948404436/ss_92ef68827cfaa2da44505b0b6c6519c948404436.1920x1080.jpg?t=1794676386",
-          "source": "https://store.steampowered.com/app/3725190/",
-          "tags": [
-            "there are no ghosts at the grand",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/1babeb52c634181b78c37281552a826fdf54ab8f/ss_1babeb52c634181b78c37281552a826fdf54ab8f.1920x1080.jpg?t=1794676386",
-          "source": "https://store.steampowered.com/app/3725190/",
-          "tags": [
-            "there are no ghosts at the grand",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/ss_74961b6f52d7694b12c272c37d69551fc08a1ccb.1920x1080.jpg?t=1785744977",
-          "source": "https://store.steampowered.com/app/3164500/",
-          "tags": [
-            "schedule i",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/cf6f4630aec1f9065da3352532e5094613b35975/ss_cf6f4630aec1f9065da3352532e5094613b35975.1920x1080.jpg?t=1785744977",
-          "source": "https://store.steampowered.com/app/3164500/",
-          "tags": [
-            "schedule i",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/b63fe62bed217f2852a2e712b4c57faef67f6b19/ss_b63fe62bed217f2852a2e712b4c57faef67f6b19.1920x1080.jpg?t=1785744977",
-          "source": "https://store.steampowered.com/app/3164500/",
-          "tags": [
-            "schedule i",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/c5d4057a82c0a72092494e0e7ba3188e22dfe477/ss_c5d4057a82c0a72092494e0e7ba3188e22dfe477.1920x1080.jpg?t=1785744977",
-          "source": "https://store.steampowered.com/app/3164500/",
-          "tags": [
-            "schedule i",
-            "game pass"
-          ],
-          "type": "captura promocional del juego",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/bc4db5987a2a48f7a942b9bfbb79dc0eccb311b7/ss_bc4db5987a2a48f7a942b9bfbb79dc0eccb311b7.1920x1080.jpg?t=1796736502",
-          "source": "https://store.steampowered.com/app/2100280/",
-          "tags": [
-            "world of tanks heat",
-            "game pass"
-          ],
-          "type": "captura promocional del juego, no prueba del paquete",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/21dec5c0434711891d241c69278906e217422330/ss_21dec5c0434711891d241c69278906e217422330.1920x1080.jpg?t=1796736502",
-          "source": "https://store.steampowered.com/app/2100280/",
-          "tags": [
-            "world of tanks heat",
-            "game pass"
-          ],
-          "type": "captura promocional del juego, no prueba del paquete",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/d1a516e058eee9f364664a0fc8efc93a1ca49cb6/ss_d1a516e058eee9f364664a0fc8efc93a1ca49cb6.1920x1080.jpg?t=1796736502",
-          "source": "https://store.steampowered.com/app/2100280/",
-          "tags": [
-            "world of tanks heat",
-            "game pass"
-          ],
-          "type": "captura promocional del juego, no prueba del paquete",
-          "credit": "Captura promocional del editor en Steam",
-          "prioridad": 0
-        },
-        {
-          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DokiDokiLCP_Titled-Hero-Art_1920x1080-41d64d1677a5329d6fb1-1024x576.jpg",
-          "source": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-          "tags": [
-            "doki doki literature club",
-            "game pass"
-          ],
-          "type": "arte oficial del juego",
-          "credit": "Microsoft Xbox Wire; material editorial",
-          "prioridad": 1
-        },
-        {
-          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XGP_ComingSoon011226_16x9_FBXTH_N_CW90_GBL_MGP_N_N_1_EN-US-441f6a9e568cdcc928ff-1600x900.jpg",
-          "source": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-          "tags": [
-            "game pass",
-            "catalogo"
-          ],
-          "type": "cartel oficial de la selección",
-          "credit": "Microsoft Xbox Wire; material editorial",
-          "prioridad": 1
         }
       ]
     },
@@ -646,7 +486,10 @@
           ],
           "type": "captura oficial de tiempo de juego",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/a17a9f86b35db578b7753522780042e4ae13351d.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg",
@@ -657,7 +500,10 @@
           ],
           "type": "captura oficial de petición de tiempo",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/454f3bfcb1cbbf308d7f5fd8b4d3f3cffbe22d7d.jpg",
@@ -669,7 +515,10 @@
           ],
           "type": "captura oficial del menú rápido",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/454f3bfcb1cbbf308d7f5fd8b4d3f3cffbe22d7d.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/e451d2b3e61a2e85f9db94347d4eebbc4c881d73.jpg",
@@ -680,7 +529,10 @@
           ],
           "type": "captura oficial de accesibilidad",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/e451d2b3e61a2e85f9db94347d4eebbc4c881d73.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/PlayStation_Portal.jpg",
@@ -832,9 +684,6 @@
         ],
         [
           "schedule i"
-        ],
-        [
-          "doki doki literature club"
         ],
         [
           "world of tanks heat"
@@ -996,7 +845,10 @@
           ],
           "type": "material oficial de Astro Bot (arte o captura promocional, no gameplay propio)",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/4a982bfbdf936406e63590b72d1091563c3872f2.jpeg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/tachyon/2025/06/6f3ef446f99282275bd065485598dc68c7a308f7.jpg?resize=1088,612&crop_strategy=smart",
@@ -1263,28 +1115,6 @@
           "prioridad": 0
         },
         {
-          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/DokiDokiLCP_Titled-Hero-Art_1920x1080-41d64d1677a5329d6fb1-1024x576.jpg",
-          "source": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-          "tags": [
-            "doki doki literature club",
-            "game pass"
-          ],
-          "type": "arte oficial del juego",
-          "credit": "Microsoft Xbox Wire; material editorial",
-          "prioridad": 1
-        },
-        {
-          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XGP_ComingSoon011226_16x9_FBXTH_N_CW90_GBL_MGP_N_N_1_EN-US-441f6a9e568cdcc928ff-1600x900.jpg",
-          "source": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/",
-          "tags": [
-            "game pass",
-            "catalogo"
-          ],
-          "type": "cartel oficial de la selección",
-          "credit": "Microsoft Xbox Wire; material editorial",
-          "prioridad": 1
-        },
-        {
           "url": "https://blog.playstation.com/tachyon/2026/12/71363abdd61284f9b20c056c04502317c93e9076.jpg",
           "source": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more",
           "tags": [
@@ -1305,7 +1135,10 @@
           ],
           "type": "captura oficial de tiempo de juego",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/a17a9f86b35db578b7753522780042e4ae13351d.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg",
@@ -1316,7 +1149,10 @@
           ],
           "type": "captura oficial de petición de tiempo",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/0a06ba5e9b1fb0d165038ee553852dd7ccb60675.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/454f3bfcb1cbbf308d7f5fd8b4d3f3cffbe22d7d.jpg",
@@ -1328,7 +1164,10 @@
           ],
           "type": "captura oficial del menú rápido",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/454f3bfcb1cbbf308d7f5fd8b4d3f3cffbe22d7d.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://blog.playstation.com/uploads/2026/12/e451d2b3e61a2e85f9db94347d4eebbc4c881d73.jpg",
@@ -1339,7 +1178,10 @@
           ],
           "type": "captura oficial de accesibilidad",
           "credit": "Sony Interactive Entertainment; material editorial",
-          "prioridad": 0
+          "prioridad": 0,
+          "alternativas": [
+            "https://blog.playstation.com/tachyon/2026/12/e451d2b3e61a2e85f9db94347d4eebbc4c881d73.jpg?fit=1024%2C1024"
+          ]
         },
         {
           "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/PlayStation_Portal.jpg",
@@ -1350,6 +1192,144 @@
           ],
           "type": "fotografía del dispositivo",
           "credit": "Wikimedia Commons; ver autor y licencia en fuente",
+          "prioridad": 0
+        }
+      ]
+    },
+    "pf-nav26-xbox-gamepass-dic-seleccion-pf154-revision": {
+      "minimo": 6,
+      "objetivo": 8,
+      "grupos": [
+        [
+          "there are no ghosts at the grand"
+        ],
+        [
+          "schedule i"
+        ],
+        [
+          "world of tanks heat"
+        ]
+      ],
+      "recursos": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/2c7bb6e54f833bcb2e573dbb9b9f19c3ce7d7d09/ss_2c7bb6e54f833bcb2e573dbb9b9f19c3ce7d7d09.1920x1080.jpg?t=1794676386",
+          "source": "https://store.steampowered.com/app/3725190/",
+          "tags": [
+            "there are no ghosts at the grand",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/06238e40fdbf65a4e5397552794c39dd2ab1b602/ss_06238e40fdbf65a4e5397552794c39dd2ab1b602.1920x1080.jpg?t=1794676386",
+          "source": "https://store.steampowered.com/app/3725190/",
+          "tags": [
+            "there are no ghosts at the grand",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/92ef68827cfaa2da44505b0b6c6519c948404436/ss_92ef68827cfaa2da44505b0b6c6519c948404436.1920x1080.jpg?t=1794676386",
+          "source": "https://store.steampowered.com/app/3725190/",
+          "tags": [
+            "there are no ghosts at the grand",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3725190/1babeb52c634181b78c37281552a826fdf54ab8f/ss_1babeb52c634181b78c37281552a826fdf54ab8f.1920x1080.jpg?t=1794676386",
+          "source": "https://store.steampowered.com/app/3725190/",
+          "tags": [
+            "there are no ghosts at the grand",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/ss_74961b6f52d7694b12c272c37d69551fc08a1ccb.1920x1080.jpg?t=1785744977",
+          "source": "https://store.steampowered.com/app/3164500/",
+          "tags": [
+            "schedule i",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/cf6f4630aec1f9065da3352532e5094613b35975/ss_cf6f4630aec1f9065da3352532e5094613b35975.1920x1080.jpg?t=1785744977",
+          "source": "https://store.steampowered.com/app/3164500/",
+          "tags": [
+            "schedule i",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/b63fe62bed217f2852a2e712b4c57faef67f6b19/ss_b63fe62bed217f2852a2e712b4c57faef67f6b19.1920x1080.jpg?t=1785744977",
+          "source": "https://store.steampowered.com/app/3164500/",
+          "tags": [
+            "schedule i",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/c5d4057a82c0a72092494e0e7ba3188e22dfe477/ss_c5d4057a82c0a72092494e0e7ba3188e22dfe477.1920x1080.jpg?t=1785744977",
+          "source": "https://store.steampowered.com/app/3164500/",
+          "tags": [
+            "schedule i",
+            "game pass"
+          ],
+          "type": "captura promocional del juego",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/bc4db5987a2a48f7a942b9bfbb79dc0eccb311b7/ss_bc4db5987a2a48f7a942b9bfbb79dc0eccb311b7.1920x1080.jpg?t=1796736502",
+          "source": "https://store.steampowered.com/app/2100280/",
+          "tags": [
+            "world of tanks heat",
+            "game pass"
+          ],
+          "type": "captura promocional del juego, no prueba del paquete",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/21dec5c0434711891d241c69278906e217422330/ss_21dec5c0434711891d241c69278906e217422330.1920x1080.jpg?t=1796736502",
+          "source": "https://store.steampowered.com/app/2100280/",
+          "tags": [
+            "world of tanks heat",
+            "game pass"
+          ],
+          "type": "captura promocional del juego, no prueba del paquete",
+          "credit": "Captura promocional del editor en Steam",
+          "prioridad": 0
+        },
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2100280/d1a516e058eee9f364664a0fc8efc93a1ca49cb6/ss_d1a516e058eee9f364664a0fc8efc93a1ca49cb6.1920x1080.jpg?t=1796736502",
+          "source": "https://store.steampowered.com/app/2100280/",
+          "tags": [
+            "world of tanks heat",
+            "game pass"
+          ],
+          "type": "captura promocional del juego, no prueba del paquete",
+          "credit": "Captura promocional del editor en Steam",
           "prioridad": 0
         }
       ]
