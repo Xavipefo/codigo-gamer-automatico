@@ -14,7 +14,7 @@ SUFIJO="-pf154-revision"
 BASE=Path(__file__).resolve().parent
 TEMAS=frozenset("pf-nav26-"+x+SUFIJO for x in (
     "fortnite-infinite","fortnite-infinite-armas","fortnite-infinite-armas-variedad","fortnite-crew","ps-wrapup","psplus-mensuales",
-    "psplus-catalogo","psportal","xbox-gamepass-dic-sin-ddlc","xbox-devkit",
+    "psplus-catalogo","psportal","xbox-gamepass-dic-sin-ddlc","xbox-gamepass-dic-seleccion","xbox-devkit",
     "minecraft-guia-deep-freeze","fortnite-guia","suscripciones-guia"))
 EPIC={"cdn1.unrealengine.com","images.contentstack.io","portals.fortnite.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com",
       "cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com",
