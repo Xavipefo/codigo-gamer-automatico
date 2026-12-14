@@ -1,0 +1,475 @@
+name: PF-179 - Navidad 21-27 | 23 Shorts y 3 largos privados
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf179_navidad_21_27.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf179-navidad-21-27
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+      falta4: ${{ steps.hist.outputs.falta4 }}
+      falta5: ${{ steps.hist.outputs.falta5 }}
+      falta6: ${{ steps.hist.outputs.falta6 }}
+      falta7: ${{ steps.hist.outputs.falta7 }}
+      falta8: ${{ steps.hist.outputs.falta8 }}
+      falta9: ${{ steps.hist.outputs.falta9 }}
+      falta10: ${{ steps.hist.outputs.falta10 }}
+      falta11: ${{ steps.hist.outputs.falta11 }}
+      falta12: ${{ steps.hist.outputs.falta12 }}
+      falta13: ${{ steps.hist.outputs.falta13 }}
+      falta14: ${{ steps.hist.outputs.falta14 }}
+      falta15: ${{ steps.hist.outputs.falta15 }}
+      falta16: ${{ steps.hist.outputs.falta16 }}
+      falta17: ${{ steps.hist.outputs.falta17 }}
+      falta18: ${{ steps.hist.outputs.falta18 }}
+      falta19: ${{ steps.hist.outputs.falta19 }}
+      falta20: ${{ steps.hist.outputs.falta20 }}
+      falta21: ${{ steps.hist.outputs.falta21 }}
+      falta22: ${{ steps.hist.outputs.falta22 }}
+      falta23: ${{ steps.hist.outputs.falta23 }}
+      falta24: ${{ steps.hist.outputs.falta24 }}
+      falta25: ${{ steps.hist.outputs.falta25 }}
+      falta26: ${{ steps.hist.outputs.falta26 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - run: python -m py_compile *.py
+      - run: python -m unittest -v test_pf179_navidad test_programacion_pf92 test_colas_pf90 test_pf147_revision test_pf126
+      - name: Validar historial y evitar duplicados
+        id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          p=json.load(open("colas/plan_semana_21_27_diciembre_2026.json"))
+          h=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in h if x.get("estado") in ("subido","publicado")}
+          assert all((f"historia-gtavi-{n:03d}","short") in usados for n in range(1,28))
+          slots=[s for f in ("short","largo") for s in p["slots"] if s["formato"]==f]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,s in enumerate(slots,1):
+                  out.write(f"falta{i}={'false' if (s['tema_id'],s['formato']) in usados else 'true'}\n")
+          PY
+  short1:
+    name: "Short 1/23 - historia-gtavi-028"
+    needs: [validar]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-028
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short2:
+    name: "Short 2/23 - gta6-pf179-noche"
+    needs: [validar, short1]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-pf179-noche
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short3:
+    name: "Short 3/23 - gta6-pf179-mundo"
+    needs: [validar, short2]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-pf179-mundo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short4:
+    name: "Short 4/23 - historia-gtavi-029"
+    needs: [validar, short3]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta4 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-029
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short5:
+    name: "Short 5/23 - pf-nav26-pf179-minecraft-aldea"
+    needs: [validar, short4]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta5 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-minecraft-aldea
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short6:
+    name: "Short 6/23 - pf-nav26-pf179-gta-online-fiestas"
+    needs: [validar, short5]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta6 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-gta-online-fiestas
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short7:
+    name: "Short 7/23 - historia-gtavi-030"
+    needs: [validar, short6]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta7 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-030
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short8:
+    name: "Short 8/23 - pf-nav26-pf179-animal-decoracion"
+    needs: [validar, short7]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta8 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-animal-decoracion
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short9:
+    name: "Short 9/23 - pf-nav26-pf179-juegos-familia"
+    needs: [validar, short8]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta9 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-juegos-familia
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short10:
+    name: "Short 10/23 - historia-gtavi-031"
+    needs: [validar, short9]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-031
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short11:
+    name: "Short 11/23 - pf-nav26-pf179-animal-juguetes"
+    needs: [validar, short10]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-animal-juguetes
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short12:
+    name: "Short 12/23 - pf-nav26-pf179-reddead-navidad"
+    needs: [validar, short11]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta12 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-reddead-navidad
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short13:
+    name: "Short 13/23 - historia-gtavi-032"
+    needs: [validar, short12]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta13 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-032
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short14:
+    name: "Short 14/23 - pf-nav26-pf179-minecraft-decorar"
+    needs: [validar, short13]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta14 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-minecraft-decorar
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short15:
+    name: "Short 15/23 - pf-nav26-pf179-cooperativos"
+    needs: [validar, short14]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta15 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-cooperativos
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short16:
+    name: "Short 16/23 - pf-nav26-pf179-ps5-xbox"
+    needs: [validar, short15]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta16 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-ps5-xbox
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short17:
+    name: "Short 17/23 - historia-gtavi-033"
+    needs: [validar, short16]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta17 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-033
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short18:
+    name: "Short 18/23 - pf-nav26-pf179-animal-snowboy"
+    needs: [validar, short17]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta18 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-animal-snowboy
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short19:
+    name: "Short 19/23 - pf-nav26-pf179-fortnite-creativo"
+    needs: [validar, short18]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta19 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-fortnite-creativo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short20:
+    name: "Short 20/23 - pf-nav26-pf179-steam-rebajas"
+    needs: [validar, short19]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta20 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-steam-rebajas
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  short21:
+    name: "Short 21/23 - historia-gtavi-034"
+    needs: [validar, short20]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta21 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: historia-gtavi-034
+      linea_editorial: historia
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short22:
+    name: "Short 22/23 - gta6-pf179-evolucion"
+    needs: [validar, short21]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta22 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-pf179-evolucion
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  short23:
+    name: "Short 23/23 - gta6-pf179-duo"
+    needs: [validar, short22]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta23 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: gta6-pf179-duo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  confirmar-shorts:
+    needs: [validar, short23]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verificar los 23 registros privados antes de generar largos
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("colas/plan_semana_21_27_diciembre_2026.json"))
+          h=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in h if x.get("estado") in ("subido","publicado")}
+          faltan=[s["tema_id"] for s in p["slots"] if s["formato"]=="short" and (s["tema_id"],"short") not in usados]
+          if faltan:raise RuntimeError("No iniciar largos: "+str(faltan))
+          print("23 Shorts registrados; liberar largos")
+          PY
+  largo1:
+    name: "Largo 1/3 - gta6-pf179-leonida-largo"
+    needs: [validar, confirmar-shorts]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.confirmar-shorts.result == 'success' && needs.validar.outputs.falta24 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-pf179-leonida-largo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  largo2:
+    name: "Largo 2/3 - pf-nav26-pf179-navidad-largo"
+    needs: [validar, confirmar-shorts, largo1]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.confirmar-shorts.result == 'success' && needs.validar.outputs.falta25 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-pf179-navidad-largo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  largo3:
+    name: "Largo 3/3 - gta6-historia-recopilacion-028-034"
+    needs: [validar, confirmar-shorts, largo2]
+    if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.confirmar-shorts.result == 'success' && needs.validar.outputs.falta26 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-historia-recopilacion-028-034
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  confirmar-final:
+    needs: [validar, confirmar-shorts, largo3]
+    if: ${{ always() && !cancelled() && needs.confirmar-shorts.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Confirmar todas las subidas y revisión pendiente
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("colas/plan_semana_21_27_diciembre_2026.json"))
+          h=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in h if x.get("estado") in ("subido","publicado")}
+          faltan=[s["tema_id"] for s in p["slots"] if (s["tema_id"],s["formato"]) not in usados]
+          if faltan:raise RuntimeError("Pendientes: "+str(faltan))
+          print("26 vídeos registrados; revisar antes de programar")
+          PY
