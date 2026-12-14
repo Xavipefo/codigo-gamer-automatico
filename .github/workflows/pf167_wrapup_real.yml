@@ -1,0 +1,56 @@
+name: PF-167 - PlayStation Wrap-Up 2026 pantallas reales
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf167_wrapup_real.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf167-wrapup-real
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    outputs:
+      generar: ${{ steps.hist.outputs.generar }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_contenido import cargar_temas,comprobar_enlace
+          from banco_multimedia_pf127 import exigir_cobertura
+          tema="pf-nav26-ps-wrapup-pf154-revision"
+          t=next(x for x in cargar_temas(Path("temas_verificados.json")) if x["id"]==tema)
+          assert not t["visuales_ilustrativos"]
+          assert all(comprobar_enlace(h["fuente"]) for h in t["hechos"])
+          os.environ["PF167_WRAPUP_MANUAL"]="1"
+          try:
+              exigir_cobertura(tema,[{"etiquetas":["wrap-up","trofeos","horas de juego"]}]*5)
+          except RuntimeError as e:
+              assert "seis" in str(e)
+          else:
+              raise RuntimeError("No se exige el mínimo de seis pantallas")
+          h=json.load(open("historial_publicados.json"))
+          hecho=any(x.get("tema_id")==tema and x.get("formato")=="short" and x.get("estado") in ("subido","publicado") for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("generar="+str(not hecho).lower()+"\n")
+          PY
+  wrapup:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.generar == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-ps-wrapup-pf154-revision
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf167: true
+    secrets: inherit
