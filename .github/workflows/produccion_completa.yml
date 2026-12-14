@@ -150,6 +150,7 @@ jobs:
           PF127_BANCO_REAL: "0"
           PF131_AUDITORIA: "0"
           PF147_REVISION_PRIVADA: "0"
+          PF169_CURADO: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
