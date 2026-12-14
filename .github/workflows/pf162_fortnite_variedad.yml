@@ -1,4 +1,4 @@
-name: PF-162 - Recuperar Fortnite Infinite con ocho imagenes
+name: PF-163 - Fortnite Infinite ocho imagenes fuentes oficiales
 on:
   push:
     branches: [main]
@@ -23,6 +23,21 @@ jobs:
         run: |
           python - <<'PY'
           import json,os
+          from pathlib import Path
+          from preparar_contenido import cargar_temas, comprobar_enlace
+          from banco_multimedia_pf127 import exigir_cobertura, grupos
+          temas=cargar_temas(Path("temas_verificados.json"))
+          tema="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision"
+          t=next(x for x in temas if x["id"]==tema)
+          assert all(comprobar_enlace(x["fuente"]) for x in t["hechos"])
+          assert len(grupos(tema))==3
+          try:
+              exigir_cobertura(tema,[{"etiquetas":[g[0] for g in grupos(tema)]} for _ in range(7)])
+          except RuntimeError as e:
+              assert "ocho" in str(e), str(e)
+          else:
+              raise AssertionError("El mínimo de ocho imágenes no se está aplicando")
+          print("PF163 fuentes oficiales y mínimo de ocho verificados")
           h=json.load(open("historial_publicados.json"))
           ids={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado") in ("subido","publicado")}
           assert ("historia-gtavi-021","short") in ids,"Falta capítulo 21: revisar aparte"
