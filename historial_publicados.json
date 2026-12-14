@@ -1775,5 +1775,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "Dlk2nk6HFOY",
+    "url": "https://www.youtube.com/watch?v=Dlk2nk6HFOY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-fortnite-crew-pf154-revision",
+    "formato": "short",
+    "fecha": "2026-12-14T17:43:15.915695+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
