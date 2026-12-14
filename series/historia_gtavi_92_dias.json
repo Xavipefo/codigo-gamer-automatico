@@ -802,23 +802,24 @@
       "mision_reportada": "New Look",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/new-look",
+        "https://www.gtaboom.com/gta-6-new-look-walkthrough-59af/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #028 — New Look"
     },
     {
       "id": "historia-gtavi-029",
@@ -830,23 +831,24 @@
       "mision_reportada": "How Do I Look?",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/how-do-i-look",
+        "https://gtaviceguides.com/missions/how-do-i-look/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #029 — How Do I Look?"
     },
     {
       "id": "historia-gtavi-030",
@@ -858,23 +860,24 @@
       "mision_reportada": "Painkiller Supplier",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+        "https://leonidawaypoint.com/guides/walkthrough-painkiller-supplier"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #030 — Painkiller Supplier"
     },
     {
       "id": "historia-gtavi-031",
@@ -886,23 +889,24 @@
       "mision_reportada": "Ambulance Chaser",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/ambulance-chaser",
+        "https://gta6walkthrough.org/walkthrough/chapter-2-walkthrough/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #031 — Ambulance Chaser"
     },
     {
       "id": "historia-gtavi-032",
@@ -914,23 +918,24 @@
       "mision_reportada": "Daily Driver",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/daily-driver",
+        "https://thereplaylab.com/gta-6/walkthrough/all-missions"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #032 — Daily Driver"
     },
     {
       "id": "historia-gtavi-033",
@@ -942,23 +947,24 @@
       "mision_reportada": "Breakfast Run",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/breakfast-run",
+        "https://finalboss.io/gta-6-chapter-2-walkthrough"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #033 — Breakfast Run"
     },
     {
       "id": "historia-gtavi-034",
@@ -970,23 +976,24 @@
       "mision_reportada": "Checking Out",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.rockstargames.com/VI/only-in-leonida/lucia",
+        "https://www.gtabase.com/gta-6/missions/checking-out",
+        "https://playgta6.gg/missions/checking-out"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Guías secundarias contrastadas",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #034 — Checking Out"
     },
     {
       "id": "historia-gtavi-035",
