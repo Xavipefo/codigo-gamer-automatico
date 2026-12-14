@@ -1,0 +1,95 @@
+name: PF-170 - Sustituir largo navideño por actualidad GTA VI
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf170_largo_justicia_sonora.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: pf170-largo-justice-20261214
+  cancel-in-progress: false
+jobs:
+  sustituir:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OLD_RUN: "49345670127"
+    steps:
+      - name: Conservar Shorts y cancelar exclusivamente el resto del lote anterior
+        shell: bash
+        run: |
+          set -euo pipefail
+          for i in $(seq 1 2000); do
+            run=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$OLD_RUN")
+            jobs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$OLD_RUN/jobs?per_page=100")
+            status=$(jq -r '.status' <<< "$run")
+            shorts=$(jq '[.jobs[] | select(.name | contains("gta6-pf169-fps-vs-cargas")) | select(.status=="completed")] | length' <<< "$jobs")
+            navidad=$(jq '[.jobs[] | select(.name | contains("pf-nav26-suscripciones-guia-pf154-revision"))] | length' <<< "$jobs")
+            if [ "$status" = completed ]; then
+              echo "Lote anterior terminado. Revisar si el largo navideño llegó a producirse; no repetir Shorts."
+              break
+            fi
+            if [ "$shorts" -gt 0 ] || [ "$navidad" -gt 0 ]; then
+              echo "Los Shorts anteriores han llegado al final o se inició el largo no deseado. Cancelando el resto."
+              if ! gh api --method POST "repos/$GITHUB_REPOSITORY/actions/runs/$OLD_RUN/cancel"; then
+                test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$OLD_RUN" --jq .status)" = completed
+              fi
+              for j in $(seq 1 120); do
+                status=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$OLD_RUN" --jq .status)
+                if [ "$status" = completed ]; then break; fi
+                sleep 5
+              done
+              test "$status" = completed
+              break
+            fi
+            sleep 5
+          done
+          test "$status" = completed
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verificar fuentes y tema nuevo
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          python - <<'PY'
+          from pathlib import Path
+          from preparar_contenido import cargar_temas, comprobar_enlace
+          from politica_titulares_pf138 import comprobar_produccion_ia
+          tema="gta6-justice-score-lanzamiento-20261214"
+          t=next(t for t in cargar_temas(Path("temas_verificados.json")) if t["id"]==tema)
+          assert "largo" in t["formatos"] and not t["publicacion_automatica"]
+          assert len(t["titulos_experimento"])==3 and len(t["miniatura_opciones"])==3
+          assert all(comprobar_enlace(h["fuente"]) for h in t["hechos"])
+          comprobar_produccion_ia(tema)
+          PY
+      - name: Restaurar catálogo oficial Rockstar
+        uses: actions/cache@v4
+        with:
+          path: .cache/rockstar
+          key: pixel-feroz-gta6-rockstar-screenshots-20261118-v2
+      - name: Preparar y revisar banco visual antes de producir
+        run: |
+          python rockstar_media.py --preparar
+          python rockstar_extras.py --preparar
+          python rockstar_media.py --revision
+          python editorial.py --formato largo --tema gta6-justice-score-lanzamiento-20261214
+          python preflight_visual_pf120.py --plan salida/plan.json
+  largo:
+    needs: sustituir
+    permissions:
+      contents: write
+      actions: read
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-justice-score-lanzamiento-20261214
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+    secrets: inherit
