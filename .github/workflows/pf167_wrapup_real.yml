@@ -1,4 +1,4 @@
-name: PF-167 - PlayStation Wrap-Up 2026 pantallas reales
+name: PF-168 - PlayStation Wrap-Up 2026 banco oficial curado
 on:
   push:
     branches: [main]
@@ -34,7 +34,7 @@ jobs:
           except RuntimeError as e:
               assert "seis" in str(e)
           else:
-              raise RuntimeError("No se exige el mínimo de seis pantallas")
+              raise RuntimeError("No se exige el mínimo de seis imágenes")
           h=json.load(open("historial_publicados.json"))
           hecho=any(x.get("tema_id")==tema and x.get("formato")=="short" and x.get("estado") in ("subido","publicado") for x in h)
           with open(os.environ["GITHUB_OUTPUT"],"a") as out:
