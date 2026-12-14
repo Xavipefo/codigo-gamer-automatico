@@ -23,7 +23,7 @@ def trozos(texto,n):
 def preparar(tema,escena,formato,frames,fps,fotos,fichas,usadas,directorio,indice,offset,clips=None,clips_usados=None):
     if len(fotos)!=len(fichas):
         raise RuntimeError("PF-130: banco inconsistente")
-    variedad=tema=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision"
+    variedad=tema in ("pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision")
     reparto=repartir(frames,formato,fps,2 if variedad else None)
     partes=trozos(escena["texto"],len(reparto))
     tomas=[]
