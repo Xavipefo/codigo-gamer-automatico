@@ -1846,5 +1846,15 @@
     "revision_humana_pendiente": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "mF21q-hFUn4",
+    "url": "https://www.youtube.com/watch?v=mF21q-hFUn4",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-justice-score-lanzamiento-20261214",
+    "formato": "largo",
+    "fecha": "2026-12-14T19:30:20.855554+00:00",
+    "miniatura_confirmada": true
   }
 ]
