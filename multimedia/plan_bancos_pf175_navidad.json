@@ -1,5 +1,5 @@
 {
-  "version": "PF-177",
+  "version": "PF-178",
   "periodo": "2026-12-22 a 2026-12-26 (publicación final 27 a las 00:00)",
   "modo": "solo_preparacion_multimedia",
   "publicacion_automatica": false,
@@ -115,12 +115,30 @@
           "url": "https://store.steampowered.com/news/app/271590/view/685272339021038545",
           "tag": "gta online navidad",
           "match": "holiday|festiv|snow|monstrociti|yeti|gooch|snowman"
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "tag": "gta online navidad",
+          "match": "holiday|festiv|snow|monstrociti|yeti|gooch",
+          "temporada": 2026
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/k47k7292o57229/the-futuristic-new-progen-luiva-supercar-arrives-for-the-holidays-in-g",
+          "tag": "gta online navidad",
+          "match": "snow|yeti|gooch|festiv|holiday|weazel",
+          "temporada": 2025
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/75k3385o9194k8/holiday-celebrations-commence-across-gta-online-with-gifts-from-the-ha",
+          "tag": "gta online navidad",
+          "match": "snow|yeti|gooch|festiv|holiday|weazel",
+          "temporada": 2023
         }
       ],
       "minimo": 6,
       "objetivo": 10,
       "fecha_editorial": "2026-12-22",
-      "nota": "Comprobar vigencia del anuncio antes de publicar; no usar GTA VI como sustituto.",
+      "nota": "Evento 2026 anunciado; los recursos de 2023/2025 son contexto histórico ilustrativo de actividades que regresan, no metraje de 2026. Revalidar la oferta y añadir capturas de la temporada activa a partir del 17.",
       "steam_news": {
         "app": "271590",
         "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
@@ -133,6 +151,22 @@
           "fuente": "https://www.rockstargames.com/newswire/article/9k514815828547/become-a-charter-member-of-the-vinewood-club-and-get-the-new-maibatsu",
           "tag": "gta online navidad",
           "descripcion": "MonstroCiti promocional anterior; sólo ilustrar el vehículo, no el evento 2026."
+        }
+      ],
+      "steam_news_alternativos": [
+        {
+          "app": "3240220",
+          "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+          "tag": "gta online navidad",
+          "date": "2026-12-03"
+        }
+      ],
+      "capturas_web": [
+        {
+          "url": "https://store.steampowered.com/news/app/3240220/view/696531338090513531",
+          "tag": "gta online navidad",
+          "esperado": "MonstroCiti",
+          "descripcion": "Anuncio oficial del editor en Steam, diciembre 2026; no captura del juego."
         }
       ]
     },
@@ -634,12 +668,86 @@
           "url": "https://www.fortnite.com/@epic/creative",
           "tag": "busqueda",
           "match": "search|discover|island.code"
+        },
+        {
+          "url": "https://dev.epicgames.com/documentation/fortnite/exploring-discover-in-fortnite-creative?lang=en-US",
+          "tag": "busqueda",
+          "match": "discover|search|homebar|island|image"
+        },
+        {
+          "url": "https://dev.epicgames.com/documentation/en-us/fortnite/how-discover-works",
+          "tag": "busqueda",
+          "match": "discover|search|image"
+        },
+        {
+          "url": "https://fortnite.gg/island/9139-0982-4723",
+          "tag": "isla navidena",
+          "match": "christmas|winter|9139-0982-4723",
+          "code": "9139-0982-4723",
+          "nombre_isla": "Christmas Tycoon"
+        },
+        {
+          "url": "https://fortnite.gg/island/6790-3805-2071",
+          "tag": "isla navidena",
+          "match": "christmas|winter|6790-3805-2071",
+          "code": "6790-3805-2071",
+          "nombre_isla": "Christmas 2026"
+        },
+        {
+          "url": "https://fortnite.gg/island/1026-3572-5182",
+          "tag": "isla navidena",
+          "match": "christmas|winter|1026-3572-5182",
+          "code": "1026-3572-5182",
+          "nombre_isla": "Winter Calendar Escape"
+        },
+        {
+          "url": "https://fortnite.gg/island/8586-5962-7790",
+          "tag": "isla navidena",
+          "match": "christmas|winter|8586-5962-7790",
+          "code": "8586-5962-7790",
+          "nombre_isla": "Christmas Tycoon"
+        },
+        {
+          "url": "https://fortnite.gg/island/1190-1118-9390",
+          "tag": "isla navidena",
+          "match": "christmas|winter|1190-1118-9390",
+          "code": "1190-1118-9390",
+          "nombre_isla": "Christmas Prop Hunt"
+        },
+        {
+          "url": "https://fortnite.gg/island/7421-5543-9471",
+          "tag": "isla navidena",
+          "match": "christmas|winter|7421-5543-9471",
+          "code": "7421-5543-9471",
+          "nombre_isla": "Christmas Treasure Hunt"
         }
       ],
       "minimo": 6,
       "objetivo": 10,
-      "nota": "Miniaturas de islas son de sus creadores, permisos pendientes; verificar que los códigos siguen activos.",
-      "paginas_islas_meta": true
+      "nota": "Las islas de creadores se muestran como miniaturas promocionales de su ficha, con permisos pendientes; no como gameplay propio. Confirmar códigos y disponibilidad antes de publicar.",
+      "paginas_islas_meta": true,
+      "referencias_directas": [
+        {
+          "url": "https://dev.epicgames.com/community/api/documentation/image/52daeed6-b3d9-43fd-90e2-7f6f50915833?height=335&resizing_type=fill&width=1920",
+          "fuente": "https://dev.epicgames.com/documentation/fortnite/exploring-discover-in-fortnite-creative?lang=en-US",
+          "tag": "busqueda",
+          "descripcion": "Captura de Discover en documentación oficial de Epic; interfaz ilustrativa, fecha de versión pendiente."
+        }
+      ],
+      "capturas_web": [
+        {
+          "url": "https://dev.epicgames.com/documentation/fortnite/exploring-discover-in-fortnite-creative?lang=en-US",
+          "tag": "busqueda",
+          "esperado": "Discover",
+          "descripcion": "Documentación oficial de Discover; referencia de instrucciones, no interfaz en directo."
+        },
+        {
+          "url": "https://dev.epicgames.com/documentation/en-us/fortnite/how-discover-works",
+          "tag": "busqueda",
+          "esperado": "Discover",
+          "descripcion": "Guía oficial de búsqueda y categorías; no gameplay."
+        }
+      ]
     },
     {
       "id": "pf175-steam-rebajas",
