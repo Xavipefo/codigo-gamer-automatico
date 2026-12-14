@@ -67,6 +67,9 @@ def elegir_indice(fichas, texto, usadas, tema_id=""):
                 hardware=[i for i in nuevas if cubre(fichas[i],["ps5","consola"])]
                 if hardware:compatibles=hardware
             indices=compatibles or nuevas
+    if os.getenv("PF169_CURADO")=="1" and tema_id in leer(BASE/"multimedia/banco_curado_pf169.json")["temas"]:
+        nuevas=[i for i in indices if i not in usadas]
+        if nuevas:indices=nuevas
     if len(indices)>1 and usadas and usadas[-1] in indices:
         indices.remove(usadas[-1])
     if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision":
@@ -96,6 +99,9 @@ REQUISITOS={
 }
 
 def grupos(tema_id):
+    if os.getenv("PF169_CURADO")=="1":
+        c=leer(BASE/"multimedia/banco_curado_pf169.json")["temas"].get(tema_id)
+        if c:return c["grupos"]
     return REQUISITOS.get(normalizar_id(tema_id).removeprefix("pf-nav26-"),[])
 
 def cubre(ficha,grupo):
@@ -106,6 +112,9 @@ def cobertura(tema_id,fichas):
     return [g for g in grupos(tema_id) if not any(cubre(f,g) for f in fichas)]
 
 def exigir_cobertura(tema_id,fichas):
+    if os.getenv("PF169_CURADO")=="1":
+        c=leer(BASE/"multimedia/banco_curado_pf169.json")["temas"].get(tema_id)
+        if c and len(fichas)<c["minimo"]:raise RuntimeError("PF-169: banco por debajo del mínimo de imágenes distintas")
     if tema_id=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision" and len(fichas)<8:
         raise RuntimeError("PF-161: se necesitan al menos ocho imágenes distintas verificadas")
     if tema_id=="pf-nav26-ps-wrapup-pf154-revision" and os.getenv("PF167_WRAPUP_MANUAL")=="1" and len(fichas)<6:
