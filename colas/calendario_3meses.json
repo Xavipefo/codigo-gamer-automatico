@@ -1072,14 +1072,15 @@
     },
     {
       "fecha": "2026-12-18",
-      "hora": "21:00",
+      "hora": "22:00",
       "formato": "largo",
       "linea_editorial": "documental",
-      "tema_id": "pf-idea-l-015-1",
-      "titulo_editorial": "GTA VI a fondo: Grassrivers — mundo abierto y geografía jugable",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf-nav26-pf174-masseffect-decisiones-pf154-revision",
+      "titulo_editorial": "Mass Effect: por qué tus decisiones cambian toda la trilogía",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false,
-      "documental_profundo": false
+      "documental_profundo": false,
+      "tema_sustituido": "pf-idea-l-015-1"
     },
     {
       "fecha": "2026-12-18",
