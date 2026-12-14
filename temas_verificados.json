@@ -8736,8 +8736,8 @@
   {
     "id": "pf-nav26-ps-wrapup-pf154-revision",
     "titulo": "PlayStation Wrap-Up 2026: descubre tu año de juego",
-    "gancho": "¿Cuántas horas has jugado este año en PlayStation?",
-    "contexto": "Sony ha anunciado su resumen de 2026.",
+    "gancho": "¿Ya has visto tu PlayStation Wrap-Up de 2026?",
+    "contexto": "Está disponible para jugadores de PS5 y PS4.",
     "estado": "confirmado",
     "fecha_verificacion": "2026-12-11",
     "formatos": [
@@ -8747,15 +8747,15 @@
     "prioridad": 1,
     "hechos": [
       {
-        "texto": "El resumen muestra tus juegos y géneros más jugados, además del tiempo dedicado a partidas individuales y multijugador.",
+        "texto": "Descubre tus horas de juego, juegos favoritos y trofeos.",
         "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
       },
       {
-        "texto": "También recoge hitos de trofeos y el mando DualSense más utilizado.",
+        "texto": "Consulta tu actividad, el salón de la fama desde 2019 y tu mando DualSense preferido.",
         "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
       },
       {
-        "texto": "La experiencia seguirá actualizándose hasta el ocho de enero.",
+        "texto": "Puedes consultar tu resumen hasta el ocho de enero.",
         "fuente": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
       }
     ],
@@ -8763,7 +8763,7 @@
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
     "visuales_ilustrativos": false,
-    "descripcion_personalizada": "Noticia sobre PlayStation Wrap-Up 2026 con pantallas reales del resumen, referencias acreditadas y datos de ejemplo. Borrador privado; revisión visual y permisos pendientes. No publicar ni programar.",
+    "descripcion_personalizada": "Noticia sobre PlayStation Wrap-Up 2026. Incluye cuatro pantallas auténticas del ejemplo oficial de Sony en español, la cabecera de campaña y una fotografía oficial de PS5 como contexto. Las estadísticas pertenecen al ejemplo de Sony. Revisión privada visual y de derechos pendiente. No publicar ni programar.",
     "reemplaza_tema": "pf-nav26-ps-wrapup",
     "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
   },
