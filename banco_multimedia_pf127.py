@@ -69,7 +69,7 @@ REQUISITOS={
     "minecraft-hielo":[["hielo compacto","ladrillos de hielo"],["nieve","ladrillos de nieve"],["calcita"]],
     "minecraft-frostbite":[["frostbite"],["bolas de hielo"],["nieve en polvo","congelacion"]],
     "minecraft-guia-deep-freeze":[["cuevas de hielo"],["cristales de hielo"],["carambanos"],["frostbite"],["congelacion","armadura de cuero"],["calcita"],["tocadiscos"]],
-    "fortnite-infinite-armas-variedad":[["equipamiento","loadout","inventario","botin"],["armas infinite","infinite weapons"],["camaras infinite","cofres infinite","infinite vault","infinite chest","infinite tower"]],
+    "fortnite-infinite-armas-variedad":[["equipamiento","loadout","inventario","botin","invasion infinite","infinite invasion","infinite royale"],["armas infinite","infinite weapons"],["camaras infinite","cofres infinite","infinite vault","infinite chest","infinite tower","camaras","cofres","torres"]],
     "fortnite-infinite-armas":[["equipamiento","loadout"],["armas infinite"]],
     "fortnite-infinite":[["victoria","victory royale"],["equipamiento","loadout"],["armas infinite"],["vestibulo","racha"]],
     "fortnite-guia":[["victoria","victory royale"],["armas infinite"],["barrier bay"],["zonas seguras"],["primera persona"],["spritedeck"],["recompensas"],["vestibulo","racha"]],
