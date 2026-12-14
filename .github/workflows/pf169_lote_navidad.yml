@@ -1,0 +1,116 @@
+name: PF-169 - Lote ocho Shorts y documental Navidad con bancos previos
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf169_lote_navidad.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf169-lote-navidad
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      matriz: ${{ steps.lista.outputs.matriz }}
+      cantidad: ${{ steps.lista.outputs.cantidad }}
+    env:
+      PF169_CURADO: "1"
+      PF147_REVISION_PRIVADA: "1"
+      PF131_AUDITORIA: "0"
+      PF_ROCKSTAR_MEDIA: "1"
+      PF_TTS_PROVIDER: ""
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias de preflight
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Validar sintaxis y fuentes de los nueve temas
+        run: |
+          python -m py_compile *.py
+          python - <<'PY'
+          from pathlib import Path
+          from preparar_contenido import cargar_temas, comprobar_enlace
+          from preparar_lote_pf169 import config
+          from politica_titulares_pf138 import comprobar_produccion_ia
+          ids=set(config())|{"gta6-pf169-mapa-fisico-digital","gta6-pf169-fps-vs-cargas"}
+          temas={x["id"]:x for x in cargar_temas(Path("temas_verificados.json"))}
+          assert len(ids)==9
+          for i in sorted(ids):
+              t=temas[i]
+              assert all(comprobar_enlace(h["fuente"]) for h in t["hechos"])
+              comprobar_produccion_ia(i)
+              print("PF169_GUION_FUENTES",i)
+          PY
+      - name: Preparar y comprobar los siete bancos de imágenes ANTES de producir
+        run: python preparar_lote_pf169.py --todos --informe "$RUNNER_TEMP/pf169-informe-bancos.json"
+      - name: Informe descargable de preparación (solo metadatos y fuentes)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf169-validacion-bancos-${{ github.run_id }}
+          path: ${{ runner.temp }}/pf169-informe-bancos.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Restaurar catálogo oficial Rockstar ya existente
+        uses: actions/cache@v4
+        with:
+          path: .cache/rockstar
+          key: pixel-feroz-gta6-rockstar-screenshots-20261118-v2
+      - name: Verificar banco existente de GTA VI
+        run: |
+          python rockstar_media.py --preparar
+          python rockstar_extras.py --preparar
+          python rockstar_media.py --revision
+          for tema in gta6-pf169-mapa-fisico-digital gta6-pf169-fps-vs-cargas; do
+            python editorial.py --formato short --tema "$tema"
+            python preflight_visual_pf120.py --plan salida/plan.json
+          done
+      - name: Liberar lote sólo cuando todos los bancos estén preparados
+        id: lista
+        run: |
+          python - <<'PY'
+          import json,os
+          from preparar_lote_pf169 import config
+          h=json.load(open("historial_publicados.json"))
+          hechos={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado") in ("subido","publicado")}
+          orden=[
+              ("pf-nav26-xbox-gamepass-dic-seleccion-pf154-revision","short"),
+              ("pf-nav26-psplus-mensuales-pf154-revision","short"),
+              ("pf-nav26-psplus-catalogo-pf154-revision","short"),
+              ("pf-nav26-fortnite-crew-pf154-revision","short"),
+              ("pf-nav26-psportal-pf154-revision","short"),
+              ("pf-nav26-xbox-devkit-pf154-revision","short"),
+              ("gta6-pf169-mapa-fisico-digital","short"),
+              ("gta6-pf169-fps-vs-cargas","short"),
+              ("pf-nav26-suscripciones-guia-pf154-revision","largo"),
+          ]
+          items=[{"tema":t,"formato":f,"curado":t in config()} for t,f in orden if (t,f) not in hechos]
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("matriz="+json.dumps({"include":items},separators=(",",":"))+"\n")
+              out.write("cantidad="+str(len(items))+"\n")
+          print("PF169_LOTE_LIBERADO",len(items),"producciones; bancos comprobados")
+          PY
+  producir:
+    needs: preparar
+    if: ${{ needs.preparar.result == 'success' && needs.preparar.outputs.cantidad != '0' }}
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJSON(needs.preparar.outputs.matriz) }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: ${{ matrix.formato }}
+      tema: ${{ matrix.tema }}
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: ${{ matrix.curado }}
+    secrets: inherit
