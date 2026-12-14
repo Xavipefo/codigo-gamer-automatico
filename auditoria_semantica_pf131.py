@@ -60,6 +60,10 @@ def auditar(items,api_key=None,solicitar=None):
 def banco(plan,recursos,fichas):
     if len(recursos)!=len(fichas):
         raise RuntimeError("PF-131: fichas y archivos no coinciden")
+    if plan.get("tema_id")=="pf-nav26-fortnite-infinite-armas-variedad-pf154-revision":
+        from revision_multimedia_pf154 import contexto_ficha
+        items=[{"id":f"recurso-{i}-{j}","juego":f["juego"],"tipo":f["tipo_material"],"contexto":contexto_ficha(plan["tema_id"],etiqueta),"ruta":r[0]} for i,(r,f) in enumerate(zip(recursos,fichas)) for j,etiqueta in enumerate(f["etiquetas"])]
+        return auditar(items)
     items=[{"id":f"recurso-{i}","juego":f["juego"],"tipo":f["tipo_material"],"contexto":("Interfaz o material del resumen PlayStation Wrap-Up 2026; debe mostrar: " if "ps-wrapup" in plan.get("tema_id","") else "Debe mostrar: ")+", ".join(f["etiquetas"]),"ruta":r[0]} for i,(r,f) in enumerate(zip(recursos,fichas))]
     return auditar(items)
 
