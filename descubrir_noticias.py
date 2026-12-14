@@ -65,7 +65,7 @@ def noticias():
                     inicio=datetime.fromisoformat(oferta["startDate"].replace("Z","+00:00"))
                     fin=datetime.fromisoformat(oferta["endDate"].replace("Z","+00:00"))
                     if inicio<=ahora<fin and oferta.get("discountSetting",{}).get("discountPercentage")==0:
-                        resultados.append({"titulo":item["title"],"url":"https://store.epicgames.com/es-ES/free-games","origen":"Epic Games Store","tipo":"juego_gratuito","oferta_id":str(item["id"])+":"+inicio.isoformat(),"inicio_utc":inicio.isoformat(),"fin_utc":fin.isoformat(),"precio_original":precio.get("fmtPrice",{}).get("originalPrice"),"estado":"pendiente_verificacion_humana","detectado_utc":ahora.isoformat()})
+                        resultados.append({"titulo":item["title"],"url":"https://store.epicgames.com/es-ES/free-games","origen":"Epic Games Store","tipo":"juego_gratuito","linea_editorial":"extra","sin_horario_fijo":True,"publicacion_automatica":False,"generacion_automatica":False,"oferta_id":str(item["id"])+":"+inicio.isoformat(),"inicio_utc":inicio.isoformat(),"fin_utc":fin.isoformat(),"precio_original":precio.get("fmtPrice",{}).get("originalPrice"),"estado":"pendiente_verificacion_humana","detectado_utc":ahora.isoformat()})
     except (OSError,ValueError,KeyError,TypeError) as exc:
         print("Aviso: Epic no disponible:",type(exc).__name__)
     for origen,url in FUENTES.items():
