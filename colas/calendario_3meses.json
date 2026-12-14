@@ -1022,9 +1022,9 @@
       "hora": "19:00",
       "formato": "short",
       "linea_editorial": "general",
-      "tema_id": "pf-idea-s-018-01",
-      "titulo_editorial": "GTA VI: qué detalle destaca en Mount Kalaga",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf-nav26-pf171-tonyhawk-parques-pf154-revision",
+      "titulo_editorial": "Tony Hawk's Pro Skater 3 + 4: el regreso de los parques clásicos",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false
     },
     {
@@ -1065,9 +1065,9 @@
       "hora": "19:00",
       "formato": "short",
       "linea_editorial": "general",
-      "tema_id": "pf-idea-s-033-01",
-      "titulo_editorial": "GTA VI: el dato de las capturas de los personajes que merece comprobarse",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf-nav26-pf171-dragonball-personaje-pf154-revision",
+      "titulo_editorial": "Dragon Ball Xenoverse 2: crea tu personaje y cambia la historia",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false
     },
     {
@@ -1119,9 +1119,9 @@
       "hora": "19:00",
       "formato": "short",
       "linea_editorial": "general",
-      "tema_id": "pf-idea-s-034-01",
-      "titulo_editorial": "GTA VI: qué revela la luz de atardecer sobre Leonida",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf-nav26-pf171-amnesia-monstruo-pf154-revision",
+      "titulo_editorial": "Amnesia: The Bunker, el terror que reacciona a tus acciones",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false
     },
     {
@@ -1152,9 +1152,9 @@
       "hora": "19:00",
       "formato": "short",
       "linea_editorial": "general",
-      "tema_id": "pf-idea-s-048-01",
-      "titulo_editorial": "GTA VI: qué detalle destaca en el álbum de GTA VI",
-      "estado": "idea_pendiente_verificacion",
+      "tema_id": "pf-nav26-pf171-masseffect-trilogia-pf154-revision",
+      "titulo_editorial": "Mass Effect Legendary Edition: tres juegos en una sola aventura",
+      "estado": "tema_confirmado",
       "publicacion_automatica": false
     },
     {
@@ -3910,5 +3910,13 @@
       "estado": "idea_pendiente_verificacion",
       "publicacion_automatica": false
     }
-  ]
+  ],
+  "politica_epic": {
+    "modalidad": "contenido_extra_sin_horario",
+    "reservas_semanales": false,
+    "disparador": "oferta gratuita activa y confirmada por Epic Games Store",
+    "publicacion_automatica": false,
+    "generacion_automatica": false,
+    "nota": "Generar y publicar cuando la oferta esté activa y el vídeo revisado. No desplaza slots ordinarios. No publicar juegos misteriosos antes de su anuncio ni repetir oferta_id."
+  }
 }
