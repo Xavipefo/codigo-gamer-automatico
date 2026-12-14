@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import unicodedata
 import urllib.parse
