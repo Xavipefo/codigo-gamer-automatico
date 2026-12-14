@@ -24,7 +24,8 @@ def main():
             ok=(informe["tema"]==dato["tema_id"] and informe["video_sha256"]==huella
                 and bool(informe["resultados"]) and all(x.get("estado")=="apto_modelo" for x in informe["resultados"])
                 and (dato["formato"]!="largo" or len(informe.get("variantes_ab",[]))==3))
-            manual=(informe.get("estado")=="omitida_expresamente_para_revision_manual" and informe["tema"]==dato["tema_id"] and dato["tema_id"] in ("pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision") and informe["video_sha256"]==huella and dato["formato"]=="short" and not informe["resultados"])
+            from preparar_lote_pf169 import config
+            manual=(informe.get("estado")=="omitida_expresamente_para_revision_manual" and informe["tema"]==dato["tema_id"] and (dato["tema_id"] in config() or (dato["tema_id"] in ("pf-nav26-fortnite-infinite-armas-variedad-pf154-revision","pf-nav26-ps-wrapup-pf154-revision") and dato["formato"]=="short")) and informe["video_sha256"]==huella and not informe["resultados"])
             dato["auditoria_visual"]="pf131_aprobada" if ok else "revision_visual_manual_pendiente" if manual else "pendiente"
             dato["revision_humana_pendiente"]=True
         except (OSError,ValueError,KeyError,TypeError):
@@ -36,6 +37,10 @@ def main():
     from revision_privada_pf147 import es_piloto
     if es_piloto(dato["tema_id"]):
         dato["derechos_pendientes"]=True
+        dato["no_programar"]=True
+        dato["listas_estado"]="excluido_revision"
+    if dato["tema_id"].startswith("gta6-pf169-"):
+        dato["revision_humana_pendiente"]=True
         dato["no_programar"]=True
         dato["listas_estado"]="excluido_revision"
     historial=json.loads(HISTORIAL.read_text(encoding="utf-8")) if HISTORIAL.exists() else []
