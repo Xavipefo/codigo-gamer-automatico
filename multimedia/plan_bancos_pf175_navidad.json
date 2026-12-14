@@ -43,6 +43,16 @@
           "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
           "tag": "construccion nieve",
           "match": "snow brick|packed ice|build"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft",
+          "tag": "construccion nieve",
+          "match": "snow.covered|winter.village|holiday|snowglobe|christmas|clocktower|decorat|present"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
+          "tag": "construccion nieve",
+          "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
         }
       ],
       "minimo": 6,
@@ -69,12 +79,31 @@
           "url": "https://www.rockstargames.com/es/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
           "tag": "gta online navidad",
           "match": "holiday|festiv|snow|navidad|fiestas|monstrociti|yeti|gooch|snowman"
+        },
+        {
+          "url": "https://store.steampowered.com/news/app/271590/view/685272339021038545",
+          "tag": "gta online navidad",
+          "match": "holiday|festiv|snow|monstrociti|yeti|gooch|snowman"
         }
       ],
       "minimo": 6,
       "objetivo": 10,
       "fecha_editorial": "2026-12-22",
-      "nota": "Comprobar vigencia del anuncio antes de publicar; no usar GTA VI como sustituto."
+      "nota": "Comprobar vigencia del anuncio antes de publicar; no usar GTA VI como sustituto.",
+      "steam_news": {
+        "app": "271590",
+        "title": "Enjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti",
+        "tag": "gta online navidad",
+        "date": "2026-12-03"
+      },
+      "referencias_directas": [
+        {
+          "url": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/9k514815828547/db4ad648d155d12909ddf3395439b9dc425ab067.jpg",
+          "fuente": "https://www.rockstargames.com/newswire/article/9k514815828547/become-a-charter-member-of-the-vinewood-club-and-get-the-new-maibatsu",
+          "tag": "gta online navidad",
+          "descripcion": "MonstroCiti promocional anterior; sólo ilustrar el vehículo, no el evento 2026."
+        }
+      ]
     },
     {
       "id": "historia-gtavi-030",
@@ -114,10 +143,34 @@
           "url": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/",
           "tag": "decoracion",
           "match": "ornament|decorat|festiv|tree|holiday"
+        },
+        {
+          "url": "https://www.nintendo.com/en-gb/News/2021/December/Have-a-cosy-time-this-winter-in-Animal-Crossing-New-Horizons--2095038.html",
+          "tag": "decoracion",
+          "match": "festiv|ornament|decorat|winternews|tree|diy"
+        },
+        {
+          "url": "https://www.nintendo.com/es-es/Noticias/2021/diciembre/-Pasad-un-invierno-de-lo-mas-acogedor-en-Animal-Crossing-New-Horizons--2095038.html",
+          "tag": "decoracion",
+          "match": "festiv|ornament|decor|winternews|tree|diy"
         }
       ],
       "minimo": 6,
-      "objetivo": 10
+      "objetivo": 10,
+      "referencias_directas": [
+        {
+          "url": "https://i.blogs.es/eb08b2/animal-crossing-new-horizons-guia-navidad-04/1200_630.jpeg",
+          "fuente": "https://www.vidaextra.com/guias-y-trucos/animal-crossing-new-horizons-todos-proyectos-materiales-set-adornos-navidad",
+          "tag": "decoracion",
+          "descripcion": "Árbol decorado; captura de tercero, no autorizada."
+        },
+        {
+          "url": "https://images.p-nintendo.com/o/2020/12/5fe34891f118c4.jpg",
+          "fuente": "https://www.p-nintendo.com/news/il-neige-dans-animal-crossing-new-horizons-yetiti-le-bonhomme-de-neige-des-flocons-par-millions-et-une-avalanche-de-plans-de-bricolage-256255",
+          "tag": "decoracion",
+          "descripcion": "Árbol iluminado al aire libre; captura de tercero, no autorizada."
+        }
+      ]
     },
     {
       "id": "pf175-juegos-familia",
@@ -201,10 +254,39 @@
           "url": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/",
           "tag": "toy day",
           "match": "toy day|jingle|present|gift"
+        },
+        {
+          "url": "https://www.nintendo.com/en-gb/News/2021/December/Have-a-cosy-time-this-winter-in-Animal-Crossing-New-Horizons--2095038.html",
+          "tag": "toy day",
+          "match": "toy.?day|jingle|present|gift"
+        },
+        {
+          "url": "https://www.nintendo.com/es-es/Noticias/2021/diciembre/-Pasad-un-invierno-de-lo-mas-acogedor-en-Animal-Crossing-New-Horizons--2095038.html",
+          "tag": "toy day",
+          "match": "toy.?day|jingle|regalo"
+        },
+        {
+          "url": "https://www.nintendo.com/us/whatsnew/get-festive-with-custom-designs-for-ugly-holiday-sweaters/",
+          "tag": "toy day",
+          "match": "jingle|toy.?day|sweater"
         }
       ],
       "minimo": 6,
-      "objetivo": 10
+      "objetivo": 10,
+      "referencias_directas": [
+        {
+          "url": "https://www.gamerguides.com/assets/media/17/186/wrapping_paper2.jpg",
+          "fuente": "https://www.gamerguides.com/animal-crossing-new-horizons/guide/special-events/winter-events/toy-day",
+          "tag": "toy day",
+          "descripcion": "Jingle entrega receta de papel de regalo; captura de tercero, no autorizada."
+        },
+        {
+          "url": "https://images.nintendolife.com/37a3853bc3fa4/jingle-animal-crossing.large.jpg",
+          "fuente": "https://www.nintendolife.com/news/2021/01/got_animal_crossing_for_christmas_you_probably_missed_out_on_the_games_best_festive_moments",
+          "tag": "toy day",
+          "descripcion": "Jingle y saco mágico; captura de tercero, no autorizada."
+        }
+      ]
     },
     {
       "id": "pf175-reddead-navidad",
@@ -224,7 +306,21 @@
       "minimo": 6,
       "objetivo": 10,
       "fecha_editorial": "2026-12-24",
-      "nota": "Sólo imágenes Red Dead Online del evento; no GTA."
+      "nota": "Sólo imágenes Red Dead Online del evento; no GTA.",
+      "steam_news": {
+        "app": "1174180",
+        "title": "Celebrate the Holiday Season with A Merry Call to Arms in Red Dead Online",
+        "tag": "red dead navidad",
+        "date": "2026-12-01"
+      },
+      "referencias_directas": [
+        {
+          "url": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1440%2Car_16%3A9%2Cf_auto%2Cq_auto%2Cg_auto/shape/cover/sport/dataimagejpegbase649j4QAYRXhpZgAASUkqAAgAAAAAAAAAA-2773cd1fcd43180b280e49409199004a.jpg",
+          "fuente": "https://www.dbltap.com/posts/red-dead-online-has-a-new-horde-survival-game-mode-01fcv79s1c0s",
+          "tag": "red dead navidad",
+          "descripcion": "Referencia histórica de Call to Arms nevado; no atribuir a evento 2026."
+        }
+      ]
     },
     {
       "id": "historia-gtavi-032",
@@ -260,6 +356,16 @@
           "url": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
           "tag": "construccion nieve",
           "match": "snow brick|packed ice|build|castle|spruce"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft",
+          "tag": "construccion nieve",
+          "match": "snow.covered|winter.village|holiday|snowglobe|christmas|clocktower|decorat|present"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
+          "tag": "construccion nieve",
+          "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
         }
       ],
       "minimo": 6,
@@ -426,11 +532,32 @@
           "url": "https://www.fortnite.com/%401clutch/2235-1781-3653?lang=es-ES",
           "tag": "isla navidena",
           "match": "winter|festiv|chimenea|2235"
+        },
+        {
+          "url": "https://www.fortnite.com/%40stillwater/7101-8678-0550",
+          "tag": "isla navidena",
+          "match": "christmas|winter|festiv|tycoon|chalet|escape|island|image"
+        },
+        {
+          "url": "https://www.fortnite.com/%40wanda-mcu/3587-0769-0967?lang=en-US",
+          "tag": "isla navidena",
+          "match": "christmas|winter|festiv|tycoon|chalet|escape|island|image"
+        },
+        {
+          "url": "https://www.fortnite.com/%40thomadsen/1787-5771-2473?lang=en-US",
+          "tag": "isla navidena",
+          "match": "christmas|winter|festiv|tycoon|chalet|escape|island|image"
+        },
+        {
+          "url": "https://www.fortnite.com/%40conveastudios/4850-3089-5469",
+          "tag": "isla navidena",
+          "match": "christmas|winter|festiv|tycoon|chalet|escape|island|image"
         }
       ],
       "minimo": 6,
       "objetivo": 10,
-      "nota": "Miniaturas de islas son de sus creadores, permisos pendientes; verificar que los códigos siguen activos."
+      "nota": "Miniaturas de islas son de sus creadores, permisos pendientes; verificar que los códigos siguen activos.",
+      "paginas_islas_meta": true
     },
     {
       "id": "pf175-steam-rebajas",
@@ -455,6 +582,16 @@
           "url": "https://help.steampowered.com/es/faqs/view/4C10-B32A-137D-0945",
           "tag": "steam",
           "match": "steam|sale|rebaja"
+        },
+        {
+          "url": "https://store.steampowered.com/about/newstore",
+          "tag": "steam",
+          "match": "wishlist|discovery|store|search|filter"
+        },
+        {
+          "url": "https://partner.steamgames.com/doc/marketing/discounts/seasonalsales?language=english",
+          "tag": "steam",
+          "match": "winter|sale|wishlist"
         }
       ],
       "minimo": 6,
@@ -465,7 +602,25 @@
         "filtro por presupuesto",
         "ficha y requisitos del juego"
       ],
-      "nota": "No inventar descuentos o precios antes del 17; capturas de la tienda real cuando empiece la rebaja."
+      "nota": "No inventar descuentos o precios antes del 17; capturas de la tienda real cuando empiece la rebaja.",
+      "capturas_web": [
+        {
+          "url": "https://store.steampowered.com/search/?specials=1&l=spanish",
+          "descripcion": "Ofertas actuales, no la rebaja de invierno 2026"
+        },
+        {
+          "url": "https://store.steampowered.com/search/?maxprice=10&l=spanish",
+          "descripcion": "Filtro de precio actual, sin prometer descuento navideño"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1426210/?l=spanish",
+          "descripcion": "Ficha de juego, ejemplo de requisitos y lista de deseados"
+        },
+        {
+          "url": "https://store.steampowered.com/about/newstore?l=english",
+          "descripcion": "Información de descubrimiento y lista de deseados"
+        }
+      ]
     }
   ]
 }
