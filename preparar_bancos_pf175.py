@@ -162,6 +162,9 @@ def capturas_web(t):
                     page.evaluate("(y)=>window.scrollTo(0,y)",offset)
                     page.wait_for_timeout(400)
                     data=page.screenshot(type="png")
+                    if os.getenv("PF179_INVENTARIO_DIR"):
+                        from preparar_navidad_pf179 import congelar
+                        congelar(data)
                     with Image.open(io.BytesIO(data)) as im:
                         w,h=im.size;mini=im.convert("RGB").resize((64,64))
                     f=ficha(s["url"],s["url"],s.get("tag","steam"),s["descripcion"],"captura de web pública; no gameplay")
@@ -180,6 +183,9 @@ def descargar(f):
             if min(im.size)<400 or im.width*im.height>24_000_000:return None
             w,h=im.size;im.verify()
         with Image.open(io.BytesIO(data)) as im: mini=im.convert("RGB").resize((64,64))
+        if os.getenv("PF179_INVENTARIO_DIR"):
+            from preparar_navidad_pf179 import congelar
+            congelar(data)
         return {**f,"sha256":hashlib.sha256(data).hexdigest(),"ancho":w,"alto":h,"bytes":len(data)},mini
     except (OSError,ValueError,TypeError,KeyError) as e:
         print("PF175_DESCARGA",f["url"][:180],type(e).__name__,flush=True)
