@@ -89,6 +89,37 @@ def steam(s):
         if "/"+app+"/" in p.path and "ss_" in p.path:
             out.append(ficha(u,"https://store.steampowered.com/app/"+app+"/",s["tag"],"captura de la ficha oficial del juego","captura promocional"))
     return out[:10]
+def rockstar_publico(p):
+    """Recuperar imágenes del anuncio exacto, si la página pública las muestra.
+    No reutilizar imágenes de otras noticias ni saltar controles de acceso.
+    """
+    from playwright.sync_api import sync_playwright
+    q=seguro(p["url"])
+    m=re.search(r"/article/([a-z0-9]+)/",q.path)
+    if not m:return []
+    post=m.group(1)
+    out={}
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True)
+        page=browser.new_page(viewport={"width":1440,"height":960})
+        try:
+            response=page.goto(p["url"],wait_until="domcontentloaded",timeout=35000)
+            if response is None or response.status>=400:return []
+            page.wait_for_timeout(2000)
+            raw=html.unescape(page.content()).replace(r"\/","/").replace(r"\u002F","/")
+            urls=re.findall(r'https://[^"\s<>\\]+?\.(?:jpg|jpeg|png|webp)(?:\?[^"\s<>\\]*)?',raw,re.I)
+            for u in urls:
+                try:v=seguro_sin_dns(u)
+                except ValueError:continue
+                if v.hostname!="media-rockstargames-com.akamaized.net":continue
+                if "/posts/"+post+"/" not in v.path:continue
+                out.setdefault(v.path,ficha(u,p["url"],p["tag"],"imagen del anuncio exacto de Rockstar; revisar sujeto","referencia promocional oficial"))
+        except Exception as e:
+            print("PF177_ROCKSTAR",post,type(e).__name__,flush=True)
+        finally:
+            browser.close()
+    return list(out.values())[:24]
+
 def noticias_steam(s):
     # Consultar el anuncio de editor exacto, no una colección de noticias antiguas.
     from datetime import datetime,timezone
@@ -172,6 +203,11 @@ def preparar(t,prev):
     for p in t["pages"]:
         try:candidatos.extend(pagina({**p,"meta_oficial_isla":t.get("paginas_islas_meta") and p["tag"]=="isla navidena"}))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"fuente":p["url"],"error":type(e).__name__})
+    if t["id"] in ("pf175-gta-online-fiestas","pf175-reddead-navidad"):
+        oficiales=[p for p in t["pages"] if "rockstargames.com" in urllib.parse.urlsplit(p["url"]).hostname and "/article/" in p["url"]]
+        for p in oficiales[:1]:
+            try:candidatos.extend(rockstar_publico(p))
+            except (OSError,ValueError,TypeError) as e:errors.append({"fuente":p["url"],"error":type(e).__name__})
     for s in t.get("steam_apps",[]):
         try:candidatos.extend(steam(s))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"juego":s["tag"],"error":type(e).__name__})
