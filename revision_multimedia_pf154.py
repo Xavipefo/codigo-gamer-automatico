@@ -15,7 +15,8 @@ BASE=Path(__file__).resolve().parent
 TEMAS=frozenset("pf-nav26-"+x+SUFIJO for x in (
     "fortnite-infinite","fortnite-infinite-armas","fortnite-infinite-armas-variedad","fortnite-crew","ps-wrapup","psplus-mensuales",
     "psplus-catalogo","psportal","xbox-gamepass-dic-sin-ddlc","xbox-gamepass-dic-seleccion","xbox-devkit",
-    "minecraft-guia-deep-freeze","fortnite-guia","suscripciones-guia"))
+    "minecraft-guia-deep-freeze","fortnite-guia","suscripciones-guia",
+    "pf171-tonyhawk-parques","pf171-dragonball-personaje","pf171-amnesia-monstruo","pf171-masseffect-trilogia"))
 EPIC={"cdn1.unrealengine.com","images.contentstack.io","portals.fortnite.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com",
       "cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com",
       "cdn.fortnite-api.com"}
