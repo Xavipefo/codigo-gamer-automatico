@@ -1730,5 +1730,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "ua2zYTzQ2Vk",
+    "url": "https://www.youtube.com/watch?v=ua2zYTzQ2Vk",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-xbox-gamepass-dic-seleccion-pf154-revision",
+    "formato": "short",
+    "fecha": "2026-12-14T17:26:11.884439+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
