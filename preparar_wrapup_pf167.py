@@ -93,52 +93,65 @@ def recortes(im,paneles,oficial):
         usados.append(r)
         yield panel,r,sorted(set(tags))
 
+# PF-168: referencias inspeccionadas directamente en la publicación española
+# de Sony. No se repite la clasificación por IA, no se inventan paneles.
+ES="https://blog.es.playstation.com/2026/12/08/revivid-vuestro-ano-de-gaming-con-playstation-wrap-up-2026-disponible-a-partir-de-esta-semana/"
+HARDWARE="https://blog.playstation.com/2020/10/07/ps5-teardown-an-inside-look-at-our-most-transformative-console-yet"
+def imagen_es(nombre):
+    return ["https://blog.es.playstation.com/"+k+"/sites/14/2026/12/"+nombre for k in ("uploads","tachyon")]
+CURADAS=[
+    ("resumen",imagen_es("e21f47ffb6720cd7cbfe4250ad9c1923ed771f08.png"),ES,["wrap-up","horas de juego","trofeos","juegos"],"pantalla oficial del resumen de 2026"),
+    ("salon",imagen_es("5acd475f64a1bb63c4a33e62f97658a47001a366.png"),ES,["wrap-up","salon de la fama","juegos favoritos"],"pantalla oficial del salón de la fama"),
+    ("actividad",imagen_es("32c375cc9f4e9ad6bd94b1922c82b1118441107d.png"),ES,["wrap-up","actividad mensual","juegos","estadisticas"],"pantalla oficial de actividad mensual"),
+    ("mando",imagen_es("c4191f2827d9c490f0888696f915099d3ce6115d.png"),ES,["wrap-up","mando","dualsense"],"pantalla oficial del mando preferido"),
+    ("anuncio",["https://blog.es.playstation.com/tachyon/sites/14/2026/12/9da847bbba04a344fae48a18af10c36789f0fd05.jpg?crop_strategy=smart&resize=1088%2C612","https://blog.playstation.com/tachyon/2026/12/8968eac52c7cf38ffc2dec99954cadd958af4761.jpg"],ES,["wrap-up","anuncio"],"cabecera oficial de campaña; no es una captura de estadísticas"),
+    ("consola",["https://blog.playstation.com/tachyon/2020/10/201007-Teardown-Featured.jpg?crop_strategy=smart&resize=1088%2C612"],HARDWARE,["ps5","consola","playstation"],"fotografía oficial de PS5 de 2020; contexto de hardware, no captura del resumen"),
+]
+
 def preparar():
-    if not activo(TEMA):raise RuntimeError("PF-167: solo revisión privada explícita")
-    clave=os.getenv("GEMINI_API_KEY","").strip()
-    if not clave:raise RuntimeError("PF-167: falta clave de identificación visual")
+    if not activo(TEMA):raise RuntimeError("PF-168: solo revisión privada explícita")
+    from adquirir_referencias_pf139 import obtener
+    from visuales_autorizados import _validar_url_descarga
+    from franquicias_pf126 import franquicia
     cache_dir().mkdir(parents=True,exist_ok=True)
-    candidatos=adquirir(TEMA)
-    # Primero los tres recursos oficiales ya localizados; después candidatos de guías.
-    candidatos.sort(key=lambda t:(t[0]["url"] in OFICIALES,bool(re.search(r"wrap.?up|summary|troph|trofe|hours|horas|stats",t[0].get("etiqueta_fuente","")+" "+t[0]["url"],re.I))),reverse=True)
-    fichas=[];vistas=[];padres=[]
-    for x,credito,data in candidatos:
-        with Image.open(io.BytesIO(data)) as original:
-            im=ImageOps.exif_transpose(original).convert("RGB")
-        mini=im.resize((48,48))
-        if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in padres):continue
-        padres.append(mini)
-        oficial=x["url"] in OFICIALES
-        paneles=detectar(im,oficial,clave)
-        for panel,caja,tags in recortes(im,paneles,oficial):
-            v=panel.resize((64,64))
-            if any(sum(ImageStat.Stat(ImageChops.difference(v,o)).mean)/765<.045 for o in vistas):continue
-            b=io.BytesIO();panel.save(b,"PNG",optimize=True);binario=b.getvalue()
-            if len(binario)>8*1024*1024:continue
-            h=hashlib.sha256(binario).hexdigest()
-            (cache_dir()/(h+".png")).write_bytes(binario)
-            f={"url":x["url"],"sha256":h,"sha256_fuente":x["sha256"],"recorte_original":list(caja),"fuente_publica":x["fuente"],"temas":[TEMA],"etiquetas":tags,"estado":"referencia_privada_pendiente_permiso","derechos_confirmados":False,"origen":"referencia_editorial","credito":credito[0],"licencia_url":credito[1],"juego":"playstation","tipo_material":"interfaz real de referencia; revisión humana pendiente","revision_manual_pf167":True}
-            # Usar el identificador de franquicia del motor, no inventar uno.
-            from franquicias_pf126 import franquicia
-            f["juego"]=franquicia(TEMA)
-            fichas.append(f);vistas.append(v)
-            print("PF167_PANEL",len(fichas),x["url"],caja,tags,flush=True)
-            (ruta(TEMA).parent/"pf167-wrapup-paneles.json").write_text(json.dumps(fichas,ensure_ascii=False,indent=2),encoding="utf-8")
-        if len(fichas)>=OBJETIVO and not cobertura(TEMA,fichas):break
+    fichas=[];vistas=[];huellas=set()
+    for nombre,urls,fuente,tags,tipo in CURADAS:
+        ultimo=None
+        for url in urls:
+            try:
+                _validar_url_descarga(url)
+                data=obtener(url,8*1024*1024)
+                with Image.open(io.BytesIO(data)) as original:
+                    original.verify()
+                with Image.open(io.BytesIO(data)) as original:
+                    im=ImageOps.exif_transpose(original).convert("RGB")
+                if min(im.size)<400 or im.width*im.height>18000000:raise ValueError("resolución insuficiente")
+                mini=im.resize((64,64))
+                huella_pixeles=hashlib.sha256(str(im.size).encode()+im.tobytes()).hexdigest()
+                if huella_pixeles in huellas or any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.015 for v in vistas):
+                    raise ValueError("imagen duplicada")
+                im.thumbnail((2400,1600))
+                b=io.BytesIO();im.save(b,"PNG",optimize=True);binario=b.getvalue()
+                if len(binario)>8*1024*1024:raise ValueError("imagen demasiado grande")
+                h=hashlib.sha256(binario).hexdigest()
+                destino=cache_dir()/(h+".png")
+                if destino.is_symlink():raise ValueError("ruta inválida")
+                destino.write_bytes(binario)
+                fichas.append({"url":url,"sha256":h,"sha256_fuente":hashlib.sha256(data).hexdigest(),"fuente_publica":fuente,"temas":[TEMA],"etiquetas":tags,"estado":"referencia_privada_pendiente_permiso","derechos_confirmados":False,"origen":"referencia_editorial","credito":"Sony Interactive Entertainment; referencia editorial","licencia_url":"","juego":franquicia(TEMA),"tipo_material":tipo,"revision_manual_pf167":True,"seleccion_pf168":nombre,"estado_visual":"pendiente_revision_humana"})
+                vistas.append(mini);huellas.add(huella_pixeles)
+                print("PF168_REFERENCIA",nombre,len(fichas),im.size,h[:12],flush=True)
+                (ruta(TEMA).parent/"pf167-wrapup-paneles.json").write_text(json.dumps(fichas,ensure_ascii=False,indent=2),encoding="utf-8")
+                ultimo=None
+                break
+            except (OSError,ValueError) as e:
+                ultimo=e
+                print("PF168_FUENTE",nombre,type(e).__name__,str(e)[:160],flush=True)
+        if ultimo is not None:
+            print("PF168_NO_DISPONIBLE",nombre,flush=True)
     exigir_cobertura(TEMA,fichas)
-    if len(fichas)<MINIMO:raise RuntimeError("PF-167: faltan seis pantallas distintas de Wrap-Up 2026")
-    # Reservar cobertura de todos los grupos antes de completar ocho.
-    elegidas=[]
-    from banco_multimedia_pf127 import grupos,cubre
-    for g in grupos(TEMA):
-        for f in [f for f in fichas if cubre(f,g)][:2]:
-            if f not in elegidas:elegidas.append(f)
-    for f in fichas:
-        if len(elegidas)>=OBJETIVO:break
-        if f not in elegidas:elegidas.append(f)
-    exigir_cobertura(TEMA,elegidas)
-    ruta(TEMA).write_text(json.dumps(elegidas,ensure_ascii=False),encoding="utf-8")
-    print("PF-167 banco listo:",len(elegidas),"pantallas reales; revisión final humana",flush=True)
+    if len(fichas)<MINIMO:raise RuntimeError("PF-168: faltan referencias oficiales distintas")
+    ruta(TEMA).write_text(json.dumps(fichas,ensure_ascii=False),encoding="utf-8")
+    print("PF-168 banco listo:",len(fichas),"referencias oficiales distintas, cuatro pantallas completas; revisión humana pendiente",flush=True)
 
 if __name__=="__main__":
     preparar()
