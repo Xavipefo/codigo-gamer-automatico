@@ -205,7 +205,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python revision_multimedia_pf154.py "$TEMA"
 
-      - name: PF-167 - Preparar pantallas reales del Wrap-Up 2026
+      - name: PF-168 - Descargar referencias oficiales seleccionadas del Wrap-Up 2026
         if: ${{ inputs.revision_manual_pf167 }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
