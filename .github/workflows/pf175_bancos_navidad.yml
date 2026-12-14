@@ -1,0 +1,52 @@
+name: PF-175 - Preparar bancos multimedia Navidad 22-26 sin generar
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf175_bancos_navidad.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pf175-preparacion-navidad
+  cancel-in-progress: false
+jobs:
+  bancos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validar plan y preparar dependencias
+        run: |
+          python -m pip install --disable-pip-version-check "Pillow==11.3.0"
+          python -m py_compile preparar_bancos_pf175.py
+          python - <<'PY'
+          import json
+          p=json.load(open("multimedia/plan_bancos_pf175_navidad.json"))
+          t=p["temas"]
+          assert len(t)==17 and len({x["id"] for x in t})==17
+          assert sum(x.get("tipo")=="rockstar_historia" for x in t)==5
+          assert not p["produccion_automatica"] and not p["publicacion_automatica"]
+          PY
+      - uses: actions/cache@v4
+        with:
+          path: .cache/rockstar
+          key: pixel-feroz-gta6-rockstar-screenshots-20261118-v2
+      - name: Recuperar banco oficial existente GTA VI
+        run: |
+          python rockstar_media.py --preparar
+          python rockstar_extras.py --preparar
+      - name: Descargar, validar y seleccionar imágenes por Short
+        run: python preparar_bancos_pf175.py --informe "$RUNNER_TEMP/pf175/informe.json"
+      - name: Conservar inventario de referencias y bloqueos (sin binarios)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf175-inventario-multimedia-${{ github.run_id }}
+          path: ${{ runner.temp }}/pf175/informe.json
+          retention-days: 30
+          if-no-files-found: warn
