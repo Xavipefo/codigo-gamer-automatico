@@ -7867,15 +7867,15 @@
     "prioridad": 1,
     "hechos": [
       {
-        "texto": "Los desarrolladores pueden activar una consola comercial Xbox como equipo de desarrollo.",
+        "texto": "Los desarrolladores inscritos en ID de Xbox pueden activar una consola comercial como equipo de desarrollo.",
         "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
       },
       {
-        "texto": "Esto permite comenzar a construir y probar juegos sin solicitar primero hardware específico.",
+        "texto": "Así pueden construir y probar juegos sin pedir primero hardware específico.",
         "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
       },
       {
-        "texto": "También se ha anunciado la opción de entregar sombreadores precompilados a usuarios de Xbox en PC.",
+        "texto": "Microsoft también presenta herramientas para pruebas y entrega de sombreadores precompilados en Xbox para PC.",
         "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
       }
     ],
@@ -8727,11 +8727,11 @@
     "texto_miniatura": "CREW CAMBIA",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Versión revisada con capturas del videojuego y narración original. Contenido independiente de Píxel Feroz; no oficial ni asociado a los titulares. Fuentes y créditos visuales incluidos.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "visual_editorial": "recompensas",
     "reemplaza_tema": "pf-nav26-fortnite-crew",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
     "id": "pf-nav26-ps-wrapup-pf154-revision",
@@ -8796,11 +8796,11 @@
     "texto_miniatura": "3 JUEGOS PS PLUS",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "visual_editorial": "biblioteca",
     "reemplaza_tema": "pf-nav26-psplus-mensuales",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
     "id": "pf-nav26-psplus-catalogo-pf154-revision",
@@ -8813,29 +8813,29 @@
     "prioridad": 1,
     "publicacion_automatica": false,
     "gancho": "Astro Bot encabeza una nueva selección del catálogo de PlayStation Plus.",
-    "contexto": "Sony anunció las incorporaciones el nueve de diciembre.",
+    "contexto": "Sony anunció las novedades el nueve de diciembre.",
     "hechos": [
       {
-        "texto": "La lista anunciada incluye Astro Bot y Mass Effect Legendary Edition.",
+        "texto": "Astro Bot llega a Extra y Premium el quince de diciembre en PS5.",
         "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
       },
       {
-        "texto": "Dynasty Warriors: Origins también figura entre las incorporaciones anunciadas.",
+        "texto": "Mass Effect Legendary Edition y Dynasty Warriors Origins también se incorporan al catálogo.",
         "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
       },
       {
-        "texto": "Comprueba qué juegos corresponden a tu modalidad de suscripción antes de descargarlos.",
+        "texto": "Comprueba el catálogo de tu región y modalidad antes de descargar.",
         "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
       }
     ],
     "texto_miniatura": "ASTRO BOT Y MÁS",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "visual_editorial": "biblioteca",
     "reemplaza_tema": "pf-nav26-psplus-catalogo",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
     "id": "pf-nav26-psportal-pf154-revision",
@@ -8861,22 +8861,26 @@
       {
         "texto": "La actualización también incluye un menú rápido rediseñado.",
         "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
+      },
+      {
+        "texto": "La actualización amplía las opciones de accesibilidad y permite solicitar más tiempo de juego.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
       }
     ],
     "texto_miniatura": "PORTAL SE ACTUALIZA",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "visual_editorial": "nube",
     "reemplaza_tema": "pf-nav26-psportal",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
     "id": "pf-nav26-xbox-gamepass-dic-sin-ddlc-pf154-revision",
-    "titulo": "Game Pass: tres novedades de diciembre en Xbox",
-    "gancho": "Xbox anunció nuevas incorporaciones y un paquete para cerrar el año.",
-    "contexto": "Selección parcial del anuncio oficial del uno de diciembre.",
+    "titulo": "Game Pass: nuevos juegos de diciembre",
+    "gancho": "Tres juegos y una recompensa llegan a Game Pass en diciembre.",
+    "contexto": "Comprueba la plataforma y el nivel de Game Pass de cada título.",
     "estado": "confirmado",
     "fecha_verificacion": "2026-12-11",
     "formatos": [
@@ -8886,25 +8890,25 @@
     "prioridad": 1,
     "hechos": [
       {
-        "texto": "Entre los títulos anunciados figuran There Are No Ghosts at the Grand y Schedule I.",
+        "texto": "There Are No Ghosts at the Grand llegó a PC el nueve de diciembre como acceso anticipado, y Schedule I el día diez.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
       {
-        "texto": "El anuncio incluye un paquete de World of Tanks Heat para Xbox Series y PC desde el dos de diciembre.",
+        "texto": "Doki Doki Literature Club Plus llega el quince de diciembre.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       },
       {
-        "texto": "Consulta el catálogo y tu modalidad de suscripción antes de instalar.",
+        "texto": "World of Tanks Heat ofrece un paquete de ventajas, no una nueva incorporación al catálogo.",
         "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
       }
     ],
     "texto_miniatura": "NOVEDADES GAME PASS",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Selección parcial de novedades de Xbox Game Pass: There Are No Ghosts at the Grand, Schedule I y el paquete de World of Tanks Heat. Borrador privado para revisión de imágenes y derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "reemplaza_tema": "pf-nav26-xbox-gamepass-dic",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
   },
   {
     "id": "pf-nav26-minecraft-guia-deep-freeze-pf154-revision",
@@ -9043,7 +9047,7 @@
   },
   {
     "id": "pf-nav26-suscripciones-guia-pf154-revision",
-    "titulo": "Qué jugar estas navidades: guía de PlayStation Plus y Xbox",
+    "titulo": "Qué jugar estas navidades: guía de PlayStation Plus y Game Pass",
     "estado": "confirmado",
     "fecha_verificacion": "2026-12-10",
     "formatos": [
@@ -9051,57 +9055,82 @@
     ],
     "prioridad": 1,
     "publicacion_automatica": false,
-    "gancho": "Antes de comprar más juegos, comprueba qué opciones tienes ya en tu biblioteca o suscripción.",
-    "contexto": "Una guía práctica para distinguir catálogo, juegos mensuales y licencias compatibles.",
+    "gancho": "Antes de comprar más juegos, descubre qué puedes jugar estas navidades con tu suscripción.",
+    "contexto": "Guía editorial de las novedades anunciadas en diciembre para PlayStation Plus y Game Pass, con imágenes oficiales de los juegos.",
     "hechos": [
       {
-        "texto": "Sony anunció tres juegos mensuales de diciembre: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker.",
+        "texto": "Tony Hawk’s Pro Skater 3+4 y Dragon Ball Xenoverse 2 forman parte de la selección.",
         "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
       },
       {
-        "texto": "El plazo de los juegos mensuales anunciado por Sony termina el cuatro de enero.",
+        "texto": "Amnesia: The Bunker completa el trío de juegos mensuales.",
         "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
       },
       {
-        "texto": "Astro Bot, Mass Effect Legendary Edition y Dynasty Warriors: Origins aparecen en el anuncio del catálogo de diciembre.",
+        "texto": "El plazo anunciado va del primero de diciembre al cuatro de enero.",
+        "fuente": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker"
+      },
+      {
+        "texto": "Astro Bot llega a Extra y Premium el quince de diciembre en PS5.",
         "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
       },
       {
-        "texto": "PlayStation Portal admite streaming de juegos compatibles para cuentas infantiles con Premium, sujeto a controles parentales.",
+        "texto": "Mass Effect Legendary Edition y Dynasty Warriors Origins también se incorporan al catálogo.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "Comprueba el catálogo de tu región y modalidad antes de descargar.",
+        "fuente": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      },
+      {
+        "texto": "There Are No Ghosts at the Grand llegó a PC el nueve de diciembre como acceso anticipado, y Schedule I el día diez.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "Doki Doki Literature Club Plus llega el quince de diciembre.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "World of Tanks Heat ofrece un paquete de ventajas, no una nueva incorporación al catálogo.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      },
+      {
+        "texto": "Las cuentas infantiles con PlayStation Plus Premium pueden usar streaming de juegos compatibles de PS5.",
         "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
       },
       {
-        "texto": "Xbox anunció en abril más de mil quinientos títulos compatibles con Xbox Play Anywhere.",
-        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
+        "texto": "Los controles parentales siguen gestionándose con PlayStation Family.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
       },
       {
-        "texto": "Los juegos Xbox Play Anywhere adquiridos permiten alternar entre consola, PC y dispositivos compatibles sin otro coste por la copia.",
-        "fuente": "https://news.xbox.com/en-us/2026/04/30/april-xbox-update-2026/"
-      },
-      {
-        "texto": "Xbox anunció en julio la extensión de compatibilidad hacia PC y dispositivos portátiles para determinados juegos clásicos.",
-        "fuente": "https://news.xbox.com/en-us/2026/07/22/xbox-backward-compatibility-on-pc/"
+        "texto": "La actualización también incluye un menú rápido rediseñado.",
+        "fuente": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more"
       }
     ],
     "texto_miniatura": "QUÉ JUGAR EN NAVIDAD",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Análisis editorial en español a partir de los anuncios enlazados. Los gráficos son ilustraciones explicativas propias, no capturas ni gameplay. Consulta las condiciones vigentes en la fuente oficial.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
     "visual_editorial": "biblioteca",
     "esquema_largo": [
-      "Diferencias entre reclamar, comprar y acceder por suscripción",
-      "Tres juegos mensuales de PlayStation Plus",
-      "Cómo distinguir catálogo de juegos mensuales",
-      "Qué comprobar antes de descargar un juego de catálogo",
-      "PlayStation Portal: qué significa juego en la nube",
-      "Xbox Play Anywhere y dispositivos compatibles",
-      "Retrocompatibilidad: comprobar cada título",
-      "Cómo elegir según biblioteca, gustos y tiempo disponible"
+      "Cómo distinguir juegos mensuales de catálogo y suscripción",
+      "Tony Hawk's Pro Skater 3+4 y Dragon Ball Xenoverse 2",
+      "Amnesia The Bunker y fecha de reclamación",
+      "Astro Bot: catálogo Extra y Premium",
+      "Mass Effect Legendary Edition y Dynasty Warriors Origins",
+      "Game Pass: There Are No Ghosts at the Grand y Schedule I",
+      "Doki Doki Literature Club Plus y ventajas de World of Tanks Heat",
+      "PlayStation Portal, restricciones y cómo elegir los juegos de Navidad"
     ],
     "documental_profundo": false,
     "reemplaza_tema": "pf-nav26-suscripciones-guia",
-    "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria.",
+    "miniatura_opciones": [
+      "QUÉ JUGAR EN NAVIDAD",
+      "PS PLUS VS GAME PASS",
+      "JUEGOS DE DICIEMBRE"
+    ]
   },
   {
     "id": "pf-nav26-fortnite-infinite-pf157-editorial",
@@ -9313,5 +9342,121 @@
     "visual_editorial": "racha",
     "reemplaza_tema": "pf-nav26-fortnite-infinite-armas-pf154-revision",
     "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
+  },
+  {
+    "id": "pf-nav26-xbox-devkit-pf154-revision",
+    "titulo": "Xbox facilita crear juegos desde una consola comercial",
+    "gancho": "Xbox quiere facilitar que más equipos desarrollen videojuegos.",
+    "contexto": "Microsoft anunció cambios para desarrolladores el dos de diciembre.",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-11",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "prioridad": 1,
+    "hechos": [
+      {
+        "texto": "Los desarrolladores inscritos en ID de Xbox pueden activar una consola comercial como equipo de desarrollo.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "Así pueden construir y probar juegos sin pedir primero hardware específico.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      },
+      {
+        "texto": "Microsoft también presenta herramientas para pruebas y entrega de sombreadores precompilados en Xbox para PC.",
+        "fuente": "https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/"
+      }
+    ],
+    "texto_miniatura": "CREA EN XBOX",
+    "portada_paleta": "fucsia",
+    "visuales_preferidos": [],
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Referencias reales del material oficial de los juegos, servicios o documentación técnica indicada. No son gameplay propio ni mediciones propias. Borrador privado: revisión visual y derechos pendientes; no publicar ni programar.",
+    "reemplaza_tema": "pf-nav26-xbox-devkit",
+    "nota_derechos": "Material de referencia con permisos pendientes; revisión humana obligatoria."
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "gta6-pf169-mapa-fisico-digital",
+    "titulo": "GTA VI: el mapa descargable y el mapa físico anunciado",
+    "gancho": "Rockstar anunció materiales cartográficos en más de un formato.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar presentó un mapa de Leonida y el póster oficial descargables, y anunció una futura versión física de doble cara.",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
+      {
+        "texto": "La web oficial de GTA VI permite acceder a contenido y materiales descargables publicados por Rockstar",
+        "fuente": "https://www.rockstargames.com/VI"
+      },
+      {
+        "texto": "El mapa oficial y las capturas de Rockstar no equivalen a una confirmación de rutas, secretos o ubicaciones de coleccionables",
+        "fuente": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      }
+    ],
+    "texto_miniatura": "DOS FORMATOS",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "cian",
+    "prioridad": 615,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar. Nueva versión privada de revisión.",
+    "reemplaza_tema": "pf117-mapa-fisico-digital"
+  },
+  {
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-11-30",
+    "formatos": [
+      "short"
+    ],
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "titulo_no_enganoso": true,
+    "tema_especial": "gta6_2026",
+    "nota_derechos": "Material promocional oficial ilustrativo; no presentar imágenes como capturas del ajuste o emisora si no lo son. No reproducir canciones protegidas. Revisar antes de hacer público.",
+    "id": "gta6-pf169-fps-vs-cargas",
+    "titulo": "GTA VI: los FPS y los tiempos de carga no son lo mismo",
+    "gancho": "La velocidad al cargar una escena no equivale a su fluidez.",
+    "contexto": "Enfoque temático del catálogo previamente documentado; distinguir las características anunciadas de una prueba de juego propia. Material promocional ilustrativo, sin afirmar que representa un menú, vehículo, lugar o actuación concreta.",
+    "hechos": [
+      {
+        "texto": "Rockstar apunta a 30 fotogramas por segundo para GTA VI en PS5 y Xbox Series X y S",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "La compañía ha informado de mejoras de tiempos de carga en PlayStation 5",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      },
+      {
+        "texto": "Rockstar ha comunicado mejoras de claridad de imagen con PSSR para PlayStation 5 Pro",
+        "fuente": "https://www.rockstargames.com/newswire/article/89834o94713o21/pre-load-grand-theft-auto-vi-now"
+      }
+    ],
+    "texto_miniatura": "CARGA NO ES FPS",
+    "visuales_preferidos": [
+      "vice",
+      "duo",
+      "artwork"
+    ],
+    "portada_categoria": "artwork",
+    "portada_paleta": "fucsia",
+    "prioridad": 611,
+    "descripcion_personalizada": "Información del catálogo de fuentes oficiales de Rockstar. Material promocional ilustrativo; revisar antes de publicar. Nueva versión privada de revisión.",
+    "reemplaza_tema": "pf117-fps-vs-cargas"
   }
 ]
