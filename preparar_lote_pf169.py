@@ -12,6 +12,8 @@ BASE=Path(__file__).resolve().parent
 CONFIG=BASE/"multimedia/banco_curado_pf169.json"
 def config():
     archivo = CONFIG.with_name("banco_curado_pf171.json") if os.getenv("PF171_CURADO")=="1" else CONFIG
+    if os.getenv("PF174_CURADO")=="1":
+        archivo=CONFIG.with_name("banco_curado_pf174.json")
     return json.loads(archivo.read_text(encoding="utf-8"))["temas"]
 def activo(tema):
     return tema in config() and os.getenv("PF169_CURADO")=="1" and os.getenv("PF147_REVISION_PRIVADA")=="1"
@@ -67,8 +69,12 @@ def preparar(tema):
     from banco_multimedia_pf127 import cubre
     c=config()[tema]
     dir=cache_dir(tema);dir.mkdir(parents=True,exist_ok=True)
+    recursos=c["recursos"]
+    if os.getenv("PF174_CURADO")=="1":
+        from adquirir_masseffect_pf174 import ampliar
+        recursos=ampliar(recursos)
     with ThreadPoolExecutor(max_workers=8) as pool:
-        filas=[r for r in pool.map(descargar,c["recursos"]) if r is not None]
+        filas=[r for r in pool.map(descargar,recursos) if r is not None]
     # Mantener sólo imágenes diferentes. Las etiquetas son curadas de la
     # fuente o título de juego, no una certificación visual automática.
     fichas=[];vistas=[]
