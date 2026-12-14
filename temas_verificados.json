@@ -8762,8 +8762,8 @@
     "texto_miniatura": "TU AÑO EN PS",
     "portada_paleta": "fucsia",
     "visuales_preferidos": [],
-    "visuales_ilustrativos": true,
-    "descripcion_personalizada": "Noticia a partir de las fuentes oficiales enlazadas. Las ilustraciones originales explican la información y no son capturas ni gameplay.\nBorrador privado para revisión visual y de derechos. No publicar ni programar.",
+    "visuales_ilustrativos": false,
+    "descripcion_personalizada": "Noticia sobre PlayStation Wrap-Up 2026 con pantallas reales del resumen, referencias acreditadas y datos de ejemplo. Borrador privado; revisión visual y permisos pendientes. No publicar ni programar.",
     "reemplaza_tema": "pf-nav26-ps-wrapup",
     "nota_derechos": "Borrador privado con referencias reales y permisos pendientes. No programar ni publicar. No afirmar que es gameplay propio."
   },
