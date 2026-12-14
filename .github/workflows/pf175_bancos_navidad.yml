@@ -1,4 +1,4 @@
-name: PF-176 - Completar bancos multimedia Navidad 22-26 sin generar
+name: PF-177 - Ampliar bancos multimedia Navidad 22-26 sin generar
 on:
   push:
     branches: [main]
