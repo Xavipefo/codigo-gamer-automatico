@@ -11,7 +11,8 @@ from adquirir_referencias_pf139 import obtener
 BASE=Path(__file__).resolve().parent
 CONFIG=BASE/"multimedia/banco_curado_pf169.json"
 def config():
-    return json.loads(CONFIG.read_text(encoding="utf-8"))["temas"]
+    archivo = CONFIG.with_name("banco_curado_pf171.json") if os.getenv("PF171_CURADO")=="1" else CONFIG
+    return json.loads(archivo.read_text(encoding="utf-8"))["temas"]
 def activo(tema):
     return tema in config() and os.getenv("PF169_CURADO")=="1" and os.getenv("PF147_REVISION_PRIVADA")=="1"
 def cache_dir(tema):
