@@ -50,6 +50,31 @@ FORT["https://fninfinite.wiki/infinite-vaults"]={"fninfinite.wiki"}
 FORT["https://fninfinite.wiki/"]={"fninfinite.wiki"}
 FORT["https://fortnitechapter.org/chapter-8/season-1/weapons"]={"fortnitechapter.org"}
 FORT["https://fortnitetracker.com/fortnite/articles/fortnite-chapter-8-season-1-new-weapons-stats"]={"fortnitetracker.com","cdn.tracker.gg","cdn.trackercdn.com","trackercdn.com"}
+# PF-164: dominios CDN comprobados en los propios artículos.
+for page,hosts in FORT.items():
+    if urllib.parse.urlsplit(page).hostname=="beebom.com":
+        hosts.add("static.beebom.com")
+FORT.update({
+    "https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/amp/":{"beebom.com","static.beebom.com"},
+    "https://fninfinite.wiki/infinite-royale":{"fninfinite.wiki"},
+    "https://fninfinite.wiki/weapons-and-mythics":{"fninfinite.wiki"},
+    "https://fninfinite.com/weapons":{"fninfinite.com","img.fninfinite.com"},
+    "https://fninfinite.com/season-1/secrets":{"fninfinite.com","img.fninfinite.com"},
+    "https://games.gg/fortnite/guides/fortnite-infinite-rarity-explained-how-to-get-infinite-rarity-items/":{"games.gg","assets.games.gg"},
+    "https://games.gg/fortnite/guides/fortnite-all-pirate-treasure-chest-locations/":{"games.gg","assets.games.gg"},
+    "https://www.technerdiness.com/fortnite/fortnite-infinite-vault-tower-locations/":{"www.technerdiness.com"},
+    "https://www.technerdiness.com/fortnite/fortnite-infinite-chest-locations/":{"www.technerdiness.com"},
+})
+DIRECTAS=[
+("https://static.beebom.com/wp-content/uploads/2026/12/Infinite-Vault-in-Fortnite.jpg?w=1024","https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/","Captura de cámara Infinite con armas"),
+("https://static.beebom.com/wp-content/uploads/2026/12/Player-with-Infinite-weapon-in-Fortnite.jpg?w=1024","https://beebom.com/how-to-get-fortnite-infinite-tier-weapons/","Jugador con arma Infinite dentro de cámara"),
+("https://fninfinite.wiki/lpj0/infinite-royale-drop.d9ef310ddf.jpg","https://fninfinite.wiki/infinite-royale","Infinite Royale Run Continued con equipamiento"),
+("https://fninfinite.wiki/lpj0/infinite-sprites-vault.a1b6bbaf77.jpg","https://fninfinite.wiki/infinite-vaults","Cofre y sprites en cámara Infinite"),
+("https://www.destructoid.com/wp-content/uploads/2026/12/Fortnite-12_6_2026-7_20_58-AM-e1796531983754.png?quality=75&resize=1024%2C576&w=840","https://www.destructoid.com/how-to-get-infinite-weapons-in-fortnite-chapter-8-season-1/","Captura Infinite Invasion con inventario"),
+("https://www.destructoid.com/wp-content/uploads/2026/12/Fortnite-12_6_2026-6_43_01-AM-e1796557691226.png?fit=1536%2C864","https://www.destructoid.com/all-infinite-vault-and-tower-locations-in-fortnite-infinite-chapter-8-season-1/","Captura de botín y cofre en Barrier Bay"),
+("https://assets.games.gg/fortnite_infinite_rarity_explained_how_to_get_infi_inline_1_7d58eb2bb6_763bdf4ef5.webp","https://games.gg/fortnite/guides/fortnite-infinite-rarity-explained-how-to-get-infinite-rarity-items/","Invasion Level 1 Infinite Arrival"),
+("https://assets.games.gg/fortnite_infinite_rarity_explained_how_to_get_infi_inline_2_cf03a5c1b8_a8e9553c12.webp","https://games.gg/fortnite/guides/fortnite-infinite-rarity-explained-how-to-get-infinite-rarity-items/","Entrada de cámara al pie de torre Infinite"),
+]
 PAGES={**FORT,**PS}
 EPIC={"cdn1.unrealengine.com","cdn2.unrealengine.com","cdn1.epicgames.com","cdn2.epicgames.com","static-assets-prod.epicgames.com","cms-assets.unrealengine.com","fortnite-api.com","media.fortnite-api.com","cdn.fortnite-api.com"}
 def permitido(url,page):
@@ -83,6 +108,9 @@ def pagina(page):
         keys=FORT_KEYS if page in FORT else PS_KEYS
         for url,alt in parser.items:
             url=urllib.parse.urljoin(page,html.unescape(url).strip().rstrip(");,"))
+            if page in FORT and url.startswith("https://games.gg/cdn-cgi/image/"):
+                match=re.search(r"https?://assets\.games\.gg/[^\s]+",urllib.parse.unquote(url))
+                if match:url=match.group(0)
             if not permitido(url,page) or NO.search(url+" "+alt):continue
             u=urllib.parse.urlsplit(url)
             if not u.path.lower().endswith((".jpg",".jpeg",".png",".webp")):continue
@@ -103,6 +131,7 @@ def pagina(page):
 def archivo(item,tema):
     u,p,e=item
     try:
+        if not permitido(u,p):return None
         _validar_url_descarga(u)
         data=obtener(u,8*1024*1024)
         with Image.open(io.BytesIO(data)) as im:
@@ -115,6 +144,8 @@ def adquirir(tema):
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         items=[x for l in pool.map(pagina,pages) for x in l]
         unicos={}
+        if "fortnite" in tema:
+            unicos.update({u:(u,p,e) for u,p,e in DIRECTAS if permitido(u,p)})
         for u,p,e in items:
             if u not in unicos or len(e)>len(unicos[u][2]):unicos[u]=(u,p,e)
         rows=[x for x in pool.map(lambda x:archivo(x,tema),list(unicos.values())[:480]) if x]
