@@ -152,7 +152,11 @@ def descargar_imagenes(tema_id, directorio):
                 from adquirir_referencias_pf139 import obtener
                 if not activo(tema_id):
                     raise ValueError("PF-147: referencia fuera de borrador")
-                data=obtener(item["url"],LIMITE_IMAGEN)
+                if item.get("revision_manual_pf166") is True:
+                    from recuperar_fortnite_pf165 import leer_congelada
+                    data=leer_congelada(tema_id,item)
+                else:
+                    data=obtener(item["url"],LIMITE_IMAGEN)
                 import hashlib
                 if hashlib.sha256(data).hexdigest()!=item["sha256"]:
                     raise ValueError("PF-147: la referencia cambió desde su verificación")
