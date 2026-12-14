@@ -182,6 +182,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python revision_multimedia_pf154.py "$TEMA"
 
+      - name: PF-164 - Conservar referencias auditadas de Fortnite incluso si falta cobertura
+        if: ${{ always() && inputs.tema == 'pf-nav26-fortnite-infinite-armas-variedad-pf154-revision' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pf164-fortnite-referencias-${{ github.run_id }}
+          path: ${{ runner.temp }}/pf164-fortnite-aprobadas.json
+          if-no-files-found: warn
+          retention-days: 14
+
       - name: Elegir y preparar tema verificado
         env:
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
