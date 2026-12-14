@@ -1,0 +1,471 @@
+{
+  "version": "PF-175",
+  "periodo": "2026-12-22 a 2026-12-26 (publicación final 27 a las 00:00)",
+  "modo": "solo_preparacion_multimedia",
+  "publicacion_automatica": false,
+  "produccion_automatica": false,
+  "temas": [
+    {
+      "id": "historia-gtavi-029",
+      "date": "2026-12-22",
+      "time": "16:15",
+      "title": "GTA VI Historia #029 — How Do I Look?",
+      "groups": [],
+      "pages": [],
+      "minimo": 6,
+      "objetivo": 12,
+      "tipo": "rockstar_historia",
+      "categorias": [
+        "lucia",
+        "duo",
+        "keys",
+        "port_gellhorn",
+        "artwork"
+      ],
+      "mision": "How Do I Look?",
+      "nota": "Imágenes oficiales ilustrativas; no son capturas de la misión. Verificación narrativa y permisos pendientes."
+    },
+    {
+      "id": "pf175-minecraft-aldea",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "title": "Minecraft: cómo construir una aldea navideña",
+      "groups": [
+        "construccion nieve"
+      ],
+      "pages": [
+        {
+          "url": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+          "tag": "construccion nieve",
+          "match": "castle|snow brick|packed ice|build|spruce"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+          "tag": "construccion nieve",
+          "match": "snow brick|packed ice|build"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reutilizar_minecraft": true,
+      "planos_pendientes": [
+        "aldea terminada",
+        "casas de madera con tejados nevados",
+        "caminos y faroles",
+        "plaza con árbol"
+      ],
+      "nota": "Construcciones concretas requieren captura propia o permiso; no confundir castillo oficial con aldea propia."
+    },
+    {
+      "id": "pf175-gta-online-fiestas",
+      "date": "2026-12-23",
+      "time": "00:00",
+      "title": "GTA Online: cómo disfrutar de las fiestas navideñas",
+      "groups": [
+        "gta online navidad"
+      ],
+      "pages": [
+        {
+          "url": "https://www.rockstargames.com/es/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+          "tag": "gta online navidad",
+          "match": "holiday|festiv|snow|navidad|fiestas|monstrociti|yeti|gooch|snowman"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "fecha_editorial": "2026-12-22",
+      "nota": "Comprobar vigencia del anuncio antes de publicar; no usar GTA VI como sustituto."
+    },
+    {
+      "id": "historia-gtavi-030",
+      "date": "2026-12-23",
+      "time": "16:15",
+      "title": "GTA VI Historia #030 — Painkiller Supplier",
+      "groups": [],
+      "pages": [],
+      "minimo": 6,
+      "objetivo": 12,
+      "tipo": "rockstar_historia",
+      "categorias": [
+        "lucia",
+        "duo",
+        "keys",
+        "port_gellhorn",
+        "artwork"
+      ],
+      "mision": "Painkiller Supplier",
+      "nota": "Imágenes oficiales ilustrativas; no son capturas de la misión. Verificación narrativa y permisos pendientes."
+    },
+    {
+      "id": "pf175-animal-decoracion",
+      "date": "2026-12-23",
+      "time": "21:00",
+      "title": "Animal Crossing: cómo decorar tu isla para Navidad",
+      "groups": [
+        "decoracion"
+      ],
+      "pages": [
+        {
+          "url": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/",
+          "tag": "decoracion",
+          "match": "ornament|decorat|festiv|tree|diy|holiday"
+        },
+        {
+          "url": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/",
+          "tag": "decoracion",
+          "match": "ornament|decorat|festiv|tree|holiday"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10
+    },
+    {
+      "id": "pf175-juegos-familia",
+      "date": "2026-12-24",
+      "time": "00:00",
+      "title": "Cinco videojuegos para disfrutar en familia esta Navidad",
+      "groups": [
+        "mario kart",
+        "mario wonder",
+        "switch sports",
+        "mario party",
+        "kirby"
+      ],
+      "pages": [
+        {
+          "url": "https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/",
+          "tag": "mario kart",
+          "match": "screenshot|gameplay|mario[ _-]*kart"
+        },
+        {
+          "url": "https://www.nintendo.com/us/store/products/super-mario-bros-wonder-switch/",
+          "tag": "mario wonder",
+          "match": "screenshot|gameplay|super[ _-]*mario"
+        },
+        {
+          "url": "https://www.nintendo.com/us/store/products/nintendo-switch-sports-switch/",
+          "tag": "switch sports",
+          "match": "screenshot|gameplay|nintendo[ _-]*switch"
+        },
+        {
+          "url": "https://www.nintendo.com/us/store/products/super-mario-party-jamboree-switch/",
+          "tag": "mario party",
+          "match": "screenshot|gameplay|super[ _-]*mario"
+        },
+        {
+          "url": "https://www.nintendo.com/us/store/products/kirbys-return-to-dream-land-deluxe-switch/",
+          "tag": "kirby",
+          "match": "screenshot|gameplay|kirbys[ _-]*return"
+        }
+      ],
+      "minimo": 10,
+      "objetivo": 15,
+      "fecha_editorial": "2026-12-23",
+      "nota": "Selección editorial de cinco juegos de Nintendo Switch; comprobar requisitos de mandos y número de jugadores."
+    },
+    {
+      "id": "historia-gtavi-031",
+      "date": "2026-12-24",
+      "time": "16:15",
+      "title": "GTA VI Historia #031 — Ambulance Chaser",
+      "groups": [],
+      "pages": [],
+      "minimo": 6,
+      "objetivo": 12,
+      "tipo": "rockstar_historia",
+      "categorias": [
+        "lucia",
+        "duo",
+        "keys",
+        "port_gellhorn",
+        "artwork"
+      ],
+      "mision": "Ambulance Chaser",
+      "nota": "Imágenes oficiales ilustrativas; no son capturas de la misión. Verificación narrativa y permisos pendientes."
+    },
+    {
+      "id": "pf175-animal-juguetes",
+      "date": "2026-12-24",
+      "time": "21:00",
+      "title": "Animal Crossing: el Día de los Juguetes",
+      "groups": [
+        "toy day"
+      ],
+      "pages": [
+        {
+          "url": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/",
+          "tag": "toy day",
+          "match": "toy day|jingle|present|gift|holiday"
+        },
+        {
+          "url": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/",
+          "tag": "toy day",
+          "match": "toy day|jingle|present|gift"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10
+    },
+    {
+      "id": "pf175-reddead-navidad",
+      "date": "2026-12-25",
+      "time": "00:00",
+      "title": "Red Dead Online: una Navidad en el Salvaje Oeste",
+      "groups": [
+        "red dead navidad"
+      ],
+      "pages": [
+        {
+          "url": "https://www.rockstargames.com/es/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
+          "tag": "red dead navidad",
+          "match": "holiday|festiv|snow|winter|christmas|navidad|fiestas|call to arms|saint denis"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "fecha_editorial": "2026-12-24",
+      "nota": "Sólo imágenes Red Dead Online del evento; no GTA."
+    },
+    {
+      "id": "historia-gtavi-032",
+      "date": "2026-12-25",
+      "time": "16:15",
+      "title": "GTA VI Historia #032 — Daily Driver",
+      "groups": [],
+      "pages": [],
+      "minimo": 6,
+      "objetivo": 12,
+      "tipo": "rockstar_historia",
+      "categorias": [
+        "lucia",
+        "jason",
+        "duo",
+        "keys",
+        "port_gellhorn",
+        "artwork"
+      ],
+      "mision": "Daily Driver",
+      "nota": "Imágenes oficiales ilustrativas; no son capturas de la misión. Verificación narrativa y permisos pendientes."
+    },
+    {
+      "id": "pf175-minecraft-decorar",
+      "date": "2026-12-25",
+      "time": "17:00",
+      "title": "Minecraft: tres ideas para decorar tu mundo por Navidad",
+      "groups": [
+        "construccion nieve"
+      ],
+      "pages": [
+        {
+          "url": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+          "tag": "construccion nieve",
+          "match": "snow brick|packed ice|build|castle|spruce"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reutilizar_minecraft": true,
+      "planos_pendientes": [
+        "árbol decorado",
+        "regalos de bloques",
+        "guirnaldas y faroles"
+      ],
+      "nota": "Capturas propias de las tres ideas o referencias con permiso necesarias."
+    },
+    {
+      "id": "pf175-cooperativos",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "title": "Los mejores juegos cooperativos para estrenar en Navidad",
+      "groups": [
+        "it takes two",
+        "split fiction",
+        "overcooked 2",
+        "moving out 2",
+        "unravel two"
+      ],
+      "pages": [],
+      "minimo": 10,
+      "objetivo": 15,
+      "steam_apps": [
+        {
+          "tag": "it takes two",
+          "app": "1426210"
+        },
+        {
+          "tag": "split fiction",
+          "app": "2001120"
+        },
+        {
+          "tag": "overcooked 2",
+          "app": "728880"
+        },
+        {
+          "tag": "moving out 2",
+          "app": "1641700"
+        },
+        {
+          "tag": "unravel two",
+          "app": "1225570"
+        }
+      ]
+    },
+    {
+      "id": "pf175-ps5-xbox",
+      "date": "2026-12-26",
+      "time": "00:00",
+      "title": "PS5 y Xbox: qué hacer al estrenar tu consola estas Navidades",
+      "groups": [
+        "ps5",
+        "xbox"
+      ],
+      "pages": [
+        {
+          "url": "https://www.playstation.com/es-es/support/hardware/ps5-get-started-set-up/",
+          "tag": "ps5",
+          "match": "ps5|dualsense|hdmi|setup|consola"
+        },
+        {
+          "url": "https://www.playstation.com/es-es/support/getting-ready-for-ps5/",
+          "tag": "ps5",
+          "match": "ps5|dualsense|setup|console"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2024/11/15/getting-started-with-xbox-series-xs-2024/",
+          "tag": "xbox",
+          "match": "xbox|console|controller|setup|holiday"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "fecha_editorial": "2026-12-25",
+      "reutilizar_hardware": true,
+      "planos_pendientes": [
+        "conexión HDMI",
+        "inicio de sesión y actualización",
+        "ajustes de privacidad"
+      ],
+      "nota": "No mostrar capturas de desarrollo como configuración inicial."
+    },
+    {
+      "id": "historia-gtavi-033",
+      "date": "2026-12-26",
+      "time": "16:15",
+      "title": "GTA VI Historia #033 — Breakfast Run",
+      "groups": [],
+      "pages": [],
+      "minimo": 6,
+      "objetivo": 12,
+      "tipo": "rockstar_historia",
+      "categorias": [
+        "lucia",
+        "jason",
+        "duo",
+        "keys",
+        "port_gellhorn",
+        "artwork"
+      ],
+      "mision": "Breakfast Run",
+      "nota": "Imágenes oficiales ilustrativas; no son capturas de la misión. Verificación narrativa y permisos pendientes."
+    },
+    {
+      "id": "pf175-animal-snowboy",
+      "date": "2026-12-26",
+      "time": "17:00",
+      "title": "Animal Crossing: cómo construir el muñeco de nieve perfecto",
+      "groups": [
+        "snowboy"
+      ],
+      "pages": [
+        {
+          "url": "https://play.nintendo.com/news-tips/tips-tricks/how-to-make-a-snowboy-acnh/",
+          "tag": "snowboy",
+          "match": "snowboy|snowball|snowman|snow ball"
+        },
+        {
+          "url": "https://play.nintendo.com/news-tips/tips-tricks/island-holiday-decoration-tips-animal-crossing/",
+          "tag": "snowboy",
+          "match": "snowboy|snowball|snowman"
+        },
+        {
+          "url": "https://play.nintendo.com/news-tips/news/acnh-in-game-holiday-events/",
+          "tag": "snowboy",
+          "match": "snowboy|snowball|snowman"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "nota": "Hemisferio norte; buscar secuencia con las dos bolas y resultado."
+    },
+    {
+      "id": "pf175-fortnite-creativo",
+      "date": "2026-12-26",
+      "time": "21:00",
+      "title": "Fortnite: cómo encontrar experiencias navideñas en el modo Creativo",
+      "groups": [
+        "busqueda",
+        "isla navidena"
+      ],
+      "pages": [
+        {
+          "url": "https://www.epicgames.com/help/c-34254770/c-33726977/a17641171?lang=en-US",
+          "tag": "busqueda",
+          "match": "search|discover|island|code"
+        },
+        {
+          "url": "https://dev.epicgames.com/documentation/en-us/fortnite/how-discover-works-in-fortnite",
+          "tag": "busqueda",
+          "match": "search|discover|island|code"
+        },
+        {
+          "url": "https://www.fortnite.com/%40vibingman/9139-0982-4723",
+          "tag": "isla navidena",
+          "match": "christmas|winter|tycoon|9139"
+        },
+        {
+          "url": "https://www.fortnite.com/%401clutch/2235-1781-3653?lang=es-ES",
+          "tag": "isla navidena",
+          "match": "winter|festiv|chimenea|2235"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "nota": "Miniaturas de islas son de sus creadores, permisos pendientes; verificar que los códigos siguen activos."
+    },
+    {
+      "id": "pf175-steam-rebajas",
+      "date": "2026-12-27",
+      "time": "00:00",
+      "title": "Steam: cómo elegir juegos en las rebajas navideñas",
+      "groups": [
+        "steam"
+      ],
+      "pages": [
+        {
+          "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english",
+          "tag": "steam",
+          "match": "winter|sale|rebaja"
+        },
+        {
+          "url": "https://store.steampowered.com/notifications",
+          "tag": "steam",
+          "match": "wishlist|notification|sale"
+        },
+        {
+          "url": "https://help.steampowered.com/es/faqs/view/4C10-B32A-137D-0945",
+          "tag": "steam",
+          "match": "steam|sale|rebaja"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "fecha_editorial": "2026-12-26",
+      "planos_pendientes": [
+        "lista de deseados",
+        "filtro por presupuesto",
+        "ficha y requisitos del juego"
+      ],
+      "nota": "No inventar descuentos o precios antes del 17; capturas de la tienda real cuando empiece la rebaja."
+    }
+  ]
+}
