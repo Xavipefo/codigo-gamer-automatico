@@ -1,0 +1,60 @@
+name: PF-180 - Recuperar exclusivamente Short Red Dead Online
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf180_reddead_recuperacion.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf180-reddead-recuperacion
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      pendiente: ${{ steps.hist.outputs.pendiente }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validar correcciones y mantener mínimo de imágenes
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          python -m py_compile preparar_navidad_pf179.py preparar_bancos_pf175.py
+          python -m unittest -v test_pf179_navidad
+          python - <<'PY'
+          import json
+          p=json.load(open("multimedia/plan_bancos_pf175_navidad.json"))
+          t=next(t for t in p["temas"] if t["id"]=="pf175-reddead-navidad")
+          assert t["minimo"]>=6 and t["objetivo"]>=10
+          assert {2024,2025,2026} <= {p.get("temporada") for p in t["pages"]}
+          assert not p["publicacion_automatica"]
+          PY
+      - name: Evitar una segunda subida
+        id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          h=json.load(open("historial_publicados.json"))
+          existe=any(x.get("tema_id")=="pf-nav26-pf179-reddead-navidad" and x.get("formato")=="short" and x.get("estado") in ("subido","publicado") for x in h)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("pendiente="+("false" if existe else "true")+"\n")
+          PY
+  short:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.pendiente == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-reddead-navidad
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
