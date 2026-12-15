@@ -380,13 +380,38 @@
         {
           "url": "https://www.rockstargames.com/es/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
           "tag": "red dead navidad",
-          "match": "holiday|festiv|snow|winter|christmas|navidad|fiestas|call to arms|saint denis"
+          "match": "holiday|festiv|snow|winter|christmas|navidad|fiestas|call to arms|saint denis",
+          "temporada": 2026
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
+          "tag": "red dead navidad",
+          "match": "holiday|festiv|snow|winter|christmas|call.to.arms|saint.denis",
+          "temporada": 2026
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/75388oo85598a1/ring-in-the-holidays-with-a-festive-new-showdown-in-red-dead-online",
+          "tag": "red dead navidad",
+          "match": "snow|winter|holiday|festiv|call.to.arms|ewing.basin",
+          "temporada": 2025
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/177813532k2855/have-a-blast-this-holiday-season-in-red-dead-online-with-a-merry-call",
+          "tag": "red dead navidad",
+          "match": "snow|winter|holiday|festiv|call.to.arms|saint.denis",
+          "temporada": 2024
+        },
+        {
+          "url": "https://www.ireddead.com/reddeadonline/news/celebrate-the-holidays-in-red-dead-online-earn-triple-rewards-from-bounties-and-a-merry-call-to-arms-december-1-january-4-2027",
+          "tag": "red dead navidad",
+          "match": "snow|winter|holiday|festiv|christmas|call.to.arms|red.dead.online",
+          "temporada": 2026
         }
       ],
       "minimo": 6,
       "objetivo": 10,
       "fecha_editorial": "2026-12-24",
-      "nota": "Sólo imágenes Red Dead Online del evento; no GTA.",
+      "nota": "Priorizar imágenes del anuncio vigente de diciembre de 2026. Si se usan capturas de eventos anteriores, identificarlas como ilustrativas de temporadas 2024/2025, no metraje actual. No usar GTA ni imágenes de historia RDR2. Permisos pendientes.",
       "steam_news": {
         "app": "1174180",
         "title": "Celebrate the Holiday Season with A Merry Call to Arms in Red Dead Online",
@@ -398,9 +423,33 @@
           "url": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1440%2Car_16%3A9%2Cf_auto%2Cq_auto%2Cg_auto/shape/cover/sport/dataimagejpegbase649j4QAYRXhpZgAASUkqAAgAAAAAAAAAA-2773cd1fcd43180b280e49409199004a.jpg",
           "fuente": "https://www.dbltap.com/posts/red-dead-online-has-a-new-horde-survival-game-mode-01fcv79s1c0s",
           "tag": "red dead navidad",
-          "descripcion": "Referencia histórica de Call to Arms nevado; no atribuir a evento 2026."
+          "descripcion": "Referencia histórica de Call to Arms nevado; no atribuir a evento 2026.",
+          "temporada": 2021
         }
-      ]
+      ],
+      "steam_news_alternativos": [
+        {
+          "app": "1404210",
+          "title": "Celebrate the Holiday Season with A Merry Call to Arms in Red Dead Online",
+          "tag": "red dead navidad",
+          "date": "2026-12-01"
+        },
+        {
+          "app": "1174180",
+          "title": "Ring in the Holidays with a Festive New Showdown in Red Dead Online",
+          "tag": "red dead navidad",
+          "date": "2025-12-02",
+          "temporada": 2025
+        },
+        {
+          "app": "1174180",
+          "title": "Have a Blast This Holiday Season in Red Dead Online With A Merry Call to Arms",
+          "tag": "red dead navidad",
+          "date": "2024-12-03",
+          "temporada": 2024
+        }
+      ],
+      "reintentos_adquisicion": 3
     },
     {
       "id": "historia-gtavi-032",
