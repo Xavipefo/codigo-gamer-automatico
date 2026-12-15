@@ -1,5 +1,5 @@
 name: PF-183 - Fin de año 28-03 | 22 Shorts nuevos y 3 largos privados
-# PF-184: recuperación tras adaptar los tests al aislamiento de revisión privada.
+# PF-185: recuperación de Hogwarts, Red Dead 2 y miniatura del capítulo 41 sin resubir.
 # Conservar el grupo de concurrencia y comprobar historial fresco antes de producir.
 on:
   push:
@@ -53,7 +53,7 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install --disable-pip-version-check -r requirements.txt
       - run: python -m py_compile *.py
-      - run: python -m unittest -v test_pf183_finano test_pf179_navidad test_programacion_pf92 test_colas_pf90 test_pf147_revision test_pf126
+      - run: python -m unittest -v test_pf183_finano test_pf179_navidad test_programacion_pf92 test_colas_pf90 test_pf147_revision test_pf126 test_editorial test_pf43_cola_oficial
       - name: Confirmar continuidad y detectar temas registrados
         id: hist
         run: |
@@ -71,9 +71,37 @@ jobs:
               for i,s in enumerate(slots,1):
                   out.write(f"falta{i}={'false' if (s['tema_id'],s['formato']) in usados else 'true'}\n")
           PY
+  reparar-miniatura:
+    name: Reparar miniatura del capítulo 41 sin resubir
+    needs: validar
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Comprobar registro y reparar sólo el vídeo privado existente
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          if python -c 'import json; h=json.load(open("historial_publicados.json")); assert any(x.get("video_id")=="GTrCd5PT1HI" and x.get("miniatura_confirmada") is True for x in h)'; then
+            echo "Miniatura ya confirmada; no repetir."
+          else
+            python reparar_miniatura.py --video-id GTrCd5PT1HI
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add historial_publicados.json
+            git diff --cached --quiet || git commit -m "chore: reparar miniatura privada del capitulo 41"
+            git push
+          fi
   short1:
     name: "Short 1/23 - gta6-pf179-duo"
-    needs: [validar]
+    needs: [validar, reparar-miniatura]
     if: ${{ always() && !cancelled() && needs.validar.result == 'success' && needs.validar.outputs.falta1 == 'true' }}
     uses: ./.github/workflows/produccion_completa.yml
     with:

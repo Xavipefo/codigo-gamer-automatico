@@ -402,7 +402,18 @@
       "groups": [
         "hogwarts legacy"
       ],
-      "pages": [],
+      "pages": [
+        {
+          "url": "https://blog.playstation.com/2024/06/06/hogwarts-legacy-free-update-brings-photo-mode-available-today/",
+          "tag": "hogwarts legacy",
+          "match": "hogwarts|hippogriff|/tachyon/2024/06/1268c82957d253cf02a4e59443f2030ace462459\\.jpg"
+        },
+        {
+          "url": "https://store.steampowered.com/app/990080/Hogwarts_Legacy/",
+          "tag": "hogwarts legacy",
+          "match": "/990080/ss_"
+        }
+      ],
       "steam_apps": [
         {
           "tag": "hogwarts legacy",
@@ -411,7 +422,15 @@
       ],
       "minimo": 6,
       "objetivo": 10,
-      "reintentos_adquisicion": 2
+      "reintentos_adquisicion": 3,
+      "referencias_directas": [
+        {
+          "url": "https://blog.playstation.com/tachyon/2024/06/1268c82957d253cf02a4e59443f2030ace462459.jpg?crop_strategy=smart&resize=1088%2C612",
+          "fuente": "https://blog.playstation.com/2024/06/06/hogwarts-legacy-free-update-brings-photo-mode-available-today/",
+          "tag": "hogwarts legacy",
+          "descripcion": "Imagen promocional del artículo oficial de WB Games Avalanche sobre el modo foto de Hogwarts Legacy; revisión humana y permisos pendientes"
+        }
+      ]
     },
     {
       "id": "pf183-subnautica",
@@ -479,7 +498,23 @@
       "groups": [
         "red dead redemption 2"
       ],
-      "pages": [],
+      "pages": [
+        {
+          "url": "https://www.rockstargames.com/newswire/article/9k1248838o1a1k/Screens-From-Red-Dead-Redemption-2",
+          "tag": "red dead redemption 2",
+          "match": "/posts/9k1248838o1a1k/"
+        },
+        {
+          "url": "https://www.rockstargames.com/newswire/article/398a45525ka319/Red-Dead-Redemption-2-For-PC-Now-Available-to-Pre-Purchase-via-the-Roc",
+          "tag": "red dead redemption 2",
+          "match": "/posts/398a45525ka319/"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/",
+          "tag": "red dead redemption 2",
+          "match": "/1174180/ss_"
+        }
+      ],
       "steam_apps": [
         {
           "tag": "red dead redemption 2",
@@ -488,7 +523,7 @@
       ],
       "minimo": 6,
       "objetivo": 10,
-      "reintentos_adquisicion": 2
+      "reintentos_adquisicion": 3
     },
     {
       "id": "pf183-mundos-abiertos",

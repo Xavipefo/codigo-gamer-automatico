@@ -226,14 +226,15 @@ def preparar(t,prev):
     for p in t["pages"]:
         try:candidatos.extend(pagina({**p,"meta_oficial_isla":t.get("paginas_islas_meta") and p["tag"]=="isla navidena"}))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"fuente":p["url"],"error":type(e).__name__})
-    if t["id"] in ("pf175-gta-online-fiestas","pf175-reddead-navidad"):
+    if t["id"] in ("pf175-gta-online-fiestas","pf175-reddead-navidad","pf183-reddead2"):
         oficiales=[p for p in t["pages"] if "rockstargames.com" in urllib.parse.urlsplit(p["url"]).hostname and "/article/" in p["url"]]
         for p in {urllib.parse.urlsplit(x["url"]).path.split("/article/")[-1].split("/")[0]:x for x in oficiales}.values():
             try:
                 rows=rockstar_publico(p)
                 for f in rows:
-                    f["temporada"]=p.get("temporada",2026)
-                    if f["temporada"]!=2026:f["tipo_material"]="referencia histórica ilustrativa; no metraje del evento 2026"
+                    if t["id"]!="pf183-reddead2":
+                        f["temporada"]=p.get("temporada",2026)
+                        if f["temporada"]!=2026:f["tipo_material"]="referencia histórica ilustrativa; no metraje del evento 2026"
                 candidatos.extend(rows)
             except (OSError,ValueError,TypeError) as e:errors.append({"fuente":p["url"],"error":type(e).__name__})
     for s in t.get("steam_apps",[]):
