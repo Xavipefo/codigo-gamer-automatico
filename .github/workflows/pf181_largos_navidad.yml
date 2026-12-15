@@ -1,0 +1,109 @@
+name: PF-181 - Completar tres largos Navidad 21-27
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf181_largos_navidad.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf181-largos-navidad-21-27
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      falta1: ${{ steps.hist.outputs.falta1 }}
+      falta2: ${{ steps.hist.outputs.falta2 }}
+      falta3: ${{ steps.hist.outputs.falta3 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Confirmar los 23 Shorts y evitar duplicar largos
+        id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          p=json.load(open("colas/plan_semana_21_27_diciembre_2026.json"))
+          h=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in h if x.get("estado") in ("subido","publicado")}
+          shorts=[s["tema_id"] for s in p["slots"] if s["formato"]=="short"]
+          largos=[s["tema_id"] for s in p["slots"] if s["formato"]=="largo"]
+          assert len(shorts)==23 and len(set(shorts))==23
+          assert largos==["gta6-pf179-leonida-largo","pf-nav26-pf179-navidad-largo","gta6-historia-recopilacion-028-034"]
+          faltan=[x for x in shorts if (x,"short") not in usados]
+          if faltan:raise RuntimeError("No iniciar largos: "+str(faltan))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              for i,t in enumerate(largos,1):
+                  out.write(f"falta{i}={'false' if (t,'largo') in usados else 'true'}\n")
+          print("23 Shorts registrados; liberar sólo largos pendientes")
+          PY
+  largo1:
+    name: "Largo 1/3 - gta6-pf179-leonida-largo"
+    needs: [comprobar]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta1 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-pf179-leonida-largo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  largo2:
+    name: "Largo 2/3 - pf-nav26-pf179-navidad-largo"
+    needs: [comprobar, largo1]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta2 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: pf-nav26-pf179-navidad-largo
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
+  largo3:
+    name: "Largo 3/3 - gta6-historia-recopilacion-028-034"
+    needs: [comprobar, largo2]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' && needs.comprobar.outputs.falta3 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: largo
+      tema: gta6-historia-recopilacion-028-034
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+    secrets: inherit
+  confirmar-final:
+    needs: [comprobar, largo1, largo2, largo3]
+    if: ${{ always() && !cancelled() && needs.comprobar.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Confirmar los 26 registros y conservar revisión pendiente
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("colas/plan_semana_21_27_diciembre_2026.json"))
+          h=json.load(open("historial_publicados.json"))
+          usados={(x["tema_id"],x["formato"]) for x in h if x.get("estado") in ("subido","publicado")}
+          faltan=[s["tema_id"] for s in p["slots"] if (s["tema_id"],s["formato"]) not in usados]
+          if faltan:raise RuntimeError("Pendientes: "+str(faltan))
+          print("26 vídeos registrados; revisar antes de programar")
+          PY
