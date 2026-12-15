@@ -2621,5 +2621,20 @@
     "revision_humana_pendiente": true,
     "no_programar": true,
     "miniatura_fecha_utc": "2026-12-15T22:29:13.297459+00:00"
+  },
+  {
+    "video_id": "oeKpT2QY02k",
+    "url": "https://www.youtube.com/watch?v=oeKpT2QY02k",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf183-hogwarts",
+    "formato": "short",
+    "fecha": "2026-12-15T22:36:48.839894+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
