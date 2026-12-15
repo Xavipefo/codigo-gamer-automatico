@@ -15,7 +15,7 @@ FUENTES = BASE / "temas_verificados.json"
 DESTINO = BASE / "salida"
 DOMINIOS = (
     "rockstargames.com", "take2games.com", "blog.playstation.com",
-    "news.xbox.com", "nintendo.com", "ea.com", "ubisoft.com",
+    "xbox.com", "news.xbox.com", "nintendo.com", "ea.com", "ubisoft.com",
     "store.steampowered.com", "partner.steamgames.com", "playstation.com", "bethesda.net", "store.epicgames.com",
     "epicgames.com", "fortnite.com", "minecraft.net", "news.ubisoft.com",
 )
@@ -163,8 +163,9 @@ def construir_descripcion(tema, formato):
 def preparar(tema):
     # Los Shorts solo narran las primeras tres afirmaciones: los restantes
     # sirven para la investigación de formatos largos y la descripción.
+    limite_hechos=5 if tema["id"].startswith("pf-nav26-pf183-") and tema.get("formatos")==["short"] else 3
     hechos = [texto_limpio(h["texto"], "texto")
-              for h in tema["hechos"][:3]]
+              for h in tema["hechos"][:limite_hechos]]
     gancho = texto_limpio(tema["gancho"], "gancho")
     contexto = texto_limpio(tema["contexto"], "contexto")
     # PF-41: un Short es una noticia concreta, no una recapitulación
@@ -187,12 +188,11 @@ def preparar(tema):
     if len(contexto.split()) <= margen and contexto not in (gancho, *hechos):
         seleccion.insert(1, {"tipo": "contexto", "texto": contexto})
         margen -= len(contexto.split())
-    if len(hechos) > 2 and len(hechos[2].split()) <= margen:
-        seleccion.append({
-            "tipo": "hecho_verificado",
-            "texto": hechos[2],
-            "fuente": tema["hechos"][2]["fuente"],
-        })
+    for i, hecho in enumerate(hechos[2:], 2):
+        if len(hecho.split()) > margen:
+            break
+        seleccion.append({"tipo":"hecho_verificado","texto":hecho,"fuente":tema["hechos"][i]["fuente"]})
+        margen -= len(hecho.split())
     seleccion.append({"tipo": "cierre", "texto": cierre})
     guion = " ".join(x["texto"] for x in seleccion)
     referencias = list(dict.fromkeys(h["fuente"] for h in tema["hechos"]))
