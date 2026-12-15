@@ -19,7 +19,7 @@ HOSTS=("minecraft.net","nintendo.com","nintendo.net","nintendo-europe.com",
        "steamcdn-a.akamaihd.net","upload.wikimedia.org","akamaihd.net",
        "steampowered.com","gamerguides.com","images.nintendolife.com",
        "i.blogs.es","images.p-nintendo.com","images2.minutemediacdn.com",
-       "nookipedia.com","dodo.ac","fortnite.gg")
+       "nookipedia.com","dodo.ac","fortnite.gg","ireddead.com")
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
         seguro(newurl)
@@ -75,7 +75,9 @@ def pagina(p):
             if p.get("code") and not q.hostname.endswith(".qstv.on.epicgames.com"):continue
             f=ficha(u,p["url"],p["tag"],alt or q.path)
             if p.get("code"):f.update({"codigo_isla":p["code"],"descripcion_fuente":"Miniatura promocional de "+p["nombre_isla"]+"; permisos del creador pendientes"})
-            if p.get("temporada"):f["temporada"]=p["temporada"]
+            if p.get("temporada"):
+                f["temporada"]=p["temporada"]
+                if p["temporada"]!=2026:f["tipo_material"]="referencia histórica ilustrativa; no metraje del evento 2026"
             out.setdefault((q.hostname,q.path),f)
         except (ValueError,TypeError):continue
     return list(out.values())[:32]
@@ -110,8 +112,13 @@ def rockstar_publico(p):
             response=page.goto(p["url"],wait_until="domcontentloaded",timeout=35000)
             if response is None or response.status>=400:return []
             page.wait_for_timeout(2000)
+            # Las imágenes interiores pueden cargarse sólo al llegar a ellas.
+            for i in range(1,9):
+                page.evaluate("(i)=>window.scrollTo(0, i*window.innerHeight)",i)
+                page.wait_for_timeout(350)
             raw=html.unescape(page.content()).replace(r"\/","/").replace(r"\u002F","/")
             urls=re.findall(r'https://[^"\s<>\\]+?\.(?:jpg|jpeg|png|webp)(?:\?[^"\s<>\\]*)?',raw,re.I)
+            urls+=page.locator("img").evaluate_all("(imgs)=>imgs.map(i=>i.currentSrc || i.src).filter(Boolean)")
             for u in urls:
                 try:v=seguro_sin_dns(u)
                 except ValueError:continue
@@ -139,7 +146,11 @@ def noticias_steam(s):
         for u in re.findall(r'https://[^"\s<>\[\]\\]+?\.(?:jpg|jpeg|png|webp)(?:\?[^"\s<>\[\]\\]*)?',body,re.I):
             try:seguro_sin_dns(u)
             except ValueError:continue
-            out.append(ficha(u,n.get("url") or url,s["tag"],"imagen del anuncio exacto de editor "+s["date"],"referencia del anuncio oficial"))
+            f=ficha(u,n.get("url") or url,s["tag"],"imagen del anuncio exacto de editor "+s["date"],"referencia del anuncio oficial")
+            if s.get("temporada"):
+                f["temporada"]=s["temporada"]
+                if s["temporada"]!=2026:f["tipo_material"]="referencia histórica ilustrativa; no metraje del evento 2026"
+            out.append(f)
     return out
 def capturas_web(t):
     # Capturas de páginas públicas, sin login, compras ni datos de usuario.
@@ -229,7 +240,11 @@ def preparar(t,prev):
         try:candidatos.extend(steam(s))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"juego":s["tag"],"error":type(e).__name__})
     for f in t.get("referencias_directas",[]):
-        candidatos.append(ficha(f["url"],f["fuente"],f["tag"],f["descripcion"],"referencia específica; permisos pendientes"))
+        registro=ficha(f["url"],f["fuente"],f["tag"],f["descripcion"],"referencia específica; permisos pendientes")
+        if f.get("temporada"):
+            registro["temporada"]=f["temporada"]
+            if f["temporada"]!=2026:registro["tipo_material"]="referencia histórica ilustrativa; no metraje del evento 2026"
+        candidatos.append(registro)
     if t.get("steam_news"):
         try:candidatos.extend(noticias_steam(t["steam_news"]))
         except (OSError,ValueError,TypeError,KeyError) as e:errors.append({"fuente":"Steam noticias del editor","error":type(e).__name__})
@@ -244,6 +259,8 @@ def preparar(t,prev):
         for x in prev:
             if x["tema"]=="pf-nav26-xbox-devkit" and re.search(r"hardware|consola",x.get("etiqueta_fuente",""),re.I):
                 candidatos.append(ficha(x["url"],x["fuente"],"xbox",x["etiqueta_fuente"],"referencia de hardware; no interfaz de configuración"))
+    if t["id"]=="pf175-reddead-navidad":
+        candidatos.sort(key=lambda f:f.get("temporada",2026),reverse=True)
     unique={}
     for f in candidatos:
         p=urllib.parse.urlsplit(f["url"]); key=(p.hostname,p.path,tuple(f["etiquetas"]))
@@ -270,6 +287,8 @@ def preparar(t,prev):
     coverage={tag:sum(tag in f["etiquetas"] for f in selected) for tag in t["groups"]}
     missing=[tag for tag,n in coverage.items() if n<2]
     complete=len(selected)>=t["minimo"] and not missing
+    if t["id"]=="pf175-reddead-navidad":
+        print("PF180_REDDEAD_COBERTURA",len(selected),"/",t["minimo"],"candidatos",len(unique),"errores",json.dumps(errors,ensure_ascii=False),flush=True)
     return {"id":t["id"],"titulo":t["title"],"cantidad":len(selected),"minimo":t["minimo"],"cobertura":coverage,
             "estado":"referencias_tecnicas_preparadas" if complete else "incompleto",
             "bloqueos":missing+t.get("planos_pendientes",[])+["validación semántica y permisos antes de publicar"],
