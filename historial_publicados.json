@@ -2222,5 +2222,19 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "iAILLBiIGI4",
+    "url": "https://www.youtube.com/watch?v=iAILLBiIGI4",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-pf179-evolucion",
+    "formato": "short",
+    "fecha": "2026-12-15T01:15:58.131663+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
