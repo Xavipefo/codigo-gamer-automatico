@@ -57,11 +57,11 @@ class ProgramaPF92(unittest.TestCase):
             self.assertFalse(ep["publicacion_automatica"])
             if i:
                 self.assertTrue(ep["spoilers"])
-                if 2 <= ep["episodio"] <= 7 or 21 <= ep["episodio"] <= 34:
+                if 2 <= ep["episodio"] <= 7 or 21 <= ep["episodio"] <= 41:
                     self.assertEqual(ep["estado"],"confirmado_fuentes_oficiales_y_guias")
                     self.assertFalse(ep["licencia_video_requerida"])
                     self.assertIn("ilustrativas",ep["visual"])
-                    if 21 <= ep["episodio"] <= 34:
+                    if 21 <= ep["episodio"] <= 41:
                         tema = next(t for t in leer("temas_verificados.json") if t["id"] == ep["id"])
                         self.assertEqual(tema["estado"], "confirmado")
                         self.assertEqual(tema["serie"], "historia_gtavi")
