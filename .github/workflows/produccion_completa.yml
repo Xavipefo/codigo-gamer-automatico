@@ -72,7 +72,8 @@ jobs:
       PF127_BANCO_REAL: ${{ inputs.revision_editorial && endsWith(inputs.tema, '-pf157-editorial') && '0' || '1' }}
       PF131_AUDITORIA: ${{ (inputs.revision_manual_pf165 || inputs.revision_manual_pf167 || inputs.revision_manual_pf169) && '0' || '1' }}
       PF169_CURADO: ${{ inputs.revision_manual_pf169 && '1' || '0' }}
-      PF179_NAVIDAD: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf179-')) && '1' || '0' }}
+      PF179_NAVIDAD: ${{ (inputs.revision_manual_pf169 && (startsWith(inputs.tema, 'pf-nav26-pf179-') || startsWith(inputs.tema, 'pf-nav26-pf183-'))) && '1' || '0' }}
+      PF183_FINANO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf183-')) && '1' || '0' }}
       PF171_CURADO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf171-')) && '1' || '0' }}
       PF174_CURADO: ${{ (inputs.revision_manual_pf169 && startsWith(inputs.tema, 'pf-nav26-pf174-')) && '1' || '0' }}
       PF167_WRAPUP_MANUAL: ${{ inputs.revision_manual_pf167 && '1' || '0' }}
@@ -155,6 +156,7 @@ jobs:
           PF147_REVISION_PRIVADA: "0"
           PF169_CURADO: "0"
           PF179_NAVIDAD: "0"
+          PF183_FINANO: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
