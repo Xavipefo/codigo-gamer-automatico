@@ -47,9 +47,16 @@ def preparar(tema):
         os.environ["PF179_INVENTARIO_DIR"]=tmp
         try:
             for ident in seleccion:
-                r=inventariar(p[ident],prev)
+                intentos=min(3,max(1,int(p[ident].get("reintentos_adquisicion",1))))
+                for intento in range(1,intentos+1):
+                    r=inventariar(p[ident],prev)
+                    print("PF180_ADQUISICION",ident,intento,r["cantidad"],"/",r["minimo"],flush=True)
+                    if r["estado"]!="incompleto":break
+                    if intento<intentos:
+                        import time
+                        time.sleep(5*intento)
                 if r["estado"]=="incompleto":
-                    raise RuntimeError("PF179: banco incompleto "+ident+" "+str(r["bloqueos"]))
+                    raise RuntimeError("PF179: banco incompleto "+ident+" "+str(r["cantidad"])+"/"+str(r["minimo"])+" "+str(r["bloqueos"])+" fuentes "+str(r.get("errores_fuentes",[])))
                 for f in r["referencias"]:
                     original=(Path(tmp)/f["sha256"]).read_bytes()
                     if hashlib.sha256(original).hexdigest()!=f["sha256"]:raise RuntimeError("PF179: referencia alterada")
