@@ -12,10 +12,16 @@ LONG_IDS=("pf175-minecraft-aldea","pf175-minecraft-decorar","pf175-animal-decora
 def planes():
     return {t["id"]:t for t in json.loads((BASE/"multimedia/plan_bancos_pf175_navidad.json").read_text(encoding="utf-8"))["temas"] if t.get("tipo")!="rockstar_historia"}
 
+def planes_finano():
+    p=BASE/"multimedia/plan_bancos_pf183_finano.json"
+    return {t["id"]:t for t in json.loads(p.read_text(encoding="utf-8"))["temas"]}
+
 def ids():
-    return frozenset(PREFIX+x.removeprefix("pf175-") for x in planes())|{LONG}
+    return frozenset(PREFIX+x.removeprefix("pf175-") for x in planes())|{LONG}|frozenset(t["tema_id"] for t in planes_finano().values())
 
 def config():
+    if os.getenv("PF183_FINANO")=="1":
+        return {t["tema_id"]:{"formato":t["formato"],"minimo":t["minimo"],"objetivo":t["objetivo"],"grupos":[[g] for g in t["groups"]],"recursos":[]} for t in planes_finano().values()}
     p=planes()
     c={PREFIX+x.removeprefix("pf175-"):{"formato":"short","minimo":t["minimo"],"objetivo":t["objetivo"],"grupos":[[g] for g in t["groups"]],"recursos":[]} for x,t in p.items()}
     c[LONG]={"formato":"largo","minimo":12,"objetivo":24,"grupos":[["construccion nieve"],["decoracion","toy day"],["gta online navidad"],["red dead navidad"]],"recursos":[]}
@@ -37,8 +43,12 @@ def preparar(tema):
     if not activo(tema) or tema not in ids() or os.getenv("PF179_NAVIDAD")!="1":
         raise RuntimeError("PF179: requiere revisión privada explícita")
     c=config()[tema]
-    p=planes()
-    seleccion=LONG_IDS if tema==LONG else ("pf175-"+tema.removeprefix(PREFIX),)
+    if os.getenv("PF183_FINANO")=="1":
+        p=planes_finano()
+        seleccion=(next(k for k,t in p.items() if t["tema_id"]==tema),)
+    else:
+        p=planes()
+        seleccion=LONG_IDS if tema==LONG else ("pf175-"+tema.removeprefix(PREFIX),)
     prev=json.loads((BASE/"multimedia/banco_referencias_pf148.json").read_text(encoding="utf-8"))["recursos"]
     dir=cache_dir(tema);dir.mkdir(parents=True,exist_ok=True)
     fichas=[];vistas=[]
@@ -80,7 +90,7 @@ def preparar(tema):
     for g in c["grupos"]:
         xs=[f for f in fichas if cubre(f,g)]
         if len(xs)<2:raise RuntimeError("PF179: falta variedad en "+str(g))
-        for f in xs[:3 if tema==LONG else 2]:
+        for f in xs[:3 if c["formato"]=="largo" else 2]:
             if f not in elegidas:elegidas.append(f)
     for f in fichas:
         if len(elegidas)>=c["objetivo"]:break
