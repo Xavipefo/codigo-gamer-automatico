@@ -2163,5 +2163,20 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "guvkLbS0Li8",
+    "url": "https://www.youtube.com/watch?v=guvkLbS0Li8",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf179-animal-snowboy",
+    "formato": "short",
+    "fecha": "2026-12-15T00:48:43.171585+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
