@@ -2119,5 +2119,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "2deY0oFXEQs",
+    "url": "https://www.youtube.com/watch?v=2deY0oFXEQs",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf179-cooperativos",
+    "formato": "short",
+    "fecha": "2026-12-15T00:29:26.643291+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
