@@ -2356,5 +2356,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "-FHAYu9NQbg",
+    "url": "https://www.youtube.com/watch?v=-FHAYu9NQbg",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf183-nms",
+    "formato": "short",
+    "fecha": "2026-12-15T17:11:02.028457+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
