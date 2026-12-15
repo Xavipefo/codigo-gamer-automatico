@@ -1,0 +1,578 @@
+{
+  "produccion_automatica": false,
+  "publicacion_automatica": false,
+  "temas": [
+    {
+      "id": "pf183-forza5",
+      "tema_id": "pf-nav26-pf183-forza5",
+      "formato": "short",
+      "title": "Forza Horizon 5: cómo empezar a dominar las carreras",
+      "groups": [
+        "forza horizon 5"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "forza horizon 5",
+          "app": "1551360"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-nms",
+      "tema_id": "pf-nav26-pf183-nms",
+      "formato": "short",
+      "title": "No Man's Sky: cómo explorar un universo generado por ordenador",
+      "groups": [
+        "no mans sky"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "no mans sky",
+          "app": "275850"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-nightcity",
+      "tema_id": "pf-nav26-pf183-nightcity",
+      "formato": "short",
+      "title": "Cyberpunk 2077: los detalles que dan vida a Night City",
+      "groups": [
+        "cyberpunk 2077"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "cyberpunk 2077",
+          "app": "1091500"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-recuperar-2026",
+      "tema_id": "pf-nav26-pf183-recuperar-2026",
+      "formato": "short",
+      "title": "Cinco videojuegos que merece la pena recuperar antes de terminar 2026",
+      "groups": [
+        "gta vi",
+        "forza horizon 6",
+        "pragmata",
+        "resident evil requiem",
+        "lego batman"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "forza horizon 6",
+          "app": "2483190"
+        },
+        {
+          "tag": "pragmata",
+          "app": "3357650"
+        },
+        {
+          "tag": "resident evil requiem",
+          "app": "3764200"
+        },
+        {
+          "tag": "lego batman",
+          "app": "2215200"
+        }
+      ],
+      "minimo": 10,
+      "objetivo": 15,
+      "reintentos_adquisicion": 2,
+      "rockstar_gallery": true
+    },
+    {
+      "id": "pf183-retrospectiva",
+      "tema_id": "pf-nav26-pf183-retrospectiva",
+      "formato": "short",
+      "title": "Los videojuegos que marcaron 2026: una retrospectiva",
+      "groups": [
+        "gta vi",
+        "forza horizon 6",
+        "pragmata",
+        "resident evil requiem"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "forza horizon 6",
+          "app": "2483190"
+        },
+        {
+          "tag": "pragmata",
+          "app": "3357650"
+        },
+        {
+          "tag": "resident evil requiem",
+          "app": "3764200"
+        }
+      ],
+      "minimo": 8,
+      "objetivo": 12,
+      "reintentos_adquisicion": 2,
+      "rockstar_gallery": true
+    },
+    {
+      "id": "pf183-minecraft-nochevieja",
+      "tema_id": "pf-nav26-pf183-minecraft-nochevieja",
+      "formato": "short",
+      "title": "Minecraft: cómo construir una celebración de Nochevieja",
+      "groups": [
+        "construccion nieve"
+      ],
+      "pages": [
+        {
+          "url": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+          "tag": "construccion nieve",
+          "match": "castle|snow brick|packed ice|build|spruce"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+          "tag": "construccion nieve",
+          "match": "snow brick|packed ice|build"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft",
+          "tag": "construccion nieve",
+          "match": "snow.covered|winter.village|holiday|snowglobe|christmas|clocktower|decorat|present"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
+          "tag": "construccion nieve",
+          "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "match": "jday-thefrostvalley|jday-thewinterwonderland|jday-thenoorthernvillage|jday-snowynewyear"
+        }
+      ],
+      "steam_apps": [],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2,
+      "reutilizar_minecraft": true,
+      "referencias_directas": [
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thefrostvalley.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Frost Valley, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thewinterwonderland.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Winter Wonderland, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thenoorthernvillage.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Northern Village, ejemplo de aldea invernal comunitaria; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-snowynewyear.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "Snowy New Year, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        }
+      ]
+    },
+    {
+      "id": "pf183-nochevieja-amigos",
+      "tema_id": "pf-nav26-pf183-nochevieja-amigos",
+      "formato": "short",
+      "title": "Cinco juegos para disfrutar con amigos en Nochevieja",
+      "groups": [
+        "it takes two",
+        "split fiction",
+        "overcooked 2",
+        "moving out 2",
+        "unravel two"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "it takes two",
+          "app": "1426210"
+        },
+        {
+          "tag": "split fiction",
+          "app": "2001120"
+        },
+        {
+          "tag": "overcooked 2",
+          "app": "728880"
+        },
+        {
+          "tag": "moving out 2",
+          "app": "1641700"
+        },
+        {
+          "tag": "unravel two",
+          "app": "1225570"
+        }
+      ],
+      "minimo": 10,
+      "objetivo": 15,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-esperados-2027",
+      "tema_id": "pf-nav26-pf183-esperados-2027",
+      "formato": "short",
+      "title": "Los grandes videojuegos que esperamos en 2027",
+      "groups": [
+        "fable",
+        "ananta"
+      ],
+      "pages": [
+        {
+          "url": "https://www.xbox.com/en-us/games/fable",
+          "tag": "fable",
+          "match": "fable|albion|gameplay|screenshot"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2026/08/26/fable-combat-first-demo-explained/",
+          "tag": "fable",
+          "match": "fable|combat|gameplay|screenshot"
+        }
+      ],
+      "steam_apps": [
+        {
+          "tag": "ananta",
+          "app": "4814120"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-minecraft-primer-mundo",
+      "tema_id": "pf-nav26-pf183-minecraft-primer-mundo",
+      "formato": "short",
+      "title": "Minecraft: cómo crear tu primer mundo de 2027",
+      "groups": [
+        "construccion nieve"
+      ],
+      "pages": [
+        {
+          "url": "https://www.minecraft.net/en-us/updates/deep-freeze-drop",
+          "tag": "construccion nieve",
+          "match": "castle|snow brick|packed ice|build|spruce"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+          "tag": "construccion nieve",
+          "match": "snow brick|packed ice|build"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/5-steps-host-holiday-party-minecraft",
+          "tag": "construccion nieve",
+          "match": "snow.covered|winter.village|holiday|snowglobe|christmas|clocktower|decorat|present"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-december-2025",
+          "tag": "construccion nieve",
+          "match": "holiday.dream|winterglow|christmas|snowy.village|decorat|present|winter"
+        },
+        {
+          "url": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "match": "jday-thefrostvalley|jday-thewinterwonderland|jday-thenoorthernvillage|jday-snowynewyear"
+        }
+      ],
+      "steam_apps": [],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2,
+      "reutilizar_minecraft": true,
+      "referencias_directas": [
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thefrostvalley.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Frost Valley, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thewinterwonderland.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Winter Wonderland, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-thenoorthernvillage.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "The Northern Village, ejemplo de aldea invernal comunitaria; referencia de construcción ajena, permisos pendientes."
+        },
+        {
+          "url": "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/jday-snowynewyear.jpg",
+          "fuente": "https://www.minecraft.net/en-us/article/new-java-realms--a-java-realms-day-miracle",
+          "tag": "construccion nieve",
+          "descripcion": "Snowy New Year, mapa comunitario presentado por Minecraft; referencia de construcción ajena, permisos pendientes."
+        }
+      ]
+    },
+    {
+      "id": "pf183-propositos",
+      "tema_id": "pf-nav26-pf183-propositos",
+      "formato": "short",
+      "title": "Cinco propósitos gaming para disfrutar más de los videojuegos en 2027",
+      "groups": [
+        "steam",
+        "it takes two"
+      ],
+      "pages": [
+        {
+          "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale?l=english",
+          "tag": "steam",
+          "match": "winter|sale|rebaja"
+        },
+        {
+          "url": "https://store.steampowered.com/notifications",
+          "tag": "steam",
+          "match": "wishlist|notification|sale"
+        },
+        {
+          "url": "https://help.steampowered.com/es/faqs/view/4C10-B32A-137D-0945",
+          "tag": "steam",
+          "match": "steam|sale|rebaja"
+        },
+        {
+          "url": "https://store.steampowered.com/about/newstore",
+          "tag": "steam",
+          "match": "wishlist|discovery|store|search|filter"
+        },
+        {
+          "url": "https://partner.steamgames.com/doc/marketing/discounts/seasonalsales?language=english",
+          "tag": "steam",
+          "match": "winter|sale|wishlist"
+        }
+      ],
+      "steam_apps": [
+        {
+          "tag": "it takes two",
+          "app": "1426210"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2,
+      "capturas_web": [
+        {
+          "url": "https://store.steampowered.com/search/?specials=1&l=spanish",
+          "descripcion": "Ofertas actuales, no la rebaja de invierno 2026"
+        },
+        {
+          "url": "https://store.steampowered.com/search/?maxprice=10&l=spanish",
+          "descripcion": "Filtro de precio actual, sin prometer descuento navideño"
+        },
+        {
+          "url": "https://store.steampowered.com/app/1426210/?l=spanish",
+          "descripcion": "Ficha de juego, ejemplo de requisitos y lista de deseados"
+        },
+        {
+          "url": "https://store.steampowered.com/about/newstore?l=english",
+          "descripcion": "Información de descubrimiento y lista de deseados"
+        }
+      ]
+    },
+    {
+      "id": "pf183-hogwarts",
+      "tema_id": "pf-nav26-pf183-hogwarts",
+      "formato": "short",
+      "title": "Hogwarts Legacy: secretos y detalles del castillo",
+      "groups": [
+        "hogwarts legacy"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "hogwarts legacy",
+          "app": "990080"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-subnautica",
+      "tema_id": "pf-nav26-pf183-subnautica",
+      "formato": "short",
+      "title": "Subnautica: cómo sobrevivir en un planeta oceánico",
+      "groups": [
+        "subnautica"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "subnautica",
+          "app": "264710"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-gt7",
+      "tema_id": "pf-nav26-pf183-gt7",
+      "formato": "short",
+      "title": "Gran Turismo 7: cómo mejorar tus tiempos de vuelta",
+      "groups": [
+        "gran turismo 7"
+      ],
+      "pages": [
+        {
+          "url": "https://www.playstation.com/en-us/games/gran-turismo-7/",
+          "tag": "gran turismo 7",
+          "match": "gran.turismo|gt7|screenshot|race|circuit"
+        }
+      ],
+      "steam_apps": [],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-stardew",
+      "tema_id": "pf-nav26-pf183-stardew",
+      "formato": "short",
+      "title": "Stardew Valley: los errores más comunes al empezar una granja",
+      "groups": [
+        "stardew valley"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "stardew valley",
+          "app": "413150"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-reddead2",
+      "tema_id": "pf-nav26-pf183-reddead2",
+      "formato": "short",
+      "title": "Red Dead Redemption 2: cómo Rockstar da vida a sus personajes",
+      "groups": [
+        "red dead redemption 2"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "red dead redemption 2",
+          "app": "1174180"
+        }
+      ],
+      "minimo": 6,
+      "objetivo": 10,
+      "reintentos_adquisicion": 2
+    },
+    {
+      "id": "pf183-mundos-abiertos",
+      "tema_id": "pf-nav26-pf183-mundos-abiertos",
+      "formato": "largo",
+      "title": "La evolución de los videojuegos de mundo abierto: de Skyrim a GTA VI",
+      "groups": [
+        "skyrim",
+        "red dead redemption 2",
+        "cyberpunk 2077",
+        "gta vi"
+      ],
+      "pages": [],
+      "steam_apps": [
+        {
+          "tag": "skyrim",
+          "app": "489830"
+        },
+        {
+          "tag": "red dead redemption 2",
+          "app": "1174180"
+        },
+        {
+          "tag": "cyberpunk 2077",
+          "app": "1091500"
+        }
+      ],
+      "minimo": 12,
+      "objetivo": 24,
+      "reintentos_adquisicion": 2,
+      "rockstar_gallery": true
+    },
+    {
+      "id": "pf183-balance-2026-2027",
+      "tema_id": "pf-nav26-pf183-balance-2026-2027",
+      "formato": "largo",
+      "title": "Los videojuegos que marcaron 2026 y los grandes lanzamientos que esperamos en 2027",
+      "groups": [
+        "gta vi",
+        "forza horizon 6",
+        "pragmata",
+        "resident evil requiem",
+        "lego batman",
+        "fable",
+        "ananta"
+      ],
+      "pages": [
+        {
+          "url": "https://www.xbox.com/en-us/games/fable",
+          "tag": "fable",
+          "match": "fable|albion|gameplay|screenshot"
+        },
+        {
+          "url": "https://news.xbox.com/en-us/2026/08/26/fable-combat-first-demo-explained/",
+          "tag": "fable",
+          "match": "fable|combat|gameplay|screenshot"
+        }
+      ],
+      "steam_apps": [
+        {
+          "tag": "forza horizon 6",
+          "app": "2483190"
+        },
+        {
+          "tag": "pragmata",
+          "app": "3357650"
+        },
+        {
+          "tag": "resident evil requiem",
+          "app": "3764200"
+        },
+        {
+          "tag": "lego batman",
+          "app": "2215200"
+        },
+        {
+          "tag": "ananta",
+          "app": "4814120"
+        }
+      ],
+      "minimo": 16,
+      "objetivo": 26,
+      "reintentos_adquisicion": 2,
+      "rockstar_gallery": true
+    }
+  ]
+}
