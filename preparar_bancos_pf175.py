@@ -273,6 +273,28 @@ def preparar(t,prev):
             if any(f["sha256"]==x["sha256"] for x in out):continue
             if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in minis):continue
             out.append(f);minis.append(mini)
+    # PF-183: material oficial ya inventariado de GTA VI, sin reetiquetar
+    # fotogramas como gameplay ni conceder permisos comerciales.
+    if t.get("rockstar_gallery"):
+        from rockstar_media import BASE as BANCO, preparar_banco, cargar_banco
+        from preparar_navidad_pf179 import congelar
+        preparar_banco()
+        catalogo=cargar_banco()
+        n=0
+        for item in catalogo["imagenes"]:
+            ruta=(BANCO/item["archivo"]).resolve()
+            data=ruta.read_bytes()
+            if hashlib.sha256(data).hexdigest()!=item["sha256"] or len(data)>8*1024*1024:continue
+            with Image.open(io.BytesIO(data)) as im:
+                w,h=im.size
+                if min(w,h)<400:continue
+                mini=im.convert("RGB").resize((64,64))
+            if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in minis):continue
+            f=ficha(catalogo["archivo_oficial"],catalogo["origen"],"gta vi",item["nombre"],"captura promocional oficial ilustrativa; no gameplay propio")
+            f.update({"sha256":item["sha256"],"ancho":w,"alto":h,"bytes":len(data)})
+            congelar(data)
+            out.append(f);minis.append(mini);n+=1
+            if n>=8:break
     for f,mini in capturas_web(t):
         if any(f["sha256"]==x["sha256"] for x in out):continue
         if any(sum(ImageStat.Stat(ImageChops.difference(mini,v)).mean)/765<.025 for v in minis):continue
