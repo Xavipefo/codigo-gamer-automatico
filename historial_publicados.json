@@ -2283,5 +2283,20 @@
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
     "no_programar": true
+  },
+  {
+    "video_id": "biCIbAzUPfI",
+    "url": "https://www.youtube.com/watch?v=biCIbAzUPfI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf179-navidad-largo",
+    "formato": "largo",
+    "fecha": "2026-12-15T12:46:25.523262+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
