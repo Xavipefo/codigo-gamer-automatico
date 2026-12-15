@@ -2615,10 +2615,11 @@
     "tema_id": "historia-gtavi-041",
     "formato": "short",
     "fecha": "2026-12-15T19:19:05.561739+00:00",
-    "miniatura_confirmada": false,
+    "miniatura_confirmada": true,
     "listas_estado": "excluido_revision",
     "listas_incidencia": "RuntimeError",
     "revision_humana_pendiente": true,
-    "no_programar": true
+    "no_programar": true,
+    "miniatura_fecha_utc": "2026-12-15T22:29:13.297459+00:00"
   }
 ]
