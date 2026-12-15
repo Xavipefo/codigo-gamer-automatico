@@ -2606,5 +2606,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "GTrCd5PT1HI",
+    "url": "https://www.youtube.com/watch?v=GTrCd5PT1HI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-041",
+    "formato": "short",
+    "fecha": "2026-12-15T19:19:05.561739+00:00",
+    "miniatura_confirmada": false,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
