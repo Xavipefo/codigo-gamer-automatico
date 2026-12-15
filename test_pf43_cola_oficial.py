@@ -62,7 +62,8 @@ class ColaPF43(unittest.TestCase):
                 next_short=editorial.seleccionado("","short")
                 from cola_editorial_pf import cargar
                 cola_short = cargar("short")
-                cola_largo = cargar("largo")
+                from revision_privada_pf147 import es_piloto
+                cola_largo = [t for t in (cargar("largo") or []) if not es_piloto(t)]
                 self.assertGreaterEqual(len(cola_short), 2)
                 self.assertEqual(next_short["id"],cola_short[0])
                 if cola_largo:

@@ -52,7 +52,9 @@ class TestEditorial(unittest.TestCase):
         # PF-90: el orden real está en las colas, no en el catálogo.
         from cola_editorial_pf import cargar
         cola_shorts = cargar("short")
-        cola_largos = cargar("largo")
+        # Los borradores con derechos pendientes sólo se seleccionan por ID explícito.
+        from revision_privada_pf147 import es_piloto
+        cola_largos = [t for t in (cargar("largo") or []) if not es_piloto(t)]
         self.assertGreaterEqual(len(cola_shorts), 2)
         primero_short, segundo_short = cola_shorts[:2]
         with tempfile.TemporaryDirectory() as tmp:
