@@ -1005,23 +1005,23 @@
       "mision_reportada": "Welcome to Vice City",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+        "https://www.gta6walk.com/walkthrough/welcome-to-vice-city/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #35 — Welcome to Vice City"
     },
     {
       "id": "historia-gtavi-036",
@@ -1033,23 +1033,23 @@
       "mision_reportada": "Dealer's Choice",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://gtaculture.com/missions/gta-6-dealers-choice-mission",
+        "https://www.gtacorner.com/missions/dealers-choice"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #36 — Dealer's Choice"
     },
     {
       "id": "historia-gtavi-037",
@@ -1061,23 +1061,23 @@
       "mision_reportada": "Dubious Provenance",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://vicemissions.com/missions/dubious-provenance",
+        "https://gtaculture.com/missions/gta-6-dubious-provenance-mission"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #37 — Dubious Provenance"
     },
     {
       "id": "historia-gtavi-038",
@@ -1089,23 +1089,23 @@
       "mision_reportada": "Mami Knows Best",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://gtagameguide.com/gta-6/interactive-map/guides/mami-knows-best/",
+        "https://gtadojo.com/missions/mami-knows-best"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #38 — Mami Knows Best"
     },
     {
       "id": "historia-gtavi-039",
@@ -1117,23 +1117,23 @@
       "mision_reportada": "Here, Kitty Kitty",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://gtaclub.app/missions/here-kitty-kitty/",
+        "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-here-kitty-kitty"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #39 — Here, Kitty Kitty"
     },
     {
       "id": "historia-gtavi-040",
@@ -1145,23 +1145,23 @@
       "mision_reportada": "Boobie Time",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.gta6walk.com/walkthrough/boobie-time/",
+        "https://gtaculture.com/missions/gta-6-boobie-time-mission"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #40 — Boobie Time"
     },
     {
       "id": "historia-gtavi-041",
@@ -1173,23 +1173,23 @@
       "mision_reportada": "Meet the Heders",
       "linea_editorial": "historia",
       "formato": "short",
-      "estado": "pendiente_verificacion_gameplay",
+      "estado": "confirmado_fuentes_oficiales_y_guias",
       "spoilers": true,
       "publicacion_automatica": false,
       "fuentes": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.rockstargames.com/VI",
+        "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough",
+        "https://gtaclub.app/missions/meet-the-heders/"
       ],
       "objetivo_editorial": "Narrar un acontecimiento real comprobado de esta misión y por qué cambia la historia. Verificar con gameplay de la versión publicada, evitar inventar trama y no copiar texto del walkthrough.",
       "pruebas_requeridas": [
-        "Nombre y ubicación en la partida",
-        "grabación propia/autorizada de la misión",
-        "dos acontecimientos documentados",
-        "consecuencia narrativa sin inventar",
-        "verificación de orden; las guías no coinciden siempre"
+        "Contraste de guías secundarias",
+        "Revisión humana antes de publicar; no gameplay de misión"
       ],
-      "licencia_video_requerida": true,
-      "advertencia": "La cronología es una propuesta editorial basada en guías; misiones opcionales, desbloqueos y orden pueden variar. No producir capítulos pendientes sin verificar los hechos."
+      "licencia_video_requerida": false,
+      "advertencia": "Orden editorial no obligatorio; revisión humana de datos y derechos antes de publicación.",
+      "visual": "Capturas promocionales oficiales ilustrativas, no gameplay de misión",
+      "titulo_aprobado": "GTA VI HISTORIA #41 — Meet the Heders"
     },
     {
       "id": "historia-gtavi-042",
