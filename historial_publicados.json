@@ -2371,5 +2371,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "nJL9r1-_eks",
+    "url": "https://www.youtube.com/watch?v=nJL9r1-_eks",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-036",
+    "formato": "short",
+    "fecha": "2026-12-15T17:18:16.599964+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
