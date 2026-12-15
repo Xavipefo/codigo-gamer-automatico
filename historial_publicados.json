@@ -2532,5 +2532,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "0KMlIKBPrNQ",
+    "url": "https://www.youtube.com/watch?v=0KMlIKBPrNQ",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf183-propositos",
+    "formato": "short",
+    "fecha": "2026-12-15T18:43:48.820921+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
