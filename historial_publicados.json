@@ -2327,5 +2327,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "Y3knd2MBjpo",
+    "url": "https://www.youtube.com/watch?v=Y3knd2MBjpo",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-035",
+    "formato": "short",
+    "fecha": "2026-12-15T16:55:35.935480+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
