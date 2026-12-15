@@ -1,0 +1,54 @@
+name: PF-182 - Regenerar Short aldea navideña eliminado
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pf182_recuperar_minecraft_aldea.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: pf182-minecraft-aldea
+  cancel-in-progress: false
+jobs:
+  comprobar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      pendiente: ${{ steps.hist.outputs.pendiente }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Confirmar baja comunicada por usuario y evitar duplicados
+        id: hist
+        run: |
+          python - <<'PY'
+          import json,os
+          tema="pf-nav26-pf179-minecraft-aldea"
+          h=json.load(open("historial_publicados.json"))
+          assert any(x.get("video_id")=="87F7OVdXQjM" and x.get("tema_id")==tema and x.get("estado")=="eliminado" and x.get("baja_confirmada_por")=="usuario" for x in h)
+          activo=any(x.get("tema_id")==tema and x.get("formato")=="short" and x.get("estado") in ("subido","publicado") for x in h)
+          p=json.load(open("multimedia/plan_bancos_pf175_navidad.json"))
+          t=next(t for t in p["temas"] if t["id"]=="pf175-minecraft-aldea")
+          assert t["minimo"]>=6 and t["objetivo"]>=10
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("pendiente="+("false" if activo else "true")+"\n")
+          PY
+  short:
+    needs: comprobar
+    if: ${{ needs.comprobar.outputs.pendiente == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-nav26-pf179-minecraft-aldea
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      revision_editorial: true
+      revision_manual_pf169: true
+    secrets: inherit
