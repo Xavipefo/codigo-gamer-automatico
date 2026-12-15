@@ -2208,5 +2208,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "wV-CSRxhVoI",
+    "url": "https://www.youtube.com/watch?v=wV-CSRxhVoI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-034",
+    "formato": "short",
+    "fecha": "2026-12-15T01:09:09.966601+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
