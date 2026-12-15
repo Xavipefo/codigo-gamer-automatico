@@ -1991,7 +1991,7 @@
   {
     "video_id": "87F7OVdXQjM",
     "url": "https://www.youtube.com/watch?v=87F7OVdXQjM",
-    "estado": "subido",
+    "estado": "eliminado",
     "privacidad_verificada": "private",
     "tema_id": "pf-nav26-pf179-minecraft-aldea",
     "formato": "short",
@@ -2001,7 +2001,11 @@
     "revision_humana_pendiente": true,
     "derechos_pendientes": true,
     "no_programar": true,
-    "listas_estado": "excluido_revision"
+    "listas_estado": "excluido_revision",
+    "estado_anterior": "subido",
+    "motivo_estado": "El usuario informa que eliminó accidentalmente este vídeo de YouTube y solicita regenerarlo.",
+    "fecha_baja": "2026-12-15",
+    "baja_confirmada_por": "usuario"
   },
   {
     "video_id": "E6l7eWqGnoI",
