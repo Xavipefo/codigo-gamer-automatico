@@ -1,5 +1,5 @@
 name: PF-183 - Fin de año 28-03 | 22 Shorts nuevos y 3 largos privados
-# PF-185: recuperación de Hogwarts, Red Dead 2 y miniatura del capítulo 41 sin resubir.
+# PF-186: excepción de cinco imágenes distintas sólo para RDR2 privado; recuperar el Short y los largos pendientes.
 # Conservar el grupo de concurrencia y comprobar historial fresco antes de producir.
 on:
   push:

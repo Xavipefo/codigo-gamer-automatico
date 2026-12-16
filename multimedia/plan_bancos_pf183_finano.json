@@ -521,7 +521,7 @@
           "app": "1174180"
         }
       ],
-      "minimo": 6,
+      "minimo": 5,
       "objetivo": 10,
       "reintentos_adquisicion": 3
     },

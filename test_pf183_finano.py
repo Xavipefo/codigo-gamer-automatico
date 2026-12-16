@@ -26,7 +26,13 @@ class FinAnoPF183(unittest.TestCase):
                 if s["tema_id"].startswith("pf-nav26-pf183-"):
                     self.assertTrue(es_piloto(s["tema_id"]))
                     self.assertEqual(c[s["tema_id"]]["formato"],s["formato"])
-                    self.assertGreaterEqual(c[s["tema_id"]]["minimo"],6)
+                    # PF-186: excepción aprobada para este Short privado únicamente.
+                    if s["tema_id"] == "pf-nav26-pf183-reddead2":
+                        self.assertEqual(s["formato"], "short")
+                        self.assertEqual(c[s["tema_id"]]["minimo"], 5)
+                        self.assertGreaterEqual(c[s["tema_id"]]["objetivo"], 10)
+                    else:
+                        self.assertGreaterEqual(c[s["tema_id"]]["minimo"],6)
         for i,d in enumerate(["2026-12-28","2026-12-29","2026-12-30","2026-12-31","2027-01-01","2027-01-02","2027-01-03"]):
             ss=[s for s in slots if s["fecha"]==d and s["formato"]=="short"]
             self.assertEqual([s["hora"] for s in ss],["00:00","16:15","17:00","21:00"] if i in (4,5) else ["00:00","16:15","21:00"])
