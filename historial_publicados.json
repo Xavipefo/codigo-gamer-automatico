@@ -2636,5 +2636,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "GCdLc5KZYbo",
+    "url": "https://www.youtube.com/watch?v=GCdLc5KZYbo",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf183-reddead2",
+    "formato": "short",
+    "fecha": "2026-12-16T14:28:18.702662+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
