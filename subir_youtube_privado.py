@@ -146,6 +146,8 @@ def rechazar_subida_duplicada(youtube, tema_id, formato='short'):
     )
 
 def subir_privado(youtube,plan,titulo,descripcion,mp4,miniatura):
+    from afiliacion import barrera_subida
+    descripcion = barrera_subida(descripcion, OUT)
     peticion=youtube.videos().insert(
         part="snippet,status",
         body={
