@@ -1,5 +1,5 @@
 name: PF-183 - Fin de año 28-03 | 22 Shorts nuevos y 3 largos privados
-# PF-186: excepción de cinco imágenes distintas sólo para RDR2 privado; recuperar el Short y los largos pendientes.
+# PF-187: excepción de cinco imágenes distintas sólo para RDR2 privado; recuperar el Short y los largos pendientes.
 # Conservar el grupo de concurrencia y comprobar historial fresco antes de producir.
 on:
   push:
@@ -454,6 +454,7 @@ jobs:
           PY
   barrera-global:
     needs: comprobar-shorts
+    if: ${{ always() && !cancelled() && needs.comprobar-shorts.result == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 350
     steps:
