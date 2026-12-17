@@ -2666,5 +2666,19 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "CqT7q1ZxTE8",
+    "url": "https://www.youtube.com/watch?v=CqT7q1ZxTE8",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "gta6-historia-recopilacion-035-041",
+    "formato": "largo",
+    "fecha": "2026-12-17T01:38:37.662711+00:00",
+    "miniatura_confirmada": true,
+    "listas_estado": "excluido_revision",
+    "listas_incidencia": "RuntimeError",
+    "revision_humana_pendiente": true,
+    "no_programar": true
   }
 ]
