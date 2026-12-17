@@ -137,6 +137,27 @@ class TestsGuionIA(unittest.TestCase):
                 "Guion oficial preparado.\\n"
             )
 
+    def test_balance_alias_y_reintento_largo(self):
+        tema = next(t for t in json.loads(guion_ia.TEMAS.read_text())
+                    if t["id"] == "pf-nav26-pf183-balance-2026-2027")
+        self.assertIn("5", cifras(hechos_permitidos(tema)))
+        escena = ("PlayStation 5 permite disfrutar del juego anunciado. " * 16).strip()
+        validas = [escena] * 9
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            (carpeta / "plan.json").write_text(json.dumps({
+                "tema_id": tema["id"], "formato": "largo", "requiere_guion_ia": True
+            }))
+            with patch.object(guion_ia, "SALIDA", carpeta), patch.object(
+                guion_ia, "solicitar", side_effect=[["breve"] * 9, validas]
+            ) as llamada, patch.dict("os.environ", {"GEMINI_API_KEY": "simulada"}), patch(
+                "sys.argv", ["generar_guion_ia.py", "--formato", "largo"]
+            ):
+                guion_ia.main()
+            self.assertEqual(llamada.call_count, 2)
+            self.assertIn("CORRECCIÓN OBLIGATORIA", llamada.call_args.args[0])
+            self.assertFalse(json.loads((carpeta / "plan.json").read_text())["requiere_guion_ia"])
+
     def test_cta_obligatoria(self):
         escenas = [
             ("Rockstar explica GTA VI y su lanzamiento. " * 3).strip(),

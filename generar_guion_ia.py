@@ -320,7 +320,9 @@ def main():
     prompt = construir_prompt(tema, args.formato)
     escenas = None
     texto = None
-    for intento in range(2):
+    max_intentos = 2 if args.formato == "short" else 4
+    prompt_base = prompt
+    for intento in range(max_intentos):
         try:
             respuesta = solicitar(prompt, clave)
             escenas, texto = normalizar_escenas(respuesta, tema, args.formato)
@@ -330,7 +332,15 @@ def main():
                 "Guion no apto, intento", intento+1,
                 "-", str(exc)[:150], flush=True
             )
-            if intento == 1:
+            if args.formato == "largo" and intento + 1 < max_intentos:
+                prompt = prompt_base + (
+                    "\nCORRECCIÓN OBLIGATORIA DEL INTENTO ANTERIOR: " + str(exc)[:200]
+                    + "\nRedacta de nuevo el guion completo, con 1250 a 1850 palabras. "
+                    "Usa solo cifras presentes en los hechos confirmados; no conviertas "
+                    "cifras no verificadas en palabras para eludir el control. "
+                    "No numeres escenas ni añadas datos para alargar el texto."
+                )
+            if intento + 1 == max_intentos:
                 if args.formato == "short":
                     # Ya se preparó un guion local con hechos y enlaces
                     # verificados en editorial.py. Evitar que una salida

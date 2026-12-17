@@ -1,5 +1,5 @@
 name: PF-183 - Fin de año 28-03 | 22 Shorts nuevos y 3 largos privados
-# PF-187: excepción de cinco imágenes distintas sólo para RDR2 privado; recuperar el Short y los largos pendientes.
+# PF-188: recuperar únicamente el documental pendiente con guion factual y reintentos correctivos.
 # Conservar el grupo de concurrencia y comprobar historial fresco antes de producir.
 on:
   push:
