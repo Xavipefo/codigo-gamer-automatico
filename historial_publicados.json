@@ -2651,5 +2651,20 @@
     "derechos_pendientes": true,
     "no_programar": true,
     "listas_estado": "excluido_revision"
+  },
+  {
+    "video_id": "hNYHrW7s2Rs",
+    "url": "https://www.youtube.com/watch?v=hNYHrW7s2Rs",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-nav26-pf183-mundos-abiertos",
+    "formato": "largo",
+    "fecha": "2026-12-17T01:01:52.620251+00:00",
+    "miniatura_confirmada": true,
+    "auditoria_visual": "revision_visual_manual_pendiente",
+    "revision_humana_pendiente": true,
+    "derechos_pendientes": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision"
   }
 ]
