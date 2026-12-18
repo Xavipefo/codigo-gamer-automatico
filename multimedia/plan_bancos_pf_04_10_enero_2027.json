@@ -67,18 +67,24 @@
       "tema_id": "pf-enero27-general-04",
       "titulo": "Cómo elegir un monitor gaming sin gastar de más",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-04"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50276356942",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-05",
@@ -175,35 +181,47 @@
       "tema_id": "pf-enero27-general-10",
       "titulo": "Qué aporta el HDR a los videojuegos",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-10"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50276356942",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-11",
       "titulo": "Cómo funciona el escalado de resolución en los videojuegos",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-11"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50276356942",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-12",
