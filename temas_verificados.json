@@ -12099,5 +12099,116 @@
       "Capítulo 41, Meet the Heders. Jason y Lucia se encuentran con Brian y Lori Heder durante una comida. Después, Lucia afronta un encargo en los muelles que introduce una nueva herramienta y otras posibilidades dentro del juego. El reencuentro con Brian y Lori conecta esta etapa de la historia con las relaciones que la pareja mantenía anteriormente. El encargo posterior en los muelles introduce una posibilidad adicional de interacción con el entorno. En este recopilatorio nos detenemos en ese punto. No intentamos deducir todo lo que ocurrirá a partir de esa herramienta ni presentar como obligatorias las tareas futuras.",
       "Así llegamos al final de esta recapitulación. La pareja ha encontrado un nuevo alojamiento, ha recuperado contactos anteriores y ha establecido nuevas relaciones en Vice City. La historia ha alternado encargos, cuestiones familiares y la investigación que queda pendiente desde la etapa anterior. Los siete episodios forman una selección editorial, no una lista completa de todos los objetivos del capítulo. Puedes volver a los Shorts individuales para repasar cada parte antes de continuar la historia en la siguiente entrega."
     ]
+  },
+  {
+    "id": "pf-enero27-general-04",
+    "titulo": "Cómo elegir un monitor gaming sin gastar de más",
+    "gancho": "Antes de comprar un monitor gaming, mira tres ajustes que importan más que las pegatinas.",
+    "contexto": "La resolución, la frecuencia y la compatibilidad con la consola deben comprobarse en las especificaciones del monitor.",
+    "hechos": [
+      {
+        "texto": "PS5 permite comprobar salida de vídeo 1440p a 60 o 120 hercios, HDR y VRR cuando la pantalla es compatible.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/ps5-4k-resolution-guide/"
+      },
+      {
+        "texto": "La salida 4K a 120 hercios de PS5 requiere equipamiento y contenido compatibles, incluido el enlace HDMI adecuado.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/ps5-4k-resolution-guide/"
+      },
+      {
+        "texto": "Para elegir monitor compara resolución, entradas y tasas de refresco según tu consola o PC, no solo el precio.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/ps5-4k-resolution-guide/"
+      }
+    ],
+    "texto_miniatura": "MONITOR GAMING",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Todas las ilustraciones son originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía técnica basada en documentación oficial. Ilustraciones originales explicativas, no gameplay ni pruebas de rendimiento. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "MONITOR GAMING",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-05"
+  },
+  {
+    "id": "pf-enero27-general-10",
+    "titulo": "Qué aporta el HDR a los videojuegos",
+    "gancho": "El HDR no significa poner el brillo al máximo: es una forma distinta de representar las luces.",
+    "contexto": "La mejora necesita una pantalla compatible, un juego que admita HDR y una configuración adecuada.",
+    "hechos": [
+      {
+        "texto": "PlayStation explica que el resultado HDR depende del televisor o monitor y de la configuración de la consola.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/ps5-enable-adjust-hdr/"
+      },
+      {
+        "texto": "PS5 permite calibrar el HDR desde los ajustes de pantalla y vídeo para adaptar el resultado al dispositivo.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/ps5-enable-adjust-hdr/"
+      },
+      {
+        "texto": "La compatibilidad HDR debe comprobarse tanto en el juego como en la pantalla; las diferencias dependen del contenido.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/ps5-enable-adjust-hdr/"
+      }
+    ],
+    "texto_miniatura": "HDR: ¿QUÉ CAMBIA?",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Todas las ilustraciones son originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía técnica basada en documentación oficial. Ilustraciones originales explicativas, no gameplay ni pruebas de rendimiento. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "HDR: ¿QUÉ CAMBIA?",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-08"
+  },
+  {
+    "id": "pf-enero27-general-11",
+    "titulo": "Cómo funciona el escalado de resolución en los videojuegos",
+    "gancho": "¿Cómo puede verse nítido un juego que no se ha renderizado a la resolución final? Gracias al escalado.",
+    "contexto": "Técnicas como DLSS y FSR reconstruyen imágenes y ofrecen distintas opciones entre calidad y rendimiento.",
+    "hechos": [
+      {
+        "texto": "DLSS Super Resolution de NVIDIA reconstruye imágenes de mayor resolución mediante modelos de inteligencia artificial.",
+        "fuente": "https://www.nvidia.com/en-us/geforce/technologies/dlss/"
+      },
+      {
+        "texto": "AMD FSR reúne técnicas de escalado diseñadas para mejorar la calidad visual y el rendimiento en juegos compatibles.",
+        "fuente": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html"
+      },
+      {
+        "texto": "La reconstrucción mediante escalado y la generación de fotogramas son técnicas diferentes y no deben confundirse.",
+        "fuente": "https://www.nvidia.com/en-us/geforce/technologies/dlss/"
+      }
+    ],
+    "texto_miniatura": "ESCALADO EXPLICADO",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Todas las ilustraciones son originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía técnica basada en documentación oficial. Ilustraciones originales explicativas, no gameplay ni pruebas de rendimiento. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "ESCALADO EXPLICADO",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-08"
   }
 ]
