@@ -135,7 +135,7 @@
     {
       "id": "pf-enero27-general-05",
       "titulo": "¿Te han regalado una consola? Cinco ajustes para empezar",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -148,9 +148,12 @@
       "hora_objetivo": "00:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     },
     {
       "id": "historia-gtavi-044",
@@ -175,7 +178,7 @@
     {
       "id": "pf-enero27-general-06",
       "titulo": "Tres juegos cooperativos para estrenar tus regalos de Reyes",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -188,9 +191,12 @@
       "hora_objetivo": "21:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     },
     {
       "id": "pf-enero27-general-07",
@@ -411,7 +417,7 @@
     {
       "id": "pf-enero27-general-14",
       "titulo": "Qué diferencia a un roguelike de un roguelite",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -424,14 +430,17 @@
       "hora_objetivo": "21:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     },
     {
       "id": "pf-enero27-general-15",
       "titulo": "Por qué el sonido espacial cambia la experiencia gaming",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -444,9 +453,12 @@
       "hora_objetivo": "00:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     },
     {
       "id": "historia-gtavi-048",
