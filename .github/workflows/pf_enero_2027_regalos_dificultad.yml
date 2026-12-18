@@ -1,0 +1,66 @@
+name: "PF-ENERO-2027 - 2 Shorts originales restantes"
+run-name: "Píxel Feroz | Shorts Reyes y dificultad adaptativa"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_enero_2027_regalos_dificultad.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: pf-enero-2027-regalos-dificultad
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Exigir fuentes, imágenes originales, privacidad y sin duplicados
+        env:
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+          python -m unittest -v test_pf_enero_2027 test_visuales_enero_2027 test_colas_pf90
+          python validar_original_pf_enero_2027.py --tema pf-enero27-general-03
+          python validar_original_pf_enero_2027.py --tema pf-enero27-general-16
+
+  regalos:
+    name: "Cinco regalos gaming de Reyes | privado"
+    needs: validar
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-enero27-general-03
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+    secrets: inherit
+
+  dificultad:
+    name: "Dificultad adaptativa | privado"
+    needs: regalos
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-enero27-general-16
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+    secrets: inherit
