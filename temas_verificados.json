@@ -12362,5 +12362,159 @@
     "texto_portada": "SONIDO ESPACIAL",
     "revision_humana_pendiente": true,
     "publicacion_manual_desde": "2027-01-10"
+  },
+  {
+    "id": "pf-enero27-largo-evolucion-graficos",
+    "titulo": "La evolución de los gráficos en videojuegos: de los píxeles al ray tracing",
+    "gancho": "Los gráficos pasaron de unos pocos píxeles a calcular reflejos en tiempo real; la revolución también depende del diseño artístico.",
+    "contexto": "Documental técnico sobre sprites, geometría, shaders, iluminación, reconstrucción y limitaciones de rendimiento. No atribuir un avance a un único juego ni confundir materiales ilustrativos con capturas reales.",
+    "hechos": [
+      {
+        "texto": "Las imágenes bidimensionales se representan mediante píxeles, y muchos juegos antiguos combinaban sprites y desplazamiento de fondos para crear movimiento.",
+        "fuente": "https://www.khronos.org/opengl/"
+      },
+      {
+        "texto": "Las APIs gráficas como OpenGL permiten a las aplicaciones utilizar hardware de gráficos y ejecutar distintas etapas del renderizado.",
+        "fuente": "https://www.khronos.org/opengl/"
+      },
+      {
+        "texto": "La representación tridimensional utiliza geometría, texturas, cámaras y algoritmos de iluminación para sintetizar imágenes.",
+        "fuente": "https://www.unrealengine.com/blog/unreal-engine-5-is-now-available"
+      },
+      {
+        "texto": "Unreal Engine 5 incorpora Nanite para geometría virtualizada y Lumen para iluminación y reflejos dinámicos, con costes y limitaciones técnicas.",
+        "fuente": "https://www.unrealengine.com/blog/unreal-engine-5-1-is-now-available"
+      },
+      {
+        "texto": "Las GPU con soporte de ray tracing pueden acelerar el cálculo de ciertas interacciones de luz, pero la técnica no reemplaza todos los procedimientos de rasterizado.",
+        "fuente": "https://www.nvidia.com/en-us/geforce/rtx/"
+      },
+      {
+        "texto": "DLSS engloba reconstrucción de imagen y otras tecnologías de NVIDIA; el escalado no debe confundirse con la generación de fotogramas.",
+        "fuente": "https://www.nvidia.com/en-us/geforce/technologies/dlss/"
+      },
+      {
+        "texto": "AMD FSR es otra familia de técnicas orientadas a escalado y rendimiento en juegos compatibles.",
+        "fuente": "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html"
+      },
+      {
+        "texto": "La calidad percibida depende además del estilo artístico, la calidad de las animaciones, el diseño de escenas y la frecuencia de fotogramas.",
+        "fuente": "https://www.unrealengine.com/blog/unreal-engine-5-is-now-available"
+      }
+    ],
+    "esquema_largo": [
+      "Primeros píxeles y diseño visual",
+      "Sprites, scroll y expresividad",
+      "Transición del 2D a los polígonos 3D",
+      "Texturas, geometría y cámaras",
+      "Shaders y materiales dinámicos",
+      "Rasterización e iluminación moderna",
+      "Ray tracing y límites físicos",
+      "Escalado, rendimiento y futuro"
+    ],
+    "texto_miniatura": "DE PÍXELES A RAY TRACING",
+    "miniatura_opciones": [
+      "PÍXELES VS RAY TRACING",
+      "40 AÑOS DE GRÁFICOS",
+      "ASÍ CAMBIÓ EL GAMING"
+    ],
+    "portada_categoria": "evolucion_graficos",
+    "visuales_preferidos": [
+      "diagrama original 8 bits",
+      "geometría tridimensional abstracta",
+      "iluminación simulada"
+    ],
+    "categorias_visuales_exclusivas": [],
+    "documental_profundo": false,
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "revision_humana_pendiente": true,
+    "visuales_ilustrativos": true,
+    "tipo_material": "diagramas_originales_propios",
+    "derechos_multimedia_confirmados": true,
+    "banco_original": "visuales_enero_2027.py",
+    "descripcion_personalizada": "Documental educativo privado con diagramas originales de Píxel Feroz; sin capturas, clips ni música de terceros. Verificar narración y precisión antes de cualquier publicación pública."
+  },
+  {
+    "id": "pf-enero27-largo-evolucion-sonido",
+    "titulo": "La evolución del sonido en los videojuegos: del audio de 8 bits a la inmersión espacial",
+    "gancho": "Un sonido bien diseñado puede indicarte dónde está un enemigo sin que aparezca en pantalla.",
+    "contexto": "Historia técnica de síntesis y reproducción digital, música interactiva, capas de audio, sonido envolvente y audio espacial. Diagramas y ondas originales, sin reproducir música de videojuegos ni efectos de terceros.",
+    "hechos": [
+      {
+        "texto": "Las primeras generaciones de consolas utilizaban sistemas con limitaciones de canales y técnicas de síntesis que condicionaban sus timbres.",
+        "fuente": "https://www.audiokinetic.com/en/products/wwise"
+      },
+      {
+        "texto": "La digitalización de audio permite trabajar con muestras y mezclas de sonidos con múltiples pistas en los motores modernos.",
+        "fuente": "https://learn.microsoft.com/en-us/windows/win32/coreaudio/wasapi"
+      },
+      {
+        "texto": "El diseño de audio interactivo permite variar sonidos y música según situaciones del juego en vez de reproducir una grabación fija.",
+        "fuente": "https://www.audiokinetic.com/en/products/wwise"
+      },
+      {
+        "texto": "Wwise proporciona herramientas de audio interactivo para videojuegos y aplicaciones.",
+        "fuente": "https://www.audiokinetic.com/en/products/wwise"
+      },
+      {
+        "texto": "FMOD es otra tecnología usada para integrar y mezclar sonido interactivo en videojuegos.",
+        "fuente": "https://www.fmod.com/"
+      },
+      {
+        "texto": "Microsoft Spatial Sound admite pistas de audio alrededor y por encima o debajo del oyente en Windows y Xbox compatibles.",
+        "fuente": "https://learn.microsoft.com/en-us/windows/win32/coreaudio/spatial-sound"
+      },
+      {
+        "texto": "PlayStation 5 admite opciones de audio 3D configurables según el dispositivo y la conexión.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/3d-audio-ps5/"
+      },
+      {
+        "texto": "El efecto final del sonido espacial depende del contenido, su mezcla, auriculares o altavoces y preferencias individuales de escucha.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/3d-audio-ps5/"
+      }
+    ],
+    "esquema_largo": [
+      "Chips y melodías limitadas de la primera época",
+      "Síntesis y canales de audio",
+      "Audio digital, CD y archivos",
+      "Música dinámica e interacción",
+      "Efectos ambientales y diseño de escenas",
+      "Audio estéreo, envolvente y binaural",
+      "Sonido espacial en Windows, Xbox y PlayStation",
+      "El futuro de la inmersión acústica"
+    ],
+    "texto_miniatura": "DEL 8 BIT AL AUDIO 3D",
+    "miniatura_opciones": [
+      "EL SONIDO QUE CAMBIÓ TODO",
+      "8 BITS VS AUDIO 3D",
+      "ASÍ ESCUCHAMOS EL GAMING"
+    ],
+    "portada_categoria": "evolucion_sonido",
+    "visuales_preferidos": [
+      "ondas sonoras abstractas originales",
+      "esquemas estéreo y 3D",
+      "diagramas de síntesis y ecualizador"
+    ],
+    "categorias_visuales_exclusivas": [],
+    "documental_profundo": false,
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "largo"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "revision_humana_pendiente": true,
+    "visuales_ilustrativos": true,
+    "tipo_material": "diagramas_originales_propios",
+    "derechos_multimedia_confirmados": true,
+    "banco_original": "visuales_enero_2027.py",
+    "descripcion_personalizada": "Documental educativo privado con diagramas originales de Píxel Feroz; sin capturas, clips ni música de terceros. Verificar narración y precisión antes de cualquier publicación pública."
   }
 ]
