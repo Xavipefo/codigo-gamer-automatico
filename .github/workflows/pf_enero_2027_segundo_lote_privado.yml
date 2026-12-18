@@ -1,3 +1,4 @@
+# PF-RECUPERACION: reactivar solamente temas sin registro privado tras corregir queue:max.
 name: "PF-ENERO-2027 - 4 Shorts de Reyes y tecnología privados (sin largos)"
 run-name: "PF | Shorts 4-10 enero 2027 | consola, cooperativos, roguelite, audio"
 # ACTIVACIÓN POR COMMIT, como PF-183. Sólo cuatro temas con medios propios verificados.
