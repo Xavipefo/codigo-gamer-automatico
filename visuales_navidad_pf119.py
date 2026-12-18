@@ -33,7 +33,7 @@ def etiqueta_escena(escena,etiquetas,titulo):
     return e if n else titulo
 
 def crear(tema_id, directorio, formato, cantidad, escenas=None):
-    if tema_id.startswith("pf-enero27-general-"):
+    if tema_id.startswith(("pf-enero27-general-","pf-enero27-largo-")):
         from visuales_enero_2027 import crear as crear_enero
         return crear_enero(tema_id,directorio,formato,cantidad,escenas)
     from editorial_pf157 import es_editorial, crear as crear_pf157
