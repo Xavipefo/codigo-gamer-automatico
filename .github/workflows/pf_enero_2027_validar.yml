@@ -33,3 +33,8 @@ jobs:
         run: python -m py_compile test_pf_enero_2027.py test_visuales_enero_2027.py visuales_enero_2027.py visuales_navidad_pf119.py editorial.py cola_editorial_pf.py
       - name: Validar calendario, duplicados, derechos, privacidad y regresiones
         run: python -m unittest -v test_pf_enero_2027 test_visuales_enero_2027 test_programacion_pf92 test_colas_pf90
+      - name: Verificar los tres nuevos Shorts contra fuentes, derechos y duplicados
+        run: |
+          python validar_original_pf_enero_2027.py --tema pf-enero27-general-04
+          python validar_original_pf_enero_2027.py --tema pf-enero27-general-10
+          python validar_original_pf_enero_2027.py --tema pf-enero27-general-11
