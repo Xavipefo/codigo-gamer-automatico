@@ -22,8 +22,13 @@ class TestPFEnero2027(unittest.TestCase):
         self.assertTrue(all(x["formato"]=="short" and x["publicacion_automatica"] is False for x in slots))
         self.assertEqual(len({(x["fecha"],x["hora"]) for x in slots}),23)
         self.assertEqual(len({x["tema_id"] for x in slots}),23)
-        registro={x["id"]:x for x in leer("temas_verificados.json")}
+        confirmados={x["id"] for x in leer("temas_verificados.json")}
+        reserva=leer("colas/temas_pendientes_enero_2027.json")
+        self.assertIs(reserva["producir_automaticamente"],False)
+        registro={x["id"]:x for x in reserva["registros"]}
+        self.assertEqual(len(registro),23)
         self.assertTrue(all(x["tema_id"] in registro for x in slots))
+        self.assertTrue(all(x["tema_id"] not in confirmados for x in slots))
         for x in slots:
             item=registro[x["tema_id"]]
             self.assertEqual(item["titulo"],x["titulo"])
