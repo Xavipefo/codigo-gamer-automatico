@@ -1,0 +1,38 @@
+{
+  "periodo": "2027-01-04/2027-01-10",
+  "zona": "Europe/Madrid",
+  "formato_unico": "largo",
+  "subida": "private",
+  "programacion_automatica": false,
+  "publicacion_publica_automatica": false,
+  "publicidad": false,
+  "afiliacion": false,
+  "slots": [
+    {
+      "fecha": "2027-01-04",
+      "hora": "22:00",
+      "tema_id": "pf-enero27-largo-evolucion-graficos",
+      "titulo": "La evolución de los gráficos en videojuegos: de los píxeles al ray tracing",
+      "estado": "aprobado_diagramas_originales",
+      "requiere_evidencias_videojuego": false
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "22:00",
+      "tema_id": "pf-enero27-largo-evolucion-sonido",
+      "titulo": "La evolución del sonido en los videojuegos: del audio de 8 bits a la inmersión espacial",
+      "estado": "aprobado_diagramas_originales",
+      "requiere_evidencias_videojuego": false
+    },
+    {
+      "fecha": "2027-01-10",
+      "hora": "22:00",
+      "tema_id": "gta6-historia-recopilacion-042-048",
+      "titulo": "La historia de GTA VI — Recopilación de los episodios 42 al 48",
+      "estado": "bloqueado_episodios_42_48_sin_gameplay",
+      "requiere_evidencias_videojuego": true,
+      "puede_producirse": false,
+      "motivo": "Los siete episodios no están subidos y no existe gameplay propio o autorizado de las misiones. No inventar cronología audiovisual."
+    }
+  ]
+}
