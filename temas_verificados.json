@@ -12210,5 +12210,157 @@
     "texto_portada": "ESCALADO EXPLICADO",
     "revision_humana_pendiente": true,
     "publicacion_manual_desde": "2027-01-08"
+  },
+  {
+    "id": "pf-enero27-general-05",
+    "titulo": "¿Te han regalado una consola? Cinco ajustes para empezar",
+    "gancho": "Estrenar una consola es emocionante, pero hay cinco ajustes que conviene revisar antes de jugar.",
+    "contexto": "Usaremos PS5 como ejemplo de configuración, sin atribuir menús idénticos a todas las consolas.",
+    "hechos": [
+      {
+        "texto": "PlayStation ofrece controles de privacidad de cuenta para decidir quién puede ver tu perfil y actividad.",
+        "fuente": "https://www.playstation.com/en-us/support/account/privacy-settings/"
+      },
+      {
+        "texto": "En PS5, los controles familiares permiten gestionar restricciones por edad y límites de gasto en cuentas infantiles.",
+        "fuente": "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
+      },
+      {
+        "texto": "La configuración del audio 3D depende de los auriculares o altavoces compatibles y de los ajustes del dispositivo.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/3d-audio-ps5/"
+      },
+      {
+        "texto": "PlayStation explica las opciones de salida HDR y otras configuraciones de pantalla que conviene ajustar según el dispositivo.",
+        "fuente": "https://www.playstation.com/en-us/support/hardware/ps5-enable-adjust-hdr/"
+      }
+    ],
+    "texto_miniatura": "5 AJUSTES",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Ilustraciones originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía explicativa basada en documentación oficial. Ilustraciones originales sin gameplay ni capturas de terceros. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "5 AJUSTES",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-06"
+  },
+  {
+    "id": "pf-enero27-general-06",
+    "titulo": "Tres juegos cooperativos para estrenar tus regalos de Reyes",
+    "gancho": "Para estrenar regalos gaming en compañía, prueba tres propuestas que exigen colaborar de verdad.",
+    "contexto": "La selección incluye It Takes Two, Split Fiction y Overcooked! 2. Revisa antes si tienes dos mandos y la plataforma adecuada.",
+    "hechos": [
+      {
+        "texto": "It Takes Two está diseñado para dos jugadores y ofrece cooperativo local u online mediante Friend's Pass según plataforma.",
+        "fuente": "https://www.ea.com/games/it-takes-two/it-takes-two/features"
+      },
+      {
+        "texto": "Split Fiction es una aventura cooperativa de Hazelight publicada por EA para jugar en pareja.",
+        "fuente": "https://www.ea.com/games/split-fiction/split-fiction"
+      },
+      {
+        "texto": "Overcooked! 2 admite cooperativo local y online para hasta cuatro personas, según Team17.",
+        "fuente": "https://www.team17.com/games/overcooked-2"
+      }
+    ],
+    "texto_miniatura": "3 COOPERATIVOS",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Ilustraciones originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía explicativa basada en documentación oficial. Ilustraciones originales sin gameplay ni capturas de terceros. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "3 COOPERATIVOS",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-06"
+  },
+  {
+    "id": "pf-enero27-general-14",
+    "titulo": "Qué diferencia a un roguelike de un roguelite",
+    "gancho": "Roguelike y roguelite se parecen, pero no siempre son exactamente lo mismo.",
+    "contexto": "Son etiquetas de diseño cuya frontera no es rígida. Explicamos el reinicio de partidas y las mejoras persistentes sin convertirlas en normas universales.",
+    "hechos": [
+      {
+        "texto": "La guía editorial de PlayStation reúne roguelikes y roguelites entre títulos que varían las partidas mediante procedimientos de generación.",
+        "fuente": "https://www.playstation.com/es-es/editorial/best-roguelike-and-roguelite-games-on-ps4-and-ps5/"
+      },
+      {
+        "texto": "Algunos roguelites mantienen mejoras entre intentos y otros subgéneros reinician gran parte de los recursos tras perder.",
+        "fuente": "https://www.playstation.com/es-es/editorial/best-roguelike-and-roguelite-games-on-ps4-and-ps5/"
+      },
+      {
+        "texto": "La distinción es orientativa; hay juegos con estructuras híbridas y no existe una clasificación universal obligatoria.",
+        "fuente": "https://www.playstation.com/es-es/editorial/best-roguelike-and-roguelite-games-on-ps4-and-ps5/"
+      }
+    ],
+    "texto_miniatura": "ROGUELIKE VS ROGUELITE",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Ilustraciones originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía explicativa basada en documentación oficial. Ilustraciones originales sin gameplay ni capturas de terceros. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "ROGUELIKE VS ROGUELITE",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-09"
+  },
+  {
+    "id": "pf-enero27-general-15",
+    "titulo": "Por qué el sonido espacial cambia la experiencia gaming",
+    "gancho": "En algunos juegos puedes reconocer por dónde viene un sonido incluso antes de ver su origen.",
+    "contexto": "El audio espacial intenta situar sonidos alrededor del oyente, pero el resultado cambia con el juego, la mezcla y el equipo.",
+    "hechos": [
+      {
+        "texto": "PlayStation explica cómo configurar el audio 3D de PS5 para auriculares y altavoces compatibles.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/3d-audio-ps5/"
+      },
+      {
+        "texto": "PS5 permite ajustar la salida y el perfil de audio tridimensional desde las opciones de sonido.",
+        "fuente": "https://www.playstation.com/es-es/support/hardware/3d-audio-ps5/"
+      },
+      {
+        "texto": "Dolby Atmos describe la reproducción espacial de sonidos en un entorno tridimensional y requiere compatibilidad.",
+        "fuente": "https://www.dolby.com/technologies/dolby-atmos/"
+      }
+    ],
+    "texto_miniatura": "SONIDO ESPACIAL",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Ilustraciones originales creadas con primitivas Pillow en el repositorio. No hay clips, capturas de terceros, imágenes de videojuegos o música comercial. Revisión humana antes de publicar públicamente.",
+    "descripcion_personalizada": "Guía explicativa basada en documentación oficial. Ilustraciones originales sin gameplay ni capturas de terceros. Vídeo privado pendiente de revisión final.",
+    "texto_portada": "SONIDO ESPACIAL",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-10"
   }
 ]
