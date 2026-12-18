@@ -28,7 +28,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/yasmanis-jewelry-jobs"
+      ],
+      "hechos_narrativos_documentados": [
+        "Yasmani introduce encargos relacionados con robos a joyerías de Vice City.",
+        "Las guías vinculan esos encargos con el contacto de Yasmani y con nuevas herramientas para robos."
+      ],
+      "advertencias_editoriales": "PowerPyx la incluye en la cronología principal y GTABase la clasifica como misión; comprobar carácter obligatorio/opcional en partida y no imponer numeración.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-043",
@@ -50,7 +64,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/"
+      ],
+      "hechos_narrativos_documentados": [
+        "Lucia recibe de Raul el encargo de sustraer un Schafter V12.",
+        "Tras sacar el vehículo del taller, debe llevarlo a Leonida Auto World, donde conoce a Randy."
+      ],
+      "advertencias_editoriales": "Verificar variante jugable y captura de los pasos en la partida.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-044",
@@ -72,7 +100,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/"
+      ],
+      "hechos_narrativos_documentados": [
+        "Dre'Quan invita a Jason y Lucia a ver actuar a Real Dimez en Jack of Hearts.",
+        "La actuación se complica por una rival y el grupo busca a Roxy en una fiesta."
+      ],
+      "advertencias_editoriales": "No reutilizar música original del juego ni material promocional con audio protegido.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-045",
@@ -94,7 +136,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+        "https://www.gtabase.com/characters/gta-6/raul-bautista"
+      ],
+      "hechos_narrativos_documentados": [
+        "Jason y Lucia conocen a Raul después de un robo de Fleeca Bank.",
+        "Se enfrentan a una persecución antes de descubrir que sirvieron como distracción para otra operación."
+      ],
+      "advertencias_editoriales": "Las guías no prueban derechos del gameplay ni la exactitud de cada secuencia visual.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-046",
@@ -116,7 +172,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/"
+      ],
+      "hechos_narrativos_documentados": [
+        "La misión alterna entre Jason siguiendo embarcaciones en moto y Lucia moviéndose por el metro.",
+        "La secuencia culmina en una huida en barco frente a perseguidores."
+      ],
+      "advertencias_editoriales": "Secuencia paralela susceptible de distintas entradas por personaje; no afirmar que todos los jugadores siguen un único orden.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-047",
@@ -138,7 +208,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/"
+      ],
+      "hechos_narrativos_documentados": [
+        "Raul presenta a Andrea, Karim y Felipe a Jason y Lucia en la base de operaciones.",
+        "La pareja recibe equipamiento para una serie de atracos a sucursales Fleeca."
+      ],
+      "advertencias_editoriales": "No mostrar guías ajenas ni escenas sin permiso; el guion debe ser una síntesis propia.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     },
     {
       "id": "historia-gtavi-048",
@@ -160,7 +244,21 @@
       ],
       "licencia_video_requerida": true,
       "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
-      "puede_producirse": false
+      "puede_producirse": false,
+      "fuentes_narrativas": [
+        "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+        "https://www.gtabase.com/gta-6/missions/steal-the-zorrusso-for-randy"
+      ],
+      "hechos_narrativos_documentados": [
+        "Randy encarga a la pareja localizar un vehículo Zorrusso en Ocean Beach.",
+        "La misión introduce el clonador de llaves y el traslado del coche al concesionario de Randy."
+      ],
+      "advertencias_editoriales": "Verificar la denominación de la misión en la versión concreta y disponer de gameplay propio o autorizado.",
+      "verificacion_narrativa": "guias_independientes_consultadas_2026-12-18",
+      "verificacion_gameplay_propiedad": "pendiente",
+      "licencia_video_confirmada": false,
+      "grabacion_propia_o_autorizada": false,
+      "imagenes_rockstar_ilustrativas_no_sustituyen_gameplay": true
     }
   ]
 }
