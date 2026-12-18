@@ -12,11 +12,11 @@
       "tema_id": "pf-enero27-general-01",
       "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
-        "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+        "https://forza.net/news/forza-horizon-6-racers-paradise"
       ],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
@@ -25,17 +25,20 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "forza_horizon_6_okinawa",
+      "bloqueo_derechos": "Las capturas de la expansión y la marca del juego pertenecen al titular; no hay autorización independiente para descargar y reutilizar arte oficial.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-02",
       "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
-        "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+        "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis"
       ],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
@@ -44,7 +47,10 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "tomb_raider_legacy_of_atlantis",
+      "bloqueo_derechos": "Los trailers y las imágenes promocionales no son automáticamente clips reutilizables; no existe gameplay propio o autorizado registrado.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-03",
@@ -136,11 +142,12 @@
       "tema_id": "pf-enero27-general-07",
       "titulo": "Street Fighter 6: la llegada de Tifa al combate",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
-        "https://store.steampowered.com/news/app/1364780/view/692028372031636404"
+        "https://captown.capcom.com/es_us/theaters/streetfighter/72",
+        "https://press.capcom.com/Video-Policy"
       ],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
@@ -149,13 +156,16 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "sf6_tifa_guest",
+      "bloqueo_derechos": "La política de Capcom ampara determinados videos transformadores de gameplay, pero no concede autorización general para extraer y republicar el trailer.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-08",
       "titulo": "CES 2027: las novedades de ASUS ROG para jugadores",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "pendiente_ces_2027",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
@@ -168,17 +178,18 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No afirmar novedades CES 2027 antes del evento."
+      "nota": "No afirmar novedades CES 2027 antes del evento.",
+      "bloqueo_derechos": "Evento futuro: pendiente de verificar información concreta y material reutilizable tras anuncios oficiales."
     },
     {
       "tema_id": "pf-enero27-general-09",
       "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
-        "https://press.es.square-enix.com/en-GB/THE-GAME-AWARDS-2026-NEUER-TRAILER-FUR-FINAL-FANTASY-VII-REVELATION-UN"
+        "https://na.finalfantasy.com/en/news/2001072/"
       ],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
@@ -187,7 +198,10 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "ffvii_revelation_trailer",
+      "bloqueo_derechos": "Falta permiso comprobado de uso de fotogramas o clip promocional de Square Enix. Sin extracción de trailer de terceros.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-10",
@@ -239,7 +253,7 @@
       "tema_id": "pf-enero27-general-12",
       "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
@@ -252,17 +266,20 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "tales_abyss_reprise",
+      "bloqueo_derechos": "Se ha verificado el anuncio, no una licencia de redistribución de arte oficial o trailers.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-13",
       "titulo": "Turok Origins: así se plantea su aventura cooperativa",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
+      "estado": "fuentes_verificadas_banco_pendiente_permiso",
       "derechos_confirmados": false,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [
-        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4"
+        "https://store.steampowered.com/app/1967610/Turok_Origins/"
       ],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
@@ -271,7 +288,10 @@
       "reutilizacion_autorizada": false,
       "recursos_aprobados_ya_asignados": [],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "categoria_visual_exclusiva": "turok_origins",
+      "bloqueo_derechos": "Los fotogramas de la ficha de Steam y video de Saber no tienen licencia independiente comprobada para el canal.",
+      "preparacion_no_habilita_generacion": true
     },
     {
       "tema_id": "pf-enero27-general-14",
