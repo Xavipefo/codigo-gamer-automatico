@@ -53,6 +53,11 @@ on:
         type: boolean
         required: false
         default: false
+      omitir_listas:
+        description: "No añadir a playlists ni programar contenido desde lotes de revisión privada"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -275,6 +280,13 @@ jobs:
           path: ${{ runner.temp }}/pf164-fortnite-aprobadas.json
           if-no-files-found: warn
           retention-days: 14
+
+      - name: PF-ENERO - Verificar tema, privacidad y banco original sin clips ajenos
+        if: ${{ startsWith(inputs.tema, 'pf-enero27-general-') }}
+        env:
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: python validar_original_pf_enero_2027.py --tema "${{ inputs.tema }}"
 
       - name: Elegir y preparar tema verificado
         env:
@@ -544,7 +556,7 @@ jobs:
         run: python subir_youtube_privado.py --formato "$FORMATO"
 
       - name: PF-126 - Añadir a listas existentes después de subir en privado
-        if: ${{ inputs.subir_privado && !inputs.revision_editorial }}
+        if: ${{ inputs.subir_privado && !inputs.revision_editorial && !inputs.omitir_listas }}
         env:
           YOUTUBE_PLAYLIST_OAUTH_JSON: ${{ secrets.YOUTUBE_PLAYLIST_OAUTH_JSON }}
         continue-on-error: true
