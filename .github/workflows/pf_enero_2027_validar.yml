@@ -1,0 +1,33 @@
+name: "PF-ENERO-2027 - Validar calendario y derechos sin producir"
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_enero_2027_validar.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pf-enero-2027-validar
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias de las pruebas, sin producir
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Compilar validación y utilidades
+        run: python -m py_compile test_pf_enero_2027.py editorial.py cola_editorial_pf.py
+      - name: Validar calendario, duplicados, derechos, privacidad y regresiones
+        run: python -m unittest -v test_pf_enero_2027 test_programacion_pf92 test_colas_pf90
