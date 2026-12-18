@@ -1,0 +1,166 @@
+{
+  "semana": "2027-01-04/2027-01-10",
+  "zona": "Europe/Madrid",
+  "activacion_automatica": false,
+  "publicacion_automatica": false,
+  "privacidad": "private",
+  "estado": "pendiente_evidencia_y_derechos",
+  "cola_activa": "colas/historia_shorts.json",
+  "motivo": "No cargar esta lista en la cola activa hasta verificar la partida y la licencia del material exacto de cada misión.",
+  "episodios": [
+    {
+      "id": "historia-gtavi-042",
+      "episodio": 42,
+      "tema": "GTA VI Historia #042: Yasmani's Jewelry Jobs",
+      "fecha": "2027-01-04",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-043",
+      "episodio": 43,
+      "tema": "GTA VI Historia #043: Car Service",
+      "fecha": "2027-01-05",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-044",
+      "episodio": 44,
+      "tema": "GTA VI Historia #044: Top Billing",
+      "fecha": "2027-01-06",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-045",
+      "episodio": 45,
+      "tema": "GTA VI Historia #045: First Impressions",
+      "fecha": "2027-01-07",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-046",
+      "episodio": 46,
+      "tema": "GTA VI Historia #046: Crosstown Traffic",
+      "fecha": "2027-01-08",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-047",
+      "episodio": 47,
+      "tema": "GTA VI Historia #047: Credit Check",
+      "fecha": "2027-01-09",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    },
+    {
+      "id": "historia-gtavi-048",
+      "episodio": 48,
+      "tema": "GTA VI Historia #048: Clonin' Keys, Makin' GS",
+      "fecha": "2027-01-10",
+      "hora": "16:15",
+      "estado": "pendiente_verificacion_gameplay",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "pruebas_requeridas": [
+        "Nombre y ubicación en la partida",
+        "grabación propia/autorizada de la misión",
+        "dos acontecimientos documentados",
+        "consecuencia narrativa sin inventar",
+        "verificación de orden; las guías no coinciden siempre"
+      ],
+      "licencia_video_requerida": true,
+      "banco_reutilizable": "Capturas oficiales de Rockstar solo como contexto; no prueban misiones específicas.",
+      "puede_producirse": false
+    }
+  ]
+}
