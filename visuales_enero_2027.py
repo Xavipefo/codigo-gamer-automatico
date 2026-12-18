@@ -28,6 +28,31 @@ TEMAS = {
                       "CALIDAD", "RENDIMIENTO", "DLSS Y FSR", "LÍMITES"],
         "concepto": "upscaling",
     },
+    "pf-enero27-general-05": {
+        "cabecera": "CONFIGURA TU CONSOLA",
+        "etiquetas": ["ACTUALIZACIONES", "CUENTAS", "PRIVACIDAD", "HDR",
+                      "AUDIO 3D", "CONTROL PARENTAL", "PANTALLA", "SEGURIDAD"],
+        "concepto": "setup",
+    },
+    "pf-enero27-general-06": {
+        "cabecera": "COOPERATIVOS PARA REYES",
+        "etiquetas": ["IT TAKES TWO", "SPLIT FICTION", "OVERCOOKED! 2",
+                      "DOS JUGADORES", "MODO LOCAL", "PASE DE AMIGO",
+                      "COOPERACIÓN", "ELEGIR PLATAFORMA"],
+        "concepto": "cooperativo",
+    },
+    "pf-enero27-general-14": {
+        "cabecera": "ROGUELIKE VS ROGUELITE",
+        "etiquetas": ["NUEVA PARTIDA", "REINTENTOS", "MORIR Y VOLVER",
+                      "PROGRESO", "METAPROGRESIÓN", "AZAR", "DIFERENCIAS", "ESTILOS"],
+        "concepto": "rogue",
+    },
+    "pf-enero27-general-15": {
+        "cabecera": "SONIDO ESPACIAL",
+        "etiquetas": ["DIRECCIÓN", "ALTURA", "DISTANCIA", "PASOS",
+                      "AURICULARES", "AUDIO 3D", "MOVIMIENTO", "CONFIGURAR"],
+        "concepto": "audio",
+    },
 }
 
 FONDO = (8, 15, 32)
@@ -106,6 +131,44 @@ def dibujar_escalado(d,indice,acento):
     d.text((360,805),"ESQUEMA · NO ES GAMEPLAY",font=font(22),anchor="mm",fill=(178,207,230))
 
 
+def dibujar_concepto(d,concepto,indice,acento):
+    # Diagramas originales que explican relaciones, sin marcas ni capturas.
+    if concepto=="setup":
+        d.rounded_rectangle((130,350,590,700),radius=35,fill=(32,55,91),outline=acento,width=8)
+        d.rounded_rectangle((168,380,552,570),radius=20,fill=(16,34,60))
+        d.text((360,470),"AJUSTES",anchor="mm",font=font(43),fill=BLANCO)
+        for k in range(4):
+            col=(CIAN,ROSA,AZUL,CIAN)[(k+indice)%4]
+            d.rounded_rectangle((183+k*88,607,243+k*88,660),radius=12,fill=col)
+    elif concepto=="cooperativo":
+        for k in range(2):
+            cx=216+k*288;cy=525
+            d.rounded_rectangle((cx-120,cy-65,cx+120,cy+105),radius=56,fill=(39,61,97),outline=CIAN if k==0 else ROSA,width=7)
+            d.line((cx-78,cy+20,cx-18,cy+20),fill=BLANCO,width=10)
+            d.line((cx-48,cy-10,cx-48,cy+50),fill=BLANCO,width=10)
+            for x,y in ((cx+58,cy),(cx+83,cy+28)):
+                d.ellipse((x-10,y-10,x+10,y+10),fill=BLANCO)
+        d.line((360,370,360,470),fill=acento,width=7)
+        d.text((360,760),"JUGAR JUNTOS",anchor="mm",font=font(39),fill=BLANCO)
+    elif concepto=="rogue":
+        for k in range(5):
+            cy=410+k*85
+            l=120+((k*3+indice)%3)*45
+            d.rounded_rectangle((360-l,cy,360+l,cy+53),radius=16,outline=acento if k==indice%5 else (75,116,150),width=5,fill=(26,46,74))
+            if k<4: d.line((360,cy+53,360,cy+85),fill=BLANCO,width=4)
+        d.text((360,835),"REINTENTAR  →  APRENDER",anchor="mm",font=font(27),fill=BLANCO)
+    elif concepto=="audio":
+        cx,cy=360,565
+        d.ellipse((cx-85,cy-85,cx+85,cy+85),fill=(43,77,114),outline=BLANCO,width=5)
+        for k in range(9):
+            ang=k*2*math.pi/9+indice*.075
+            x0=cx+110*math.cos(ang); y0=cy+110*math.sin(ang)
+            x1=cx+225*math.cos(ang); y1=cy+225*math.sin(ang)
+            d.line((x0,y0,x1,y1),fill=acento if k%2 else AZUL,width=7)
+            d.ellipse((x1-10,y1-10,x1+10,y1+10),fill=CIAN)
+        d.text((360,840),"EL SONIDO TIENE POSICIÓN",anchor="mm",font=font(26),fill=BLANCO)
+
+
 def crear(tema_id, directorio, formato, cantidad, escenas=None):
     if tema_id not in TEMAS:
         return []
@@ -134,6 +197,8 @@ def crear(tema_id, directorio, formato, cantidad, escenas=None):
             dibujar_hdr(d,i,acento)
         elif cfg["concepto"]=="upscaling":
             dibujar_escalado(d,i,acento)
+        elif cfg["concepto"] in ("setup","cooperativo","rogue","audio"):
+            dibujar_concepto(d,cfg["concepto"],i,acento)
         d.rounded_rectangle((42,930,678,1062),radius=22,fill=(22,42,66),outline=(72,111,146),width=2)
         d.text((360,972),"EXPLICACIÓN VISUAL",anchor="mm",font=font(31),fill=BLANCO)
         d.text((360,1020),tema_etiqueta,anchor="mm",font=ajustar(d,tema_etiqueta,580,29),fill=acento)
