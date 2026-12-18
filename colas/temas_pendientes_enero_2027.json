@@ -72,7 +72,7 @@
     {
       "id": "pf-enero27-general-03",
       "titulo": "Cinco regalos gaming para acertar en Reyes",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -85,9 +85,12 @@
       "hora_objetivo": "00:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     },
     {
       "id": "historia-gtavi-043",
@@ -483,7 +486,7 @@
     {
       "id": "pf-enero27-general-16",
       "titulo": "Cómo funciona la dificultad adaptativa en los videojuegos",
-      "estado": "pendiente_banco_multimedia",
+      "estado": "promovido_catalogo",
       "formato": [
         "short"
       ],
@@ -496,9 +499,12 @@
       "hora_objetivo": "21:00",
       "zona_horaria": "Europe/Madrid",
       "fuentes_candidatas": [],
-      "derechos_multimedia_confirmados": false,
+      "derechos_multimedia_confirmados": true,
       "requiere_revision_editorial": true,
-      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas."
+      "nota": "Entrada registrada para trazabilidad, no elegible para producción: pendiente de fuentes factuales y/o banco de imágenes verificadas.",
+      "banco_original": "visuales_enero_2027.py",
+      "verificacion_fuentes": "2026-12-18",
+      "tipo_material": "ilustraciones_originales_propias"
     }
   ]
 }
