@@ -28,15 +28,26 @@ class TestPFEnero2027(unittest.TestCase):
         registro={x["id"]:x for x in reserva["registros"]}
         self.assertEqual(len(registro),23)
         self.assertTrue(all(x["tema_id"] in registro for x in slots))
-        self.assertTrue(all(x["tema_id"] not in confirmados for x in slots))
+        promocionados={x["id"] for x in reserva["registros"]
+                     if x["estado"]=="promovido_catalogo"}
+        self.assertEqual(promocionados,{
+            "pf-enero27-general-04","pf-enero27-general-10","pf-enero27-general-11"
+        })
+        self.assertEqual(promocionados & confirmados,promocionados)
         for x in slots:
             item=registro[x["tema_id"]]
             self.assertEqual(item["titulo"],x["titulo"])
-            self.assertEqual(item["estado"],
-                             "pendiente_verificacion_gameplay" if x["linea_editorial"]=="historia"
-                             else "pendiente_banco_multimedia")
+            if x["tema_id"] in promocionados:
+                self.assertEqual(item["estado"],"promovido_catalogo")
+                self.assertTrue(item["derechos_multimedia_confirmados"])
+                self.assertIn(x["tema_id"],confirmados)
+            else:
+                self.assertEqual(item["estado"],
+                                 "pendiente_verificacion_gameplay" if x["linea_editorial"]=="historia"
+                                 else "pendiente_banco_multimedia")
+                self.assertIs(item["derechos_multimedia_confirmados"],False)
+                self.assertNotIn(x["tema_id"],confirmados)
             self.assertIs(item["publicacion_automatica"],False)
-            self.assertIs(item["derechos_multimedia_confirmados"],False)
 
     def test_sin_publicacion_y_con_bloqueo_medios(self):
         plan=leer("colas/plan_semana_04_10_enero_2027.json")
@@ -49,10 +60,16 @@ class TestPFEnero2027(unittest.TestCase):
         self.assertIs(plan["produccion_automatica"],False)
         self.assertIs(banco["producir_automaticamente"],False)
         self.assertEqual(len(banco["temas"]),16)
-        self.assertTrue(all(x["derechos_confirmados"] is False
-                            and x["recursos_aprobados_ya_asignados"]==[]
+        ready=[x for x in banco["temas"] if x["derechos_confirmados"]]
+        self.assertEqual({x["tema_id"] for x in ready},{
+            "pf-enero27-general-04","pf-enero27-general-10","pf-enero27-general-11"
+        })
+        self.assertTrue(all(x["tipo_material"]=="ilustraciones_originales_propias"
+                            and x["reutilizacion_autorizada"] is True
+                            and x["recursos_aprobados_ya_asignados"] for x in ready))
+        self.assertTrue(all(x["recursos_aprobados_ya_asignados"]==[]
                             and x["reutilizacion_autorizada"] is False
-                            for x in banco["temas"]))
+                            for x in banco["temas"] if x not in ready))
 
     def test_gta42_48_reservados_sin_activar(self):
         pendiente=leer("colas/historia_pendiente_04_10_enero_2027.json")
