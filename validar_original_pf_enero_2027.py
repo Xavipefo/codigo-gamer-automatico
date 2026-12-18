@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 BASE=Path(__file__).resolve().parent
-APROBADOS={"pf-enero27-general-04","pf-enero27-general-05","pf-enero27-general-06","pf-enero27-general-10","pf-enero27-general-11","pf-enero27-general-14","pf-enero27-general-15"}
+APROBADOS={"pf-enero27-general-03","pf-enero27-general-04","pf-enero27-general-05","pf-enero27-general-06","pf-enero27-general-10","pf-enero27-general-11","pf-enero27-general-14","pf-enero27-general-15","pf-enero27-general-16"}
 
 def leer(p):
     return json.loads((BASE/p).read_text(encoding="utf-8"))
