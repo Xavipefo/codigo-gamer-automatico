@@ -2735,5 +2735,15 @@
     "formato": "short",
     "fecha": "2026-12-18T10:59:00.504439+00:00",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "7zwGW9Vfbvw",
+    "url": "https://www.youtube.com/watch?v=7zwGW9Vfbvw",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-enero27-general-06",
+    "formato": "short",
+    "fecha": "2026-12-18T11:06:33.716935+00:00",
+    "miniatura_confirmada": true
   }
 ]
