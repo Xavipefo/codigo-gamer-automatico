@@ -62,9 +62,12 @@ on:
 permissions:
   contents: write
 
+# GitHub cancela el job pendiente anterior con cola singleton, incluso con cancel-in-progress:false.
+# Conservar hasta 100 tareas pendientes, siempre una sola produccion ejecutandose.
 concurrency:
   group: pixel-feroz-produccion
   cancel-in-progress: false
+  queue: max
 
 jobs:
   producir:
