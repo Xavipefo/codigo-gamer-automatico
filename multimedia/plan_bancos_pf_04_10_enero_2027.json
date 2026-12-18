@@ -1,0 +1,298 @@
+{
+  "periodo": "2027-01-04/2027-01-10",
+  "canal": "pixel_feroz",
+  "solo_shorts": true,
+  "producir_automaticamente": false,
+  "subida": "private",
+  "publicidad": false,
+  "afiliacion": false,
+  "politica": "No habilitar producción hasta que cada tema tenga banco visual con derechos y coherencia comprobados.",
+  "temas": [
+    {
+      "tema_id": "pf-enero27-general-01",
+      "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-02",
+      "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-03",
+      "titulo": "Cinco regalos gaming para acertar en Reyes",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-04",
+      "titulo": "Cómo elegir un monitor gaming sin gastar de más",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-05",
+      "titulo": "¿Te han regalado una consola? Cinco ajustes para empezar",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-06",
+      "titulo": "Tres juegos cooperativos para estrenar tus regalos de Reyes",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-07",
+      "titulo": "Street Fighter 6: la llegada de Tifa al combate",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://store.steampowered.com/news/app/1364780/view/692028372031636404"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-08",
+      "titulo": "CES 2027: las novedades de ASUS ROG para jugadores",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://rog.asus.com/event/CES/"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No afirmar novedades CES 2027 antes del evento."
+    },
+    {
+      "tema_id": "pf-enero27-general-09",
+      "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://press.es.square-enix.com/en-GB/THE-GAME-AWARDS-2026-NEUER-TRAILER-FUR-FINAL-FANTASY-VII-REVELATION-UN"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-10",
+      "titulo": "Qué aporta el HDR a los videojuegos",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-11",
+      "titulo": "Cómo funciona el escalado de resolución en los videojuegos",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-12",
+      "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://www.bandainamcoent.com/news/tales-of-the-abyss-reprise-coming-in-2027"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-13",
+      "titulo": "Turok Origins: así se plantea su aventura cooperativa",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [
+        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4"
+      ],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-14",
+      "titulo": "Qué diferencia a un roguelike de un roguelite",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-15",
+      "titulo": "Por qué el sonido espacial cambia la experiencia gaming",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    },
+    {
+      "tema_id": "pf-enero27-general-16",
+      "titulo": "Cómo funciona la dificultad adaptativa en los videojuegos",
+      "formato": "short",
+      "estado": "pendiente_banco_apto",
+      "derechos_confirmados": false,
+      "material_ilustrativo_no_prueba_gameplay": true,
+      "fuentes_oficiales": [],
+      "fuentes_existentes": [
+        "multimedia/catalogo_pf127.json",
+        "multimedia/plan_bancos_pf183_finano.json"
+      ],
+      "reutilizacion_autorizada": false,
+      "recursos_aprobados_ya_asignados": [],
+      "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
+      "nota": "No usar capturas o material de terceros sin verificar derechos."
+    }
+  ]
+}
