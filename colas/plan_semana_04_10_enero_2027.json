@@ -1,0 +1,331 @@
+{
+  "periodo": {
+    "inicio": "2027-01-04",
+    "fin": "2027-01-10"
+  },
+  "zona_horaria": "Europe/Madrid",
+  "formato_unico": "short",
+  "privacidad": "private",
+  "publicacion_automatica": false,
+  "programacion_automatica": false,
+  "publicidad": false,
+  "afiliacion": false,
+  "produccion_automatica": false,
+  "revision_derechos_obligatoria": true,
+  "notas": "Solo preproduccion. Fuentes verificadas no implican licencia de reutilizacion. Los episodios GTA 42-48 siguen bloqueados por pruebas de gameplay.",
+  "slots": [
+    {
+      "fecha": "2027-01-04",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-01",
+      "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-04",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-042",
+      "titulo": "GTA VI Historia #042 — Yasmani's Jewelry Jobs",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-04",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-02",
+      "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-05",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-03",
+      "titulo": "Cinco regalos gaming para acertar en Reyes",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-05",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-043",
+      "titulo": "GTA VI Historia #043 — Car Service",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-05",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-04",
+      "titulo": "Cómo elegir un monitor gaming sin gastar de más",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-06",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-05",
+      "titulo": "¿Te han regalado una consola? Cinco ajustes para empezar",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-06",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-044",
+      "titulo": "GTA VI Historia #044 — Top Billing",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-06",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-06",
+      "titulo": "Tres juegos cooperativos para estrenar tus regalos de Reyes",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-07",
+      "titulo": "Street Fighter 6: la llegada de Tifa al combate",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://store.steampowered.com/news/app/1364780/view/692028372031636404"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-045",
+      "titulo": "GTA VI Historia #045 — First Impressions",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-08",
+      "titulo": "CES 2027: las novedades de ASUS ROG para jugadores",
+      "estado_fuentes": "pendiente_evento",
+      "fuentes": [
+        "https://rog.asus.com/event/CES/"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-09",
+      "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://press.es.square-enix.com/en-GB/THE-GAME-AWARDS-2026-NEUER-TRAILER-FUR-FINAL-FANTASY-VII-REVELATION-UN"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-046",
+      "titulo": "GTA VI Historia #046 — Crosstown Traffic",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "17:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-10",
+      "titulo": "Qué aporta el HDR a los videojuegos",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-08",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-11",
+      "titulo": "Cómo funciona el escalado de resolución en los videojuegos",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-09",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-12",
+      "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://www.bandainamcoent.com/news/tales-of-the-abyss-reprise-coming-in-2027"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-09",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-047",
+      "titulo": "GTA VI Historia #047 — Credit Check",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-09",
+      "hora": "17:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-13",
+      "titulo": "Turok Origins: así se plantea su aventura cooperativa",
+      "estado_fuentes": "hechos_confirmados_fuente_oficial",
+      "fuentes": [
+        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4"
+      ],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-09",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-14",
+      "titulo": "Qué diferencia a un roguelike de un roguelite",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-10",
+      "hora": "00:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-15",
+      "titulo": "Por qué el sonido espacial cambia la experiencia gaming",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-10",
+      "hora": "16:15",
+      "formato": "short",
+      "linea_editorial": "historia",
+      "tema_id": "historia-gtavi-048",
+      "titulo": "GTA VI Historia #048 — Clonin' Keys, Makin' GS",
+      "estado_fuentes": "pendiente_verificacion_gameplay",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    },
+    {
+      "fecha": "2027-01-10",
+      "hora": "21:00",
+      "formato": "short",
+      "linea_editorial": "general",
+      "tema_id": "pf-enero27-general-16",
+      "titulo": "Cómo funciona la dificultad adaptativa en los videojuegos",
+      "estado_fuentes": "explicativo_sin_noticias",
+      "fuentes": [],
+      "derechos_multimedia": "pendientes",
+      "banco": "pendiente_preflight",
+      "publicacion_automatica": false
+    }
+  ]
+}
