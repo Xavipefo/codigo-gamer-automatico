@@ -1,3 +1,4 @@
+# Revalidar despues de registrar los 23 temas con estado no elegible.
 name: "PF-ENERO-2027 - Validar calendario y derechos sin producir"
 on:
   push:
