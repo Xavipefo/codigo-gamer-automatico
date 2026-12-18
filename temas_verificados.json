@@ -12516,5 +12516,87 @@
     "derechos_multimedia_confirmados": true,
     "banco_original": "visuales_enero_2027.py",
     "descripcion_personalizada": "Documental educativo privado con diagramas originales de Píxel Feroz; sin capturas, clips ni música de terceros. Verificar narración y precisión antes de cualquier publicación pública."
+  },
+  {
+    "id": "pf-enero27-general-03",
+    "titulo": "Cinco regalos gaming para acertar en Reyes",
+    "gancho": "Cinco regalos gaming para Reyes que puedes elegir sin gastar a ciegas.",
+    "contexto": "Un buen regalo depende de la plataforma, los juegos preferidos, la edad y la compatibilidad; no hay una opción universal.",
+    "hechos": [
+      {
+        "texto": "Una tarjeta digital de PlayStation Store permite comprar juegos y complementos digitales en la tienda de la plataforma; no sirve para accesorios físicos.",
+        "fuente": "https://www.playstation.com/en-us/playstation-gift-cards/"
+      },
+      {
+        "texto": "Un mando adicional puede facilitar partidas locales, pero hay que comprobar la compatibilidad con la consola y los juegos.",
+        "fuente": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/"
+      },
+      {
+        "texto": "Unos auriculares compatibles pueden mejorar la comodidad y el audio, pero se deben comprobar conexión, micrófono y compatibilidad con la plataforma.",
+        "fuente": "https://www.playstation.com/en-us/accessories/pulse-elite-wireless-headset/"
+      },
+      {
+        "texto": "Otros regalos útiles pueden ser una base de carga o un juego cooperativo, siempre según el equipo y los intereses de quien lo recibe.",
+        "fuente": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/"
+      }
+    ],
+    "texto_miniatura": "5 REGALOS GAMING",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Todas las ilustraciones son gráficos originales creados en Pillow; no son capturas ni gameplay. Sin material audiovisual de terceros ni música comercial.",
+    "descripcion_personalizada": "Guía explicativa y educativa con fuentes oficiales. Imágenes originales que ilustran conceptos, no imágenes de videojuegos. Vídeo en privado pendiente de revisión final.",
+    "texto_portada": "5 REGALOS GAMING",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-05"
+  },
+  {
+    "id": "pf-enero27-general-16",
+    "titulo": "Cómo funciona la dificultad adaptativa en los videojuegos",
+    "gancho": "Algunos juegos ajustan el reto según cómo juegas, sin cambiarlo todo manualmente.",
+    "contexto": "La dificultad adaptativa modifica ciertos parámetros de acuerdo con rendimiento y reglas previamente definidas; no todos los juegos la utilizan.",
+    "hechos": [
+      {
+        "texto": "Ubisoft explica que Rocksmith+ ajusta la dificultad de las canciones en tiempo real añadiendo o quitando notas según la precisión del jugador.",
+        "fuente": "https://news.ubisoft.com/en-us/article/5XfINjoRmVJgBKR8fGt4EM/rocksmith-accessibility-spotlight"
+      },
+      {
+        "texto": "La ficha oficial de Aimlabs indica que su dificultad adaptativa ajusta el reto en tiempo real para adaptar el entrenamiento.",
+        "fuente": "https://store.playstation.com/en-us/concept/10003284"
+      },
+      {
+        "texto": "No es lo mismo un nivel de dificultad elegido por el jugador que una adaptación continua a su rendimiento durante la partida.",
+        "fuente": "https://news.ubisoft.com/en-us/article/5XfINjoRmVJgBKR8fGt4EM/rocksmith-accessibility-spotlight"
+      },
+      {
+        "texto": "Los sistemas adaptativos deben explicarse con ejemplos comprobados, sin insinuar que manipulan secretamente resultados competitivos.",
+        "fuente": "https://www.ea.com/en-gb/amp/news/fair-play-and-dynamic-difficulty-adjustment"
+      }
+    ],
+    "texto_miniatura": "DIFICULTAD ADAPTATIVA",
+    "estado": "confirmado",
+    "fecha_verificacion": "2026-12-18",
+    "formatos": [
+      "short"
+    ],
+    "prioridad": 1,
+    "publicacion_automatica": false,
+    "visuales_ilustrativos": true,
+    "banco_original": "visuales_enero_2027.py",
+    "derechos_multimedia_confirmados": true,
+    "tipo_material": "ilustraciones_originales_propias",
+    "nota_derechos": "Todas las ilustraciones son gráficos originales creados en Pillow; no son capturas ni gameplay. Sin material audiovisual de terceros ni música comercial.",
+    "descripcion_personalizada": "Guía explicativa y educativa con fuentes oficiales. Imágenes originales que ilustran conceptos, no imágenes de videojuegos. Vídeo en privado pendiente de revisión final.",
+    "texto_portada": "DIFICULTAD ADAPTATIVA",
+    "revision_humana_pendiente": true,
+    "publicacion_manual_desde": "2027-01-10"
   }
 ]
