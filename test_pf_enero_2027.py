@@ -31,7 +31,8 @@ class TestPFEnero2027(unittest.TestCase):
         promocionados={x["id"] for x in reserva["registros"]
                      if x["estado"]=="promovido_catalogo"}
         self.assertEqual(promocionados,{
-            "pf-enero27-general-04","pf-enero27-general-10","pf-enero27-general-11"
+            "pf-enero27-general-04","pf-enero27-general-05","pf-enero27-general-06",
+            "pf-enero27-general-10","pf-enero27-general-11","pf-enero27-general-14","pf-enero27-general-15"
         })
         self.assertEqual(promocionados & confirmados,promocionados)
         for x in slots:
@@ -62,7 +63,8 @@ class TestPFEnero2027(unittest.TestCase):
         self.assertEqual(len(banco["temas"]),16)
         ready=[x for x in banco["temas"] if x["derechos_confirmados"]]
         self.assertEqual({x["tema_id"] for x in ready},{
-            "pf-enero27-general-04","pf-enero27-general-10","pf-enero27-general-11"
+            "pf-enero27-general-04","pf-enero27-general-05","pf-enero27-general-06",
+            "pf-enero27-general-10","pf-enero27-general-11","pf-enero27-general-14","pf-enero27-general-15"
         })
         self.assertTrue(all(x["tipo_material"]=="ilustraciones_originales_propias"
                             and x["reutilizacion_autorizada"] is True
