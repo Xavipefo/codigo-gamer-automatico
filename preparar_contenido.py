@@ -18,6 +18,8 @@ DOMINIOS = (
     "xbox.com", "news.xbox.com", "nintendo.com", "ea.com", "ubisoft.com",
     "store.steampowered.com", "partner.steamgames.com", "playstation.com", "bethesda.net", "store.epicgames.com",
     "epicgames.com", "fortnite.com", "minecraft.net", "news.ubisoft.com",
+    "nvidia.com", "amd.com", "dolby.com", "forza.net", "capcom.com",
+    "bandainamcoent.com", "tombraider.com", "finalfantasy.com",
 )
 
 
