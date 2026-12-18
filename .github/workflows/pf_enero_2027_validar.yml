@@ -36,6 +36,6 @@ jobs:
         run: python -m unittest -v test_pf_enero_2027 test_visuales_enero_2027 test_programacion_pf92 test_colas_pf90
       - name: Verificar los tres nuevos Shorts contra fuentes, derechos y duplicados
         run: |
-          python validar_original_pf_enero_2027.py --tema pf-enero27-general-04
-          python validar_original_pf_enero_2027.py --tema pf-enero27-general-10
-          python validar_original_pf_enero_2027.py --tema pf-enero27-general-11
+          for n in 04 05 06 10 11 14 15; do
+            python validar_original_pf_enero_2027.py --tema "pf-enero27-general-$n"
+          done
