@@ -169,7 +169,85 @@ def dibujar_concepto(d,concepto,indice,acento):
         d.text((360,840),"EL SONIDO TIENE POSICIÓN",anchor="mm",font=font(26),fill=BLANCO)
 
 
+LARGOS = {
+    "pf-enero27-largo-evolucion-graficos": {
+        "titulo": "EVOLUCIÓN DE LOS GRÁFICOS",
+        "etiquetas": ["ERA DE PÍXELES", "SPRITES Y SCROLL", "PRIMEROS POLÍGONOS",
+                      "TEXTURAS 3D", "LUCES Y SOMBRAS", "SHADERS",
+                      "ALTA DEFINICIÓN", "RAY TRACING", "ESCALADO", "SIGUIENTE ETAPA"],
+        "concepto": "grafico",
+    },
+    "pf-enero27-largo-evolucion-sonido": {
+        "titulo": "EVOLUCIÓN DEL SONIDO",
+        "etiquetas": ["8 BITS", "SÍNTESIS", "MÚSICA DE VIDEOJUEGOS",
+                      "AUDIO DIGITAL", "ENTORNOS 3D", "SURROUND",
+                      "AUDIO BINAURAL", "SONIDO ESPACIAL", "MEZCLA DINÁMICA", "FUTURO DEL AUDIO"],
+        "concepto": "audio",
+    },
+}
+
+def crear_largo(tema_id, directorio, formato, cantidad, escenas=None):
+    if tema_id not in LARGOS:
+        return []
+    if formato!="largo":
+        raise ValueError("PF-ENERO: el banco de documentales es solo horizontal")
+    cfg=LARGOS[tema_id]
+    directorio=Path(directorio)
+    directorio.mkdir(parents=True,exist_ok=True)
+    total=max(10,cantidad)
+    recursos=[]
+    for i in range(total):
+        w,h=1280,720
+        im=Image.new("RGB",(w,h),(9,17,35))
+        d=ImageDraw.Draw(im)
+        acento=(CIAN,ROSA,AZUL)[i%3]
+        for x in range(0,w,70):
+            d.line((x,0,x,h),fill=(18,30,51),width=1)
+        for y in range(0,h,60):
+            d.line((0,y,w,y),fill=(18,30,51),width=1)
+        d.rounded_rectangle((45,32,1235,115),radius=17,fill=(22,43,69),outline=acento,width=4)
+        d.text((640,72),cfg["titulo"],anchor="mm",font=font(42),fill=BLANCO)
+        etiqueta=cfg["etiquetas"][i%len(cfg["etiquetas"])]
+        d.text((640,157),etiqueta,anchor="mm",font=font(42),fill=acento)
+        d.rounded_rectangle((72,215,1208,562),radius=24,fill=(20,38,64),outline=(72,111,148),width=3)
+        if cfg["concepto"]=="grafico":
+            # Diagramas de resolución, líneas, polígonos y luz sin escenas de terceros.
+            lado=18+(i%6)*12
+            for fila in range(0,200,lado):
+                for col in range(0,360,lado):
+                    r=(fila//lado+col//lado+i)%9
+                    d.rectangle((125+col,264+fila,125+col+lado-3,264+fila+lado-3),
+                      fill=(36+r*13,57+r*12,98+r*10))
+            d.polygon([(690,462),(900,240),(1110,459)],fill=(44,79,119),outline=acento,width=7)
+            d.polygon([(690,462),(900,240),(890,500)],fill=(24,46,77),outline=AZUL,width=3)
+            for k in range(6):
+                d.line((700+k*67,475,800+k*46,276),fill=(75+k*10,130,185),width=3)
+            d.text((315,514),"PÍXELES",anchor="mm",font=font(26),fill=BLANCO)
+            d.text((895,518),"GEOMETRÍA Y LUZ",anchor="mm",font=font(26),fill=BLANCO)
+        else:
+            # Onda sonora generada con fórmula propia: ilustración, NO música.
+            for k in range(3):
+                x0=170
+                y0=315+k*87
+                puntos=[]
+                for x in range(170,1120,5):
+                    ang=(x-x0)/25+i*0.25
+                    y=y0+round((17+6*k+3*(i%4))*math.sin(ang))
+                    puntos.append((x,y))
+                d.line(puntos,fill=(acento if k==1 else (104,152,196)),width=5)
+                d.line((x0,y0,1115,y0),fill=(43,73,102),width=2)
+            d.text((640,522),"FRECUENCIA  ·  INTENSIDAD  ·  ESPACIO",anchor="mm",font=font(26),fill=BLANCO)
+        d.text((640,605),"GRÁFICO EXPLICATIVO ORIGINAL · NO ES GAMEPLAY",anchor="mm",font=font(21),fill=(171,201,224))
+        d.rounded_rectangle((130,653,1150,670),radius=8,fill=(35,59,86))
+        d.rounded_rectangle((130,653,130+round(1020*(i+1)/total),670),radius=8,fill=acento)
+        target=directorio/("pfenero_largo_"+str(i).zfill(3)+".png")
+        im.save(target)
+        recursos.append((target,"Ilustración horizontal original propia de Píxel Feroz; sin capturas, audio ni marcas de terceros"))
+    return recursos
+
 def crear(tema_id, directorio, formato, cantidad, escenas=None):
+    if tema_id in LARGOS:
+        return crear_largo(tema_id,directorio,formato,cantidad,escenas)
     if tema_id not in TEMAS:
         return []
     if formato!="short":
