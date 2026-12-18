@@ -10,6 +10,19 @@ import math
 import hashlib
 
 TEMAS = {
+    "pf-enero27-general-03": {
+        "cabecera": "REGALOS GAMING DE REYES",
+        "etiquetas": ["MANDO EXTRA","AURICULARES","TARJETA DIGITAL",
+                      "BASE DE CARGA","JUEGO COOPERATIVO","COMPATIBILIDAD",
+                      "EDAD RECOMENDADA","PRESUPUESTO"],
+        "concepto": "regalos",
+    },
+    "pf-enero27-general-16": {
+        "cabecera": "DIFICULTAD ADAPTATIVA",
+        "etiquetas": ["PRECISIÓN","RESPUESTA DEL JUEGO","RETO",
+                      "NUEVAS NOTAS","AYUDAS","PARTIDAS","OPCIONES","LÍMITES"],
+        "concepto": "adaptativa",
+    },
     "pf-enero27-general-04": {
         "cabecera": "ELEGIR MONITOR",
         "etiquetas": ["RESOLUCIÓN", "FRECUENCIA", "TIPO DE PANEL",
@@ -133,7 +146,25 @@ def dibujar_escalado(d,indice,acento):
 
 def dibujar_concepto(d,concepto,indice,acento):
     # Diagramas originales que explican relaciones, sin marcas ni capturas.
-    if concepto=="setup":
+    if concepto=="regalos":
+        for k in range(3):
+            cx=175+k*185
+            y=430+(k%2)*35
+            d.rounded_rectangle((cx-60,y,cx+60,y+115),radius=17,fill=(38+18*k,69+12*k,105+15*k),outline=acento,width=5)
+            d.rectangle((cx-12,y,cx+12,y+115),fill=ROSA)
+            d.rectangle((cx-60,y+34,cx+60,y+55),fill=CIAN)
+            d.arc((cx-56,y-42,cx+10,y+32),10,340,fill=BLANCO,width=7)
+            d.arc((cx-10,y-42,cx+56,y+32),200,520,fill=BLANCO,width=7)
+        d.text((360,800),"COMPARA ANTES DE REGALAR",anchor="mm",font=font(25),fill=BLANCO)
+    elif concepto=="adaptativa":
+        for k in range(6):
+            x0=103+k*100
+            h=70+((k*3+indice)%6)*45
+            d.rounded_rectangle((x0,675-h,x0+72,675),radius=15,fill=CIAN if k%2 else AZUL)
+            d.ellipse((x0+20,675-h-40,x0+55,675-h-5),fill=ROSA)
+        d.line((103,675,676,675),fill=BLANCO,width=6)
+        d.text((360,795),"RETO  ↔  RESULTADOS",anchor="mm",font=font(29),fill=BLANCO)
+    elif concepto=="setup":
         d.rounded_rectangle((130,350,590,700),radius=35,fill=(32,55,91),outline=acento,width=8)
         d.rounded_rectangle((168,380,552,570),radius=20,fill=(16,34,60))
         d.text((360,470),"AJUSTES",anchor="mm",font=font(43),fill=BLANCO)
@@ -275,7 +306,7 @@ def crear(tema_id, directorio, formato, cantidad, escenas=None):
             dibujar_hdr(d,i,acento)
         elif cfg["concepto"]=="upscaling":
             dibujar_escalado(d,i,acento)
-        elif cfg["concepto"] in ("setup","cooperativo","rogue","audio"):
+        elif cfg["concepto"] in ("setup","cooperativo","rogue","audio","regalos","adaptativa"):
             dibujar_concepto(d,cfg["concepto"],i,acento)
         d.rounded_rectangle((42,930,678,1062),radius=22,fill=(22,42,66),outline=(72,111,146),width=2)
         d.text((360,972),"EXPLICACIÓN VISUAL",anchor="mm",font=font(31),fill=BLANCO)
