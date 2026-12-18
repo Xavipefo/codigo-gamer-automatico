@@ -1,0 +1,114 @@
+name: "PF-ENERO-2027 - 3 Shorts técnicos privados (sin largos)"
+run-name: "PF | Shorts 4-10 enero 2027 | monitor, HDR, escalado"
+# ACTIVACIÓN POR COMMIT, como PF-183. Sólo tres temas con medios propios verificados.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pf_enero_2027_shorts_privados.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: pf-enero-2027-shorts-privados
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    outputs:
+      falta04: ${{ steps.hist.outputs.falta04 }}
+      falta10: ${{ steps.hist.outputs.falta10 }}
+      falta11: ${{ steps.hist.outputs.falta11 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias del preflight original
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Comprobar pruebas de fuentes, seguridad y gráficos
+        env:
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: |
+          python -m py_compile validar_original_pf_enero_2027.py visuales_enero_2027.py
+          python -m unittest -v test_pf_enero_2027 test_visuales_enero_2027 test_colas_pf90
+          for tema in pf-enero27-general-04 pf-enero27-general-10 pf-enero27-general-11; do
+            python validar_original_pf_enero_2027.py --tema "$tema"
+          done
+      - name: Consultar historial remoto al iniciar; no repetir Shorts subidos
+        id: hist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import base64,json,os,subprocess
+          if os.environ["GH_REPO"]!="Xavipefo/codigo-gamer-automatico":
+              raise SystemExit("Repositorio inesperado; no generar")
+          ruta=f'repos/{os.environ["GH_REPO"]}/contents/historial_publicados.json?ref=main'
+          x=subprocess.run(["gh","api",ruta],capture_output=True,text=True,check=True)
+          h=json.loads(base64.b64decode(json.loads(x.stdout)["content"]))
+          if not isinstance(h,list):raise SystemExit("Historial remoto invalido")
+          usados={(o.get("tema_id"),o.get("formato")) for o in h
+                  if o.get("estado") in ("subido","publicado")}
+          with open(os.environ["GITHUB_OUTPUT"],"a",encoding="utf-8") as salida:
+              for n in ("04","10","11"):
+                  tema="pf-enero27-general-"+n
+                  falta=(tema,"short") not in usados
+                  salida.write(f"falta{n}={str(falta).lower()}\n")
+                  print("PF-ENERO",tema,"generar" if falta else "omitido: ya subido",flush=True)
+          PY
+
+  short04:
+    name: "Monitor gaming | Short privado"
+    needs: validar
+    if: ${{ needs.validar.outputs.falta04 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-enero27-general-04
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+    secrets: inherit
+
+  short10:
+    name: "HDR | Short privado"
+    needs: [validar, short04]
+    if: ${{ always() && needs.validar.result == 'success' && (needs.short04.result == 'success' || needs.short04.result == 'skipped') && needs.validar.outputs.falta10 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-enero27-general-10
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+    secrets: inherit
+
+  short11:
+    name: "Escalado | Short privado"
+    needs: [validar, short10]
+    if: ${{ always() && needs.validar.result == 'success' && (needs.short10.result == 'success' || needs.short10.result == 'skipped') && needs.validar.outputs.falta11 == 'true' }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      formato: short
+      tema: pf-enero27-general-11
+      linea_editorial: general
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+    secrets: inherit
