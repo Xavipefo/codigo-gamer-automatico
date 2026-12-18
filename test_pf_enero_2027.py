@@ -22,6 +22,16 @@ class TestPFEnero2027(unittest.TestCase):
         self.assertTrue(all(x["formato"]=="short" and x["publicacion_automatica"] is False for x in slots))
         self.assertEqual(len({(x["fecha"],x["hora"]) for x in slots}),23)
         self.assertEqual(len({x["tema_id"] for x in slots}),23)
+        registro={x["id"]:x for x in leer("temas_verificados.json")}
+        self.assertTrue(all(x["tema_id"] in registro for x in slots))
+        for x in slots:
+            item=registro[x["tema_id"]]
+            self.assertEqual(item["titulo"],x["titulo"])
+            self.assertEqual(item["estado"],
+                             "pendiente_verificacion_gameplay" if x["linea_editorial"]=="historia"
+                             else "pendiente_banco_multimedia")
+            self.assertIs(item["publicacion_automatica"],False)
+            self.assertIs(item["derechos_multimedia_confirmados"],False)
 
     def test_sin_publicacion_y_con_bloqueo_medios(self):
         plan=leer("colas/plan_semana_04_10_enero_2027.json")
