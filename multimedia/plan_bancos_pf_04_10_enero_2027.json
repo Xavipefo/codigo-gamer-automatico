@@ -90,35 +90,47 @@
       "tema_id": "pf-enero27-general-05",
       "titulo": "¿Te han regalado una consola? Cinco ajustes para empezar",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-05"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50277400831",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-06",
       "titulo": "Tres juegos cooperativos para estrenar tus regalos de Reyes",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-06"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50277400831",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-07",
@@ -265,35 +277,47 @@
       "tema_id": "pf-enero27-general-14",
       "titulo": "Qué diferencia a un roguelike de un roguelite",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-14"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50277400831",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-15",
       "titulo": "Por qué el sonido espacial cambia la experiencia gaming",
       "formato": "short",
-      "estado": "pendiente_banco_apto",
-      "derechos_confirmados": false,
+      "estado": "banco_original_validado",
+      "derechos_confirmados": true,
       "material_ilustrativo_no_prueba_gameplay": true,
       "fuentes_oficiales": [],
       "fuentes_existentes": [
         "multimedia/catalogo_pf127.json",
         "multimedia/plan_bancos_pf183_finano.json"
       ],
-      "reutilizacion_autorizada": false,
-      "recursos_aprobados_ya_asignados": [],
+      "reutilizacion_autorizada": true,
+      "recursos_aprobados_ya_asignados": [
+        "visuales_enero_2027.py:pf-enero27-general-15"
+      ],
       "criterio": "Mínimo 3 recursos distintos por sujeto, acreditados y pertinentes; para temas sobre anuncios del juego se exigen imágenes del producto preciso y permisos revisados.",
-      "nota": "No usar capturas o material de terceros sin verificar derechos."
+      "nota": "No usar capturas o material de terceros sin verificar derechos.",
+      "tipo_material": "ilustraciones_originales_propias",
+      "revision_manual_pendiente": true,
+      "huellas_verificadas_en": "GitHub Actions 50277400831",
+      "sin_clips_terceros": true
     },
     {
       "tema_id": "pf-enero27-general-16",
