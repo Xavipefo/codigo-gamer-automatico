@@ -146,6 +146,9 @@ def rechazar_subida_duplicada(youtube, tema_id, formato='short'):
     )
 
 def subir_privado(youtube,plan,titulo,descripcion,mp4,miniatura):
+    from seguridad_multimedia import exigir_evidencia, exigir_miniatura
+    exigir_evidencia(mp4, "pixel_feroz", plan["formato"])
+    exigir_miniatura(mp4, miniatura, "pixel_feroz", plan["formato"])
     peticion=youtube.videos().insert(
         part="snippet,status",
         body={
