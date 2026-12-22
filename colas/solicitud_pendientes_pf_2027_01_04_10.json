@@ -1,0 +1,179 @@
+{
+  "periodo": "2027-01-04/2027-01-10",
+  "solicitud_autorizada": true,
+  "privacidad": "private",
+  "publicacion_automatica": false,
+  "estado": "en_espera_preparacion",
+  "orden": "historia, general, recopilacion",
+  "tareas": [
+    {
+      "id": "historia-gtavi-042",
+      "titulo": "GTA VI Historia #042 — Yasmani's Jewelry Jobs",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-043",
+      "titulo": "GTA VI Historia #043 — Car Service",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-044",
+      "titulo": "GTA VI Historia #044 — Top Billing",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-045",
+      "titulo": "GTA VI Historia #045 — First Impressions",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-046",
+      "titulo": "GTA VI Historia #046 — Crosstown Traffic",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-047",
+      "titulo": "GTA VI Historia #047 — Credit Check",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "historia-gtavi-048",
+      "titulo": "GTA VI Historia #048 — Clonin' Keys, Makin' GS",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-01",
+      "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-02",
+      "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-07",
+      "titulo": "Street Fighter 6: la llegada de Tifa al combate",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-08",
+      "titulo": "CES 2027: las novedades de ASUS ROG para jugadores",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-09",
+      "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-12",
+      "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "pf-enero27-general-13",
+      "titulo": "Turok Origins: así se plantea su aventura cooperativa",
+      "formato": "short",
+      "estado": "esperando_preparacion",
+      "requisitos": [
+        "catalogo activo",
+        "banco multimedia autorizado",
+        "validaciones existentes"
+      ]
+    },
+    {
+      "id": "recopilacion-gtavi-042-048",
+      "titulo": "La historia de GTA VI — Recopilación de los episodios 42 al 48",
+      "formato": "largo",
+      "estado": "esperando_episodios",
+      "depende_de": [
+        "historia-gtavi-042",
+        "historia-gtavi-043",
+        "historia-gtavi-044",
+        "historia-gtavi-045",
+        "historia-gtavi-046",
+        "historia-gtavi-047",
+        "historia-gtavi-048"
+      ]
+    }
+  ]
+}
