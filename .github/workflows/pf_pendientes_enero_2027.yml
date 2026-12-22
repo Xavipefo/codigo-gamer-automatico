@@ -1,0 +1,82 @@
+name: PF - Cola autorizada enero 2027
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pf_pendientes_enero_2027.yml'
+      - 'colas/solicitud_pendientes_pf_2027_01_04_10.json'
+      - 'colas/historia_shorts.json'
+      - 'colas/historia_pendiente_04_10_enero_2027.json'
+      - 'colas/temas_pendientes_enero_2027.json'
+      - 'colas/plan_largos_04_10_enero_2027.json'
+      - 'temas_verificados.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pf-pendientes-enero-2027
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.cola.outputs.matrix }}
+      cantidad: ${{ steps.cola.outputs.cantidad }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - id: cola
+        run: |
+          python - <<'PY'
+          import json, os
+          def leer(p):
+              with open(p, encoding="utf-8") as f: return json.load(f)
+          solicitud=leer("colas/solicitud_pendientes_pf_2027_01_04_10.json")
+          assert solicitud["solicitud_autorizada"] is True and solicitud["privacidad"]=="private" and solicitud["publicacion_automatica"] is False
+          catalogo={x["id"]:x for x in leer("temas_verificados.json")}
+          historial={(x.get("tema_id"),x.get("formato")) for x in leer("historial_publicados.json") if x.get("estado") in ("subido","publicado")}
+          historia={x["id"]:x for x in leer("colas/historia_pendiente_04_10_enero_2027.json")["episodios"]}
+          generales={x["id"]:x for x in leer("colas/temas_pendientes_enero_2027.json")["registros"]}
+          largos={x["tema_id"]:x for x in leer("colas/plan_largos_04_10_enero_2027.json")["slots"]}
+          listos=[]
+          for t in solicitud["tareas"]:
+              ident=t["id"]
+              formato=t["formato"]
+              if formato=="largo": ident="gta6-historia-recopilacion-042-048"
+              if (ident,formato) in historial: continue
+              if ident in historia:
+                  h=historia[ident]
+                  ok=h.get("puede_producirse") is True and h.get("licencia_video_confirmada") is True and h.get("grabacion_propia_o_autorizada") is True
+              elif formato=="largo":
+                  ok=largos[ident].get("puede_producirse") is True and all((d,"short") in historial for d in t["depende_de"]) and all((s["id"],"short") in historial for s in solicitud["tareas"] if s["formato"]=="short")
+              else:
+                  g=generales.get(ident,{})
+                  ok=g.get("estado")=="promovido_catalogo" and g.get("derechos_multimedia_confirmados") is True
+              if ok and ident in catalogo:
+                  listos.append({"tema":ident,"formato":formato,"linea":"historia" if ident in historia else "general"})
+              else: print("En espera de preparación:",ident)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write("matrix="+json.dumps({"include":listos})+"\n")
+              f.write("cantidad="+str(len(listos))+"\n")
+          print("Elegibles:",len(listos))
+          PY
+  producir:
+    needs: preparar
+    if: ${{ needs.preparar.outputs.cantidad != '0' }}
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.preparar.outputs.matrix) }}
+    uses: ./.github/workflows/produccion_completa.yml
+    with:
+      tema: ${{ matrix.tema }}
+      formato: ${{ matrix.formato }}
+      linea_editorial: ${{ matrix.linea }}
+      subir_privado: true
+      confirmacion: SUBIR_PRIVADO
+      motor_tts: qwen
+      omitir_listas: true
+      exigir_multimedia: true
+    secrets: inherit
