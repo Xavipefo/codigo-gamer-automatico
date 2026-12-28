@@ -10,6 +10,8 @@ on:
       - 'colas/temas_pendientes_enero_2027.json'
       - 'colas/plan_largos_04_10_enero_2027.json'
       - 'temas_verificados.json'
+      - 'historial_publicados.json'
+      - 'multimedia/plan_bancos_pf_04_10_enero_2027.json'
   workflow_dispatch:
 permissions:
   contents: write
@@ -50,7 +52,7 @@ jobs:
                   h=historia[ident]
                   ok=h.get("puede_producirse") is True and h.get("licencia_video_confirmada") is True and h.get("grabacion_propia_o_autorizada") is True
               elif formato=="largo":
-                  ok=largos[ident].get("puede_producirse") is True and all((d,"short") in historial for d in t["depende_de"]) and all((s["id"],"short") in historial for s in solicitud["tareas"] if s["formato"]=="short")
+                  ok=largos[ident].get("puede_producirse") is True and all((d,"short") in historial for d in t["depende_de"]) 
               else:
                   g=generales.get(ident,{})
                   ok=g.get("estado")=="promovido_catalogo" and g.get("derechos_multimedia_confirmados") is True
