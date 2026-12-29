@@ -1,9 +1,8 @@
 name: PF - Generar 15 borradores privados enero 2027 para revisar en YouTube
+# Archivado: se conserva como copia, sin activar por commits ni dispatch.
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/pf_borradores_youtube_enero.yml']
   workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:
@@ -11,6 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   historia:
+    if: ${{ false }}
     strategy:
       max-parallel: 1
       fail-fast: false
@@ -30,7 +30,7 @@ jobs:
     secrets: inherit
   general:
     needs: [historia, recopilacion]
-    if: ${{ always() && !cancelled() }}
+    if: ${{ false }}
     strategy:
       max-parallel: 1
       fail-fast: false

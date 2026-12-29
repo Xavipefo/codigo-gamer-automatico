@@ -21,7 +21,7 @@ DOMINIOS = (
     "nvidia.com", "amd.com", "dolby.com", "forza.net", "capcom.com",
     "bandainamcoent.com", "tombraider.com", "finalfantasy.com", "team17.com",
     "unrealengine.com", "learn.microsoft.com", "audiokinetic.com", "fmod.com",
-    "khronos.org",
+    "khronos.org", "crystaldynamics.com", "asus.com", "bandainamcoent.eu",
 )
 
 

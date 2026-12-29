@@ -1,18 +1,8 @@
 name: PF - Cola autorizada enero 2027
+# Archivado: se conserva como copia, sin activar por commits ni dispatch.
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/pf_pendientes_enero_2027.yml'
-      - 'colas/solicitud_pendientes_pf_2027_01_04_10.json'
-      - 'colas/historia_shorts.json'
-      - 'colas/historia_pendiente_04_10_enero_2027.json'
-      - 'colas/temas_pendientes_enero_2027.json'
-      - 'colas/plan_largos_04_10_enero_2027.json'
-      - 'temas_verificados.json'
-      - 'historial_publicados.json'
-      - 'multimedia/plan_bancos_pf_04_10_enero_2027.json'
   workflow_dispatch:
+
 permissions:
   contents: write
 concurrency:

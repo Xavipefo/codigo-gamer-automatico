@@ -1,0 +1,666 @@
+{
+  "fecha": "2026-12-29",
+  "version": "v2",
+  "solo_privado": true,
+  "publicacion_automatica": false,
+  "origen_motor": "abb8c52df51ca10a5ae22ef82b6d37ae3f9d3595",
+  "temas": [
+    {
+      "id": "historia-gtavi-042",
+      "titulo": "GTA VI Historia #042 — Yasmani's Jewelry Jobs",
+      "gancho": "Episodio 42: Joyas, contactos y nuevas posibilidades.",
+      "contexto": "Yasmani introduce una serie de encargos en joyerías de Vice City. Tras el primero, entrega una nueva herramienta dentro del juego y abre más posibilidades en su propia línea de misiones.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 42 · Yasmani's Jewelry Jobs",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "vice",
+        "duo",
+        "lucia",
+        "jason"
+      ],
+      "portada_categoria": "vice",
+      "episodio_serie": 42,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Yasmani introduce una serie de encargos en joyerías de Vice City. Tras el primero, entrega una nueva herramienta dentro del juego y abre más posibilidades en su propia línea de misiones. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Yasmani introduce una serie de encargos en joyerías de Vice City. Tras el primero, entrega una nueva herramienta dentro del juego y abre más posibilidades en su propia línea de misiones.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-043",
+      "titulo": "GTA VI Historia #043 — Car Service",
+      "gancho": "Episodio 43: Lucia conoce a Randy.",
+      "contexto": "Raul pone a prueba a Lucia con un encargo relacionado con un Schafter V12. Al entregarlo en Leonida Auto World conoce a Randy Kozlov, un nuevo contacto para vehículos.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 43 · Car Service",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "lucia",
+        "vice",
+        "raul",
+        "duo"
+      ],
+      "portada_categoria": "lucia",
+      "episodio_serie": 43,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Raul pone a prueba a Lucia con un encargo relacionado con un Schafter V12. Al entregarlo en Leonida Auto World conoce a Randy Kozlov, un nuevo contacto para vehículos. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Raul pone a prueba a Lucia con un encargo relacionado con un Schafter V12. Al entregarlo en Leonida Auto World conoce a Randy Kozlov, un nuevo contacto para vehículos.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-044",
+      "titulo": "GTA VI Historia #044 — Top Billing",
+      "gancho": "Episodio 44: El concierto que se complica.",
+      "contexto": "Dre'Quan invita a Jason y Lucia a ver a Real Dimez en Jack of Hearts. La intervención del rival DWNPLY altera la actuación; el grupo acaba buscando a Roxy en una fiesta y se reconcilian.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 44 · Top Billing",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "real",
+        "drequan",
+        "lucia",
+        "vice"
+      ],
+      "portada_categoria": "real",
+      "episodio_serie": 44,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Dre'Quan invita a Jason y Lucia a ver a Real Dimez en Jack of Hearts. La intervención del rival DWNPLY altera la actuación; el grupo acaba buscando a Roxy en una fiesta y se reconcilian. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Dre'Quan invita a Jason y Lucia a ver a Real Dimez en Jack of Hearts. La intervención del rival DWNPLY altera la actuación; el grupo acaba buscando a Roxy en una fiesta y se reconcilian.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-045",
+      "titulo": "GTA VI Historia #045 — First Impressions",
+      "gancho": "Episodio 45: La primera reunión con Raul.",
+      "contexto": "Jason y Lucia conocen a Raul en persona. Una persecución tras un robo de Fleeca les obliga a coordinarse. Cuando logran escapar, Raul revela que eran una distracción para otra operación de su equipo.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 45 · First Impressions",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "raul",
+        "duo",
+        "jason",
+        "lucia",
+        "vice"
+      ],
+      "portada_categoria": "raul",
+      "episodio_serie": 45,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Jason y Lucia conocen a Raul en persona. Una persecución tras un robo de Fleeca les obliga a coordinarse. Cuando logran escapar, Raul revela que eran una distracción para otra operación de su equipo. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Jason y Lucia conocen a Raul en persona. Una persecución tras un robo de Fleeca les obliga a coordinarse. Cuando logran escapar, Raul revela que eran una distracción para otra operación de su equipo.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-046",
+      "titulo": "GTA VI Historia #046 — Crosstown Traffic",
+      "gancho": "Episodio 46: Dos protagonistas, una misma misión.",
+      "contexto": "Jason sigue un convoy por el río mientras Lucia se mueve por el metro. La misión alterna sus perspectivas y termina con una huida en barco frente a sus perseguidores. Puede iniciarse desde cualquiera de los dos personajes.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 46 · Crosstown Traffic",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "duo",
+        "jason",
+        "lucia",
+        "vice",
+        "raul"
+      ],
+      "portada_categoria": "duo",
+      "episodio_serie": 46,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Jason sigue un convoy por el río mientras Lucia se mueve por el metro. La misión alterna sus perspectivas y termina con una huida en barco frente a sus perseguidores. Puede iniciarse desde cualquiera de los dos personajes. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Jason sigue un convoy por el río mientras Lucia se mueve por el metro. La misión alterna sus perspectivas y termina con una huida en barco frente a sus perseguidores. Puede iniciarse desde cualquiera de los dos personajes.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-047",
+      "titulo": "GTA VI Historia #047 — Credit Check",
+      "gancho": "Episodio 47: La llegada al equipo de Raul.",
+      "contexto": "Raul presenta a Andrea, Karim y Felipe a los protagonistas. La pareja recibe equipamiento dentro del juego y participa en una serie de operaciones de su nuevo equipo. Es una nueva etapa en la relación con Raul.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 47 · Credit Check",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "raul",
+        "duo",
+        "lucia",
+        "jason",
+        "vice"
+      ],
+      "portada_categoria": "raul",
+      "episodio_serie": 47,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Raul presenta a Andrea, Karim y Felipe a los protagonistas. La pareja recibe equipamiento dentro del juego y participa en una serie de operaciones de su nuevo equipo. Es una nueva etapa en la relación con Raul. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Raul presenta a Andrea, Karim y Felipe a los protagonistas. La pareja recibe equipamiento dentro del juego y participa en una serie de operaciones de su nuevo equipo. Es una nueva etapa en la relación con Raul.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia-gtavi-048",
+      "titulo": "GTA VI Historia #048 — Clonin' Keys, Makin' GS",
+      "gancho": "Episodio 48: El siguiente encargo de Randy.",
+      "contexto": "Randy encarga a Jason y Lucia conseguir un Zorrusso en Ocean Beach. La historia introduce una mecánica de vehículos de alta gama y, después de la entrega, abre su lista de coches especiales.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA 48 · Clonin' Keys, Makin' GS",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "vice",
+        "jason",
+        "lucia",
+        "duo"
+      ],
+      "portada_categoria": "vice",
+      "episodio_serie": 48,
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Randy encarga a Jason y Lucia conseguir un Zorrusso en Ocean Beach. La historia introduce una mecánica de vehículos de alta gama y, después de la entrega, abre su lista de coches especiales. Numeración editorial, no orden obligatorio. Guía de referencia: https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/. Las imágenes promocionales oficiales son contexto visual, no capturas verificadas de esta misión. Pendiente de revisión humana y derechos antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Randy encarga a Jason y Lucia conseguir un Zorrusso en Ocean Beach. La historia introduce una mecánica de vehículos de alta gama y, después de la entrega, abre su lista de coches especiales.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pf-enero27-general-01",
+      "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
+      "gancho": "Okinawa es el nuevo destino de Forza Horizon 6.",
+      "contexto": "La expansión Racers Paradise se ha anunciado para el 21 de enero de 2027.",
+      "hechos": [
+        {
+          "texto": "Okinawa incorpora cuatro ambientes de competición con estilos diferenciados.",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+        },
+        {
+          "texto": "La expansión añade diez vehículos nuevos para Horizon y actividades inéditas.",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+        },
+        {
+          "texto": "Una actualización gratuita de personalización acompañará su lanzamiento.",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+        }
+      ],
+      "texto_miniatura": "RACERS PARADISE",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Forza Horizon 6",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "La expansión Racers Paradise se ha anunciado para el 21 de enero de 2027. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-02",
+      "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
+      "gancho": "Lara Croft regresa a su aventura original con una historia revisada.",
+      "contexto": "El nuevo tráiler de Legacy of Atlantis muestra una reinterpretación del juego de 1996.",
+      "hechos": [
+        {
+          "texto": "La aventura recupera escenarios clásicos de Perú, Grecia y Egipto.",
+          "fuente": "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+        },
+        {
+          "texto": "Crystal Dynamics anuncia nuevo contenido narrativo dentro de la reimaginación.",
+          "fuente": "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+        },
+        {
+          "texto": "La fecha anunciada es el 12 de febrero de 2027 en consolas y PC.",
+          "fuente": "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+        }
+      ],
+      "texto_miniatura": "LARA VUELVE A ATLANTIS",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Tomb Raider Legacy of Atlantis",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "El nuevo tráiler de Legacy of Atlantis muestra una reinterpretación del juego de 1996. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-07",
+      "titulo": "Street Fighter 6: la llegada de Tifa al combate",
+      "gancho": "Tifa Lockhart saltará a Street Fighter 6.",
+      "contexto": "Square Enix confirma el personaje invitado para principios de 2027.",
+      "hechos": [
+        {
+          "texto": "Tifa es una luchadora cuerpo a cuerpo procedente de Final Fantasy VII.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        },
+        {
+          "texto": "La colaboración forma parte de los anuncios de Final Fantasy VII Revelation.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        },
+        {
+          "texto": "Su llegada al juego de lucha supone un cruce entre las dos franquicias.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        }
+      ],
+      "texto_miniatura": "TIFA EN STREET FIGHTER 6",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Street Fighter 6",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "Square Enix confirma el personaje invitado para principios de 2027. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-08",
+      "titulo": "CES 2027: lo que ASUS ROG ha anunciado que presentará",
+      "gancho": "ASUS ROG prepara su próxima presentación para el CES 2027.",
+      "contexto": "Esta previa repasa lo que la marca ha anunciado, sin anticipar resultados ni especificaciones pendientes.",
+      "hechos": [
+        {
+          "texto": "ROG anticipa novedades en tarjetas gráficas y soluciones de alimentación.",
+          "fuente": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+        },
+        {
+          "texto": "También prepara novedades Zephyrus, pantallas OLED ROG Swift y experiencias de realidad extendida.",
+          "fuente": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+        },
+        {
+          "texto": "Los detalles definitivos deberán comprobarse tras su presentación.",
+          "fuente": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+        }
+      ],
+      "texto_miniatura": "ROG EN EL CES",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "ASUS ROG CES 2027",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "Esta previa repasa lo que la marca ha anunciado, sin anticipar resultados ni especificaciones pendientes. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-09",
+      "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
+      "gancho": "El nuevo tráiler adelanta el desenlace de Final Fantasy VII Revelation.",
+      "contexto": "Square Enix ha mostrado un avance del cierre de la trilogía.",
+      "hechos": [
+        {
+          "texto": "El avance sitúa a Cloud y su equipo frente a una amenaza para el planeta.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        },
+        {
+          "texto": "El lanzamiento anunciado es el 8 de abril de 2027.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        },
+        {
+          "texto": "Está previsto para PS5, Nintendo Switch 2, Xbox Series X|S y PC.",
+          "fuente": "https://eu.finalfantasy.com/en-gb/news/2001073/"
+        }
+      ],
+      "texto_miniatura": "FINAL FANTASY VII REVELATION",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Final Fantasy VII Revelation",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "Square Enix ha mostrado un avance del cierre de la trilogía. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-12",
+      "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
+      "gancho": "Un clásico de los RPG vuelve con Tales of the Abyss Reprise.",
+      "contexto": "Bandai Namco prepara una reimaginación de la entrega que debutó en Japón en 2005.",
+      "hechos": [
+        {
+          "texto": "La historia sigue a Luke fon Fabre y el conflicto en torno a las profecías.",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/news/defy-fate-and-discover-the-truth-tales-of-the-abyss-reprise-coming-2027"
+        },
+        {
+          "texto": "El combate y la exploración se han renovado junto con el diseño visual.",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/news/defy-fate-and-discover-the-truth-tales-of-the-abyss-reprise-coming-2027"
+        },
+        {
+          "texto": "Se anuncia para 2027 en PS5, Xbox Series, Switch 2 y PC.",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/news/defy-fate-and-discover-the-truth-tales-of-the-abyss-reprise-coming-2027"
+        }
+      ],
+      "texto_miniatura": "TALES OF THE ABYSS VUELVE",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Tales of the Abyss Reprise",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "Bandai Namco prepara una reimaginación de la entrega que debutó en Japón en 2005. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "pf-enero27-general-13",
+      "titulo": "Turok Origins: así se plantea su aventura cooperativa",
+      "gancho": "La nueva aventura de Turok permite afrontar la caza en compañía.",
+      "contexto": "Turok Origins anuncia una campaña cooperativa entre plataformas para primavera de 2027.",
+      "hechos": [
+        {
+          "texto": "El juego combina criaturas prehistóricas con amenazas alienígenas en una aventura de acción.",
+          "fuente": "https://store.steampowered.com/app/1967610/"
+        },
+        {
+          "texto": "El pase de amigo permitirá invitar a otros jugadores a la campaña cooperativa.",
+          "fuente": "https://store.steampowered.com/app/1967610/"
+        },
+        {
+          "texto": "La campaña también se podrá jugar en solitario.",
+          "fuente": "https://store.steampowered.com/app/1967610/"
+        }
+      ],
+      "texto_miniatura": "TUROK ORIGINS COOPERATIVO",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "short"
+      ],
+      "publicacion_automatica": false,
+      "sujeto_visual": "Turok Origins",
+      "nota_derechos": "Se exige banco de imágenes y clips autorizados del tema exacto. No se sustituyen por dibujos, capturas de otros juegos ni archivos de derechos desconocidos.",
+      "descripcion_personalizada": "Turok Origins anuncia una campaña cooperativa entre plataformas para primavera de 2027. Borrador privado pendiente de revisión humana."
+    },
+    {
+      "id": "gta6-historia-recopilacion-042-048",
+      "titulo": "La historia de GTA VI — Recopilación de los episodios 42 al 48",
+      "gancho": "Siete episodios, una red de contactos cada vez más compleja.",
+      "contexto": "Recapitulación narrada de los capítulos 42–48 en el orden editorial, sin afirmar una secuencia obligatoria.",
+      "hechos": [
+        {
+          "texto": "La historia de Jason y Lucia transcurre en Leonida.",
+          "fuente": "https://www.rockstargames.com/VI"
+        },
+        {
+          "texto": "Vice City forma parte del mundo oficial del juego.",
+          "fuente": "https://www.rockstargames.com/VI"
+        }
+      ],
+      "texto_miniatura": "HISTORIA GTA VI · 42–48",
+      "estado": "confirmado",
+      "fecha_verificacion": "2026-12-29",
+      "formatos": [
+        "largo"
+      ],
+      "publicacion_automatica": false,
+      "visuales_ilustrativos": true,
+      "portada_paleta": "cian",
+      "visuales_preferidos": [
+        "duo",
+        "vice",
+        "raul",
+        "real",
+        "drequan",
+        "lucia",
+        "jason"
+      ],
+      "portada_categoria": "duo",
+      "serie": "historia_gtavi",
+      "spoilers": true,
+      "revision_gameplay_requerida": true,
+      "nota_derechos": "Solo referencias oficiales de la galería descargable de Rockstar como contexto editorial para revisión privada. No es gameplay de la misión. No se certifican derechos comerciales.",
+      "descripcion_personalizada": "SPOILERS. Recapitulación de los episodios 042–048. Orden editorial. Las imágenes y clips promocionales oficiales de Rockstar sirven de contexto, no representan necesariamente la misión relatada. Borrador privado, revisar derechos y pertinencia antes de publicar.",
+      "investigacion_secundaria": [
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+        "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+        "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+        "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+      ],
+      "hechos_mision_contrastados": [
+        {
+          "texto": "Yasmani introduce una serie de encargos en joyerías de Vice City. Tras el primero, entrega una nueva herramienta dentro del juego y abre más posibilidades en su propia línea de misiones.",
+          "fuentes": [
+            "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+          ]
+        }
+      ],
+      "miniatura_opciones": [
+        "HISTORIA 42–48",
+        "EL EQUIPO DE RAUL",
+        "7 CAPÍTULOS"
+      ],
+      "esquema_largo": [
+        "Introducción y spoilers",
+        "Yasmani's Jewelry Jobs",
+        "Car Service",
+        "Top Billing",
+        "First Impressions",
+        "Crosstown Traffic",
+        "Credit Check",
+        "Clonin' Keys, Makin' GS",
+        "Conclusión"
+      ],
+      "escenas_largas": [
+        "Esta recapitulación reúne los siete capítulos del cuarenta y dos al cuarenta y ocho de la serie de Píxel Feroz. Contiene spoilers de la tercera parte de GTA VI. Volvemos a Vice City para entender cómo se cruzan los encargos de Yasmani, Randy, Dre'Quan y Raul con las decisiones de Jason y Lucia. Seguimos un orden editorial, no una secuencia obligatoria del videojuego. Las imágenes y clips oficiales sirven como contexto del mundo y de los personajes; no afirmamos que correspondan exactamente a la misión relatada ni que sean una grabación propia.",
+        "Capítulo cuarenta y dos, Yasmani's Jewelry Jobs. Yasmani introduce una serie de encargos en joyerías de Vice City. Tras el primero, entrega una nueva herramienta dentro del juego y abre más posibilidades en su propia línea de misiones. Aquí nos interesa la función narrativa de ese contacto: permite que una actividad abra otras posibilidades en la ciudad. Yasmani no representa el único camino de la historia y las guías describen tareas que pueden completarse en distintas secuencias. Por eso distinguimos el nombre de la misión del número que le asignamos en esta serie. Es una etapa de transición en la que la pareja amplía su red de relaciones sin que todos los encargos deban entenderse como una única operación continua.",
+        "Capítulo cuarenta y tres, Car Service. Raul pone a prueba a Lucia con un encargo relacionado con un Schafter V12. Al entregarlo en Leonida Auto World conoce a Randy Kozlov, un nuevo contacto para vehículos. La importancia del encargo no está únicamente en el coche. Para Lucia supone una prueba antes de conocer a Raul en persona, y la aparición de Randy abre otra relación que puede reaparecer más adelante. El taller y el concesionario marcan dos extremos de un recorrido que lleva la trama hacia un nuevo entorno dentro de Vice City. A partir de aquí tenemos un motivo para seguir prestando atención a los personajes que se especializan en actividades relacionadas con vehículos.",
+        "Capítulo cuarenta y cuatro, Top Billing. Dre'Quan invita a Jason y Lucia a ver a Real Dimez en Jack of Hearts. La intervención del rival DWNPLY altera la actuación; el grupo acaba buscando a Roxy en una fiesta y se reconcilian. El contraste con el capítulo anterior es significativo: la pareja se acerca al ambiente musical de la ciudad y a las relaciones personales entre artistas. La situación gira alrededor de un conflicto dentro del grupo y no de la simple actuación que parecía anunciar el encuentro. Dre'Quan vuelve a conectar a los protagonistas con una faceta de Vice City distinta a sus otros encargos. El episodio muestra que la trama también puede avanzar a través de una reconciliación y del modo en que los personajes afrontan las tensiones de su entorno.",
+        "Capítulo cuarenta y cinco, First Impressions. Jason y Lucia conocen a Raul en persona. Una persecución tras un robo de Fleeca les obliga a coordinarse. Cuando logran escapar, Raul revela que eran una distracción para otra operación de su equipo. El giro cambia nuestra lectura de la persecución. Lo que Jason y Lucia creían que era un encuentro con un contacto termina formando parte de un plan más amplio. Esa diferencia entre la información que tienen al comienzo y la que reciben al final es lo que hace interesante el episodio. Raul no les cuenta de entrada todas las circunstancias. El resultado consolida un vínculo entre los tres personajes que seguirá desarrollándose. No necesitamos adelantar lo que ocurrirá después para entender por qué este encuentro marca una etapa nueva.",
+        "Capítulo cuarenta y seis, Crosstown Traffic. Jason sigue un convoy por el río mientras Lucia se mueve por el metro. La misión alterna sus perspectivas y termina con una huida en barco frente a sus perseguidores. Puede iniciarse desde cualquiera de los dos personajes. Este capítulo utiliza especialmente bien la alternancia entre los dos protagonistas. Sus desplazamientos tienen ritmos diferentes, pero las dos partes convergen en una misma secuencia. La separación permite que el jugador siga aspectos distintos de la acción sin perder la relación entre ambos personajes. El punto de partida puede variar según el personaje elegido. Lo que permanece es la conexión entre las dos líneas y la huida posterior. Es otro ejemplo de cómo GTA VI presenta a Jason y Lucia como compañeros que afrontan una situación desde perspectivas diferentes.",
+        "Capítulo cuarenta y siete, Credit Check. Raul presenta a Andrea, Karim y Felipe a los protagonistas. La pareja recibe equipamiento dentro del juego y participa en una serie de operaciones de su nuevo equipo. Es una nueva etapa en la relación con Raul. Hasta aquí la historia ha presentado a Raul como un contacto con planes propios. Ahora conocemos a otros miembros de su círculo. La aparición de Andrea, Karim y Felipe amplía el reparto y permite entender la diferencia entre la pareja actuando de forma independiente y su incorporación a una actividad coordinada. Esta parte funciona como preparación narrativa para las relaciones posteriores. Conviene recordar que el propósito del repaso es seguir la historia, no convertir el contenido del videojuego en una guía de acciones fuera de su mundo ficticio.",
+        "Capítulo cuarenta y ocho, Clonin' Keys, Makin' GS. Randy encarga a Jason y Lucia conseguir un Zorrusso en Ocean Beach. La historia introduce una mecánica de vehículos de alta gama y, después de la entrega, abre su lista de coches especiales. Randy ya había aparecido en Car Service, de manera que este episodio recupera un hilo que habíamos dejado abierto. La historia vuelve al entorno de los vehículos y amplía una mecánica del juego mediante un encargo concreto. La lista posterior ofrece nuevas actividades sin que todas deban formar parte de la misma secuencia de misiones. El capítulo permite cerrar nuestra selección semanal con un vínculo reconocible respecto a uno de sus episodios iniciales. Dejamos para la siguiente entrega los acontecimientos que pertenezcan a etapas posteriores.",
+        "Los siete capítulos permiten observar cómo se van entrelazando los contactos de los protagonistas: Yasmani abre una línea de encargos, Randy conecta las actividades de vehículos, Dre'Quan nos devuelve a la escena musical y Raul incorpora a Jason y Lucia a un círculo más amplio. La serie separa estos episodios para que podamos seguir los personajes sin confundir los órdenes propuestos por las guías con una cronología única. Esta recopilación termina en el capítulo cuarenta y ocho. Si quieres repasar una misión concreta, puedes volver a su episodio individual antes de continuar con la historia. Suscríbete a Píxel Feroz."
+      ],
+      "documental_profundo": false,
+      "capitulos_recopilados": [
+        "historia-gtavi-042",
+        "historia-gtavi-043",
+        "historia-gtavi-044",
+        "historia-gtavi-045",
+        "historia-gtavi-046",
+        "historia-gtavi-047",
+        "historia-gtavi-048"
+      ]
+    }
+  ]
+}

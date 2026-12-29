@@ -53,6 +53,11 @@ on:
         type: boolean
         required: false
         default: false
+      regeneracion_enero:
+        description: "V2 autorizada del lote de enero, con motor anterior y medios reales"
+        type: boolean
+        required: false
+        default: false
       omitir_listas:
         description: "No añadir a playlists ni programar contenido desde lotes de revisión privada"
         type: boolean
@@ -99,8 +104,13 @@ jobs:
           PF165_TEMA: ${{ inputs.tema }}
           PF165_FORMATO: ${{ inputs.formato }}
           PF165_PRIVADA: ${{ inputs.revision_editorial }}
+          REGENERACION: ${{ inputs.regeneracion_enero }}
         shell: bash
         run: |
+          if [ "$REGENERACION" = "true" ] && { [ "$SUBIR" != "true" ] || [ "$CONFIRMACION" != "SUBIR_PRIVADO" ]; }; then
+            echo "::error::V2 solo permite subida privada explícita"
+            exit 1
+          fi
           if [ "$PF169_CURADO" = "1" ] && { [ "$PF165_PRIVADA" != "true" ] || [ "$SUBIR" != "true" ] || [ "$PF165_REVISION_MANUAL" = "1" ] || [ "$PF167_WRAPUP_MANUAL" = "1" ]; }; then
             echo "::error::PF-169 sólo admite revisión privada explícita."
             exit 1
@@ -169,6 +179,15 @@ jobs:
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
 
+      - name: Preparar tema autorizado V2 después de las pruebas
+        if: ${{ inputs.regeneracion_enero }}
+        env:
+          TEMA: ${{ inputs.tema }}
+          FORMATO: ${{ inputs.formato }}
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: python preparar_regeneracion_enero.py --tema "$TEMA" --formato "$FORMATO"
+
       - name: Bloquear largo sin banco visual cuando se exige calidad multimedia
         if: ${{ inputs.formato == 'largo' && inputs.exigir_multimedia }}
         env:
@@ -180,14 +199,14 @@ jobs:
       # La galería oficial se descarga y valida antes de cargar el modelo TTS.
       # No se almacena material de Rockstar en el repositorio Git.
       - name: Restaurar banco oficial GTA VI desde caché
-        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') }}
+        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') && (!inputs.regeneracion_enero || startsWith(inputs.tema, 'historia-gtavi-') || startsWith(inputs.tema, 'gta6-')) }}
         uses: actions/cache@v4
         with:
           path: .cache/rockstar
           key: pixel-feroz-gta6-rockstar-screenshots-20261118-v2
 
       - name: Descargar, verificar y clasificar capturas oficiales de GTA VI
-        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') }}
+        if: ${{ !startsWith(inputs.tema, 'pf-nav26-') && (!inputs.regeneracion_enero || startsWith(inputs.tema, 'historia-gtavi-') || startsWith(inputs.tema, 'gta6-')) }}
         run: |
           python rockstar_media.py --preparar
           python rockstar_extras.py --preparar
@@ -285,7 +304,7 @@ jobs:
           retention-days: 14
 
       - name: PF-ENERO - Verificar tema, privacidad y banco original sin clips ajenos
-        if: ${{ startsWith(inputs.tema, 'pf-enero27-general-') }}
+        if: ${{ startsWith(inputs.tema, 'pf-enero27-general-') && !inputs.regeneracion_enero }}
         env:
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
@@ -321,6 +340,20 @@ jobs:
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
         run: python preflight_visual_pf120.py --plan salida/plan.json --persistir
+
+      - name: V2 - Comprobar cobertura real de noticias y clips del documental
+        if: ${{ inputs.regeneracion_enero }}
+        env:
+          TEMA: ${{ inputs.tema }}
+          FORMATO: ${{ inputs.formato }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: |
+          python preparar_regeneracion_enero.py --tema "$TEMA" --formato "$FORMATO" --auditar-banco
+          if [ "$FORMATO" = largo ]; then
+            python -c 'from rockstar_clips import cargar; assert len(cargar()) >= 4, "Faltan clips oficiales para el documental"'
+          fi
      
       - name: Restaurar pesos públicos de Qwen3-TTS Ryan
         if: ${{ inputs.motor_tts == 'qwen' }}
@@ -549,14 +582,28 @@ jobs:
           retention-days: 7
           if-no-files-found: error
 
+      - name: V2 - Analizar todos los fotogramas y las miniaturas
+        if: ${{ inputs.regeneracion_enero }}
+        env:
+          FORMATO: ${{ inputs.formato }}
+        run: |
+          python -m pip install --disable-pip-version-check nudenet==3.4.2 opencv-python-headless
+          python seguridad_regeneracion_enero.py --formato "$FORMATO"
+
       - name: Subir exclusivamente PRIVADO a YouTube
         if: ${{ inputs.subir_privado }}
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           FORMATO: ${{ inputs.formato }}
           PF_SUBIR_PRIVADO: "SI"
+          REGENERACION: ${{ inputs.regeneracion_enero }}
         shell: bash
-        run: python subir_youtube_privado.py --formato "$FORMATO"
+        run: |
+          if [ "$REGENERACION" = true ]; then
+            python subir_youtube_privado.py --formato "$FORMATO" --regeneracion-enero
+          else
+            python subir_youtube_privado.py --formato "$FORMATO"
+          fi
 
       - name: PF-126 - Añadir a listas existentes después de subir en privado
         if: ${{ inputs.subir_privado && !inputs.revision_editorial && !inputs.omitir_listas }}
@@ -569,6 +616,8 @@ jobs:
         if: ${{ inputs.subir_privado }}
         shell: bash
         run: |
+          # Retirar únicamente el catálogo temporal del runner, si fue preparado.
+          if [ "${{ inputs.regeneracion_enero }}" = true ]; then git restore temas_verificados.json; fi
           # La subida ya ha ocurrido: NO volver a subir el MP4 si GitHub cambia.
           # Fusionar el resultado con el historial más reciente antes de escribir.
           git config user.name "github-actions[bot]"

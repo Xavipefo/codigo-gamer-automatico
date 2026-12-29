@@ -189,6 +189,8 @@ def subir_privado(youtube,plan,titulo,descripcion,mp4,miniatura):
         "formato": plan["formato"],
         "fecha": datetime.now(timezone.utc).isoformat()
     }
+    if plan.get("version")=="v2":
+        res.update({"tema_original":plan["tema_original"],"version":"v2","revision_humana_pendiente":True,"no_programar":True,"listas_estado":"excluido_revision"})
     resultado = OUT / "youtube_resultado.json"
     resultado.write_text(
         json.dumps(res, indent=2, ensure_ascii=False) + "\n",
@@ -278,6 +280,7 @@ def subir_privado(youtube,plan,titulo,descripcion,mp4,miniatura):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--formato",choices=("short","largo"),required=True)
+    p.add_argument("--regeneracion-enero",action="store_true")
     args=p.parse_args()
     if os.getenv("PF_SUBIR_PRIVADO")!="SI":
         raise RuntimeError("Subida bloqueada: PF_SUBIR_PRIVADO debe ser SI")
@@ -296,6 +299,13 @@ def main():
         if plan["tema_id"].startswith("pf-nav26-fortnite-"):
             descripcion="Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.\n\n"+descripcion
         descripcion=("BORRADOR PRIVADO. Material editorial de referencia; revisión de permisos y de imágenes pendiente. NO PROGRAMAR NI PUBLICAR. Contenido independiente, no aprobado ni asociado con los titulares.\n\n"+descripcion)
+    if args.regeneracion_enero:
+        from preparar_regeneracion_enero import version_id
+        from seguridad_regeneracion_enero import verificar
+        verificar(args.formato)
+        plan={**plan,"tema_original":plan["tema_id"],"tema_id":version_id(plan["tema_id"]),"revision_humana_pendiente":True,"version":"v2"}
+        titulo=("[V2] "+titulo)[:100]
+        descripcion=("VERSIÓN 2 - BORRADOR PRIVADO PENDIENTE DE REVISIÓN HUMANA. NO PROGRAMAR NI PUBLICAR.\n\n"+descripcion)
     yt=cliente()
     verificar_identidad(yt)
     rechazar_subida_duplicada(yt,plan["tema_id"],plan["formato"])
