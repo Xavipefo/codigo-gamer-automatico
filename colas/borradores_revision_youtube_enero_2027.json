@@ -1,0 +1,644 @@
+{
+  "fecha_fuentes": "2026-12-29",
+  "alcance": "Borradores ilustrados, no gameplay ni anuncios futuros; revision humana en YouTube",
+  "temas": [
+    {
+      "id": "historia-gtavi-042",
+      "titulo": "GTA VI Historia #042 — Yasmani's Jewelry Jobs",
+      "cabecera": "GTA VI · EPISODIO 042",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "YASMANI",
+          "icono": "joya",
+          "voz": "En este episodio de nuestra serie, Yasmani vuelve a situar los encargos de joyería en el centro de la historia."
+        },
+        {
+          "rotulo": "VICE CITY",
+          "icono": "ciudad",
+          "voz": "La misión abre varios trabajos relacionados con joyerías de Vice City. La guía permite comprobar que no todos tienen que completarse en un orden fijo."
+        },
+        {
+          "rotulo": "NUEVAS OPORTUNIDADES",
+          "icono": "red",
+          "voz": "El contacto de Yasmani amplía las posibilidades de la trama y enlaza con otros encargos de su propia línea de misiones."
+        },
+        {
+          "rotulo": "EL SIGUIENTE PASO",
+          "icono": "ruta",
+          "voz": "Es una etapa que muestra cómo Jason y Lucia van ampliando su red de contactos. Seguimos la historia en Píxel Feroz."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-043",
+      "titulo": "GTA VI Historia #043 — Car Service",
+      "cabecera": "GTA VI · EPISODIO 043",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough"
+      ],
+      "escenas": [
+        {
+          "rotulo": "CAR SERVICE",
+          "icono": "coche",
+          "voz": "En Car Service, Lucia recibe un encargo vinculado a Raul y a un automóvil."
+        },
+        {
+          "rotulo": "EL ENCARGO",
+          "icono": "ruta",
+          "voz": "El objetivo narrativo es conseguir el vehículo y llevarlo al destino indicado. La misión conecta a Lucia con otro círculo de personajes."
+        },
+        {
+          "rotulo": "LEONIDA AUTO WORLD",
+          "icono": "garaje",
+          "voz": "La entrega acaba en una secuencia que presenta a Randy, un contacto que tendrá importancia en los siguientes episodios."
+        },
+        {
+          "rotulo": "RANDY",
+          "icono": "red",
+          "voz": "A partir de aquí se abre una nueva línea relacionada con vehículos. Suscríbete para seguir la historia de GTA VI."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-044",
+      "titulo": "GTA VI Historia #044 — Top Billing",
+      "cabecera": "GTA VI · EPISODIO 044",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "TOP BILLING",
+          "icono": "escenario",
+          "voz": "Dre'Quan invita a Jason y Lucia a una actuación de Real Dimez en el Jack of Hearts."
+        },
+        {
+          "rotulo": "EL ESPECTÁCULO",
+          "icono": "musica",
+          "voz": "Lo que empieza como una visita al club acaba complicándose. El encuentro deja de ser una simple noche de música."
+        },
+        {
+          "rotulo": "TRAS EL TELÓN",
+          "icono": "ciudad",
+          "voz": "Lucia tiene que averiguar qué ha ocurrido con las artistas, mientras se amplían los vínculos de la pareja con el ambiente musical de Vice City."
+        },
+        {
+          "rotulo": "REAL DIMEZ",
+          "icono": "red",
+          "voz": "La misión desarrolla personajes secundarios que vuelven a tener importancia. Continuamos en el siguiente episodio."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-045",
+      "titulo": "GTA VI Historia #045 — First Impressions",
+      "cabecera": "GTA VI · EPISODIO 045",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "FIRST IMPRESSIONS",
+          "icono": "red",
+          "voz": "Jason y Lucia vuelven a encontrarse con Raul después de Car Service."
+        },
+        {
+          "rotulo": "UNA OPERACIÓN COMPLICADA",
+          "icono": "ciudad",
+          "voz": "El encuentro deriva en una persecución que pone a prueba la coordinación de la pareja y cambia el rumbo del encargo."
+        },
+        {
+          "rotulo": "EL GIRO",
+          "icono": "ruta",
+          "voz": "Cuando consiguen escapar, Raul revela que la pareja había servido de distracción para otra operación de su equipo."
+        },
+        {
+          "rotulo": "NUEVA ALIANZA",
+          "icono": "red",
+          "voz": "Esta revelación define la relación con Raul y prepara los siguientes capítulos de la serie."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-046",
+      "titulo": "GTA VI Historia #046 — Crosstown Traffic",
+      "cabecera": "GTA VI · EPISODIO 046",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough"
+      ],
+      "escenas": [
+        {
+          "rotulo": "CROSSTOWN TRAFFIC",
+          "icono": "ciudad",
+          "voz": "Este episodio divide la acción entre Jason y Lucia en distintos puntos de Vice City."
+        },
+        {
+          "rotulo": "JASON",
+          "icono": "moto",
+          "voz": "Jason sigue la acción en torno a unas embarcaciones. Su parte de la misión tiene un ritmo muy diferente al de Lucia."
+        },
+        {
+          "rotulo": "LUCIA",
+          "icono": "metro",
+          "voz": "Lucia se mueve por el metro y su historia converge con la de Jason. La misión alterna perspectivas."
+        },
+        {
+          "rotulo": "LA HUIDA",
+          "icono": "barco",
+          "voz": "Los dos vuelven a encontrarse en una embarcación y la secuencia culmina con una persecución. Seguimos con Credit Check."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-047",
+      "titulo": "GTA VI Historia #047 — Credit Check",
+      "cabecera": "GTA VI · EPISODIO 047",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "CREDIT CHECK",
+          "icono": "red",
+          "voz": "En Credit Check, Raul presenta a Jason y Lucia a miembros de su equipo."
+        },
+        {
+          "rotulo": "EL EQUIPO",
+          "icono": "red",
+          "voz": "Andrea, Karim y Felipe forman parte de una nueva etapa en la que la pareja deja de actuar únicamente por su cuenta."
+        },
+        {
+          "rotulo": "LA OPERACIÓN",
+          "icono": "ciudad",
+          "voz": "La trama gira alrededor de una serie de atracos ficticios dentro del videojuego. El papel de la coordinación cobra más importancia."
+        },
+        {
+          "rotulo": "CONSECUENCIAS",
+          "icono": "ruta",
+          "voz": "El episodio prepara la siguiente fase de la historia y consolida la conexión con el grupo de Raul."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "historia-gtavi-048",
+      "titulo": "GTA VI Historia #048 — Clonin' Keys, Makin' GS",
+      "cabecera": "GTA VI · EPISODIO 048",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "CLONIN' KEYS",
+          "icono": "coche",
+          "voz": "Randy vuelve a contactar con la pareja para un encargo relacionado con un Zorrusso en Ocean Beach."
+        },
+        {
+          "rotulo": "OCEAN BEACH",
+          "icono": "ciudad",
+          "voz": "Esta misión introduce una nueva mecánica del juego vinculada a los vehículos de alta gama."
+        },
+        {
+          "rotulo": "RANDY'S WISH LIST",
+          "icono": "garaje",
+          "voz": "La entrega permite avanzar en la línea de Randy y abre su lista de coches especiales, un conjunto de objetivos adicionales."
+        },
+        {
+          "rotulo": "FIN DE LA SEMANA",
+          "icono": "ruta",
+          "voz": "Así termina nuestro episodio cuarenta y ocho. En la recopilación repasaremos cómo estos siete encargos se conectan."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-01",
+      "titulo": "Forza Horizon 6: lo que sabemos de la expansión de Okinawa",
+      "cabecera": "FORZA HORIZON 6",
+      "fuentes": [
+        "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "OKINAWA",
+          "icono": "isla",
+          "voz": "Forza Horizon seis cambia de escenario con Racers Paradise, su primera expansión anunciada para el veintiuno de enero de dos mil veintisiete."
+        },
+        {
+          "rotulo": "CUATRO ESCENAS",
+          "icono": "coche",
+          "voz": "La campaña incluye cuatro ambientes de competición: preparación japonesa, todoterreno, coches exóticos y clásicos estadounidenses."
+        },
+        {
+          "rotulo": "NUEVOS COCHES",
+          "icono": "garaje",
+          "voz": "Xbox ha anunciado diez coches nuevos para Horizon y una actualización gratuita de personalización para todos los jugadores."
+        },
+        {
+          "rotulo": "FECHA Y PLATAFORMAS",
+          "icono": "mando",
+          "voz": "La expansión llegará a Xbox Series, PC y PlayStation cinco. Este es un resumen del anuncio, no una prueba del contenido."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-02",
+      "titulo": "Tomb Raider: el regreso de Lara Croft a Atlantis",
+      "cabecera": "TOMB RAIDER",
+      "fuentes": [
+        "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "LEGACY OF ATLANTIS",
+          "icono": "templo",
+          "voz": "Lara Croft regresa a su aventura original con una reinterpretación de Tomb Raider Legacy of Atlantis."
+        },
+        {
+          "rotulo": "PERÚ · GRECIA · EGIPTO",
+          "icono": "mapa",
+          "voz": "El nuevo avance narrativo recupera las localizaciones clásicas de Perú, Grecia y Egipto, con contenido de historia renovado."
+        },
+        {
+          "rotulo": "UNA REIMAGINACIÓN",
+          "icono": "templo",
+          "voz": "La propuesta revisita la aventura que presentó a Lara en mil novecientos noventa y seis, no es simplemente un port del original."
+        },
+        {
+          "rotulo": "12 FEBRERO 2027",
+          "icono": "mando",
+          "voz": "Crystal Dynamics ha anunciado el lanzamiento para el doce de febrero de dos mil veintisiete en consolas y PC."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-07",
+      "titulo": "Street Fighter 6: la llegada de Tifa al combate",
+      "cabecera": "STREET FIGHTER 6",
+      "fuentes": [
+        "https://eu.finalfantasy.com/en-gb/news/2001073/",
+        "https://www.youtube.com/watch?v=Qdw-FGfclxc"
+      ],
+      "escenas": [
+        {
+          "rotulo": "TIFA LOCKHART",
+          "icono": "combate",
+          "voz": "Tifa, una de las protagonistas de Final Fantasy siete, será personaje invitado en Street Fighter seis."
+        },
+        {
+          "rotulo": "ESTILO DE COMBATE",
+          "icono": "combate",
+          "voz": "Su experiencia como luchadora cuerpo a cuerpo encaja con la propuesta de combate del juego de Capcom."
+        },
+        {
+          "rotulo": "TEMPORADA CUATRO",
+          "icono": "mando",
+          "voz": "Square Enix confirma que Tifa forma parte del contenido adicional de la cuarta temporada."
+        },
+        {
+          "rotulo": "26 ENERO 2027",
+          "icono": "calendario",
+          "voz": "El tráiler de Capcom anuncia su llegada el veintiséis de enero. Queda por ver cómo encaja en el equilibrio competitivo."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-08",
+      "titulo": "CES 2027: lo que ASUS ROG ha anunciado que presentará",
+      "cabecera": "CES 2027 · PREVIA",
+      "fuentes": [
+        "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
+        "https://rog.asus.com/event/CES/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "EXPLORE THE ROG LAB",
+          "icono": "chip",
+          "voz": "ASUS ROG ha anunciado una presentación para el CES de dos mil veintisiete. Esta es una previa, no un resumen del evento."
+        },
+        {
+          "rotulo": "GRÁFICAS Y PORTÁTILES",
+          "icono": "monitor",
+          "voz": "La marca anticipa novedades en tarjetas gráficas, alimentación y la familia de portátiles Zephyrus."
+        },
+        {
+          "rotulo": "OLED Y REALIDAD EXTENDIDA",
+          "icono": "monitor",
+          "voz": "También ha adelantado monitores OLED ROG Swift, experiencias de realidad extendida y nuevos periféricos."
+        },
+        {
+          "rotulo": "6 ENERO · 04:00 CET",
+          "icono": "calendario",
+          "voz": "La presentación virtual está prevista para el seis de enero a las cuatro de la madrugada en España peninsular. Faltan las especificaciones definitivas."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-09",
+      "titulo": "Final Fantasy VII Revelation: qué muestra su nuevo tráiler",
+      "cabecera": "FINAL FANTASY VII",
+      "fuentes": [
+        "https://eu.finalfantasy.com/en-gb/news/2001073/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "REVELATION",
+          "icono": "estrella",
+          "voz": "El nuevo tráiler de Final Fantasy siete Revelation adelanta el cierre de la trilogía."
+        },
+        {
+          "rotulo": "CLOUD Y SU EQUIPO",
+          "icono": "red",
+          "voz": "Square Enix sitúa a Cloud, Tifa, Barret y sus compañeros frente a Sephiroth, con el destino del planeta en juego."
+        },
+        {
+          "rotulo": "NUEVOS LÍMITES",
+          "icono": "combate",
+          "voz": "El avance muestra la invocación Caballeros de la Mesa Redonda y ataques límite de nivel cuatro."
+        },
+        {
+          "rotulo": "8 ABRIL 2027",
+          "icono": "calendario",
+          "voz": "El lanzamiento anunciado es el ocho de abril de dos mil veintisiete en PlayStation cinco, Switch dos, Xbox Series y PC."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-12",
+      "titulo": "Tales of the Abyss Reprise: el regreso de un clásico",
+      "cabecera": "TALES OF THE ABYSS",
+      "fuentes": [
+        "https://en.bandainamcoent.eu/tales-of/news/defy-fate-and-discover-the-truth-tales-of-the-abyss-reprise-coming-2027"
+      ],
+      "escenas": [
+        {
+          "rotulo": "ABYSS REPRISE",
+          "icono": "estrella",
+          "voz": "Tales of the Abyss vuelve en dos mil veintisiete con una reimaginación del RPG que debutó en Japón en dos mil cinco."
+        },
+        {
+          "rotulo": "LUKE Y TEAR",
+          "icono": "red",
+          "voz": "La historia conserva su conflicto sobre la identidad, el destino y el libre albedrío, con personajes renovados."
+        },
+        {
+          "rotulo": "COMBATE RENOVADO",
+          "icono": "combate",
+          "voz": "Bandai Namco ha anunciado combate revisado, exploración ampliada y una nueva dirección visual con sombreado de celdas."
+        },
+        {
+          "rotulo": "CONSOLAS Y PC",
+          "icono": "mando",
+          "voz": "Está anunciado para PlayStation cinco, Xbox Series, Switch dos y PC. Todavía no hay día de lanzamiento confirmado."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "pf-enero27-general-13",
+      "titulo": "Turok Origins: así se plantea su aventura cooperativa",
+      "cabecera": "TUROK ORIGINS",
+      "fuentes": [
+        "https://store.steampowered.com/app/1967610"
+      ],
+      "escenas": [
+        {
+          "rotulo": "LA CAZA REGRESA",
+          "icono": "selva",
+          "voz": "Turok Origins propone una aventura contra criaturas prehistóricas y fuerzas alienígenas, en solitario o acompañado."
+        },
+        {
+          "rotulo": "COOPERATIVO",
+          "icono": "red",
+          "voz": "El juego ofrece campaña cooperativa en línea entre plataformas, una de sus principales diferencias respecto a las entregas clásicas."
+        },
+        {
+          "rotulo": "FRIEND'S PASS",
+          "icono": "mando",
+          "voz": "La ficha oficial anuncia un pase para invitar a amigos a jugar la campaña cooperativa sin que compren el juego completo."
+        },
+        {
+          "rotulo": "PRIMAVERA 2027",
+          "icono": "calendario",
+          "voz": "Saber Interactive apunta a primavera de dos mil veintisiete. La información corresponde a características anunciadas, no a una experiencia de juego probada."
+        }
+      ],
+      "formato": "short",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    },
+    {
+      "id": "gta6-historia-recopilacion-042-048",
+      "titulo": "La historia de GTA VI — Recopilación de los episodios 42 al 48",
+      "cabecera": "GTA VI · 042–048",
+      "fuentes": [
+        "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+        "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough",
+        "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+        "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+        "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough",
+        "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+        "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+      ],
+      "escenas": [
+        {
+          "rotulo": "EPISODIO 042 · YASMANI",
+          "icono": "joya",
+          "voz": "En este episodio de nuestra serie, Yasmani vuelve a situar los encargos de joyería en el centro de la historia."
+        },
+        {
+          "rotulo": "EPISODIO 042 · VICE CITY",
+          "icono": "ciudad",
+          "voz": "La misión abre varios trabajos relacionados con joyerías de Vice City. La guía permite comprobar que no todos tienen que completarse en un orden fijo."
+        },
+        {
+          "rotulo": "EPISODIO 042 · NUEVAS OPORTUNIDADES",
+          "icono": "red",
+          "voz": "El contacto de Yasmani amplía las posibilidades de la trama y enlaza con otros encargos de su propia línea de misiones."
+        },
+        {
+          "rotulo": "EPISODIO 042 · EL SIGUIENTE PASO",
+          "icono": "ruta",
+          "voz": "Es una etapa que muestra cómo Jason y Lucia van ampliando su red de contactos. Seguimos la historia en Píxel Feroz."
+        },
+        {
+          "rotulo": "EPISODIO 043 · CAR SERVICE",
+          "icono": "coche",
+          "voz": "En Car Service, Lucia recibe un encargo vinculado a Raul y a un automóvil."
+        },
+        {
+          "rotulo": "EPISODIO 043 · EL ENCARGO",
+          "icono": "ruta",
+          "voz": "El objetivo narrativo es conseguir el vehículo y llevarlo al destino indicado. La misión conecta a Lucia con otro círculo de personajes."
+        },
+        {
+          "rotulo": "EPISODIO 043 · LEONIDA AUTO WORLD",
+          "icono": "garaje",
+          "voz": "La entrega acaba en una secuencia que presenta a Randy, un contacto que tendrá importancia en los siguientes episodios."
+        },
+        {
+          "rotulo": "EPISODIO 043 · RANDY",
+          "icono": "red",
+          "voz": "A partir de aquí se abre una nueva línea relacionada con vehículos. Suscríbete para seguir la historia de GTA VI."
+        },
+        {
+          "rotulo": "EPISODIO 044 · TOP BILLING",
+          "icono": "escenario",
+          "voz": "Dre'Quan invita a Jason y Lucia a una actuación de Real Dimez en el Jack of Hearts."
+        },
+        {
+          "rotulo": "EPISODIO 044 · EL ESPECTÁCULO",
+          "icono": "musica",
+          "voz": "Lo que empieza como una visita al club acaba complicándose. El encuentro deja de ser una simple noche de música."
+        },
+        {
+          "rotulo": "EPISODIO 044 · TRAS EL TELÓN",
+          "icono": "ciudad",
+          "voz": "Lucia tiene que averiguar qué ha ocurrido con las artistas, mientras se amplían los vínculos de la pareja con el ambiente musical de Vice City."
+        },
+        {
+          "rotulo": "EPISODIO 044 · REAL DIMEZ",
+          "icono": "red",
+          "voz": "La misión desarrolla personajes secundarios que vuelven a tener importancia. Continuamos en el siguiente episodio."
+        },
+        {
+          "rotulo": "EPISODIO 045 · FIRST IMPRESSIONS",
+          "icono": "red",
+          "voz": "Jason y Lucia vuelven a encontrarse con Raul después de Car Service."
+        },
+        {
+          "rotulo": "EPISODIO 045 · UNA OPERACIÓN COMPLICADA",
+          "icono": "ciudad",
+          "voz": "El encuentro deriva en una persecución que pone a prueba la coordinación de la pareja y cambia el rumbo del encargo."
+        },
+        {
+          "rotulo": "EPISODIO 045 · EL GIRO",
+          "icono": "ruta",
+          "voz": "Cuando consiguen escapar, Raul revela que la pareja había servido de distracción para otra operación de su equipo."
+        },
+        {
+          "rotulo": "EPISODIO 045 · NUEVA ALIANZA",
+          "icono": "red",
+          "voz": "Esta revelación define la relación con Raul y prepara los siguientes capítulos de la serie."
+        },
+        {
+          "rotulo": "EPISODIO 046 · CROSSTOWN TRAFFIC",
+          "icono": "ciudad",
+          "voz": "Este episodio divide la acción entre Jason y Lucia en distintos puntos de Vice City."
+        },
+        {
+          "rotulo": "EPISODIO 046 · JASON",
+          "icono": "moto",
+          "voz": "Jason sigue la acción en torno a unas embarcaciones. Su parte de la misión tiene un ritmo muy diferente al de Lucia."
+        },
+        {
+          "rotulo": "EPISODIO 046 · LUCIA",
+          "icono": "metro",
+          "voz": "Lucia se mueve por el metro y su historia converge con la de Jason. La misión alterna perspectivas."
+        },
+        {
+          "rotulo": "EPISODIO 046 · LA HUIDA",
+          "icono": "barco",
+          "voz": "Los dos vuelven a encontrarse en una embarcación y la secuencia culmina con una persecución. Seguimos con Credit Check."
+        },
+        {
+          "rotulo": "EPISODIO 047 · CREDIT CHECK",
+          "icono": "red",
+          "voz": "En Credit Check, Raul presenta a Jason y Lucia a miembros de su equipo."
+        },
+        {
+          "rotulo": "EPISODIO 047 · EL EQUIPO",
+          "icono": "red",
+          "voz": "Andrea, Karim y Felipe forman parte de una nueva etapa en la que la pareja deja de actuar únicamente por su cuenta."
+        },
+        {
+          "rotulo": "EPISODIO 047 · LA OPERACIÓN",
+          "icono": "ciudad",
+          "voz": "La trama gira alrededor de una serie de atracos ficticios dentro del videojuego. El papel de la coordinación cobra más importancia."
+        },
+        {
+          "rotulo": "EPISODIO 047 · CONSECUENCIAS",
+          "icono": "ruta",
+          "voz": "El episodio prepara la siguiente fase de la historia y consolida la conexión con el grupo de Raul."
+        },
+        {
+          "rotulo": "EPISODIO 048 · CLONIN' KEYS",
+          "icono": "coche",
+          "voz": "Randy vuelve a contactar con la pareja para un encargo relacionado con un Zorrusso en Ocean Beach."
+        },
+        {
+          "rotulo": "EPISODIO 048 · OCEAN BEACH",
+          "icono": "ciudad",
+          "voz": "Esta misión introduce una nueva mecánica del juego vinculada a los vehículos de alta gama."
+        },
+        {
+          "rotulo": "EPISODIO 048 · RANDY'S WISH LIST",
+          "icono": "garaje",
+          "voz": "La entrega permite avanzar en la línea de Randy y abre su lista de coches especiales, un conjunto de objetivos adicionales."
+        },
+        {
+          "rotulo": "EPISODIO 048 · FIN DE LA SEMANA",
+          "icono": "ruta",
+          "voz": "Así termina nuestro episodio cuarenta y ocho. En la recopilación repasaremos cómo estos siete encargos se conectan."
+        }
+      ],
+      "formato": "largo",
+      "tipo": "ilustraciones_originales_propias",
+      "revision_pendiente": true,
+      "publicacion_automatica": false
+    }
+  ]
+}
