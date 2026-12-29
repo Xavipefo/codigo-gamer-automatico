@@ -12,7 +12,11 @@ def comprobar(formato):
     video=base/("pixel_feroz_"+formato+".mp4")
     detector=NudeDetector()
     informe=analizar(video,detector)
-    if informe["hallazgos"] or informe["fotogramas_analizados"]<=0:raise RuntimeError("Vídeo bloqueado por control visual")
+    if informe["hallazgos"] or informe["fotogramas_analizados"]<=0:
+        informe["resultado"]="bloqueado"
+        (base/"informe_seguridad_v2.json").write_text(json.dumps(informe,ensure_ascii=False),encoding="utf-8")
+        print("Fotogramas analizados:",informe["fotogramas_analizados"],"hallazgos:",len(informe["hallazgos"]),flush=True)
+        raise RuntimeError("Vídeo bloqueado por control visual")
     portadas=[base/"miniatura.jpg"]
     if formato=="largo":portadas += [base/"experimento"/f"miniatura_{x}.jpg" for x in "abc"]
     comprobadas=[]

@@ -174,7 +174,8 @@ def preparar_banco(base=BASE):
 
 def cargar_banco(base=BASE):
     base = Path(base)
-    path = base / "catalogo.json"
+    filtrado=os.environ.get("PF_V2_FOTOS_FILTRADAS")
+    path = Path(filtrado) if filtrado else base / "catalogo.json"
     if not path.is_file():
         raise RuntimeError("Falta el banco oficial: ejecutar antes rockstar_media.py --preparar")
     datos = json.loads(path.read_text(encoding="utf-8"))
@@ -185,6 +186,8 @@ def cargar_banco(base=BASE):
         path = (base / item["archivo"]).resolve()
         if not path.is_relative_to(base.resolve()) or not path.is_file():
             raise RuntimeError("Ruta del banco oficial inválida")
+        if filtrado and item.get("sha256")!=hashlib.sha256(path.read_bytes()).hexdigest():
+            raise RuntimeError("Imagen distinta de la examinada")
     return datos
 
 REGIONES_CONCRETAS=(

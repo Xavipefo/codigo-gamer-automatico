@@ -54,8 +54,11 @@ jobs:
               if i.startswith("historia-gtavi-"):historia.append(i)
               elif f=="largo":largo=True
               else:
-                  general.append(i)
-                  try:print(i,"fotos autorizadas",len(catalogo(i)),"clips autorizados",len(catalogo_clips(i)),flush=True)
+                  try:
+                      fotos=catalogo(i);clips=catalogo_clips(i)
+                      print(i,"fotos autorizadas",len(fotos),"clips autorizados",len(clips),flush=True)
+                      if len({(x["url"],x.get("segundo")) for x in fotos})>=3 and clips:general.append(i)
+                      else:print(i,"PENDIENTE DE BANCO; no repetir fallo",flush=True)
                   except Exception as e:print(i,"banco no valido",type(e).__name__,flush=True)
           with open(os.environ["GITHUB_OUTPUT"],"a") as o:
               for nombre,lista in [("historia",historia),("general",general)]:

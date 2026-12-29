@@ -7,6 +7,7 @@ pero eso NO concede licencia comercial general. No descarga YouTube.
 import argparse
 import hashlib
 import json
+import os
 import shutil
 import subprocess
 import urllib.parse
@@ -135,6 +136,13 @@ def cargar(base=BASE):
         salida.append({"ruta":ruta,"credito":CREDITO,
                        "segundos":item["segundos"],"nombre":item["nombre"],
                        "origen":"oficial_descargable_revision_privada"})
+    filtrado=os.environ.get("PF_V2_CLIPS_FILTRADOS")
+    if filtrado:
+        aptos={x["archivo"]:x["sha256"] for x in json.loads(Path(filtrado).read_text())}
+        salida=[x for x in salida if str(x["ruta"].relative_to(base.resolve())) in aptos]
+        for x in salida:
+            with x["ruta"].open("rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
+            if sha!=aptos[str(x["ruta"].relative_to(base.resolve()))]:raise RuntimeError("Clip distinto del examinado")
     return salida
 
 def main():
