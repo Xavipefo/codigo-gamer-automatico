@@ -2820,5 +2820,20 @@
     "no_programar": true,
     "listas_estado": "excluido_revision",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "dAlSziZumdI",
+    "url": "https://www.youtube.com/watch?v=dAlSziZumdI",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-045-v2",
+    "formato": "short",
+    "fecha": "2026-12-29T17:25:50.556757+00:00",
+    "tema_original": "historia-gtavi-045",
+    "version": "v2",
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision",
+    "miniatura_confirmada": true
   }
 ]
