@@ -2895,5 +2895,20 @@
     "no_programar": true,
     "listas_estado": "excluido_revision",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "IlQvndBAh38",
+    "url": "https://www.youtube.com/watch?v=IlQvndBAh38",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-048-v2",
+    "formato": "short",
+    "fecha": "2026-12-29T18:39:39.737149+00:00",
+    "tema_original": "historia-gtavi-048",
+    "version": "v2",
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision",
+    "miniatura_confirmada": true
   }
 ]
