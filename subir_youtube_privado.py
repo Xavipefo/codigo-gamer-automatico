@@ -299,7 +299,7 @@ def main():
         if plan["tema_id"].startswith("pf-nav26-fortnite-"):
             descripcion="Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.\n\n"+descripcion
         descripcion=("BORRADOR PRIVADO. Material editorial de referencia; revisión de permisos y de imágenes pendiente. NO PROGRAMAR NI PUBLICAR. Contenido independiente, no aprobado ni asociado con los titulares.\n\n"+descripcion)
-    if args.regeneracion_enero:
+    if args.regeneracion_enero or os.getenv('PF_REGENERACION_ENERO')=='true':
         from preparar_regeneracion_enero import version_id
         from seguridad_regeneracion_enero import verificar
         verificar(args.formato)

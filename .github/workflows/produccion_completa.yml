@@ -186,7 +186,9 @@ jobs:
           FORMATO: ${{ inputs.formato }}
           PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
           PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
-        run: python preparar_regeneracion_enero.py --tema "$TEMA" --formato "$FORMATO"
+        run: |
+          git fetch origin main
+          python preparar_regeneracion_enero.py --tema "$TEMA" --formato "$FORMATO"
 
       - name: Bloquear largo sin banco visual cuando se exige calidad multimedia
         if: ${{ inputs.formato == 'largo' && inputs.exigir_multimedia }}
@@ -596,14 +598,9 @@ jobs:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
           FORMATO: ${{ inputs.formato }}
           PF_SUBIR_PRIVADO: "SI"
-          REGENERACION: ${{ inputs.regeneracion_enero }}
+          PF_REGENERACION_ENERO: ${{ inputs.regeneracion_enero }}
         shell: bash
-        run: |
-          if [ "$REGENERACION" = true ]; then
-            python subir_youtube_privado.py --formato "$FORMATO" --regeneracion-enero
-          else
-            python subir_youtube_privado.py --formato "$FORMATO"
-          fi
+        run: python subir_youtube_privado.py --formato "$FORMATO"
 
       - name: PF-126 - Añadir a listas existentes después de subir en privado
         if: ${{ inputs.subir_privado && !inputs.revision_editorial && !inputs.omitir_listas }}

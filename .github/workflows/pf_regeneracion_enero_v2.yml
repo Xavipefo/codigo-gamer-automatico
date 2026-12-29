@@ -7,16 +7,69 @@ on:
 permissions:
   contents: write
   actions: read
+# Una nueva solicitud explícita reemplaza únicamente este lote, nunca otros.
 concurrency:
   group: pf-regeneracion-enero-v2
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
+  planificar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      historia: ${{ steps.plan.outputs.historia }}
+      general: ${{ steps.plan.outputs.general }}
+      cantidad_historia: ${{ steps.plan.outputs.cantidad_historia }}
+      cantidad_general: ${{ steps.plan.outputs.cantidad_general }}
+      largo: ${{ steps.plan.outputs.largo }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install Pillow
+      - name: Consultar historial remoto y bancos de recursos reales sin exponer URLs privadas
+        id: plan
+        env:
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+          PF127_BANCO_REAL: "1"
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from preparar_regeneracion_enero import temas,version_id
+          from visuales_autorizados import catalogo
+          from video_material import catalogo_clips
+          h=json.loads(Path("historial_publicados.json").read_text())
+          usados={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado")=="subido" and x.get("privacidad_verificada")=="private"}
+          historia=[];general=[];largo=False
+          for i,t in temas().items():
+              f=t["formatos"][0]
+              if (version_id(i),f) in usados:
+                  print(i,"V2 ya subida; no repetir")
+                  continue
+              if i.startswith("historia-gtavi-"):historia.append(i)
+              elif f=="largo":largo=True
+              else:
+                  general.append(i)
+                  try:print(i,"fotos autorizadas",len(catalogo(i)),"clips autorizados",len(catalogo_clips(i)),flush=True)
+                  except Exception as e:print(i,"banco no valido",type(e).__name__,flush=True)
+          with open(os.environ["GITHUB_OUTPUT"],"a") as o:
+              for nombre,lista in [("historia",historia),("general",general)]:
+                  o.write(nombre+"="+json.dumps({"tema":lista},separators=(",",":"))+"\n")
+                  o.write("cantidad_"+nombre+"="+str(len(lista))+"\n")
+              o.write("largo="+str(largo).lower()+"\n")
+          PY
   historia:
+    needs: planificar
+    if: ${{ needs.planificar.outputs.cantidad_historia != '0' }}
     strategy:
       max-parallel: 1
       fail-fast: false
-      matrix:
-        tema: [historia-gtavi-042, historia-gtavi-043, historia-gtavi-044, historia-gtavi-045, historia-gtavi-046, historia-gtavi-047, historia-gtavi-048]
+      matrix: ${{ fromJSON(needs.planificar.outputs.historia) }}
     uses: ./.github/workflows/produccion_completa.yml
     with:
       tema: ${{ matrix.tema }}
@@ -29,13 +82,12 @@ jobs:
       omitir_listas: true
     secrets: inherit
   general:
-    needs: historia
-    if: ${{ always() && !cancelled() }}
+    needs: [planificar, historia]
+    if: ${{ always() && !cancelled() && needs.planificar.result == 'success' && needs.planificar.outputs.cantidad_general != '0' }}
     strategy:
       max-parallel: 1
       fail-fast: false
-      matrix:
-        tema: [pf-enero27-general-01, pf-enero27-general-02, pf-enero27-general-07, pf-enero27-general-08, pf-enero27-general-09, pf-enero27-general-12, pf-enero27-general-13]
+      matrix: ${{ fromJSON(needs.planificar.outputs.general) }}
     uses: ./.github/workflows/produccion_completa.yml
     with:
       tema: ${{ matrix.tema }}
@@ -48,8 +100,8 @@ jobs:
       omitir_listas: true
     secrets: inherit
   recopilacion:
-    needs: [historia, general]
-    if: ${{ always() && !cancelled() && needs.historia.result == 'success' }}
+    needs: [planificar, historia, general]
+    if: ${{ always() && !cancelled() && needs.planificar.result == 'success' && needs.planificar.outputs.largo == 'true' && (needs.historia.result == 'success' || needs.historia.result == 'skipped') }}
     uses: ./.github/workflows/produccion_completa.yml
     with:
       tema: gta6-historia-recopilacion-042-048

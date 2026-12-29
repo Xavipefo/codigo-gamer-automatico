@@ -2,7 +2,7 @@
 El catálogo se prepara solamente en el runner DESPUÉS de ejecutar las pruebas.
 No promueve derechos pendientes ni modifica los estados de las colas originales.
 """
-import argparse,json,os
+import argparse,json,os,subprocess
 from pathlib import Path
 BASE=Path(__file__).resolve().parent
 MANIFEST=BASE/"colas/regeneracion_enero_2027_v2.json"
@@ -18,7 +18,7 @@ def version_id(ident):
 def preparar(ident,formato):
     t=temas()[ident]
     if t["formatos"]!=[formato]:raise RuntimeError("Formato incorrecto")
-    h=json.loads((BASE/"historial_publicados.json").read_text())
+    h=json.loads(subprocess.check_output(["git","show","FETCH_HEAD:historial_publicados.json"],cwd=BASE,text=True))
     if any(x.get("tema_id")==version_id(ident) and x.get("formato")==formato and x.get("estado") in ("subido","publicado") for x in h):
         raise RuntimeError("La V2 ya está registrada: no repetir")
     if formato=="largo":
