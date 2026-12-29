@@ -2835,5 +2835,20 @@
     "no_programar": true,
     "listas_estado": "excluido_revision",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "-l33GbXowXY",
+    "url": "https://www.youtube.com/watch?v=-l33GbXowXY",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "historia-gtavi-047-v2",
+    "formato": "short",
+    "fecha": "2026-12-29T17:38:00.661070+00:00",
+    "tema_original": "historia-gtavi-047",
+    "version": "v2",
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision",
+    "miniatura_confirmada": true
   }
 ]
