@@ -81,5 +81,54 @@ class TestQwenProduccion(unittest.TestCase):
             self.assertEqual(narrador.recuperados, 1)
 
 
+    def test_fragmentar_sin_perder_palabras(self):
+        texto=" ".join("palabra"+str(i)+("." if i%12==0 else "") for i in range(93))
+        partes=NarradorQwen.fragmentos(texto)
+        self.assertEqual(" ".join(partes),texto)
+        self.assertTrue(all(1<=len(x.split())<=28 for x in partes))
+
+    def test_recuperar_fragmento_excesivo_y_conservar_ryan(self):
+        try:
+            import numpy as np
+            import soundfile
+        except ImportError:
+            self.skipTest("Dependencias de audio no instaladas")
+        motor=MagicMock()
+        motor.generate_custom_voice.side_effect=[
+            ([np.ones(24000*40,dtype=np.float32)*.1],24000),
+            ([np.ones(24000*4,dtype=np.float32)*.1],24000),
+        ]
+        with patch.dict(os.environ,{"PF_TTS_PROVIDER":"qwen"}):
+            n=NarradorQwen("largo",{"formato":"largo","narrador_voz":"Ryan"},motor=motor)
+            a,f=n._sintetizar_fragmento("La ciudad de Leonida muestra varias zonas diferentes.")
+        self.assertEqual(f,24000)
+        self.assertEqual(len(a),24000*4)
+        self.assertEqual(n.peticiones,2)
+        self.assertTrue(all(c.kwargs["speaker"]=="Ryan" and "max_new_tokens" in c.kwargs for c in motor.generate_custom_voice.call_args_list))
+
+    def test_largo_divide_y_recupera_fragmentos(self):
+        try:
+            import numpy as np
+            import soundfile
+        except ImportError:
+            self.skipTest("Dependencias de audio no instaladas")
+        motor=MagicMock()
+        def sintetizar(**kwargs):
+            s=max(2,len(kwargs["text"].split())//3)
+            return [np.ones(24000*s,dtype=np.float32)*.1],24000
+        motor.generate_custom_voice.side_effect=sintetizar
+        texto=" ".join(["Una historia de videojuegos con imágenes verificadas."]*10)
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,{"PF_TTS_PROVIDER":"qwen"}):
+            n=NarradorQwen("largo",{"formato":"largo","narrador_voz":"Ryan"},motor=motor)
+            n.factor_ritmo=1
+            ruta=Path(tmp)/"bloque.wav"
+            d=n.narrar(texto,ruta)
+            llamadas=motor.generate_custom_voice.call_count
+            self.assertGreater(llamadas,1)
+            ruta.unlink()
+            self.assertAlmostEqual(n.narrar(texto,ruta),d)
+            self.assertEqual(motor.generate_custom_voice.call_count,llamadas)
+
+
 if __name__ == "__main__":
     unittest.main()
