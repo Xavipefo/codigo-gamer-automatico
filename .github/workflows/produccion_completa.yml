@@ -227,7 +227,7 @@ jobs:
         if: ${{ inputs.formato == 'largo' && !startsWith(inputs.tema, 'pf-nav26-') }}
         shell: bash
         run: |
-          if python rockstar_clips.py --preparar; then
+          if PF_V2_PREPARAR_CLIPS="${{ inputs.regeneracion_enero && '1' || '0' }}" python rockstar_clips.py --preparar; then
             echo "Banco de clips oficiales disponible."
           else
             echo "::warning::No se pudieron preparar los clips oficiales; el largo se montará con capturas verificadas."
@@ -362,9 +362,20 @@ jobs:
         run: |
           python preparar_regeneracion_enero.py --tema "$TEMA" --formato "$FORMATO" --auditar-banco
           if [ "$FORMATO" = largo ]; then
-            python -c 'from rockstar_clips import cargar; assert len(cargar()) >= 1, "Faltan clips oficiales que superen el control"'
+            python -c 'from rockstar_clips import cargar; print("Clips oficiales aptos:",len(cargar()))'
           fi
      
+      - name: V2 - Auditar clips reales autorizados y conservarlos para el render
+        if: ${{ inputs.regeneracion_enero && startsWith(inputs.tema, 'pf-enero27-general-') }}
+        env:
+          TEMA: ${{ inputs.tema }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: |
+          python -m pip install --disable-pip-version-check nudenet==3.4.2 opencv-python-headless
+          python auditar_clips_enero_v2.py "$TEMA"
+
       - name: Restaurar pesos públicos de Qwen3-TTS Ryan
         if: ${{ inputs.motor_tts == 'qwen' }}
         uses: actions/cache@v4

@@ -306,7 +306,11 @@ def montar(plan, guion):
             from banco_preflight_pf124 import raiz
             clips_autorizados=cargar_clips_pf132(plan,raiz()/"clips")
         else:
-            clips_autorizados = descargar_clips(plan["tema_id"], directorio / "clips_autorizados")
+            if os.getenv("PF_ENERO_CLIPS_VALIDADOS"):
+                from auditar_clips_enero_v2 import cargar
+                clips_autorizados=cargar(plan["tema_id"],os.environ["PF_ENERO_CLIPS_VALIDADOS"])
+            else:
+                clips_autorizados = descargar_clips(plan["tema_id"], directorio / "clips_autorizados")
         imagenes_autorizadas = []
         originales_preflight = False
         from politica_visual_pf import modo_rockstar as modo_preflight

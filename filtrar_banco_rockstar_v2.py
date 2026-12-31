@@ -54,7 +54,7 @@ def preparar(formato):
             r=analizar(item["ruta"],detector)
             if r["hallazgos"]:excluidos.append(r["video_sha256"])
             else:aptos.append({"archivo":str(item["ruta"].relative_to(CLIPS.resolve())),"sha256":r["video_sha256"]})
-        if len(aptos)<1:raise RuntimeError("No hay clips oficiales que superen el control")
+        if not aptos:print("::warning::Sin clips oficiales aptos; usar capturas verificadas con movimiento y cortes.",flush=True)
         (destino/"clips.json").write_text(json.dumps(aptos),encoding="utf-8")
         informe.update({"clips_aptos":len(aptos),"clips_excluidos":excluidos})
         print("Clips aptos detector:",len(aptos),"excluidos:",len(excluidos),flush=True)

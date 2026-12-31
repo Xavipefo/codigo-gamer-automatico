@@ -69,10 +69,8 @@ def url_segura(url):
 
 def catalogo_clips(tema_id):
     raw = os.environ.get("PF_CLIPS_JSON", "").strip()
-    if not raw:
-        return []
     try:
-        manifiesto = json.loads(raw)
+        manifiesto = json.loads(raw) if raw else {}
     except (ValueError, TypeError):
         raise ValueError("PF_CLIPS_JSON no contiene JSON válido") from None
     if not isinstance(manifiesto, dict):
@@ -84,6 +82,8 @@ def catalogo_clips(tema_id):
     if not isinstance(compartidos,list) or not all(isinstance(x,dict) and isinstance(x.get("temas"),list) for x in compartidos):
         raise ValueError("PF-132: banco compartido de clips inválido")
     comunes=[x for x in compartidos if normalizar_id(tema_id) in x["temas"]]
+    from banco_enero_v2 import recursos as recursos_enero
+    comunes=comunes+recursos_enero(tema_id,"clips")
     if grupo is None and not comunes:
         return []
     lista = [grupo] if isinstance(grupo, dict) else (grupo if grupo is not None else [])

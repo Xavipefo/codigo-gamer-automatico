@@ -57,6 +57,8 @@ def catalogo(tema_id):
     elif os.getenv("PF127_BANCO_REAL")=="1":
         from banco_multimedia_pf127 import recursos
         elementos+=recursos(tema_id)
+    from banco_enero_v2 import recursos as recursos_enero
+    elementos = elementos + recursos_enero(tema_id,"imagenes")
     if len(elementos)>40:
         raise ValueError("Máximo 40 imágenes por tema")
     for i,item in enumerate(elementos):

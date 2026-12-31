@@ -1,0 +1,108 @@
+{
+  "fecha": "2026-12-31",
+  "estado": "candidatos_no_autorizados",
+  "temas": {
+    "pf-enero27-general-01": {
+      "sujeto": "Forza Horizon 6: Racers Paradise",
+      "appid": 4439240,
+      "fuentes": [
+        "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+        "https://forza.net/news/forza-horizon-6-racers-paradise"
+      ],
+      "hosts": [
+        "xboxwire.thesourcemediaassets.com",
+        "cdn.forza.net"
+      ],
+      "politica": "https://www.xbox.com/en-US/Developers/Rules",
+      "nota": "Revisar derechos de vehículos de terceros y material promocional concreto.",
+      "patron": "racers|paradise|okinawa|fh6"
+    },
+    "pf-enero27-general-02": {
+      "sujeto": "Tomb Raider: Legacy of Atlantis",
+      "appid": 3558670,
+      "fuentes": [
+        "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+        "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
+      ],
+      "hosts": [],
+      "politica": "https://crystaldynamics.com/legal/fancontent/",
+      "nota": "El editor Amazon queda fuera de la política general salvo incorporación expresa.",
+      "patron": "atlantis"
+    },
+    "pf-enero27-general-07": {
+      "sujeto": "Street Fighter 6: Tifa",
+      "appid": null,
+      "fuentes": [
+        "https://store.steampowered.com/news/app/1364780/view/692028372031636404",
+        "https://www.capcomusa.com/video-policy/"
+      ],
+      "hosts": [
+        "store.fastly.steamstatic.com",
+        "shared.fastly.steamstatic.com",
+        "shared.akamai.steamstatic.com",
+        "clan.fastly.steamstatic.com",
+        "clan.akamai.steamstatic.com"
+      ],
+      "politica": "https://www.capcomusa.com/video-policy/",
+      "nota": "La política de gameplay no equivale a permiso general sobre el tráiler; exigir Tifa, no SF6 genérico.",
+      "patron": "tifa"
+    },
+    "pf-enero27-general-08": {
+      "sujeto": "CES 2027: ASUS ROG",
+      "appid": null,
+      "fuentes": [
+        "https://press.asus.com/media/media-kit/2027-ces-rog-media-kit/",
+        "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+      ],
+      "hosts": [
+        "press.asus.com",
+        "dlcdnwebimgs.asus.com",
+        "rog.asus.com",
+        "www.asus.com"
+      ],
+      "politica": "https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Official-Site/",
+      "nota": "Previa de anuncios confirmados; verificar autorización de recursos del kit de prensa.",
+      "patron": "ces|rog|zephyrus|oled"
+    },
+    "pf-enero27-general-09": {
+      "sujeto": "Final Fantasy VII Revelation",
+      "appid": 4354570,
+      "fuentes": [
+        "https://press.uk.square-enix.com/FINAL-FANTASY-VII-REVELATION",
+        "https://eu.finalfantasy.com/en-gb/news/2001073/"
+      ],
+      "hosts": [],
+      "politica": "https://press.uk.square-enix.com/Site/TermsAndConditions",
+      "nota": "La licencia del portal exige ser miembro de prensa y respetar sus restricciones. No automatizar Games Press.",
+      "patron": "revelation"
+    },
+    "pf-enero27-general-12": {
+      "sujeto": "Tales of the Abyss Reprise",
+      "appid": 2574710,
+      "fuentes": [
+        "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
+        "https://www.bandainamcoent.com/games/tales-of-the-abyss-reprise/media"
+      ],
+      "hosts": [
+        "p325k7wa.twic.pics",
+        "static.bandainamcoent.eu",
+        "www.bandainamcoent.com"
+      ],
+      "politica": "https://www.bandainamcoent.com/press-center",
+      "nota": "Material de prensa sujeto a acceso/permiso; política de gameplay no cubre automáticamente el tráiler.",
+      "patron": "abyss|reprise"
+    },
+    "pf-enero27-general-13": {
+      "sujeto": "Turok: Origins",
+      "appid": 1967610,
+      "fuentes": [
+        "https://store.steampowered.com/app/1967610",
+        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4"
+      ],
+      "hosts": [],
+      "politica": "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4",
+      "nota": "FAQ confirma el contenido, no licencia para reutilizar recursos promocionales.",
+      "patron": "turok|origins"
+    }
+  }
+}

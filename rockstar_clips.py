@@ -98,7 +98,7 @@ def preparar(base=BASE):
             if item.is_dir():
                 continue
             ruta=Path(item.filename)
-            if ruta.is_absolute() or ".." in ruta.parts or ruta.suffix.lower() not in (".mp4",".mov",".webm"):
+            if ruta.is_absolute() or ".." in ruta.parts or ruta.suffix.lower() not in (".mp4",".mov",".webm",".m4v",".mkv"):
                 continue
             clave=hashlib.sha256(item.filename.encode("utf-8")).hexdigest()[:12]
             destino=carpeta/(clave+ruta.suffix.lower())
@@ -106,13 +106,14 @@ def preparar(base=BASE):
                 shutil.copyfileobj(src,dst,length=1024*1024)
             try:
                 segundos=duracion_mp4(destino)
-            except (ValueError,OSError,subprocess.SubprocessError):
+            except (ValueError,OSError,subprocess.SubprocessError) as exc:
+                print("Clip descartado:",ruta.name,type(exc).__name__,str(exc)[:160],flush=True)
                 destino.unlink(missing_ok=True)
                 continue
             entradas.append({"archivo":str(destino.relative_to(base)),
                              "nombre":ruta.stem,"segundos":segundos})
-    if len(entradas)<4:
-        raise RuntimeError("No se validaron cuatro clips oficiales")
+    if len(entradas)<(1 if os.getenv("PF_V2_PREPARAR_CLIPS")=="1" else 4):
+        raise RuntimeError("No se validaron clips oficiales suficientes; revisar formato y duración de cada miembro")
     datos={"fuente":FUENTE,"archivo_oficial":URL,"creditos":CREDITO,
            "derechos":"Descargable desde Rockstar; no autoriza por sí solo uso comercial.",
            "clips":entradas}

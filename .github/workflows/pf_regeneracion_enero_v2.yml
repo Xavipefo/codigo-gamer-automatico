@@ -2,7 +2,7 @@ name: PF - Regenerar 15 videos con motor historico V2 y YouTube privado
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/pf_regeneracion_enero_v2.yml']
+    paths: ['.github/workflows/pf_regeneracion_enero_v2.yml', 'multimedia/banco_enero_v2_aprobado.json']
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,9 +10,35 @@ permissions:
 # Una nueva solicitud explícita reemplaza únicamente este lote, nunca otros.
 concurrency:
   group: pf-regeneracion-enero-v2
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
+  preparar_bancos:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      max-parallel: 3
+      fail-fast: false
+      matrix:
+        tema: [pf-enero27-general-01, pf-enero27-general-02, pf-enero27-general-07, pf-enero27-general-08, pf-enero27-general-09, pf-enero27-general-12, pf-enero27-general-13]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Localizar capturas y clips del tema exacto sin aprobar licencias por defecto
+        env:
+          TEMA: ${{ matrix.tema }}
+        run: python banco_enero_v2.py --tema "$TEMA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inventario-${{ matrix.tema }}
+          path: salida/inventario_enero.json
+          retention-days: 14
   planificar:
+    needs: preparar_bancos
+    if: ${{ always() && !cancelled() }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     outputs:
