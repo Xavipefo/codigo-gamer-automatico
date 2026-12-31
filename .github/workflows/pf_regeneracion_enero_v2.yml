@@ -7,10 +7,10 @@ on:
 permissions:
   contents: write
   actions: read
-# Reintento 2026-12-31: Qwen fragmentado y recuperación local; conservar exclusión de V2 ya subidas.
+# Reintento 2026-12-31: Qwen fragmentado (sintaxis corregida) y recuperación local; conservar exclusión de V2 ya subidas.
 concurrency:
   group: pf-regeneracion-enero-v2
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   preparar_bancos:
     runs-on: ubuntu-24.04

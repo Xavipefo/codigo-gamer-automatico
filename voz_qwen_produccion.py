@@ -72,70 +72,7 @@ class NarradorQwen:
         partes=[]
         while len(palabras)>limite:
             candidatos=[i for i in range(max(1,limite//2),limite+1)
-                        if re.search(r'[.!?;:,]
-        import numpy as np
-        import soundfile as sf
-
-        if not isinstance(texto, str) or not 10 <= len(texto) <= 1400:
-            raise ValueError("Texto fuera del límite permitido")
-        ruta = Path(ruta)
-        if self.formato == "largo":
-            return self._narrar_largo(texto,ruta)
-        esperado_minimo = max(2.0, len(texto.split()) / 5.0)
-        recuperado = NarradorGemini._recuperar_wav(ruta, esperado_minimo)
-        if recuperado is not None:
-            self.recuperados += 1
-            self.segundos += recuperado
-            return recuperado
-        ruta.unlink(missing_ok=True)
-
-        if self.peticiones >= self.max_peticiones:
-            raise RuntimeError("Máximo de bloques Qwen por vídeo agotado")
-        self.peticiones += 1
-        print(
-            "Qwen local: bloque", self.peticiones,
-            "| palabras", len(texto.split()), flush=True,
-        )
-        muestras, frecuencia = self.motor.generate_custom_voice(
-            text=preparar_lectura(texto),
-            language="Spanish",
-            speaker=VOZ_LOCAL,
-        )
-        if len(muestras) != 1 or frecuencia <= 0:
-            raise RuntimeError("Qwen no generó un único bloque de voz")
-        audio = np.asarray(muestras[0])
-        if audio.ndim != 1 or not np.isfinite(audio).all():
-            raise RuntimeError("Qwen devolvió audio inválido")
-        segundos = len(audio) / frecuencia
-        if not esperado_minimo <= segundos <= 90:
-            raise RuntimeError(
-                "Qwen generó un bloque incompleto o demasiado largo. "
-                "No se subirá ningún vídeo con voz truncada."
-            )
-        ruta.parent.mkdir(parents=True, exist_ok=True)
-        temporal = ruta.with_suffix(".tmp")
-        try:
-            sf.write(
-                str(temporal), audio, frecuencia, format="WAV", subtype="PCM_16"
-            )
-            with wave.open(str(temporal), "rb") as wav:
-                if wav.getnchannels() != 1 or wav.getsampwidth() != 2:
-                    raise RuntimeError("Qwen no generó PCM mono de 16 bits")
-            temporal.replace(ruta)
-        finally:
-            temporal.unlink(missing_ok=True)
-
-        if self.factor_ritmo > 1.0:
-            segundos = ajustar_ritmo_wav(ruta, self.factor_ritmo)
-            print(
-                "Ryan: velocidad final", self.factor_ritmo,
-                "x, tono conservado (atempo).", flush=True
-            )
-        self.segundos += segundos
-        if self.segundos > (180 if self.formato == "short" else 1200):
-            raise RuntimeError("Duración total de narración fuera de límite")
-        return segundos
-,palabras[i-1])]
+                        if palabras[i-1].endswith((".", "!", "?", ";", ":", ","))]
             corte=candidatos[-1] if candidatos else limite
             if len(palabras)-corte<5:corte=max(1,len(palabras)//2)
             partes.append(" ".join(palabras[:corte]))
