@@ -68,6 +68,8 @@ def url_segura(url):
 
 
 def catalogo_clips(tema_id):
+    from referencias_enero_privado import activo as documental_activo, manifest as documental_manifest
+    if documental_activo(tema_id):return documental_manifest(tema_id)["clips"]
     raw = os.environ.get("PF_CLIPS_JSON", "").strip()
     try:
         manifiesto = json.loads(raw) if raw else {}
@@ -190,6 +192,8 @@ def _download_verificado(item, destino):
 
 
 def descargar_clips(tema_id, directorio):
+    from referencias_enero_privado import activo as documental_activo, copiar as documental_copiar
+    if documental_activo(tema_id):return documental_copiar(tema_id,"clips",directorio)
     elementos = catalogo_clips(tema_id)
     if not elementos:
         print("No hay clips con derechos confirmados para este tema; se usarán otros visuales.")

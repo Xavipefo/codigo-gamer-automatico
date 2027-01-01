@@ -92,6 +92,7 @@ jobs:
       PF167_WRAPUP_MANUAL: ${{ inputs.revision_manual_pf167 && '1' || '0' }}
       PF165_REVISION_MANUAL: ${{ inputs.revision_manual_pf165 && '1' || '0' }}
       PF147_REVISION_PRIVADA: ${{ inputs.revision_editorial && '1' || '0' }}
+      PF_ENERO_REVISION_DOCUMENTAL: ${{ inputs.regeneracion_enero && inputs.subir_privado && inputs.omitir_listas && inputs.formato == 'short' && startsWith(inputs.tema, 'pf-enero27-general-') && '1' || '0' }}
       PF160_ENCUADRE_COMPLETO: ${{ (inputs.revision_manual_pf169 || startsWith(inputs.tema, 'pf-nav26-fortnite-infinite-armas') || inputs.tema == 'pf-nav26-ps-wrapup-pf154-revision') && '1' || '0' }}
       OMP_NUM_THREADS: "4"
       MKL_NUM_THREADS: "4"
@@ -172,12 +173,25 @@ jobs:
           PF127_BANCO_REAL: "0"
           PF131_AUDITORIA: "0"
           PF147_REVISION_PRIVADA: "0"
+          PF_ENERO_REVISION_DOCUMENTAL: "0"
           PF169_CURADO: "0"
           PF179_NAVIDAD: "0"
           PF183_FINANO: "0"
         run: |
           python -m py_compile *.py
           python -m unittest discover -s . -p 'test_*.py'
+
+      - name: V2 - Preparar material real de cada noticia para revisión privada
+        if: ${{ inputs.regeneracion_enero && inputs.subir_privado && inputs.omitir_listas && inputs.formato == 'short' && startsWith(inputs.tema, 'pf-enero27-general-') }}
+        env:
+          TEMA: ${{ inputs.tema }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PF_IMAGENES_JSON: ${{ secrets.PF_IMAGENES_JSON }}
+          PF_CLIPS_JSON: ${{ secrets.PF_CLIPS_JSON }}
+        run: |
+          python -m pip install --disable-pip-version-check nudenet==3.4.2 opencv-python-headless playwright
+          python -m playwright install --with-deps chromium
+          python referencias_enero_privado.py --tema "$TEMA"
 
       - name: Preparar tema autorizado V2 después de las pruebas
         if: ${{ inputs.regeneracion_enero }}

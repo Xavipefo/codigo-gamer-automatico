@@ -23,6 +23,8 @@ LIMITE_IMAGEN = 8 * 1024 * 1024
 
 
 def catalogo(tema_id):
+    from referencias_enero_privado import activo as documental_activo, manifest as documental_manifest
+    if documental_activo(tema_id):return documental_manifest(tema_id)["imagenes"]
     from revision_privada_pf147 import es_piloto, referencias
     if es_piloto(tema_id):
         return referencias(tema_id)
@@ -122,6 +124,8 @@ class SinRedirecciones(urllib.request.HTTPRedirectHandler):
 
 
 def descargar_imagenes(tema_id, directorio):
+    from referencias_enero_privado import activo as documental_activo, copiar as documental_copiar
+    if documental_activo(tema_id):return documental_copiar(tema_id,"imagenes",directorio)
     lista = catalogo(tema_id)
     if not lista:
         return []

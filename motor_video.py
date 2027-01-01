@@ -311,6 +311,8 @@ def montar(plan, guion):
                 clips_autorizados=cargar(plan["tema_id"],os.environ["PF_ENERO_CLIPS_VALIDADOS"])
             else:
                 clips_autorizados = descargar_clips(plan["tema_id"], directorio / "clips_autorizados")
+        from referencias_enero_privado import activo as documental_activo
+        documental_enero=documental_activo(plan["tema_id"])
         imagenes_autorizadas = []
         originales_preflight = False
         from politica_visual_pf import modo_rockstar as modo_preflight
@@ -493,6 +495,9 @@ def montar(plan, guion):
                     medio = "tarjeta"
                 elif medio == "tarjeta":
                     medio = "foto"
+            if documental_enero:
+                # Una grabación de la fuente, no un clip de juego inventado.
+                medio="clip" if indice==1 else "foto"
             visuales_usados[medio] += 1
             if formato == "short" and usa_rockstar and escena["tipo"] == "cierre":
                 cierre_pf41 += duracion_escena
@@ -519,7 +524,7 @@ def montar(plan, guion):
                         elegido=elegir_indice(fichas_pf127,escena["texto"],usadas_pf127,plan["tema_id"])
                         usadas_pf127.append(elegido)
                     else:
-                        elegido=(indice if visual_nav26 else indice // 2) % len(imagenes_autorizadas)
+                        elegido=(indice if (visual_nav26 or documental_enero) else indice // 2) % len(imagenes_autorizadas)
                     foto, credito = imagenes_autorizadas[elegido]
                     titulo_foto = foto.stem
                 escena_con_foto(escena_visible, formato, foto, credito, imagen)
@@ -713,6 +718,16 @@ def montar(plan, guion):
                 incluir_clips=any(x["medio"] == "clip" for x in revision_escenas)
             )
             print("Créditos oficiales añadidos a la descripción.",flush=True)
+        if documental_enero:
+            from referencias_enero_privado import manifest as documental_manifest
+            d= documental_manifest(plan["tema_id"])
+            if not visuales_usados["clip"] or visuales_usados["foto"]<2 or visuales_usados["tarjeta"]:
+                raise RuntimeError("El montaje documental debe utilizar fotos reales y la grabación de la fuente")
+            des=SALIDA/"descripcion.txt"
+            fuentes=list(dict.fromkeys(x["credito"]+" — "+x["fuente_publica"] for x in d["imagenes"]+d["clips"]))
+            with des.open("a",encoding="utf-8") as f:
+                f.write("\n\nReferencias de actualidad (revisión privada; no se presenta como gameplay propio):\n"+"\n".join(fuentes)+"\n")
+            (SALIDA/"informe_documental_enero.json").write_text(json.dumps({"tema":plan["tema_id"],"imagenes":len(d["imagenes"]),"planos":visuales_usados,"clip":d["tipo_clip"],"derechos_confirmados":False,"video_sha256":hashlib.sha256(salida.read_bytes()).hexdigest()},ensure_ascii=False),encoding="utf-8")
         print("Archivo:", salida, flush=True)
         print("Clips autorizados disponibles:", len(clips_autorizados), flush=True)
         print("Imágenes disponibles (origen comprobado):", len(imagenes_autorizadas), flush=True)

@@ -15,7 +15,12 @@
       ],
       "politica": "https://www.xbox.com/en-US/Developers/Rules",
       "nota": "Revisar derechos de vehículos de terceros y material promocional concreto.",
-      "patron": "racers|paradise|okinawa|fh6"
+      "patron": "racers|paradise|okinawa|fh6",
+      "documentacion": {
+        "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+        "busqueda": "Racers Paradise",
+        "credito": "Xbox Wire / Playground Games"
+      }
     },
     "pf-enero27-general-02": {
       "sujeto": "Tomb Raider: Legacy of Atlantis",
@@ -53,7 +58,12 @@
           "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
           "detalle": "Lara Croft en la cueva"
         }
-      ]
+      ],
+      "documentacion": {
+        "url": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+        "busqueda": "Legacy of Atlantis",
+        "credito": "Crystal Dynamics"
+      }
     },
     "pf-enero27-general-07": {
       "sujeto": "Street Fighter 6: Tifa",
@@ -89,7 +99,12 @@
           "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
           "detalle": "Tifa en Street Fighter 6, imagen del anuncio de Capcom"
         }
-      ]
+      ],
+      "documentacion": {
+        "url": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+        "busqueda": "The third Year 4 character, Tifa",
+        "credito": "Capcom (anuncio oficial en Steam)"
+      }
     },
     "pf-enero27-general-08": {
       "sujeto": "CES 2027: ASUS ROG",
@@ -97,7 +112,8 @@
       "fuentes": [
         "https://press.asus.com/media/media-kit/2027-ces-rog-media-kit/",
         "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
-        "https://rog.asus.com/event/CES/"
+        "https://rog.asus.com/event/CES/",
+        "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/"
       ],
       "hosts": [
         "press.asus.com",
@@ -107,14 +123,19 @@
       ],
       "politica": "https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Official-Site/",
       "nota": "Previa de anuncios confirmados; verificar autorización de recursos del kit de prensa.",
-      "patron": "ces|rog|zephyrus|oled",
+      "patron": "ces|rog swift|rog strix|pg32ucdn|xg32ucdmg|pg27aqwpr|xg27aqdng|xg27acdms",
       "referencias_explicitas": [
         {
           "url": "https://press.asus.com/assets/w_1266%2Ch_712/2cf1229a-2535-447a-94d5-2ca501b81325/CES%20KV.png",
           "fuente": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
           "detalle": "Arte oficial Explore the ROG Lab CES 2027, no producto presentado"
         }
-      ]
+      ],
+      "documentacion": {
+        "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
+        "busqueda": "OLED Gaming Monitors for CES 2027",
+        "credito": "ASUS ROG Pressroom"
+      }
     },
     "pf-enero27-general-09": {
       "sujeto": "Final Fantasy VII Revelation",
@@ -128,7 +149,12 @@
       ],
       "politica": "https://press.uk.square-enix.com/Site/TermsAndConditions",
       "nota": "La licencia del portal exige ser miembro de prensa y respetar sus restricciones. No automatizar Games Press.",
-      "patron": "revelation"
+      "patron": "revelation",
+      "documentacion": {
+        "url": "https://eu.finalfantasy.com/en-gb/news/2001073/",
+        "busqueda": "FINAL FANTASY VII REVELATION Trailer",
+        "credito": "Square Enix"
+      }
     },
     "pf-enero27-general-12": {
       "sujeto": "Tales of the Abyss Reprise",
@@ -144,7 +170,12 @@
       ],
       "politica": "https://www.bandainamcoent.com/press-center",
       "nota": "Material de prensa sujeto a acceso/permiso; política de gameplay no cubre automáticamente el tráiler.",
-      "patron": "abyss|reprise"
+      "patron": "abyss|reprise",
+      "documentacion": {
+        "url": "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
+        "busqueda": "Tales of the Abyss Reprise",
+        "credito": "Bandai Namco"
+      }
     },
     "pf-enero27-general-13": {
       "sujeto": "Turok: Origins",
@@ -161,7 +192,12 @@
       ],
       "politica": "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4",
       "nota": "FAQ confirma el contenido, no licencia para reutilizar recursos promocionales.",
-      "patron": "turok|origins"
+      "patron": "turok|origins",
+      "documentacion": {
+        "url": "https://saber.games/turokorigins/es/",
+        "busqueda": "TUROK",
+        "credito": "Saber Interactive"
+      }
     }
   }
 }

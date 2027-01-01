@@ -23,7 +23,9 @@ def preparar(tema):
             for j,fraccion in enumerate((.1,.5,.9)):
                 jpg=Path(d)/f"{i}-{j}.jpg"
                 subprocess.run(["ffmpeg","-v","error","-y","-ss",str(x["segundos"]*fraccion),"-i",str(p),"-frames:v","1",str(jpg)],check=True,timeout=30)
-                items.append({"id":f"{i}-{j}","juego":temas()[tema]["sujeto"],"tipo":"clip real del tema exacto","contexto":temas()[tema]["sujeto"],"ruta":jpg})
+                tipo=x.get("tipo_material","clip real del tema exacto")
+                contexto=temas()[tema]["sujeto"]+("; captura documental de la página oficial, no gameplay" if tipo=="grabacion_pagina_oficial_no_gameplay" else "")
+                items.append({"id":f"{i}-{j}","juego":temas()[tema]["sujeto"],"tipo":tipo,"contexto":contexto,"ruta":jpg})
             registros.append({**x,"ruta":p.name,"sha256":r["video_sha256"]})
         auditar(items)
     import hashlib

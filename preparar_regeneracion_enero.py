@@ -47,8 +47,10 @@ def auditar_banco(ident):
     plan=json.loads((BASE/"salida/plan.json").read_text())
     recursos,originales=cargar(plan,raiz())
     if originales or len(recursos)<3:raise RuntimeError("No se admite un banco de ilustraciones")
+    from referencias_enero_privado import activo as documental_activo, manifest as documental_manifest
     sujeto=temas()[ident]["sujeto_visual"]
-    resultados=auditar([{"id":f"foto-{i}","juego":sujeto,"tipo":"captura o material promocional real autorizado","contexto":plan["titulo_propuesto"],"ruta":p} for i,(p,c) in enumerate(recursos)])
+    tipos=[x["tipo_material"] for x in documental_manifest(ident)["imagenes"]] if documental_activo(ident) else ["captura o material promocional real autorizado"]*len(recursos)
+    resultados=auditar([{"id":f"foto-{i}","juego":sujeto,"tipo":tipos[i],"contexto":plan["titulo_propuesto"],"ruta":p} for i,(p,c) in enumerate(recursos)])
     assert len(resultados)==len(recursos)
 if __name__=="__main__":
     p=argparse.ArgumentParser()
