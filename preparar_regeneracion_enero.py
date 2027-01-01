@@ -22,8 +22,10 @@ def preparar(ident,formato):
     if any(x.get("tema_id")==version_id(ident) and x.get("formato")==formato and x.get("estado") in ("subido","publicado") for x in h):
         raise RuntimeError("La V2 ya está registrada: no repetir")
     if formato=="largo":
-        if not all(any(x.get("tema_id")==version_id(e) and x.get("formato")=="short" and x.get("privacidad_verificada")=="private" and x.get("estado")=="subido" for x in h) for e in t["capitulos_recopilados"]):
-            raise RuntimeError("Recopilación: deben existir los siete Shorts V2 privados")
+        # Orden obligatorio: TODOS los Shorts pendientes, incluidos los generales, antes del largo.
+        requeridos=[i for i,z in temas().items() if z["formatos"]==["short"]]
+        if not all(any(x.get("tema_id")==version_id(e) and x.get("formato")=="short" and x.get("privacidad_verificada")=="private" and x.get("estado")=="subido" for x in h) for e in requeridos):
+            raise RuntimeError("Recopilación: deben existir los catorce Shorts V2 privados")
     if ident.startswith("pf-enero27-general-"):
         from visuales_autorizados import catalogo
         from video_material import catalogo_clips

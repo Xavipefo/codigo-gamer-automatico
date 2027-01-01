@@ -81,6 +81,14 @@ class TestQwenProduccion(unittest.TestCase):
             self.assertEqual(narrador.recuperados, 1)
 
 
+    def test_largo_utiliza_fragmentador_y_short_no(self):
+        with patch.dict(os.environ, {"PF_TTS_PROVIDER":"qwen"}):
+            n=NarradorQwen("largo", {"formato":"largo","narrador_voz":"Ryan"}, motor=MagicMock())
+            with patch.object(n,"_narrar_largo",return_value=9.0) as nuevo:
+                ruta=Path("voz.wav")
+                self.assertEqual(n.narrar("Una narración de prueba.",ruta),9.0)
+                nuevo.assert_called_once_with("Una narración de prueba.",ruta)
+
     def test_fragmentar_sin_perder_palabras(self):
         texto=" ".join("palabra"+str(i)+("." if i%12==0 else "") for i in range(93))
         partes=NarradorQwen.fragmentos(texto)

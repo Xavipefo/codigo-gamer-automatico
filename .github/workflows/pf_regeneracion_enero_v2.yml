@@ -47,6 +47,7 @@ jobs:
       cantidad_historia: ${{ steps.plan.outputs.cantidad_historia }}
       cantidad_general: ${{ steps.plan.outputs.cantidad_general }}
       largo: ${{ steps.plan.outputs.largo }}
+      largos_habilitados: ${{ steps.plan.outputs.largos_habilitados }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -71,7 +72,7 @@ jobs:
           from video_material import catalogo_clips
           h=json.loads(Path("historial_publicados.json").read_text())
           usados={(x.get("tema_id"),x.get("formato")) for x in h if x.get("estado")=="subido" and x.get("privacidad_verificada")=="private"}
-          historia=[];general=[];largo=False
+          historia=[];general=[];largo=False;bloqueados=[]
           for i,t in temas().items():
               f=t["formatos"][0]
               if (version_id(i),f) in usados:
@@ -84,13 +85,18 @@ jobs:
                       fotos=catalogo(i);clips=catalogo_clips(i)
                       print(i,"fotos autorizadas",len(fotos),"clips autorizados",len(clips),flush=True)
                       if len({(x["url"],x.get("segundo")) for x in fotos})>=3 and clips:general.append(i)
-                      else:print(i,"PENDIENTE DE BANCO; no repetir fallo",flush=True)
-                  except Exception as e:print(i,"banco no valido",type(e).__name__,flush=True)
+                      else:
+                          bloqueados.append(i)
+                          print(i,"PENDIENTE DE BANCO; no repetir fallo",flush=True)
+                  except Exception as e:
+                      bloqueados.append(i)
+                      print(i,"banco no valido",type(e).__name__,flush=True)
           with open(os.environ["GITHUB_OUTPUT"],"a") as o:
               for nombre,lista in [("historia",historia),("general",general)]:
                   o.write(nombre+"="+json.dumps({"tema":lista},separators=(",",":"))+"\n")
                   o.write("cantidad_"+nombre+"="+str(len(lista))+"\n")
               o.write("largo="+str(largo).lower()+"\n")
+              o.write("largos_habilitados="+str(not bloqueados).lower()+"\n")
           PY
   historia:
     needs: planificar
@@ -130,7 +136,7 @@ jobs:
     secrets: inherit
   recopilacion:
     needs: [planificar, historia, general]
-    if: ${{ always() && !cancelled() && needs.planificar.result == 'success' && needs.planificar.outputs.largo == 'true' && (needs.historia.result == 'success' || needs.historia.result == 'skipped') }}
+    if: ${{ always() && !cancelled() && needs.planificar.result == 'success' && needs.planificar.outputs.largo == 'true' && needs.planificar.outputs.largos_habilitados == 'true' && (needs.historia.result == 'success' || needs.historia.result == 'skipped') && (needs.general.result == 'success' || needs.general.result == 'skipped') }}
     uses: ./.github/workflows/produccion_completa.yml
     with:
       tema: gta6-historia-recopilacion-042-048

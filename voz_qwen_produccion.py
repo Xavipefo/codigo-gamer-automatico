@@ -74,7 +74,7 @@ class NarradorQwen:
             candidatos=[i for i in range(max(1,limite//2),limite+1)
                         if palabras[i-1].endswith((".", "!", "?", ";", ":", ","))]
             corte=candidatos[-1] if candidatos else limite
-            if len(palabras)-corte<5:corte=max(1,len(palabras)//2)
+            if len(palabras)-corte<5:corte=min(limite,max(1,len(palabras)-5))
             partes.append(" ".join(palabras[:corte]))
             palabras=palabras[corte:]
         if palabras:partes.append(" ".join(palabras))
@@ -165,6 +165,8 @@ class NarradorQwen:
         if not isinstance(texto, str) or not 10 <= len(texto) <= 1400:
             raise ValueError("Texto fuera del límite permitido")
         ruta = Path(ruta)
+        if self.formato == "largo":
+            return self._narrar_largo(texto, ruta)
         esperado_minimo = max(2.0, len(texto.split()) / 5.0)
         recuperado = NarradorGemini._recuperar_wav(ruta, esperado_minimo)
         if recuperado is not None:

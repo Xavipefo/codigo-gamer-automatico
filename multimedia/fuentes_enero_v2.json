@@ -24,15 +24,42 @@
         "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
         "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
       ],
-      "hosts": [],
+      "hosts": [
+        "images.ctfassets.net",
+        "www.tombraider.com",
+        "crystaldynamics.com"
+      ],
       "politica": "https://crystaldynamics.com/legal/fancontent/",
       "nota": "El editor Amazon queda fuera de la política general salvo incorporación expresa.",
-      "patron": "atlantis"
+      "patron": "atlantis",
+      "referencias_explicitas": [
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/25oTAafnapoVSgOeflfOEi/7a5286c1d032eb05ba15065e46ba149c/TombRaider_LegacyofAtlantis_LaraCroft_LostValley_Puzzle.png",
+          "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+          "detalle": "Lara Croft resolviendo mecanismo"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/5hjcEINuwas91RuWt2KbCT/6106d84ac1e63a9f06de203387de4d78/TombRaider_LegacyofAtlantis_LaraCroft_TombofQualopec_Traversal.png",
+          "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+          "detalle": "Lara en la tumba de Qualopec"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/17kX6NmQvNv2CKwm6haGtS/421c926df8bb39744c0c0fa4a9792616/TombRaider_LegacyofAtlantis_LaraCroft_Vilcabamba_VistaReveal.png",
+          "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+          "detalle": "Paisaje de Vilcabamba"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/686p6pq1uUiWwmQf6Mv2h2/70390cd90acf5f1080da00e1a92ab371/TombRaider_LegacyofAtlantis_LaraCroft_WolfDen_DualPistols_.png",
+          "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
+          "detalle": "Lara Croft en la cueva"
+        }
+      ]
     },
     "pf-enero27-general-07": {
       "sujeto": "Street Fighter 6: Tifa",
       "appid": null,
       "fuentes": [
+        "https://steamcommunity.com/app/1364780/announcements/?l=english",
         "https://store.steampowered.com/news/app/1364780/view/692028372031636404",
         "https://www.capcomusa.com/video-policy/"
       ],
@@ -45,14 +72,32 @@
       ],
       "politica": "https://www.capcomusa.com/video-policy/",
       "nota": "La política de gameplay no equivale a permiso general sobre el tráiler; exigir Tifa, no SF6 genérico.",
-      "patron": "tifa"
+      "patron": "tifa",
+      "referencias_explicitas": [
+        {
+          "url": "https://clan.akamai.steamstatic.com/images/42954094/1d23aca2453618d12e687fd1c2cfe68c0125066a.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa en el anuncio oficial de Capcom del 10 de diciembre de 2026"
+        },
+        {
+          "url": "https://clan.akamai.steamstatic.com/images/42954094/ebf64a2ec23c48c9e5ac0df4a65742a58d371def.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa, atuendo alternativo de Street Fighter 6"
+        },
+        {
+          "url": "https://clan.akamai.steamstatic.com/images/42954094/0338ac0c271ee1bbad09318af0e8355ae37bc19f.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa en Street Fighter 6, imagen del anuncio de Capcom"
+        }
+      ]
     },
     "pf-enero27-general-08": {
       "sujeto": "CES 2027: ASUS ROG",
       "appid": null,
       "fuentes": [
         "https://press.asus.com/media/media-kit/2027-ces-rog-media-kit/",
-        "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+        "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
+        "https://rog.asus.com/event/CES/"
       ],
       "hosts": [
         "press.asus.com",
@@ -62,16 +107,25 @@
       ],
       "politica": "https://www.asus.com/Terms_of_Use_Notice_Privacy_Policy/Official-Site/",
       "nota": "Previa de anuncios confirmados; verificar autorización de recursos del kit de prensa.",
-      "patron": "ces|rog|zephyrus|oled"
+      "patron": "ces|rog|zephyrus|oled",
+      "referencias_explicitas": [
+        {
+          "url": "https://press.asus.com/assets/w_1266%2Ch_712/2cf1229a-2535-447a-94d5-2ca501b81325/CES%20KV.png",
+          "fuente": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
+          "detalle": "Arte oficial Explore the ROG Lab CES 2027, no producto presentado"
+        }
+      ]
     },
     "pf-enero27-general-09": {
       "sujeto": "Final Fantasy VII Revelation",
       "appid": 4354570,
       "fuentes": [
-        "https://press.uk.square-enix.com/FINAL-FANTASY-VII-REVELATION",
         "https://eu.finalfantasy.com/en-gb/news/2001073/"
       ],
-      "hosts": [],
+      "hosts": [
+        "img.finalfantasy.com",
+        "eu.finalfantasy.com"
+      ],
       "politica": "https://press.uk.square-enix.com/Site/TermsAndConditions",
       "nota": "La licencia del portal exige ser miembro de prensa y respetar sus restricciones. No automatizar Games Press.",
       "patron": "revelation"
@@ -97,9 +151,14 @@
       "appid": 1967610,
       "fuentes": [
         "https://store.steampowered.com/app/1967610",
-        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4"
+        "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4",
+        "https://saber.games/turokorigins/es/"
       ],
-      "hosts": [],
+      "hosts": [
+        "saber.games",
+        "shared.fastly.steamstatic.com",
+        "shared.akamai.steamstatic.com"
+      ],
       "politica": "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4",
       "nota": "FAQ confirma el contenido, no licencia para reutilizar recursos promocionales.",
       "patron": "turok|origins"
