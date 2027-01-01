@@ -159,14 +159,13 @@ class NarradorQwen:
         return segundos
 
     def narrar(self, texto, ruta):
-        import numpy as np
-        import soundfile as sf
-
         if not isinstance(texto, str) or not 10 <= len(texto) <= 1400:
             raise ValueError("Texto fuera del límite permitido")
         ruta = Path(ruta)
         if self.formato == "largo":
             return self._narrar_largo(texto, ruta)
+        import numpy as np
+        import soundfile as sf
         esperado_minimo = max(2.0, len(texto.split()) / 5.0)
         recuperado = NarradorGemini._recuperar_wav(ruta, esperado_minimo)
         if recuperado is not None:
