@@ -2910,5 +2910,24 @@
     "no_programar": true,
     "listas_estado": "excluido_revision",
     "miniatura_confirmada": true
+  },
+  {
+    "video_id": "Lrs0VoIRwBM",
+    "url": "https://www.youtube.com/watch?v=Lrs0VoIRwBM",
+    "estado": "subido",
+    "privacidad_verificada": "private",
+    "tema_id": "pf-enero27-general-08-v2",
+    "formato": "short",
+    "fecha": "2027-01-02T14:45:51.415749+00:00",
+    "tema_original": "pf-enero27-general-08",
+    "version": "v2",
+    "revision_humana_pendiente": true,
+    "no_programar": true,
+    "listas_estado": "excluido_revision",
+    "derechos_multimedia_confirmados": false,
+    "derechos_pendientes": true,
+    "tipo_clip": "grabacion_pagina_oficial_no_gameplay",
+    "referencias_documentales": true,
+    "miniatura_confirmada": true
   }
 ]
