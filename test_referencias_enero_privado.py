@@ -24,3 +24,10 @@ class TestReferenciasEneroPrivado(unittest.TestCase):
         self.assertIn("https://forza.net/",s)
         self.assertIn("rechaza",s)
         self.assertIn("única evidencia visual",s)
+
+    def test_fuente_tifa_exacta(self):
+        from banco_enero_v2 import temas
+        c=temas()["pf-enero27-general-07"]
+        self.assertIn("692028372031636404",c["documentacion"]["url"])
+        self.assertGreaterEqual(len(c["referencias_explicitas"]),8)
+        self.assertTrue(all(fuente_permitida("pf-enero27-general-07",x) for x in c["referencias_explicitas"]))

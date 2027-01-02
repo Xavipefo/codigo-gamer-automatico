@@ -315,7 +315,7 @@ def main():
             if r["tema"]!=plan["tema_id"] or r["video_sha256"]!=huella(mp4) or r["derechos_confirmados"] is not False or not r["planos"]["clip"] or r["planos"]["foto"]<2:
                 raise RuntimeError("Informe documental no corresponde al MP4")
             titulo=("[REVISIÓN - NO PUBLICAR] "+titulo)[:100]
-            descripcion=("REFERENCIAS EDITORIALES DE ACTUALIDAD. Incluye imágenes oficiales y una grabación documental de la fuente pública; no equivale a gameplay propio ni a una licencia comercial. REVISAR PERMISOS ANTES DE PUBLICAR.\n\n"+descripcion)
+            descripcion=("REFERENCIAS EDITORIALES DE ACTUALIDAD. Incluye imágenes publicadas y una grabación documental o montaje explícito de capturas; no equivale a gameplay propio ni a una licencia comercial. REVISAR PERMISOS ANTES DE PUBLICAR.\n\n"+descripcion)
             plan={**plan,"referencias_documentales":True,"derechos_multimedia_confirmados":False,"tipo_clip":d["tipo_clip"]}
         plan={**plan,"tema_original":plan["tema_id"],"tema_id":version_id(plan["tema_id"]),"revision_humana_pendiente":True,"version":"v2"}
         titulo=("[V2] "+titulo)[:100]

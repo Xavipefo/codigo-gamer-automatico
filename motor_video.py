@@ -389,6 +389,12 @@ def montar(plan, guion):
         planos_pf41 = []
         cierre_pf41 = 0.0
         visuales_usados = {"clip": 0, "foto": 0, "tarjeta": 0}
+        if documental_enero:
+            from nudenet import NudeDetector
+            from analizar_seguridad_multimedia import analizar as analizar_escena
+            from filtrar_banco_rockstar_v2 import hallazgos
+            detector_documental=NudeDetector()
+            fotos_bloqueadas=set()
         for indice, escena in enumerate(escenas):
             audio = directorio / f"audio_{indice:03}.wav"
             if formato == "short" and usa_rockstar and escena["tipo"] == "cierre":
@@ -599,7 +605,7 @@ def montar(plan, guion):
                     ),
                     "-map", "[v]", "-map", "1:a:0"
                 ]
-            comando(comando_video + [
+            parametros_finales = [
                 "-af", audio_filtro,
                 "-frames:v", str(fotogramas),
                 "-c:v", "libx264", "-preset", "veryfast",
@@ -609,7 +615,29 @@ def montar(plan, guion):
                 "-b:a", "128k",
                 "-t", f"{duracion_escena:.6f}",
                 str(clip)
-            ])
+            ]
+            comando(comando_video + parametros_finales)
+            if documental_enero:
+                r=analizar_escena(clip,detector_documental)
+                if r["hallazgos"]:
+                    print("Escena documental bloqueada:",indice,"hallazgos",len(r["hallazgos"]),flush=True)
+                    if medio=="clip":
+                        raise RuntimeError("Clip documental compuesto no supera el detector; no se autoriza el MP4")
+                    fotos_bloqueadas.add(str(foto))
+                    for alternativa,credito_alt in imagenes_autorizadas:
+                        if str(alternativa) in fotos_bloqueadas:continue
+                        escena_con_foto(escena_visible,formato,alternativa,credito_alt,imagen)
+                        if hallazgos(detector_documental,imagen):
+                            fotos_bloqueadas.add(str(alternativa));continue
+                        comando(comando_video+parametros_finales)
+                        r=analizar_escena(clip,detector_documental)
+                        if not r["hallazgos"] and r["fotogramas_analizados"]>0:
+                            print("Escena reparada con otra imagen auditada, audio intacto:",indice,flush=True)
+                            break
+                        fotos_bloqueadas.add(str(alternativa))
+                    else:raise RuntimeError("No hay sustitución segura del tema")
+                if r["fotogramas_analizados"]<=0 or r["hallazgos"]:
+                    raise RuntimeError("Escena no validada")
             if clip.stat().st_size < 1000:
                 raise RuntimeError(f"El fragmento {indice} no se generó")
             clips.append(clip)
@@ -667,6 +695,12 @@ def montar(plan, guion):
                 argumentos_portada["foto_validada"] = imagenes_autorizadas[0][0]
         crear_miniatura(plan.get("texto_miniatura", plan["titulo_propuesto"]),
                         formato, SALIDA / "miniatura.jpg", **argumentos_portada)
+        if documental_enero and hallazgos(detector_documental,SALIDA/"miniatura.jpg"):
+            for alternativa,_ in imagenes_autorizadas:
+                if str(alternativa) in fotos_bloqueadas:continue
+                crear_miniatura(plan.get("texto_miniatura",plan["titulo_propuesto"]),formato,SALIDA/"miniatura.jpg",plan=plan,foto_validada=alternativa)
+                if not hallazgos(detector_documental,SALIDA/"miniatura.jpg"):break
+            else:raise RuntimeError("No hay miniatura segura del tema")
         if plan["tema_id"].startswith("pf-nav26-") and not usa_rockstar:
             from banco_preflight_pf124 import clave
             informe={"tema":plan["tema_id"],"franquicia":franquicia(plan["tema_id"]),

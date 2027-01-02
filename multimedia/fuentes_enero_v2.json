@@ -131,19 +131,63 @@
       "fuentes": [
         "https://steamcommunity.com/app/1364780/announcements/?l=english",
         "https://store.steampowered.com/news/app/1364780/view/692028372031636404",
-        "https://www.capcomusa.com/video-policy/"
+        "https://www.capcomusa.com/video-policy/",
+        "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+        "https://captown.capcom.com/en/theaters/streetfighter/72"
       ],
       "hosts": [
         "store.fastly.steamstatic.com",
         "shared.fastly.steamstatic.com",
         "shared.akamai.steamstatic.com",
         "clan.fastly.steamstatic.com",
-        "clan.akamai.steamstatic.com"
+        "clan.akamai.steamstatic.com",
+        "www.gematsu.com",
+        "captown.capcom.com"
       ],
       "politica": "https://www.capcomusa.com/video-policy/",
       "nota": "La política de gameplay no equivale a permiso general sobre el tráiler; exigir Tifa, no SF6 genérico.",
       "patron": "tifa",
       "referencias_explicitas": [
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_001.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_002.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_003.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_004.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_005.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_006.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_007.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
+        {
+          "url": "https://www.gematsu.com/wp-content/uploads/2026/12/Street-Fighter-6_2026_12-10-26_008.jpg",
+          "fuente": "https://www.gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027",
+          "detalle": "Galería de capturas de la noticia del 10 de diciembre de 2026; comprobar Tifa y Street Fighter 6 visualmente"
+        },
         {
           "url": "https://clan.fastly.steamstatic.com/images/42954094/1d23aca2453618d12e687fd1c2cfe68c0125066a.jpg",
           "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
@@ -176,9 +220,9 @@
         }
       ],
       "documentacion": {
-        "url": "https://steamcommunity.com/app/1364780/announcements/?l=english",
-        "busqueda": "The third Year 4 character, Tifa, arrives on January 26, 2027!",
-        "credito": "Capcom (anuncio oficial en Steam)"
+        "url": "https://store.steampowered.com/news/app/1364780/view/692028372031636404",
+        "busqueda": "The third Year 4 character, Tifa",
+        "credito": "Capcom / Steam"
       },
       "contexto_visual": "Tifa Lockhart de cabello negro largo, lucha cuerpo a cuerpo; solo el anuncio de Capcom de 10 diciembre o imágenes de Tifa vinculadas a él, no otras luchadoras."
     },

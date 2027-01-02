@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
   actions: read
-# Reintento 2027-01-02: fuentes concretas, auditoría contextual y corrección de hashlib.
+# Reintento 2027-01-02: seleccionar clips auditados y reparar escenas rechazadas sin repetir subidas.
 concurrency:
   group: pf-regeneracion-enero-v2
   cancel-in-progress: true

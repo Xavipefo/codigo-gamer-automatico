@@ -101,7 +101,8 @@ def captura_documental(tema,destino):
             r.continue_()
         except (ValueError,OSError):r.abort()
     grabacion=destino/"navegacion";grabacion.mkdir(exist_ok=True)
-    paneles=[]
+    paneles=[]; intervalos=[]
+    import time
     with sync_playwright() as pw:
         browser=pw.chromium.launch(headless=True,args=["--mute-audio"])
         ctx=browser.new_context(viewport={"width":720,"height":1280},
@@ -109,6 +110,7 @@ def captura_documental(tema,destino):
             service_workers="block",java_script_enabled=True)
         ctx.route("**/*",ruta_red)
         page=ctx.new_page()
+        inicio=time.monotonic()
         page.goto(src,wait_until="domcontentloaded",timeout=45000)
         page.wait_for_timeout(1800)
         if urllib.parse.urlsplit(page.url).hostname!=urllib.parse.urlsplit(src).hostname:
@@ -126,31 +128,95 @@ def captura_documental(tema,destino):
             # La página debe mostrar el título exacto, no una pantalla de login/error.
             if d["busqueda"].casefold() not in page.locator("body").inner_text(timeout=5000).casefold():
                 raise RuntimeError("No se pudo identificar el anuncio exacto") from e
+        # Mantener el titular o la imagen del anuncio dentro de la pantalla.
+        # Probar varios intervalos reales, no los últimos segundos a ciegas.
         for i in range(5):
-            page.wait_for_timeout(1200)
+            page.wait_for_timeout(900)
             panel=destino/f"pagina_{i}.png"
             page.screenshot(path=str(panel),animations="disabled",timeout=10000)
             paneles.append(panel)
-            if i<4:page.mouse.wheel(0,180 if tema.endswith("-07") else 280)
-        page.wait_for_timeout(2100)
+            desde=time.monotonic()-inicio
+            page.wait_for_timeout(3500)
+            intervalos.append((desde,3.2))
+            if i<4:page.mouse.wheel(0,160 if tema.endswith("-07") else 240)
+        page.wait_for_timeout(600)
         video=page.video
         ctx.close()
         if video is None:raise RuntimeError("No se grabó navegación real")
         original=Path(video.path())
         browser.close()
-    out=destino/"documentacion.mp4"
-    subprocess.run(["ffmpeg","-v","error","-y","-sseof","-7","-i",str(original),
-        "-t","6.5","-an","-vf","fps=20,scale=720:1280,setsar=1","-c:v","libx264",
-        "-preset","veryfast","-pix_fmt","yuv420p",str(out)],check=True,timeout=60)
-    if out.stat().st_size<10000:raise RuntimeError("Grabación documental vacía")
-    from video_material import _download_verificado # no se llama: archivo local
-    # Medir la duración real y no suponer que la grabación dura exactamente 6,5 s.
-    q=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","json",str(out)],
-        capture_output=True,text=True,check=True,timeout=20)
-    s=float(json.loads(q.stdout)["format"]["duration"])
-    if not 3<=s<=7:raise RuntimeError("Duración documental no válida")
-    return paneles,ficha(tema,out,src,src,d["credito"]+" · grabación documental",
-                        "grabacion_pagina_oficial_no_gameplay",segundos=s)
+    from analizar_seguridad_multimedia import analizar
+    from nudenet import NudeDetector
+    detector=NudeDetector()
+    for i,(desde,duracion) in enumerate(intervalos):
+        out=destino/f"documentacion_{i}.mp4"
+        subprocess.run(["ffmpeg","-v","error","-y","-ss",str(desde),"-i",str(original),
+            "-t",str(duracion),"-an","-vf","fps=20,scale=720:1280,setsar=1","-c:v","libx264",
+            "-preset","veryfast","-pix_fmt","yuv420p",str(out)],check=True,timeout=60)
+        if out.stat().st_size<10000:continue
+        q=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","json",str(out)],
+            capture_output=True,text=True,check=True,timeout=20)
+        s=float(json.loads(q.stdout)["format"]["duration"])
+        if not 3<=s<=7:continue
+        r=analizar(out,detector)
+        if r["hallazgos"] or r["fotogramas_analizados"]<=0:
+            print("Intervalo documental bloqueado por detector:",i,flush=True);continue
+        tipo="grabacion_pagina_oficial_no_gameplay"
+        try:
+            with tempfile.TemporaryDirectory() as tmp:
+                for j,fraccion in enumerate((.1,.5,.9)):
+                    jpg=Path(tmp)/f"{j}.jpg"
+                    subprocess.run(["ffmpeg","-v","error","-y","-ss",str(s*fraccion),"-i",str(out),"-frames:v","1",str(jpg)],check=True,timeout=30)
+                    auditar([{"id":"referencia","juego":c["sujeto"],"tipo":tipo,
+                        "contexto":contexto_visual(tema,src,tipo,"Grabación real del anuncio, sin tráiler ni audio original"),"ruta":jpg}])
+        except RuntimeError as e:
+            if "material ambiguo o no pertinente" in str(e):
+                print("Intervalo documental rechazado por identidad:",i,flush=True);continue
+            raise
+        return paneles,ficha(tema,out,src,src,d["credito"]+" · grabación documental",tipo,segundos=s)
+    return paneles,None
+
+def montaje_referencias(tema,destino,fotos):
+    """Secuencia editorial de capturas reales ya auditadas. No es gameplay."""
+    from PIL import ImageDraw,ImageFont
+    from analizar_seguridad_multimedia import analizar
+    from nudenet import NudeDetector
+    detector=NudeDetector()
+    candidatos=[]
+    font=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",27)
+    for i,f in enumerate(fotos):
+        original=destino/f["archivo"]
+        if huella(original)!=f["sha256"]:raise RuntimeError("Fuente cambiada")
+        with Image.open(original) as im:
+            img=ImageOps.contain(im.convert("RGB"),(696,1010))
+            lienzo=Image.new("RGB",(720,1280),(15,18,24))
+            lienzo.paste(img,((720-img.width)//2,(1280-img.height)//2))
+            d=ImageDraw.Draw(lienzo)
+            d.text((24,55),"CAPTURAS PUBLICADAS",font=font,fill="white")
+            d.text((24,1180),"Montaje editorial · no gameplay",font=font,fill="white")
+            p=destino/f"referencia_montada_{i}.png"
+            lienzo.save(p)
+        if not foto_apta(detector,p,destino/"prueba_montaje.jpg"):continue
+        tipo="montaje_capturas_publicadas_no_gameplay"
+        try:
+            auditar([{"id":"referencia","juego":temas()[tema]["sujeto"],"tipo":tipo,
+              "contexto":contexto_visual(tema,f["fuente_publica"],tipo,f.get("detalle","")),"ruta":p}])
+        except RuntimeError as e:
+            if "material ambiguo o no pertinente" in str(e):continue
+            raise
+        candidatos.append((p,f))
+        if len(candidatos)>=3:break
+    if len(candidatos)<2:raise RuntimeError("Sin secuencia documental segura")
+    lista=destino/"montaje_capturas.txt"
+    lista.write_text("".join(f"file '{p.name}'\nduration 2\n" for p,_ in candidatos)+f"file '{candidatos[-1][0].name}'\n",encoding="utf-8")
+    out=destino/"montaje_referencias.mp4"
+    duracion=len(candidatos)*2
+    subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(lista),
+      "-t",str(duracion),"-an","-vf","fps=20,setsar=1","-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p",str(out)],check=True,timeout=60)
+    r=analizar(out,detector)
+    if r["hallazgos"] or r["fotogramas_analizados"]<=0:raise RuntimeError("Montaje documental bloqueado")
+    src=candidatos[0][1]["fuente_publica"]
+    return ficha(tema,out,src,src,temas()[tema]["documentacion"]["credito"]+" · montaje de capturas",tipo,segundos=duracion)
 
 def preparar(tema):
     if not permitido(tema):raise RuntimeError("Se necesita revisión privada explícita")
@@ -214,7 +280,12 @@ def preparar(tema):
                     "imagen promocional publicada del tema exacto",detalle=x.get("detalle","")[:160])
         except (OSError,ValueError) as e:
             print("Descarga descartada:",type(e).__name__,flush=True)
-    paneles,clip=captura_documental(tema,destino)
+    try:
+        paneles,clip=captura_documental(tema,destino)
+    except Exception as e:
+        # Fallo de navegación no equivale a aprobación de imágenes.
+        print("Navegación documental no disponible:",type(e).__name__,flush=True)
+        paneles=[];clip=None
     # No confundir documentación con gameplay. Las capturas son de la
     # página real, no tarjetas ni ilustraciones generadas.
     for i,path in enumerate(paneles):
@@ -223,12 +294,13 @@ def preparar(tema):
             "captura real de la página oficial de la noticia, no gameplay",segundo=i*2)
     if len(fotos)<3:
         raise RuntimeError(f"Menos de tres imágenes/documentos distintos del tema tras verificación: {len(fotos)} aceptadas de {len(candidatas)} candidatas")
+    if clip is None:clip=montaje_referencias(tema,destino,fotos)
     m={"tema":tema,"solo_privado":True,"derechos_confirmados":False,"auditoria_semantica_version":2,
        "permiso_comercial_pendiente":True,"tipo_clip":clip["tipo_material"],
        "nota":"Citas visuales limitadas de publicaciones oficiales para revisión de una noticia. No publicar ni presentar como captura propia del juego.",
        "imagenes":fotos,"clips":[clip]}
     (destino/"manifest.json").write_text(json.dumps(m,ensure_ascii=False,indent=2),encoding="utf-8")
-    print("BANCO DOCUMENTAL REAL:",tema,len(fotos),"imágenes verificadas, 1 clip de la página oficial (no gameplay)",flush=True)
+    print("BANCO DOCUMENTAL REAL:",tema,len(fotos),"imágenes verificadas, clip:",clip["tipo_material"],flush=True)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
