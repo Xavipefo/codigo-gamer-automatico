@@ -49,8 +49,18 @@ def auditar_banco(ident):
     if originales or len(recursos)<3:raise RuntimeError("No se admite un banco de ilustraciones")
     from referencias_enero_privado import activo as documental_activo, manifest as documental_manifest
     sujeto=temas()[ident]["sujeto_visual"]
-    tipos=[x["tipo_material"] for x in documental_manifest(ident)["imagenes"]] if documental_activo(ident) else ["captura o material promocional real autorizado"]*len(recursos)
-    resultados=auditar([{"id":f"foto-{i}","juego":sujeto,"tipo":tipos[i],"contexto":plan["titulo_propuesto"],"ruta":p} for i,(p,c) in enumerate(recursos)])
+    if documental_activo(ident):
+        from seguridad_regeneracion_enero import huella
+        m=documental_manifest(ident)
+        fichas=m["imagenes"]
+        if m.get("auditoria_semantica_version")!=2 or len(fichas)!=len(recursos):
+            raise RuntimeError("Banco sin auditoría contextual")
+        for f,(archivo,_) in zip(fichas,recursos):
+            if f.get("auditoria_semantica")!="apto_modelo" or not f.get("contexto_auditoria") or huella(archivo)!=f["sha256"]:
+                raise RuntimeError("Referencia no auditada o alterada")
+        print("Auditoría contextual y huellas de imágenes verificadas:",len(fichas),flush=True)
+        return
+    resultados=auditar([{"id":f"foto-{i}","juego":sujeto,"tipo":"captura o material promocional real autorizado","contexto":plan["titulo_propuesto"],"ruta":p} for i,(p,c) in enumerate(recursos)])
     assert len(resultados)==len(recursos)
 if __name__=="__main__":
     p=argparse.ArgumentParser()

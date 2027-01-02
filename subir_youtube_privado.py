@@ -191,6 +191,8 @@ def subir_privado(youtube,plan,titulo,descripcion,mp4,miniatura):
     }
     if plan.get("version")=="v2":
         res.update({"tema_original":plan["tema_original"],"version":"v2","revision_humana_pendiente":True,"no_programar":True,"listas_estado":"excluido_revision"})
+        if plan.get("referencias_documentales") is True:
+            res.update({"derechos_multimedia_confirmados":False,"derechos_pendientes":True,"tipo_clip":plan.get("tipo_clip"),"referencias_documentales":True})
     resultado = OUT / "youtube_resultado.json"
     resultado.write_text(
         json.dumps(res, indent=2, ensure_ascii=False) + "\n",

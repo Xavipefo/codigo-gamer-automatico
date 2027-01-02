@@ -16,3 +16,11 @@ class TestReferenciasEneroPrivado(unittest.TestCase):
     def test_no_extraer_plataformas(self):
         x={"fuente":"https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis","url":"https://www.youtube.com/archivo.jpg"}
         self.assertFalse(fuente_permitida("pf-enero27-general-02",x))
+
+    def test_contexto_conserva_procedencia_y_rechazo(self):
+        from referencias_enero_privado import contexto_visual
+        s=contexto_visual("pf-enero27-general-01","https://forza.net/news/forza-horizon-6-racers-paradise","captura","Okinawa")
+        self.assertIn("Okinawa",s)
+        self.assertIn("https://forza.net/",s)
+        self.assertIn("rechaza",s)
+        self.assertIn("única evidencia visual",s)

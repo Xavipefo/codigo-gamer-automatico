@@ -70,6 +70,15 @@ def fuente_permitida(tema,x):
     if any(x in urllib.parse.urlsplit(f).hostname for x in ("gamespress","press.uk.square-enix","press.de.square-enix")):return False
     return True
 
+def contexto_visual(tema,fuente,tipo,detalle=""):
+    c=temas()[tema]
+    return (c["sujeto"]+" | "+c.get("contexto_visual","")+
+            " | Fuente editorial específica: "+fuente+
+            " | Tipo: "+tipo+" | Detalle de la fuente: "+detalle+
+            ". Comprueba la compatibilidad visual con estos hechos; rechaza contenido contradictorio, ajeno, ilegible o ambiguo. "
+            "Una captura promocional de un entorno no necesita mostrar el logotipo. "
+            "Si es captura de una página, verifica contenido identificable de la noticia, no la confundas con gameplay. "
+            "No aceptes una URL o pie de foto como única evidencia visual.")
 def ficha(tema,p,fuente,url,credito,tipo,**extra):
     return {"tema":tema,"archivo":p.name,"sha256":huella(p),"fuente_publica":fuente,
         "url":url,"credito":credito[:80],"origen":"referencia_editorial",
@@ -117,12 +126,12 @@ def captura_documental(tema,destino):
             # La página debe mostrar el título exacto, no una pantalla de login/error.
             if d["busqueda"].casefold() not in page.locator("body").inner_text(timeout=5000).casefold():
                 raise RuntimeError("No se pudo identificar el anuncio exacto") from e
-        for i in range(3):
-            page.wait_for_timeout(1800)
+        for i in range(5):
+            page.wait_for_timeout(1200)
             panel=destino/f"pagina_{i}.png"
             page.screenshot(path=str(panel),animations="disabled",timeout=10000)
             paneles.append(panel)
-            if i<2:page.mouse.wheel(0,220)
+            if i<4:page.mouse.wheel(0,180 if tema.endswith("-07") else 280)
         page.wait_for_timeout(2100)
         video=page.video
         ctx.close()
@@ -170,23 +179,29 @@ def preparar(tema):
             with tempfile.TemporaryDirectory() as tmp:
                 if not foto_apta(detector,p,Path(tmp)/"encuadre.jpg"):return False
             try:
-                auditar([{"id":"referencia","juego":sujeto,"tipo":tipo,
-                    "contexto":sujeto+"; recurso de la noticia oficial; no se presenta como gameplay propio. "+extra.get("detalle",""),"ruta":p}])
+                contexto=contexto_visual(tema,fuente,tipo,extra.get("detalle",""))
+                resultados=auditar([{"id":"referencia","juego":sujeto,"tipo":tipo,"contexto":contexto,"ruta":p}])
+                if resultados!=[{"id":"referencia","estado":"apto_modelo"}]:
+                    raise RuntimeError("Respuesta de auditoría no válida")
             except RuntimeError as e:
                 if "material ambiguo o no pertinente" in str(e):
-                    print("Referencia descartada por identidad",flush=True);return False
+                    print("Referencia descartada por identidad:",p.name,flush=True);return False
                 raise
             miniaturas.append(mini)
-            fotos.append(ficha(tema,p,fuente,url,credito,tipo,**extra))
+            fotos.append(ficha(tema,p,fuente,url,credito,tipo,auditoria_semantica="apto_modelo",contexto_auditoria=contexto,**extra))
+            print("Referencia validada:",p.name,tipo,flush=True)
             return True
         except (OSError,ValueError) as e:
             print("Referencia descartada:",type(e).__name__,flush=True);return False
     candidatas=[x for x in datos["candidatos"] if x["tipo"]=="imagen" and fuente_permitida(tema,x)]
-    for i,x in enumerate(candidatas[:18]):
+    for i,x in enumerate(candidatas[:32]):
         if len(fotos)>=6:break
         path=destino/f"foto_{i}.png"
         try:
             url=urllib.parse.quote(x["url"],safe=":/?&=%,+@;!$'()*[]-._~")
+            if urllib.parse.urlsplit(url).hostname=="p325k7wa.twic.pics":
+                q=urllib.parse.urlsplit(url)
+                url=urllib.parse.urlunsplit((q.scheme,q.netloc,q.path,"twic=v1/cover=1600/quality=85/output=jpeg",""))
             from visuales_autorizados import _validar_url_descarga
             _validar_url_descarga(url)
             data=obtener(url,8*1024*1024)
@@ -207,8 +222,8 @@ def preparar(tema):
         admitir(path,d["url"],d["url"],d["credito"]+" · captura de anuncio",
             "captura real de la página oficial de la noticia, no gameplay",segundo=i*2)
     if len(fotos)<3:
-        raise RuntimeError("Menos de tres imágenes/documentos distintos del tema tras verificación")
-    m={"tema":tema,"solo_privado":True,"derechos_confirmados":False,
+        raise RuntimeError(f"Menos de tres imágenes/documentos distintos del tema tras verificación: {len(fotos)} aceptadas de {len(candidatas)} candidatas")
+    m={"tema":tema,"solo_privado":True,"derechos_confirmados":False,"auditoria_semantica_version":2,
        "permiso_comercial_pendiente":True,"tipo_clip":clip["tipo_material"],
        "nota":"Citas visuales limitadas de publicaciones oficiales para revisión de una noticia. No publicar ni presentar como captura propia del juego.",
        "imagenes":fotos,"clips":[clip]}

@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
   actions: read
-# Reintento 2027-01-01: dependencias de audio antes de pruebas; cancelar solo ejecuciones obsoletas de este lote.
+# Reintento 2027-01-02: fuentes concretas, auditoría contextual y corrección de hashlib.
 concurrency:
   group: pf-regeneracion-enero-v2
   cancel-in-progress: true
@@ -90,6 +90,7 @@ jobs:
                   except Exception as e:
                       print(i,"revisión del banco necesaria",type(e).__name__,flush=True)
                   print(i,"EN COLA DE PRODUCCIÓN CON PREPARACIÓN REAL PREVIA",flush=True)
+          general.sort(key=lambda i:(i!="pf-enero27-general-08",i))
           with open(os.environ["GITHUB_OUTPUT"],"a") as o:
               for nombre,lista in [("historia",historia),("general",general)]:
                   o.write(nombre+"="+json.dumps({"tema":lista},separators=(",",":"))+"\n")

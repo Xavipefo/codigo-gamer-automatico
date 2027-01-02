@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-02",
   "estado": "candidatos_no_autorizados",
   "temas": {
     "pf-enero27-general-01": {
@@ -20,12 +20,51 @@
         "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
         "busqueda": "Racers Paradise",
         "credito": "Xbox Wire / Playground Games"
-      }
+      },
+      "referencias_explicitas": [
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6_Exp-1-Reveal_KeyArt_Horizontal_1920x1080_RGB-441796eaff3f9b82b895-1600x900.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Ferrari rojo frente a la costa, logotipo Racers Paradise"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-01-Racers_Paradise-16x9-1-d667bd8d5abce84703aa-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Dos coches, camioneta Toyota de drift en carretera costera"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-06-Discover_Okinawa-16x9-1-fa63d8be950089252fd9-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Carretera tropical y cartel Discover Okinawa"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-02-Naha_Night-16x9-1-19ba9d3a390c12382769-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Hyundai amarillo con iluminación inferior en Naha"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-04-Machina_Tunes-16x9-1-68dc2fe24deebdbff8aa-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Taller Machina Tunes en Okinawa"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-03-Sunrise_Race-16x9-1-6b8c65b1cad8954c67df-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Dos coches compitiendo al amanecer"
+        },
+        {
+          "url": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6-Exp1Reveal_PressKit-01-05-Naha_Sunset-16x9-1-611e6bded95120f08953-1024x576.jpg",
+          "fuente": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+          "detalle": "Calle Naha al atardecer, cartel Okinawa"
+        }
+      ],
+      "contexto_visual": "Coches de carreras, paisaje subtropical, Naha, talleres y carretera de Okinawa; el artículo de Xbox Wire acredita el material de la expansión."
     },
     "pf-enero27-general-02": {
       "sujeto": "Tomb Raider: Legacy of Atlantis",
       "appid": 3558670,
       "fuentes": [
+        "https://www.tombraider.com/news/video-games/tomb-raider-legacy-of-atlantis-at-gamescom-2026",
         "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
         "https://crystaldynamics.com/blog/2026/12/15/tomb-raider-legacy-of-atlantis-debuts-new-story-trailer-at-the-game-awards/"
       ],
@@ -38,6 +77,26 @@
       "nota": "El editor Amazon queda fuera de la política general salvo incorporación expresa.",
       "patron": "atlantis",
       "referencias_explicitas": [
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/7hlE8aKc2SEbTLwzajrhKs/c23a020f4040bdeda0b25677c9cab8b6/ATL_Gamescom_Screenshots_Discovery.png?w=1600&fm=jpg&q=90",
+          "fuente": "https://www.tombraider.com/news/video-games/tomb-raider-legacy-of-atlantis-at-gamescom-2026",
+          "detalle": "Lara Croft junto a precipicio en ruinas griegas"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/5BMV7uKZFL3U0A6HdnIzyH/d8585fa96c85209be7ed077b5c4d9b15/ATL_Gamescom_Screenshots_DamoclesTrial.png?w=1600&fm=jpg&q=90",
+          "fuente": "https://www.tombraider.com/news/video-games/tomb-raider-legacy-of-atlantis-at-gamescom-2026",
+          "detalle": "Lara ante estatua y columnas del desafío de Damocles"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/7px8jgcmWGwufd2zEDEnKu/0dda3b92c1044693d36e96acbba58752/ATL_Gamescom_Screenshots_PantherCombat.png?w=1600&fm=jpg&q=90",
+          "fuente": "https://www.tombraider.com/news/video-games/tomb-raider-legacy-of-atlantis-at-gamescom-2026",
+          "detalle": "Lara frente a felino en ruinas con vegetación"
+        },
+        {
+          "url": "https://images.ctfassets.net/x77ixfmkpoiv/4tVuJCQ1FT6uS02cAJeedB/5524ee3cca5613dc8c54b1bc52bc0135/ATL_Gamescom_Screenshots_Discovery_2.png?w=1600&fm=jpg&q=90",
+          "fuente": "https://www.tombraider.com/news/video-games/tomb-raider-legacy-of-atlantis-at-gamescom-2026",
+          "detalle": "Lara contempla ruinas de Grecia y un valle montañoso"
+        },
         {
           "url": "https://images.ctfassets.net/x77ixfmkpoiv/25oTAafnapoVSgOeflfOEi/7a5286c1d032eb05ba15065e46ba149c/TombRaider_LegacyofAtlantis_LaraCroft_LostValley_Puzzle.png",
           "fuente": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
@@ -63,7 +122,8 @@
         "url": "https://www.tombraider.com/products/games/tomb-raider-legacy-of-atlantis",
         "busqueda": "Legacy of Atlantis",
         "credito": "Crystal Dynamics"
-      }
+      },
+      "contexto_visual": "Lara Croft con camiseta turquesa, trenza/coleta, ruinas clásicas, exploración, puzles y animales; las capturas del editor identifican la nueva versión."
     },
     "pf-enero27-general-07": {
       "sujeto": "Street Fighter 6: Tifa",
@@ -85,6 +145,21 @@
       "patron": "tifa",
       "referencias_explicitas": [
         {
+          "url": "https://clan.fastly.steamstatic.com/images/42954094/1d23aca2453618d12e687fd1c2cfe68c0125066a.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa en el anuncio oficial de Capcom del 10 de diciembre de 2026"
+        },
+        {
+          "url": "https://clan.fastly.steamstatic.com/images/42954094/ebf64a2ec23c48c9e5ac0df4a65742a58d371def.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa, atuendo alternativo de Street Fighter 6"
+        },
+        {
+          "url": "https://clan.fastly.steamstatic.com/images/42954094/0338ac0c271ee1bbad09318af0e8355ae37bc19f.jpg",
+          "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+          "detalle": "Tifa en Street Fighter 6, imagen del anuncio de Capcom"
+        },
+        {
           "url": "https://clan.akamai.steamstatic.com/images/42954094/1d23aca2453618d12e687fd1c2cfe68c0125066a.jpg",
           "fuente": "https://steamcommunity.com/app/1364780/announcements/?l=english",
           "detalle": "Tifa en el anuncio oficial de Capcom del 10 de diciembre de 2026"
@@ -102,9 +177,10 @@
       ],
       "documentacion": {
         "url": "https://steamcommunity.com/app/1364780/announcements/?l=english",
-        "busqueda": "The third Year 4 character, Tifa",
+        "busqueda": "The third Year 4 character, Tifa, arrives on January 26, 2027!",
         "credito": "Capcom (anuncio oficial en Steam)"
-      }
+      },
+      "contexto_visual": "Tifa Lockhart de cabello negro largo, lucha cuerpo a cuerpo; solo el anuncio de Capcom de 10 diciembre o imágenes de Tifa vinculadas a él, no otras luchadoras."
     },
     "pf-enero27-general-08": {
       "sujeto": "CES 2027: ASUS ROG",
@@ -135,26 +211,52 @@
         "url": "https://press.asus.com/news/press-releases/rog-announces-next-oled-gaming-monitors-for-ces-2027/",
         "busqueda": "OLED Gaming Monitors for CES 2027",
         "credito": "ASUS ROG Pressroom"
-      }
+      },
+      "contexto_visual": "Monitores OLED de ASUS ROG, equipos o anuncio CES 2027; no atribuir un producto no presentado."
     },
     "pf-enero27-general-09": {
       "sujeto": "Final Fantasy VII Revelation",
       "appid": 4354570,
       "fuentes": [
+        "https://www.square-enix.com/ffvii/en-us/games/revelation/",
         "https://eu.finalfantasy.com/en-gb/news/2001073/"
       ],
       "hosts": [
         "img.finalfantasy.com",
-        "eu.finalfantasy.com"
+        "eu.finalfantasy.com",
+        "www.square-enix.com"
       ],
       "politica": "https://press.uk.square-enix.com/Site/TermsAndConditions",
       "nota": "La licencia del portal exige ser miembro de prensa y respetar sus restricciones. No automatizar Games Press.",
       "patron": "revelation",
       "documentacion": {
-        "url": "https://eu.finalfantasy.com/en-gb/news/2001073/",
-        "busqueda": "FINAL FANTASY VII REVELATION Trailer",
+        "url": "https://www.square-enix.com/ffvii/en-us/games/revelation/",
+        "busqueda": "FINAL FANTASY VII REVELATION",
         "credito": "Square Enix"
-      }
+      },
+      "referencias_explicitas": [
+        {
+          "url": "https://www.square-enix.com/ffvii/assets/revelation/images/common/BattleForThePlanetTrailer.webp",
+          "fuente": "https://www.square-enix.com/ffvii/en-us/games/revelation/",
+          "detalle": "Sephiroth y logotipo Revelation"
+        },
+        {
+          "url": "https://www.square-enix.com/ffvii/assets/revelation/images/common/world/image_02_pc.webp",
+          "fuente": "https://www.square-enix.com/ffvii/en-us/games/revelation/",
+          "detalle": "Red XIII en bosque tropical"
+        },
+        {
+          "url": "https://www.square-enix.com/ffvii/assets/revelation/images/common/world/image_03_pc.webp",
+          "fuente": "https://www.square-enix.com/ffvii/en-us/games/revelation/",
+          "detalle": "Vincent frente a edificios de arquitectura oriental"
+        },
+        {
+          "url": "https://www.square-enix.com/ffvii/assets/revelation/images/common/world/image_04_pc.webp",
+          "fuente": "https://www.square-enix.com/ffvii/en-us/games/revelation/",
+          "detalle": "Rocket Town, cohete y miembros del grupo"
+        }
+      ],
+      "contexto_visual": "Cloud, Sephiroth, Tifa, Red XIII, Highwind o entornos de la entrega; la página oficial Revelation aporta la procedencia de la versión."
     },
     "pf-enero27-general-12": {
       "sujeto": "Tales of the Abyss Reprise",
@@ -175,7 +277,25 @@
         "url": "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
         "busqueda": "Tales of the Abyss Reprise",
         "credito": "Bandai Namco"
-      }
+      },
+      "referencias_explicitas": [
+        {
+          "url": "https://p325k7wa.twic.pics/high/tales-of/tales-of-the-abyss-reprise/02-screenshot/TOTAR-SS-4.jpg?twic=v1%2Fcover%3D3840%2Fstep%3D10%2Fquality%3D80%2Foutput%3Dpreview",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
+          "detalle": "Galería oficial: Luke ante dragón cristalino en caverna morada"
+        },
+        {
+          "url": "https://p325k7wa.twic.pics/high/tales-of/tales-of-the-abyss-reprise/02-screenshot/TOTAR-SS-9.jpg?twic=v1%2Fcover%3D3840%2Fstep%3D10%2Fquality%3D80%2Foutput%3Dpreview",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
+          "detalle": "Galería oficial: ataque de espada de fuego en fábrica"
+        },
+        {
+          "url": "https://p325k7wa.twic.pics/high/tales-of/tales-of-the-abyss-reprise/02-screenshot/TOTAR-SS-3.jpg?twic=v1%2Fcover%3D3840%2Fstep%3D10%2Fquality%3D80%2Foutput%3Dpreview",
+          "fuente": "https://en.bandainamcoent.eu/tales-of/tales-of-the-abyss-reprise",
+          "detalle": "Galería oficial: Luke observa valle y ruinas"
+        }
+      ],
+      "contexto_visual": "Luke fon Fabre, Tear, combate de acción y entornos fantásticos del juego; galería oficial del remake, no del título de 2005."
     },
     "pf-enero27-general-13": {
       "sujeto": "Turok: Origins",
@@ -183,7 +303,8 @@
       "fuentes": [
         "https://store.steampowered.com/app/1967610",
         "https://support.saber.games/hc/en/turok-origins/articles/turok-origins-community-faq-4",
-        "https://saber.games/turokorigins/es/"
+        "https://saber.games/turokorigins/es/",
+        "https://saber.games/turokorigins/"
       ],
       "hosts": [
         "saber.games",
@@ -194,10 +315,11 @@
       "nota": "FAQ confirma el contenido, no licencia para reutilizar recursos promocionales.",
       "patron": "turok|origins",
       "documentacion": {
-        "url": "https://saber.games/turokorigins/es/",
-        "busqueda": "TUROK",
+        "url": "https://saber.games/turokorigins/",
+        "busqueda": "FIGHT AGAINST ENEMIES",
         "credito": "Saber Interactive"
-      }
+      },
+      "contexto_visual": "Guerreros futuristas, dinosaurios y criaturas alienígenas, entornos selváticos o de ciencia ficción de Turok Origins; la ficha Steam con appid exacto acredita la versión. Evitar material explícitamente sangriento."
     }
   }
 }

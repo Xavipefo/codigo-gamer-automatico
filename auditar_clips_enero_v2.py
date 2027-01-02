@@ -24,7 +24,11 @@ def preparar(tema):
                 jpg=Path(d)/f"{i}-{j}.jpg"
                 subprocess.run(["ffmpeg","-v","error","-y","-ss",str(x["segundos"]*fraccion),"-i",str(p),"-frames:v","1",str(jpg)],check=True,timeout=30)
                 tipo=x.get("tipo_material","clip real del tema exacto")
-                contexto=temas()[tema]["sujeto"]+("; captura documental de la página oficial, no gameplay" if tipo=="grabacion_pagina_oficial_no_gameplay" else "")
+                if tipo=="grabacion_pagina_oficial_no_gameplay":
+                    from referencias_enero_privado import contexto_visual
+                    contexto=contexto_visual(tema,temas()[tema]["documentacion"]["url"],tipo,"Grabación real del anuncio, sin tráiler ni audio original")
+                else:
+                    contexto=temas()[tema]["sujeto"]
                 items.append({"id":f"{i}-{j}","juego":temas()[tema]["sujeto"],"tipo":tipo,"contexto":contexto,"ruta":jpg})
             registros.append({**x,"ruta":p.name,"sha256":r["video_sha256"]})
         auditar(items)

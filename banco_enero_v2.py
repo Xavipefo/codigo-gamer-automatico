@@ -80,7 +80,7 @@ def descubrir(ident):
     # Solo páginas públicas que no requieren acceso a portales de prensa.
     for fuente in cfg["fuentes"]:
         host=urllib.parse.urlsplit(fuente).hostname
-        if host not in {"news.xbox.com","forza.net","store.steampowered.com","press.asus.com","en.bandainamcoent.eu","www.bandainamcoent.com","www.tombraider.com","crystaldynamics.com","eu.finalfantasy.com","saber.games","rog.asus.com"} or not cfg["hosts"]:continue
+        if host not in {"news.xbox.com","forza.net","store.steampowered.com","press.asus.com","en.bandainamcoent.eu","www.bandainamcoent.com","www.tombraider.com","crystaldynamics.com","eu.finalfantasy.com","saber.games","rog.asus.com","www.square-enix.com","na.finalfantasy.com"} or not cfg["hosts"]:continue
         try:
             parser=Parser();parser.feed(leer(fuente,{host}).decode("utf-8",errors="replace"))
             for u,alt in parser.items:

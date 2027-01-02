@@ -5,6 +5,7 @@ Sin clips autorizados, mantiene tarjetas propias con un suave movimiento.
 La subida sigue siendo exclusivamente privada para revisión humana.
 """
 import argparse
+import hashlib
 import json
 import math
 import os
